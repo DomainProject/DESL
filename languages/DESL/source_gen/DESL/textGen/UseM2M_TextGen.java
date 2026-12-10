@@ -72,7 +72,7 @@ public class UseM2M_TextGen extends TextGenDescriptorBase {
     tgs.newLine();
 
     // state structs
-    StateStructs.stateStructs(ctx.getPrimaryInput(), ctx);
+    StateStructs.stateStructs(ctx.getPrimaryInput(), false, ctx);
 
     // message struct
     tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ));

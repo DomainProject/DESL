@@ -26,7 +26,7 @@ public class AddToCollection_TextGen extends TextGenDescriptorBase {
     tgs.createPositionInfo();
 
     if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5)) {
-      ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), ctx.getPrimaryInput(), ctx);
+      ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), ctx.getPrimaryInput(), false, ctx);
 
       String firstMemberName;
       if (SNodeOperations.isInstanceOf(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.item$jK4r)), CONCEPTS.PointerType$HX)) {
@@ -45,7 +45,7 @@ public class AddToCollection_TextGen extends TextGenDescriptorBase {
       tgs.append(");");
       tgs.newLine();
     } else {
-      ReversibleStatementListUtils.stackStateHandling(false, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), ctx.getPrimaryInput(), ctx);
+      ReversibleStatementListUtils.stackStateHandling(false, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), ctx.getPrimaryInput(), false, ctx);
       tgs.indent();
       tgs.append("list_detach_by_content(");
       tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.collection$icQi));

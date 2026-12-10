@@ -35,16 +35,31 @@ public final class IntentionsDescriptor extends AbstractIntentionAspectDescripto
         if (true) {
           // concept
           intentions = new IntentionFactory[2];
-          intentions[0] = new AddDocumentationToFunction_Intention();
-          intentions[1] = new RemoveDocumentationFromFunction_Intention();
+          intentions[0] = new AnnotateArgumentAsArgIndex_Intention();
+          intentions[1] = new AnnotateArgAsResult_Intention();
         }
         break;
       case 1:
         if (true) {
           // concept
           intentions = new IntentionFactory[2];
+          intentions[0] = new AddDocumentationToFunction_Intention();
+          intentions[1] = new RemoveDocumentationFromFunction_Intention();
+        }
+        break;
+      case 2:
+        if (true) {
+          // concept
+          intentions = new IntentionFactory[2];
           intentions[0] = new AddDocumentationToHandler_Intention();
           intentions[1] = new RemoveDocumentationFromHandler_Intention();
+        }
+        break;
+      case 3:
+        if (true) {
+          // concept
+          intentions = new IntentionFactory[1];
+          intentions[0] = new CreateStructAnnotation_Intention();
         }
         break;
       default:
@@ -56,12 +71,15 @@ public final class IntentionsDescriptor extends AbstractIntentionAspectDescripto
   @NotNull
   @Override
   public Collection<IntentionFactory> getAllIntentions() {
-    IntentionFactory[] rv = new IntentionFactory[4];
+    IntentionFactory[] rv = new IntentionFactory[7];
     rv[0] = new AddDocumentationToFunction_Intention();
     rv[1] = new RemoveDocumentationFromFunction_Intention();
     rv[2] = new AddDocumentationToHandler_Intention();
     rv[3] = new RemoveDocumentationFromHandler_Intention();
+    rv[4] = new CreateStructAnnotation_Intention();
+    rv[5] = new AnnotateArgumentAsArgIndex_Intention();
+    rv[6] = new AnnotateArgAsResult_Intention();
     return Arrays.asList(rv);
   }
-  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228bL), MetaIdFactory.conceptId(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2dc3a690836fd0d0L)).seal();
+  private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d423617L), MetaIdFactory.conceptId(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228bL), MetaIdFactory.conceptId(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2dc3a690836fd0d0L), MetaIdFactory.conceptId(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c577L)).seal();
 }

@@ -19,6 +19,8 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
   @Override
   public TextGenDescriptor getDescriptor(@NotNull SAbstractConcept concept) {
     switch (myIndex.index(concept)) {
+      case LanguageConceptSwitch.AbortStatement:
+        return new AbortStatement_TextGen();
       case LanguageConceptSwitch.AllocateStruct:
         return new AllocateStruct_TextGen();
       case LanguageConceptSwitch.AnyNodeItem:
@@ -69,12 +71,20 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
         return new LogStatement_TextGen();
       case LanguageConceptSwitch.Memcpy:
         return new Memcpy_TextGen();
+      case LanguageConceptSwitch.Memmove:
+        return new Memmove_TextGen();
       case LanguageConceptSwitch.NewStruct:
         return new NewStruct_TextGen();
       case LanguageConceptSwitch.PragmaStatement:
         return new PragmaStatement_TextGen();
       case LanguageConceptSwitch.Prefix:
         return new Prefix_TextGen();
+      case LanguageConceptSwitch.PrintfFormatString:
+        return new PrintfFormatString_TextGen();
+      case LanguageConceptSwitch.PrintfStatement:
+        return new PrintfStatement_TextGen();
+      case LanguageConceptSwitch.Reallocate:
+        return new Reallocate_TextGen();
       case LanguageConceptSwitch.ReleaseStruct:
         return new ReleaseStruct_TextGen();
       case LanguageConceptSwitch.ReturnStatement:

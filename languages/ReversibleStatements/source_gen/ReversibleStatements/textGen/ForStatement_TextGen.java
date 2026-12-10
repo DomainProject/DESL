@@ -7,18 +7,16 @@ import jetbrains.mps.text.rt.TextGenContext;
 import jetbrains.mps.text.impl.TextGenSupport;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
-import java.util.UUID;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.internal.collections.runtime.Sequence;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
-import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import ReversibleExpressions.behavior.IVariableReference__BehaviorDescriptor;
 import ReversibleStatements.behavior.ForStatement__BehaviorDescriptor;
 import ReversibleStatements.behavior.Iterator__BehaviorDescriptor;
 import jetbrains.mps.lang.traceable.behavior.TraceableConcept__BehaviorDescriptor;
 import org.jetbrains.mps.openapi.language.SConcept;
+import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import org.jetbrains.mps.openapi.language.SProperty;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
@@ -34,13 +32,11 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
 
     if (requiresReversibility) {
 
-      String iterations = "iterations_" + UUID.randomUUID().toString().substring(0, 7);
-      tgs.append("int32_t ");
-      tgs.append(iterations);
-      tgs.append(" = 0;");
-      tgs.newLine();
 
       if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5)) {
+
+        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR));
+        tgs.newLine();
 
         tgs.indent();
         tgs.append("for ( ");
@@ -76,7 +72,7 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
         ctx.getBuffer().area().increaseIndent();
         tgs.indent();
         tgs.append("++");
-        tgs.append(iterations);
+        tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL));
         tgs.append(";");
         tgs.newLine();
         ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$fofU), ctx);
@@ -87,12 +83,15 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
         tgs.newLine();
 
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(true, iterations, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39e3888L, "com.mbeddr.core.expressions.structure.Int32tType")), ctx.getPrimaryInput(), ctx);
+        ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL), SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), ctx.getPrimaryInput(), false, ctx);
 
       } else {
 
+        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR));
+        tgs.newLine();
+
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(false, iterations, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39e3888L, "com.mbeddr.core.expressions.structure.Int32tType")), ctx.getPrimaryInput(), ctx);
+        ReversibleStatementListUtils.stackStateHandling(false, SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL), SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), ctx.getPrimaryInput(), false, ctx);
 
         if (SNodeOperations.isInstanceOf(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.iterator$fwes), CONCEPTS.ForVarDecl$3i)) {
           tgs.indent();
@@ -109,15 +108,18 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
         tgs.append(" = ");
         tgs.appendNode(Iterator__BehaviorDescriptor.getInit_id7z2aqCC1FUU.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.iterator$fwes)));
         tgs.append(" + (");
-        tgs.append(iterations);
+        tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL));
         tgs.append(" - 1) * (");
         tgs.append(String.valueOf(increment));
         tgs.append(");");
         tgs.newLine();
 
         tgs.indent();
+        ReversibleStatementListUtils.exitVarDeclaration(ctx.getPrimaryInput(), ctx);
+
+        tgs.indent();
         tgs.append("while(");
-        tgs.append(iterations);
+        tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL));
         tgs.append("-- > 0) {");
         tgs.newLine();
         ctx.getBuffer().area().increaseIndent();
@@ -130,6 +132,8 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
         tgs.append(String.valueOf(increment));
         tgs.append(";");
         tgs.newLine();
+
+        ReversibleStatementListUtils.exitVarReset(ctx.getPrimaryInput(), ctx);
         ctx.getBuffer().area().decreaseIndent();
         tgs.indent();
         tgs.append("}");
@@ -186,11 +190,12 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
 
   private static final class PROPS {
     /*package*/ static final SProperty reversibilityRequired$Zgdy = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, 0x56ee1731ff5a6482L, "reversibilityRequired");
-    /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
+    /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
   }
 
   private static final class LINKS {
+    /*package*/ static final SContainmentLink supportVariable$WrxR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x586abb2d5743cb69L, "supportVariable");
     /*package*/ static final SContainmentLink iterator$fwes = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e40L, "iterator");
     /*package*/ static final SContainmentLink additionalIterators$umBI = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x5239321dec4ec665L, "additionalIterators");
     /*package*/ static final SContainmentLink condition$3gCl = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x64ae61a401870e43L, "condition");

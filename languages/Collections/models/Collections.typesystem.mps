@@ -9,6 +9,7 @@
     <import index="mj1t" ref="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)" implicit="true" />
     <import index="mj1l" ref="r:c371cf98-dcc8-4a43-8eb8-8a8096de18b2(com.mbeddr.core.expressions.structure)" implicit="true" />
     <import index="yq40" ref="r:152b3fc0-83a1-4bab-a8cd-565eb8483785(com.mbeddr.core.pointers.structure)" implicit="true" />
+    <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" implicit="true" />
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" implicit="true" />
   </imports>
   <registry>
@@ -62,15 +63,22 @@
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
+      <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
+        <child id="1144104376918" name="parameter" index="1xVPHs" />
+      </concept>
       <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
         <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
       </concept>
+      <concept id="1171305280644" name="jetbrains.mps.lang.smodel.structure.Node_GetDescendantsOperation" flags="nn" index="2Rf3mk" />
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
       <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
+      <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
+        <child id="1207343664468" name="conceptArgument" index="ri$Ld" />
+      </concept>
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
       <concept id="1138056143562" name="jetbrains.mps.lang.smodel.structure.SLinkAccess" flags="nn" index="3TrEf2">
         <reference id="1138056516764" name="link" index="3Tt5mk" />
@@ -83,6 +91,9 @@
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
+    </language>
+    <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
+      <concept id="1176501494711" name="jetbrains.mps.baseLanguage.collections.structure.IsNotEmptyOperation" flags="nn" index="3GX2aA" />
     </language>
   </registry>
   <node concept="18kY7G" id="2PnOsd7y2h9">
@@ -149,6 +160,33 @@
               </node>
             </node>
           </node>
+        </node>
+      </node>
+      <node concept="3clFbJ" id="1DRnQholNHa" role="3cqZAp">
+        <node concept="3clFbS" id="1DRnQholNHc" role="3clFbx">
+          <node concept="2MkqsV" id="1DRnQhonn1V" role="3cqZAp">
+            <node concept="Xl_RD" id="1DRnQhonn27" role="2MkJ7o">
+              <property role="Xl_RC" value="Return is not supported within forEachItemInCollection" />
+            </node>
+            <node concept="1YBJjd" id="1DRnQhoqB2A" role="1urrMF">
+              <ref role="1YBMHb" node="2PnOsd7y2hc" resolve="forEachItemInCollection" />
+            </node>
+          </node>
+        </node>
+        <node concept="2OqwBi" id="1DRnQhomGEU" role="3clFbw">
+          <node concept="2OqwBi" id="1DRnQhom45s" role="2Oq$k0">
+            <node concept="1YBJjd" id="1DRnQholNHl" role="2Oq$k0">
+              <ref role="1YBMHb" node="2PnOsd7y2hc" resolve="forEachItemInCollection" />
+            </node>
+            <node concept="2Rf3mk" id="1DRnQhom5ZM" role="2OqNvi">
+              <node concept="1xMEDy" id="1DRnQhom5ZO" role="1xVPHs">
+                <node concept="chp4Y" id="1DRnQhommmr" role="ri$Ld">
+                  <ref role="cht4Q" to="kmi:4GuVbI_0lYF" resolve="ReturnStatement" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3GX2aA" id="1DRnQhon72_" role="2OqNvi" />
         </node>
       </node>
     </node>

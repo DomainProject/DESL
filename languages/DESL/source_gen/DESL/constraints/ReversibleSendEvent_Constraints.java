@@ -72,7 +72,7 @@ public class ReversibleSendEvent_Constraints extends BaseConstraintsDescriptor {
     }
   }
   private static boolean staticCanBeAChild(SNode node, SNode parentNode, SAbstractConcept childConcept, SContainmentLink link) {
-    return (SNodeOperations.getNodeAncestor(parentNode, CONCEPTS.ReversibleEventHandler$Ov, false, false) != null) || SNodeOperations.isInstanceOf(SNodeOperations.getParent(parentNode), CONCEPTS.ReversibleEventHandler$Ov);
+    return true;
   }
   private static final SNodePointer canBeChildBreakingPoint = new SNodePointer("r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)", "1761118089394750177");
 
@@ -81,7 +81,6 @@ public class ReversibleSendEvent_Constraints extends BaseConstraintsDescriptor {
     /*package*/ static final SConcept DESLModel$DK = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, "DESL.structure.DESLModel");
     /*package*/ static final SConcept EventType$wx = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7c2c5977e3e10df9L, "DESL.structure.EventType");
     /*package*/ static final SConcept ReversibleScript$ki = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x56ee1731fef0eae5L, "ReversibleFunctions.structure.ReversibleScript");
-    /*package*/ static final SConcept ReversibleEventHandler$Ov = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2dc3a690836fd0d0L, "DESL.structure.ReversibleEventHandler");
   }
 
   private static final class LINKS {

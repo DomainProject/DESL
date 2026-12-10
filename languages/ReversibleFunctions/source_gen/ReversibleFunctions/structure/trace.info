@@ -10,28 +10,28 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <root>
     <file name="ConceptPresentationAspectImpl.java">
-      <unit at="11,0,86,0" name="ReversibleFunctions.structure.ConceptPresentationAspectImpl" />
+      <unit at="11,0,87,0" name="ReversibleFunctions.structure.ConceptPresentationAspectImpl" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <unit at="10,0,42,0" name="ReversibleFunctions.structure.LanguageConceptSwitch" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <unit at="15,0,177,0" name="ReversibleFunctions.structure.StructureAspectDescriptor" />
+      <unit at="15,0,179,0" name="ReversibleFunctions.structure.StructureAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)/3415911555223847055">
     <file name="ConceptPresentationAspectImpl.java">
       <node id="3415911555223847055" at="15,0,16,0" concept="1" trace="props_ReversibleMacro" />
-      <node id="3415911555223847055" at="47,44,48,76" concept="3" />
-      <node id="3415911555223847055" at="48,76,49,64" concept="0" />
-      <node id="3415911555223847055" at="49,64,50,35" concept="0" />
-      <node id="3415911555223847055" at="50,35,51,47" concept="0" />
-      <node id="3415911555223847055" at="52,9,53,37" concept="4" />
-      <node id="3415911555223847055" at="46,49,52,9" concept="2" />
-      <scope id="3415911555223847055" at="47,44,51,47">
+      <node id="3415911555223847055" at="48,44,49,76" concept="3" />
+      <node id="3415911555223847055" at="49,76,50,47" concept="0" />
+      <node id="3415911555223847055" at="50,47,51,35" concept="0" />
+      <node id="3415911555223847055" at="51,35,52,47" concept="0" />
+      <node id="3415911555223847055" at="53,9,54,37" concept="4" />
+      <node id="3415911555223847055" at="47,49,53,9" concept="2" />
+      <scope id="3415911555223847055" at="48,44,52,47">
         <var name="cpb" id="3415911555223847055" />
       </scope>
-      <scope id="3415911555223847055" at="46,49,53,37" />
+      <scope id="3415911555223847055" at="47,49,54,37" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="3415911555223847055" at="15,0,16,0" concept="6" trace="ReversibleMacro" />
@@ -40,26 +40,26 @@
     <file name="StructureAspectDescriptor.java">
       <node id="3415911555223847055" at="19,0,20,0" concept="1" trace="myConceptReversibleMacro" />
       <node id="3415911555223847055" at="62,49,63,40" concept="4" />
-      <node id="3415911555223847055" at="117,73,118,169" concept="3" />
-      <node id="3415911555223847055" at="118,169,119,34" concept="0" />
-      <node id="3415911555223847055" at="119,34,120,76" concept="0" />
-      <node id="3415911555223847055" at="121,76,122,76" concept="0" />
-      <node id="3415911555223847055" at="122,76,123,76" concept="0" />
+      <node id="3415911555223847055" at="119,73,120,169" concept="3" />
+      <node id="3415911555223847055" at="120,169,121,34" concept="0" />
+      <node id="3415911555223847055" at="121,34,122,76" concept="0" />
       <node id="3415911555223847055" at="123,76,124,76" concept="0" />
-      <node id="3415911555223847055" at="124,76,125,106" concept="0" />
-      <node id="3415911555223847055" at="125,106,126,17" concept="0" />
-      <node id="1990329643454481074" at="126,17,127,118" concept="0" />
-      <node id="4811553567285628565" at="127,118,128,121" concept="0" />
-      <node id="6021475212425916983" at="128,121,129,201" concept="0" />
-      <node id="8655966904682451042" at="129,201,130,200" concept="0" />
-      <node id="3415911555223847055" at="130,200,131,22" concept="0" />
-      <node id="3415911555223847055" at="131,22,132,22" concept="4" />
-      <node id="3415911555223847055" at="117,0,134,0" concept="7" trace="createDescriptorForReversibleMacro#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3415911555223847055" at="124,76,125,76" concept="0" />
+      <node id="3415911555223847055" at="125,76,126,76" concept="0" />
+      <node id="3415911555223847055" at="126,76,127,106" concept="0" />
+      <node id="3415911555223847055" at="127,106,128,17" concept="0" />
+      <node id="1990329643454481074" at="128,17,129,118" concept="0" />
+      <node id="4811553567285628565" at="129,118,130,121" concept="0" />
+      <node id="6021475212425916983" at="130,121,131,201" concept="0" />
+      <node id="8655966904682451042" at="131,201,132,200" concept="0" />
+      <node id="3415911555223847055" at="132,200,133,23" concept="0" />
+      <node id="3415911555223847055" at="133,23,134,22" concept="4" />
+      <node id="3415911555223847055" at="119,0,136,0" concept="7" trace="createDescriptorForReversibleMacro#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3415911555223847055" at="62,49,63,40" />
-      <scope id="3415911555223847055" at="117,73,132,22">
+      <scope id="3415911555223847055" at="119,73,134,22">
         <var name="b" id="3415911555223847055" />
       </scope>
-      <scope id="3415911555223847055" at="117,0,134,0" />
+      <scope id="3415911555223847055" at="119,0,136,0" />
     </file>
   </root>
   <root nodeRef="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)/3415911555223851291">
@@ -125,7 +125,7 @@
       <node id="3415911555224125754" at="97,128,98,113" concept="0" />
       <node id="3415911555223851292" at="98,113,99,22" concept="4" />
       <node id="3415911555223851292" at="104,71,105,76" concept="0" />
-      <node id="3415911555223851292" at="120,76,121,76" concept="0" />
+      <node id="3415911555223851292" at="122,76,123,76" concept="0" />
       <node id="3415911555223851292" at="90,0,101,0" concept="7" trace="createDescriptorForIReversibleItem#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3415911555223851292" at="58,49,59,40" />
       <scope id="3415911555223851292" at="90,73,99,22">
@@ -137,15 +137,15 @@
   <root nodeRef="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)/3415911555227168182">
     <file name="ConceptPresentationAspectImpl.java">
       <node id="3415911555227168182" at="16,0,17,0" concept="1" trace="props_ReversibleMacroArgument" />
-      <node id="3415911555227168182" at="55,52,56,76" concept="3" />
-      <node id="3415911555227168182" at="56,76,57,35" concept="0" />
-      <node id="3415911555227168182" at="57,35,58,55" concept="0" />
-      <node id="3415911555227168182" at="59,9,60,45" concept="4" />
-      <node id="3415911555227168182" at="54,57,59,9" concept="2" />
-      <scope id="3415911555227168182" at="55,52,58,55">
+      <node id="3415911555227168182" at="56,52,57,76" concept="3" />
+      <node id="3415911555227168182" at="57,76,58,35" concept="0" />
+      <node id="3415911555227168182" at="58,35,59,55" concept="0" />
+      <node id="3415911555227168182" at="60,9,61,45" concept="4" />
+      <node id="3415911555227168182" at="55,57,60,9" concept="2" />
+      <scope id="3415911555227168182" at="56,52,59,55">
         <var name="cpb" id="3415911555227168182" />
       </scope>
-      <scope id="3415911555227168182" at="54,57,60,45" />
+      <scope id="3415911555227168182" at="55,57,61,45" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="3415911555227168182" at="16,0,17,0" concept="6" trace="ReversibleMacroArgument" />
@@ -154,33 +154,33 @@
     <file name="StructureAspectDescriptor.java">
       <node id="3415911555227168182" at="20,0,21,0" concept="1" trace="myConceptReversibleMacroArgument" />
       <node id="3415911555227168182" at="64,57,65,48" concept="4" />
-      <node id="3415911555227168182" at="134,81,135,177" concept="3" />
-      <node id="3415911555227168182" at="135,177,136,34" concept="0" />
-      <node id="3415911555227168182" at="136,34,137,76" concept="0" />
-      <node id="3415911555227168182" at="137,76,138,75" concept="0" />
-      <node id="3415911555227168182" at="138,75,139,106" concept="0" />
-      <node id="3415911555227168182" at="139,106,140,17" concept="0" />
-      <node id="3415911555227168182" at="140,17,141,22" concept="4" />
-      <node id="3415911555227168182" at="134,0,143,0" concept="7" trace="createDescriptorForReversibleMacroArgument#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3415911555227168182" at="136,81,137,177" concept="3" />
+      <node id="3415911555227168182" at="137,177,138,34" concept="0" />
+      <node id="3415911555227168182" at="138,34,139,76" concept="0" />
+      <node id="3415911555227168182" at="139,76,140,75" concept="0" />
+      <node id="3415911555227168182" at="140,75,141,106" concept="0" />
+      <node id="3415911555227168182" at="141,106,142,17" concept="0" />
+      <node id="3415911555227168182" at="142,17,143,22" concept="4" />
+      <node id="3415911555227168182" at="136,0,145,0" concept="7" trace="createDescriptorForReversibleMacroArgument#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3415911555227168182" at="64,57,65,48" />
-      <scope id="3415911555227168182" at="134,81,141,22">
+      <scope id="3415911555227168182" at="136,81,143,22">
         <var name="b" id="3415911555227168182" />
       </scope>
-      <scope id="3415911555227168182" at="134,0,143,0" />
+      <scope id="3415911555227168182" at="136,0,145,0" />
     </file>
   </root>
   <root nodeRef="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)/3415911555227545145">
     <file name="ConceptPresentationAspectImpl.java">
       <node id="3415911555227545145" at="17,0,18,0" concept="1" trace="props_ReversibleMacroArgumentRef" />
-      <node id="3415911555227545145" at="62,55,63,76" concept="3" />
-      <node id="3415911555227545145" at="63,76,64,137" concept="0" />
-      <node id="3415911555227545145" at="64,137,65,58" concept="0" />
-      <node id="3415911555227545145" at="66,9,67,48" concept="4" />
-      <node id="3415911555227545145" at="61,60,66,9" concept="2" />
-      <scope id="3415911555227545145" at="62,55,65,58">
+      <node id="3415911555227545145" at="63,55,64,76" concept="3" />
+      <node id="3415911555227545145" at="64,76,65,137" concept="0" />
+      <node id="3415911555227545145" at="65,137,66,58" concept="0" />
+      <node id="3415911555227545145" at="67,9,68,48" concept="4" />
+      <node id="3415911555227545145" at="62,60,67,9" concept="2" />
+      <scope id="3415911555227545145" at="63,55,66,58">
         <var name="cpb" id="3415911555227545145" />
       </scope>
-      <scope id="3415911555227545145" at="61,60,67,48" />
+      <scope id="3415911555227545145" at="62,60,68,48" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="3415911555227545145" at="17,0,18,0" concept="6" trace="ReversibleMacroArgumentRef" />
@@ -189,35 +189,35 @@
     <file name="StructureAspectDescriptor.java">
       <node id="3415911555227545145" at="21,0,22,0" concept="1" trace="myConceptReversibleMacroArgumentRef" />
       <node id="3415911555227545145" at="66,60,67,51" concept="4" />
-      <node id="3415911555227545145" at="143,84,144,180" concept="3" />
-      <node id="3415911555227545145" at="144,180,145,34" concept="0" />
-      <node id="3415911555227545145" at="145,34,146,68" concept="5" />
-      <node id="3415911555227545145" at="146,68,147,76" concept="0" />
-      <node id="3415911555227545145" at="147,76,148,76" concept="0" />
-      <node id="3415911555227545145" at="148,76,149,106" concept="0" />
-      <node id="3415911555227545145" at="149,106,150,17" concept="0" />
-      <node id="3415911555227557292" at="150,17,151,167" concept="0" />
-      <node id="3415911555227545145" at="151,167,152,22" concept="4" />
-      <node id="3415911555227545145" at="143,0,154,0" concept="7" trace="createDescriptorForReversibleMacroArgumentRef#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3415911555227545145" at="145,84,146,180" concept="3" />
+      <node id="3415911555227545145" at="146,180,147,34" concept="0" />
+      <node id="3415911555227545145" at="147,34,148,68" concept="5" />
+      <node id="3415911555227545145" at="148,68,149,76" concept="0" />
+      <node id="3415911555227545145" at="149,76,150,76" concept="0" />
+      <node id="3415911555227545145" at="150,76,151,106" concept="0" />
+      <node id="3415911555227545145" at="151,106,152,17" concept="0" />
+      <node id="3415911555227557292" at="152,17,153,167" concept="0" />
+      <node id="3415911555227545145" at="153,167,154,22" concept="4" />
+      <node id="3415911555227545145" at="145,0,156,0" concept="7" trace="createDescriptorForReversibleMacroArgumentRef#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3415911555227545145" at="66,60,67,51" />
-      <scope id="3415911555227545145" at="143,84,152,22">
+      <scope id="3415911555227545145" at="145,84,154,22">
         <var name="b" id="3415911555227545145" />
       </scope>
-      <scope id="3415911555227545145" at="143,0,154,0" />
+      <scope id="3415911555227545145" at="145,0,156,0" />
     </file>
   </root>
   <root nodeRef="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)/6263969635216976613">
     <file name="ConceptPresentationAspectImpl.java">
       <node id="6263969635216976613" at="18,0,19,0" concept="1" trace="props_ReversibleScript" />
-      <node id="6263969635216976613" at="69,45,70,76" concept="3" />
-      <node id="6263969635216976613" at="70,76,71,35" concept="0" />
-      <node id="6263969635216976613" at="71,35,72,48" concept="0" />
-      <node id="6263969635216976613" at="73,9,74,38" concept="4" />
-      <node id="6263969635216976613" at="68,50,73,9" concept="2" />
-      <scope id="6263969635216976613" at="69,45,72,48">
+      <node id="6263969635216976613" at="70,45,71,76" concept="3" />
+      <node id="6263969635216976613" at="71,76,72,35" concept="0" />
+      <node id="6263969635216976613" at="72,35,73,48" concept="0" />
+      <node id="6263969635216976613" at="74,9,75,38" concept="4" />
+      <node id="6263969635216976613" at="69,50,74,9" concept="2" />
+      <scope id="6263969635216976613" at="70,45,73,48">
         <var name="cpb" id="6263969635216976613" />
       </scope>
-      <scope id="6263969635216976613" at="68,50,74,38" />
+      <scope id="6263969635216976613" at="69,50,75,38" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="6263969635216976613" at="18,0,19,0" concept="6" trace="ReversibleScript" />
@@ -226,37 +226,37 @@
     <file name="StructureAspectDescriptor.java">
       <node id="6263969635216976613" at="22,0,23,0" concept="1" trace="myConceptReversibleScript" />
       <node id="6263969635216976613" at="68,50,69,41" concept="4" />
-      <node id="6263969635216976613" at="154,74,155,170" concept="3" />
-      <node id="6263969635216976613" at="155,170,156,33" concept="0" />
-      <node id="6263969635216976613" at="156,33,157,70" concept="5" />
-      <node id="6263969635216976613" at="157,70,158,76" concept="0" />
-      <node id="6263969635216976613" at="158,76,159,106" concept="0" />
-      <node id="6263969635216976613" at="159,106,160,17" concept="0" />
-      <node id="6263969635216976614" at="160,17,161,207" concept="0" />
-      <node id="9176837022557531188" at="161,207,162,201" concept="0" />
-      <node id="5197723183949677261" at="162,201,163,199" concept="0" />
-      <node id="8875523996822026393" at="163,199,164,198" concept="0" />
-      <node id="6263969635216976613" at="164,198,165,22" concept="4" />
-      <node id="6263969635216976613" at="154,0,167,0" concept="7" trace="createDescriptorForReversibleScript#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="6263969635216976613" at="156,74,157,170" concept="3" />
+      <node id="6263969635216976613" at="157,170,158,33" concept="0" />
+      <node id="6263969635216976613" at="158,33,159,70" concept="5" />
+      <node id="6263969635216976613" at="159,70,160,76" concept="0" />
+      <node id="6263969635216976613" at="160,76,161,106" concept="0" />
+      <node id="6263969635216976613" at="161,106,162,17" concept="0" />
+      <node id="6263969635216976614" at="162,17,163,207" concept="0" />
+      <node id="9176837022557531188" at="163,207,164,201" concept="0" />
+      <node id="5197723183949677261" at="164,201,165,199" concept="0" />
+      <node id="8875523996822026393" at="165,199,166,198" concept="0" />
+      <node id="6263969635216976613" at="166,198,167,22" concept="4" />
+      <node id="6263969635216976613" at="156,0,169,0" concept="7" trace="createDescriptorForReversibleScript#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6263969635216976613" at="68,50,69,41" />
-      <scope id="6263969635216976613" at="154,74,165,22">
+      <scope id="6263969635216976613" at="156,74,167,22">
         <var name="b" id="6263969635216976613" />
       </scope>
-      <scope id="6263969635216976613" at="154,0,167,0" />
+      <scope id="6263969635216976613" at="156,0,169,0" />
     </file>
   </root>
   <root nodeRef="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)/6263969635226626941">
     <file name="ConceptPresentationAspectImpl.java">
       <node id="6263969635226626941" at="19,0,20,0" concept="1" trace="props_ReversibleScriptExp" />
-      <node id="6263969635226626941" at="76,48,77,76" concept="3" />
-      <node id="6263969635226626941" at="77,76,78,35" concept="0" />
-      <node id="6263969635226626941" at="78,35,79,51" concept="0" />
-      <node id="6263969635226626941" at="80,9,81,41" concept="4" />
-      <node id="6263969635226626941" at="75,53,80,9" concept="2" />
-      <scope id="6263969635226626941" at="76,48,79,51">
+      <node id="6263969635226626941" at="77,48,78,76" concept="3" />
+      <node id="6263969635226626941" at="78,76,79,35" concept="0" />
+      <node id="6263969635226626941" at="79,35,80,51" concept="0" />
+      <node id="6263969635226626941" at="81,9,82,41" concept="4" />
+      <node id="6263969635226626941" at="76,53,81,9" concept="2" />
+      <scope id="6263969635226626941" at="77,48,80,51">
         <var name="cpb" id="6263969635226626941" />
       </scope>
-      <scope id="6263969635226626941" at="75,53,81,41" />
+      <scope id="6263969635226626941" at="76,53,82,41" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="6263969635226626941" at="19,0,20,0" concept="6" trace="ReversibleScriptExp" />
@@ -265,33 +265,34 @@
     <file name="StructureAspectDescriptor.java">
       <node id="6263969635226626941" at="23,0,24,0" concept="1" trace="myConceptReversibleScriptExp" />
       <node id="6263969635226626941" at="70,53,71,44" concept="4" />
-      <node id="6263969635226626941" at="167,77,168,173" concept="3" />
-      <node id="6263969635226626941" at="168,173,169,33" concept="0" />
-      <node id="6263969635226626941" at="169,33,170,62" concept="5" />
-      <node id="6263969635226626941" at="170,62,171,76" concept="0" />
-      <node id="6263969635226626941" at="171,76,172,106" concept="0" />
-      <node id="6263969635226626941" at="172,106,173,17" concept="0" />
-      <node id="6263969635226626941" at="173,17,174,22" concept="4" />
-      <node id="6263969635226626941" at="167,0,176,0" concept="7" trace="createDescriptorForReversibleScriptExp#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="6263969635226626941" at="169,77,170,173" concept="3" />
+      <node id="6263969635226626941" at="170,173,171,33" concept="0" />
+      <node id="6263969635226626941" at="171,33,172,62" concept="5" />
+      <node id="6263969635226626941" at="172,62,173,76" concept="0" />
+      <node id="6263969635226626941" at="173,76,174,106" concept="0" />
+      <node id="6263969635226626941" at="174,106,175,17" concept="0" />
+      <node id="6263969635226626941" at="175,17,176,22" concept="4" />
+      <node id="6263969635226626941" at="169,0,178,0" concept="7" trace="createDescriptorForReversibleScriptExp#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6263969635226626941" at="70,53,71,44" />
-      <scope id="6263969635226626941" at="167,77,174,22">
+      <scope id="6263969635226626941" at="169,77,176,22">
         <var name="b" id="6263969635226626941" />
       </scope>
-      <scope id="6263969635226626941" at="167,0,176,0" />
+      <scope id="6263969635226626941" at="169,0,178,0" />
     </file>
   </root>
   <root nodeRef="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)/6809993550448493919">
     <file name="ConceptPresentationAspectImpl.java">
       <node id="6809993550448493919" at="14,0,15,0" concept="1" trace="props_ReversibleFunction" />
       <node id="6809993550448493919" at="40,47,41,76" concept="3" />
-      <node id="6809993550448493919" at="41,76,42,35" concept="0" />
-      <node id="6809993550448493919" at="42,35,43,50" concept="0" />
-      <node id="6809993550448493919" at="44,9,45,40" concept="4" />
-      <node id="6809993550448493919" at="39,52,44,9" concept="2" />
-      <scope id="6809993550448493919" at="40,47,43,50">
+      <node id="6809993550448493919" at="41,76,42,47" concept="0" />
+      <node id="6809993550448493919" at="42,47,43,35" concept="0" />
+      <node id="6809993550448493919" at="43,35,44,50" concept="0" />
+      <node id="6809993550448493919" at="45,9,46,40" concept="4" />
+      <node id="6809993550448493919" at="39,52,45,9" concept="2" />
+      <scope id="6809993550448493919" at="40,47,44,50">
         <var name="cpb" id="6809993550448493919" />
       </scope>
-      <scope id="6809993550448493919" at="39,52,45,40" />
+      <scope id="6809993550448493919" at="39,52,46,40" />
     </file>
     <file name="LanguageConceptSwitch.java">
       <node id="6809993550448493919" at="14,0,15,0" concept="6" trace="ReversibleFunction" />
@@ -309,16 +310,18 @@
       <node id="6809993550448493919" at="108,106,109,17" concept="0" />
       <node id="5413024092842976559" at="109,17,110,118" concept="0" />
       <node id="5413024092842976560" at="110,118,111,113" concept="0" />
-      <node id="6809993550448523686" at="111,113,112,201" concept="0" />
-      <node id="6277637377123569834" at="112,201,113,214" concept="0" />
-      <node id="5413024092842976561" at="113,214,114,204" concept="0" />
-      <node id="6809993550448493919" at="114,204,115,22" concept="4" />
-      <node id="6809993550448493919" at="101,0,117,0" concept="7" trace="createDescriptorForReversibleFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="2910467551463796853" at="111,113,112,118" concept="0" />
+      <node id="6809993550448523686" at="112,118,113,201" concept="0" />
+      <node id="6277637377123569834" at="113,201,114,214" concept="0" />
+      <node id="5413024092842976561" at="114,214,115,204" concept="0" />
+      <node id="6809993550448493919" at="115,204,116,26" concept="0" />
+      <node id="6809993550448493919" at="116,26,117,22" concept="4" />
+      <node id="6809993550448493919" at="101,0,119,0" concept="7" trace="createDescriptorForReversibleFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6809993550448493919" at="60,52,61,43" />
-      <scope id="6809993550448493919" at="101,76,115,22">
+      <scope id="6809993550448493919" at="101,76,117,22">
         <var name="b" id="6809993550448493919" />
       </scope>
-      <scope id="6809993550448493919" at="101,0,117,0" />
+      <scope id="6809993550448493919" at="101,0,119,0" />
     </file>
   </root>
 </debug-info>

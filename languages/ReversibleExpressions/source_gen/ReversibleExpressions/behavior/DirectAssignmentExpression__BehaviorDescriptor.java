@@ -14,10 +14,15 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import com.mbeddr.core.expressions.behavior.Expression__BehaviorDescriptor;
+import ReversibleFunctions.behavior.ReversibleFunction__BehaviorDescriptor;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SConcept;
 
 public final class DirectAssignmentExpression__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x350656a10cd18bcaL, "ReversibleExpressions.structure.DirectAssignmentExpression");
@@ -28,8 +33,12 @@ public final class DirectAssignmentExpression__BehaviorDescriptor extends BaseBH
   public static final SMethod<Boolean> isStaticallyEvaluatable_id3ilck8Kr3zN = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("isStaticallyEvaluatable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3788988821852141811L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getLValue_id4e6KBjFqXs0 = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getLValue").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4865790254842107648L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getRValue_id4e6KBjFqZDW = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRValue").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4865790254842116732L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> lValueOf_id4o53lRl4DgN = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("lValueOf").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5045453654196393011L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  /*package*/ static final SMethod<Boolean> isFloating_id4C0Fwt1MoY_ = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("isFloating").modifiers(0, AccessPrivileges.PRIVATE).concept(CONCEPT).baseMethodId(5332453304998399909L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
+  /*package*/ static final SMethod<Boolean> isInvertible_id4C0Fwt1__sY = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("isInvertible").modifiers(0, AccessPrivileges.PRIVATE).concept(CONCEPT).baseMethodId(5332453304995043134L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Boolean> computeDestructive_id4C0Fwt1rboQ = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("computeDestructive").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5332453304992314934L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isSideeffectFree_id6SENleF$SRD, correspondingNonDirectExpression_id7FQUQ5yTHlG, getPriolevel_id5HxjapwgqKu, isStaticallyEvaluatable_id3ilck8Kr3zN, getLValue_id4e6KBjFqXs0, getRValue_id4e6KBjFqZDW);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isSideeffectFree_id6SENleF$SRD, correspondingNonDirectExpression_id7FQUQ5yTHlG, getPriolevel_id5HxjapwgqKu, isStaticallyEvaluatable_id3ilck8Kr3zN, getLValue_id4e6KBjFqXs0, getRValue_id4e6KBjFqZDW, lValueOf_id4o53lRl4DgN, isFloating_id4C0Fwt1MoY_, isInvertible_id4C0Fwt1__sY, computeDestructive_id4C0Fwt1rboQ);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -48,6 +57,38 @@ public final class DirectAssignmentExpression__BehaviorDescriptor extends BaseBH
   }
   /*package*/ static SNode getRValue_id4e6KBjFqZDW(@NotNull SNode __thisNode__) {
     return SLinkOperations.getTarget(__thisNode__, LINKS.right$KPZS);
+  }
+  /*package*/ static SNode lValueOf_id4o53lRl4DgN(@NotNull SNode __thisNode__) {
+    return SLinkOperations.getTarget(__thisNode__, LINKS.left$KPKR);
+  }
+  /*package*/ static boolean isFloating_id4C0Fwt1MoY_(@NotNull SNode __thisNode__, SNode n) {
+    {
+      final SNode node = n;
+      if (SNodeOperations.isInstanceOf(node, CONCEPTS.IAssignmentLeftValue$l1)) {
+        return SNodeOperations.isInstanceOf(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(node), CONCEPTS.DoubleType$Lm);
+      }
+    }
+    {
+      final SNode num = n;
+      if (SNodeOperations.isInstanceOf(num, CONCEPTS.NumberLiteral$74)) {
+        Object result = Expression__BehaviorDescriptor.evaluateStatically_id6OxpEKG0KPv.invoke(num);
+        return result.getClass().getName().equals("java.math.BigDecimal");
+      }
+    }
+
+    return false;
+  }
+  /*package*/ static boolean isInvertible_id4C0Fwt1__sY(@NotNull SNode __thisNode__) {
+    return SNodeOperations.isInstanceOf(__thisNode__, CONCEPTS.DirectPlusAssignmentExpression$O_) || SNodeOperations.isInstanceOf(__thisNode__, CONCEPTS.DirectMinusAssignmentExpression$JM);
+  }
+  /*package*/ static boolean computeDestructive_id4C0Fwt1rboQ(@NotNull SNode __thisNode__) {
+    if (!((boolean) DirectAssignmentExpression__BehaviorDescriptor.isInvertible_id4C0Fwt1__sY.invoke(__thisNode__))) {
+      return true;
+    }
+    if (((boolean) DirectAssignmentExpression__BehaviorDescriptor.isFloating_id4C0Fwt1MoY_.invokeSpecial(__thisNode__, SLinkOperations.getTarget(__thisNode__, LINKS.left$KPKR))) || ((boolean) DirectAssignmentExpression__BehaviorDescriptor.isFloating_id4C0Fwt1MoY_.invokeSpecial(__thisNode__, SLinkOperations.getTarget(__thisNode__, LINKS.right$KPZS)))) {
+      return true;
+    }
+    return !((boolean) ReversibleFunction__BehaviorDescriptor.isAddressRecomputable_id4o53lRmLmBI.invoke(SNodeOperations.getNodeAncestor(__thisNode__, CONCEPTS.ReversibleFunction$IL, false, false), SLinkOperations.getTarget(__thisNode__, LINKS.right$KPZS)));
   }
 
   /*package*/ DirectAssignmentExpression__BehaviorDescriptor() {
@@ -73,6 +114,14 @@ public final class DirectAssignmentExpression__BehaviorDescriptor extends BaseBH
         return (T) ((SNode) getLValue_id4e6KBjFqXs0(node));
       case 5:
         return (T) ((SNode) getRValue_id4e6KBjFqZDW(node));
+      case 6:
+        return (T) ((SNode) lValueOf_id4o53lRl4DgN(node));
+      case 7:
+        return (T) ((Boolean) isFloating_id4C0Fwt1MoY_(node, (SNode) parameters[0]));
+      case 8:
+        return (T) ((Boolean) isInvertible_id4C0Fwt1__sY(node));
+      case 9:
+        return (T) ((Boolean) computeDestructive_id4C0Fwt1rboQ(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -107,5 +156,14 @@ public final class DirectAssignmentExpression__BehaviorDescriptor extends BaseBH
   private static final class LINKS {
     /*package*/ static final SContainmentLink left$KPKR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba40L, "left");
     /*package*/ static final SContainmentLink right$KPZS = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba41L, "right");
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
+    /*package*/ static final SConcept DoubleType$Lm = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7b064baaf4444619L, "com.mbeddr.core.expressions.structure.DoubleType");
+    /*package*/ static final SConcept NumberLiteral$74 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba67L, "ReversibleExpressions.structure.NumberLiteral");
+    /*package*/ static final SConcept DirectPlusAssignmentExpression$O_ = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x350656a10cd18bccL, "ReversibleExpressions.structure.DirectPlusAssignmentExpression");
+    /*package*/ static final SConcept DirectMinusAssignmentExpression$JM = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3b4cdae3e316735aL, "ReversibleExpressions.structure.DirectMinusAssignmentExpression");
+    /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");
   }
 }

@@ -16,31 +16,10 @@ import org.jetbrains.mps.openapi.language.SContainmentLink;
 public class DESModelFactory {
   public static class NodeFactory_3297662491776892432 implements NodeFactory {
     public void setup(SNode newNode, SNode sampleNode, SNode enclosingNode, int index, SModel model) {
-      /*
-        <type> <var>;
-        ExpressionStatement
-        <type> <var>; 
-         
-        
-        <type> <var>;
-        ExpressionStatement
-        ExpressionStatement
-
-      */
-
-
-      // Create Topology opaque type
-      SNode topologyTypeDecl = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x2fdc4aa2eaa02L, "com.mbeddr.core.udt.structure.OpaqueTypeDecl"));
-      SPropertyOperations.assign(topologyTypeDecl, PROPS.name$MnvL, "topology");
-      ListSequence.fromList(SLinkOperations.getChildren(newNode, LINKS.opaqueTypes$lHSV)).addElement(topologyTypeDecl);
-
       // Create Bitmap opaque type
       SNode bitmapOpaqueType = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x2fdc4aa2eaa02L, "com.mbeddr.core.udt.structure.OpaqueTypeDecl"));
       SPropertyOperations.assign(bitmapOpaqueType, PROPS.name$MnvL, "bitmap");
       ListSequence.fromList(SLinkOperations.getChildren(newNode, LINKS.opaqueTypes$lHSV)).addElement(bitmapOpaqueType);
-
-
-
     }
   }
 
@@ -49,8 +28,6 @@ public class DESModelFactory {
   }
 
   private static final class LINKS {
-    /*package*/ static final SContainmentLink eventType$MGmZ = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2e66f9a613f69c80L, 0x2e66f9a613f69c82L, "eventType");
-    /*package*/ static final SContainmentLink events$uflG = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x2dc3a69083753b9fL, "events");
     /*package*/ static final SContainmentLink opaqueTypes$lHSV = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x6f36cc77d0d825c5L, "opaqueTypes");
   }
 }

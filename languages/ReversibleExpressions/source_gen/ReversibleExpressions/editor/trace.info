@@ -17,7 +17,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/5351203823916750322:jetbrains.mps.baseLanguage.structure.TryUniversalStatement" />
   <root>
     <file name="EditorAspectDescriptorImpl.java">
-      <unit at="20,0,407,0" name="ReversibleExpressions.editor.EditorAspectDescriptorImpl" />
+      <unit at="20,0,409,0" name="ReversibleExpressions.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GenericMemberRef_SubstituteMenu.java">
       <unit at="61,0,64,0" name="ReversibleExpressions.editor.GenericMemberRef_SubstituteMenu$CONCEPTS" />
@@ -424,6 +424,11 @@
       <unit at="44,0,47,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_IOnlyInInitialization$CONCEPTS" />
       <unit at="33,0,43,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_IOnlyInInitialization$GrammarCellsSubstituteMenuPart_serr1r_a" />
       <unit at="21,0,48,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_IOnlyInInitialization" />
+    </file>
+    <file name="GrammarCellsSubstituteMenu_IPersistentWrite.java">
+      <unit at="44,0,47,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_IPersistentWrite$CONCEPTS" />
+      <unit at="33,0,43,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_IPersistentWrite$GrammarCellsSubstituteMenuPart_3gi4ql_a" />
+      <unit at="21,0,48,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_IPersistentWrite" />
     </file>
     <file name="GrammarCellsSubstituteMenu_IPrintable.java">
       <unit at="44,0,47,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_IPrintable$CONCEPTS" />
@@ -11467,8 +11472,8 @@
   </root>
   <root nodeRef="r:e9706a5f-6192-4ab2-9fe9-9e1d284b7670(ReversibleExpressions.editor)/7047881884066219113">
     <file name="EditorAspectDescriptorImpl.java">
-      <node id="7047881884066219113" at="389,76,390,92" concept="8" />
-      <scope id="7047881884066219113" at="389,76,390,92" />
+      <node id="7047881884066219113" at="391,76,392,92" concept="8" />
+      <scope id="7047881884066219113" at="391,76,392,92" />
     </file>
     <file name="FunctionCall_SmartReference.java">
       <node id="7047881884066219113" at="27,40,28,218" concept="13" />

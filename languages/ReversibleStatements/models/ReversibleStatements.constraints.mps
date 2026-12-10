@@ -18,6 +18,7 @@
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" implicit="true" />
     <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" implicit="true" />
     <import index="qd6m" ref="r:c4c3f7d3-0acf-4671-a134-5fab66c4e637(com.mbeddr.core.modules.behavior)" implicit="true" />
+    <import index="mj1t" ref="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)" implicit="true" />
     <import index="w8o" ref="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)" implicit="true" />
     <import index="clbe" ref="r:61d840b4-12c1-49ea-b142-b2a1550a9b15(com.mbeddr.core.udt.structure)" implicit="true" />
     <import index="yq40" ref="r:152b3fc0-83a1-4bab-a8cd-565eb8483785(com.mbeddr.core.pointers.structure)" implicit="true" />
@@ -663,30 +664,46 @@
     <node concept="9S07l" id="4GuVbI_0z2a" role="9Vyp8">
       <node concept="3clFbS" id="4GuVbI_0z2b" role="2VODD2">
         <node concept="3clFbF" id="4GuVbI_0z70" role="3cqZAp">
-          <node concept="2OqwBi" id="79i$vAY5Yz_" role="3clFbG">
-            <node concept="2OqwBi" id="79i$vAY5YzA" role="2Oq$k0">
-              <node concept="nLn13" id="79i$vAY5YzB" role="2Oq$k0" />
-              <node concept="2Xjw5R" id="79i$vAY5YzC" role="2OqNvi">
-                <node concept="1xMEDy" id="79i$vAY5YzD" role="1xVPHs">
-                  <node concept="chp4Y" id="4GuVbIDY9gh" role="ri$Ld">
-                    <ref role="cht4Q" to="w8o:5U1XgQxbKlv" resolve="ReversibleFunction" />
+          <node concept="1Wc70l" id="1DRnQhorC3l" role="3clFbG">
+            <node concept="2OqwBi" id="1DRnQhosTin" role="3uHU7w">
+              <node concept="2OqwBi" id="1DRnQhorShF" role="2Oq$k0">
+                <node concept="nLn13" id="1DRnQhorS3O" role="2Oq$k0" />
+                <node concept="2Xjw5R" id="1DRnQhos8Aq" role="2OqNvi">
+                  <node concept="1xMEDy" id="1DRnQhos8As" role="1xVPHs">
+                    <node concept="chp4Y" id="1DRnQhosSz$" role="ri$Ld">
+                      <ref role="cht4Q" to="mj1t:2mriF_PpuDu" resolve="ForEachItemInCollection" />
+                    </node>
                   </node>
+                  <node concept="1xIGOp" id="1DRnQhotqiU" role="1xVPHs" />
                 </node>
-                <node concept="1xIGOp" id="79i$vAY5YzF" role="1xVPHs" />
               </node>
+              <node concept="3w_OXm" id="1DRnQhota9K" role="2OqNvi" />
             </node>
-            <node concept="3x8VRR" id="79i$vAY5YzG" role="2OqNvi" />
+            <node concept="2OqwBi" id="79i$vAY5Yz_" role="3uHU7B">
+              <node concept="2OqwBi" id="79i$vAY5YzA" role="2Oq$k0">
+                <node concept="nLn13" id="79i$vAY5YzB" role="2Oq$k0" />
+                <node concept="2Xjw5R" id="79i$vAY5YzC" role="2OqNvi">
+                  <node concept="1xMEDy" id="79i$vAY5YzD" role="1xVPHs">
+                    <node concept="chp4Y" id="4GuVbIDY9gh" role="ri$Ld">
+                      <ref role="cht4Q" to="w8o:5U1XgQxbKlv" resolve="ReversibleFunction" />
+                    </node>
+                  </node>
+                  <node concept="1xIGOp" id="79i$vAY5YzF" role="1xVPHs" />
+                </node>
+              </node>
+              <node concept="3x8VRR" id="79i$vAY5YzG" role="2OqNvi" />
+            </node>
           </node>
         </node>
       </node>
     </node>
   </node>
   <node concept="1M2fIO" id="21ygb7UsrTg">
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <ref role="1M2myG" to="kmi:4W5bsSB0lzp" resolve="AllocateStruct" />
   </node>
   <node concept="1M2fIO" id="2SCEiO7nzPz">
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <ref role="1M2myG" to="kmi:2SCEiO7nznl" resolve="NewStruct" />
     <node concept="9S07l" id="2SCEiO7nzP$" role="9Vyp8">
       <node concept="3clFbS" id="2SCEiO7nzP_" role="2VODD2">
@@ -973,7 +990,7 @@
     </node>
   </node>
   <node concept="1M2fIO" id="BBY2rYon$n">
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <ref role="1M2myG" to="kmi:BBY2rYonzQ" resolve="ReleaseStruct" />
     <node concept="1N5Pfh" id="BBY2rYon$o" role="1Mr941">
       <ref role="1N5Vy1" to="kmi:BBY2rYonzV" resolve="struct" />

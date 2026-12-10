@@ -66,7 +66,7 @@ public class RootSimM2M_TextGen extends TextGenDescriptorBase {
     WhatClass.whatClass(ctx.getPrimaryInput(), ctx);
 
     // state structs
-    StateStructs.stateStructs(ctx.getPrimaryInput(), ctx);
+    StateStructs.stateStructs(ctx.getPrimaryInput(), false, ctx);
 
     // message structs
     tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ));

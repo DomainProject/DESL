@@ -10,6 +10,7 @@ import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Collection;
 import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Horizontal;
 import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Vertical;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.lang.editor.cellProviders.SingleRoleCellProvider;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import jetbrains.mps.openapi.editor.cells.CellActionType;
@@ -50,18 +51,79 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
   private EditorCell createCollection_1() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Vertical());
     editorCell.setCellId("Collection_aeq9mq_a0");
-    editorCell.addEditorCell(createRefNode_0());
+    if (nodeCondition_aeq9mq_a0a0()) {
+      editorCell.addEditorCell(createRefNode_0());
+    }
+    editorCell.addEditorCell(createRefNode_1());
     return editorCell;
   }
+  private boolean nodeCondition_aeq9mq_a0a0() {
+    return (SLinkOperations.getTarget(myNode, LINKS.annotation$uKc0) != null);
+  }
   private EditorCell createRefNode_0() {
-    SingleRoleCellProvider provider = new structSingleRoleHandler_aeq9mq_a0a(myNode, LINKS.struct$10Oz, getEditorContext());
+    SingleRoleCellProvider provider = new annotationSingleRoleHandler_aeq9mq_a0a(myNode, LINKS.annotation$uKc0, getEditorContext());
     return provider.createCell();
   }
-  private static class structSingleRoleHandler_aeq9mq_a0a extends SingleRoleCellProvider {
+  private static class annotationSingleRoleHandler_aeq9mq_a0a extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public structSingleRoleHandler_aeq9mq_a0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public annotationSingleRoleHandler_aeq9mq_a0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+      super(containmentLink, context);
+      myNode = ownerNode;
+    }
+
+    @Override
+    @NotNull
+    public SNode getNode() {
+      return myNode;
+    }
+
+    protected EditorCell createChildCell(SNode child) {
+      EditorCell editorCell = getUpdateSession().updateChildNodeCell(child);
+      editorCell.setAction(CellActionType.DELETE, new CellAction_DeleteSmart(getNode(), LINKS.annotation$uKc0, child));
+      editorCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteSmart(getNode(), LINKS.annotation$uKc0, child));
+      installCellInfo(child, editorCell, false);
+      return editorCell;
+    }
+
+
+
+    private void installCellInfo(SNode child, EditorCell editorCell, boolean isEmpty) {
+      if (editorCell.getSubstituteInfo() == null || editorCell.getSubstituteInfo() instanceof DefaultSubstituteInfo) {
+        editorCell.setSubstituteInfo((isEmpty ? new SEmptyContainmentSubstituteInfo(editorCell) : new SChildSubstituteInfo(editorCell)));
+      }
+      if (editorCell.getSRole() == null) {
+        editorCell.setSRole(LINKS.annotation$uKc0);
+      }
+    }
+    @Override
+    protected EditorCell createEmptyCell() {
+      getCellFactory().pushCellContext();
+      getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(getNode(), LINKS.annotation$uKc0));
+      try {
+        EditorCell editorCell = super.createEmptyCell();
+        editorCell.setCellId("empty_annotation");
+        installCellInfo(null, editorCell, true);
+        setCellContext(editorCell);
+        return editorCell;
+      } finally {
+        getCellFactory().popCellContext();
+      }
+    }
+    protected String getNoTargetText() {
+      return "<no annotation>";
+    }
+  }
+  private EditorCell createRefNode_1() {
+    SingleRoleCellProvider provider = new structSingleRoleHandler_aeq9mq_b0a(myNode, LINKS.struct$10Oz, getEditorContext());
+    return provider.createCell();
+  }
+  private static class structSingleRoleHandler_aeq9mq_b0a extends SingleRoleCellProvider {
+    @NotNull
+    private SNode myNode;
+
+    public structSingleRoleHandler_aeq9mq_b0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -110,6 +172,7 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
   }
 
   private static final class LINKS {
+    /*package*/ static final SContainmentLink annotation$uKc0 = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c578L, 0x323baccc1c710194L, "annotation");
     /*package*/ static final SContainmentLink struct$10Oz = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c577L, 0x5808433cc497c57dL, "struct");
   }
 }

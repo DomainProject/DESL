@@ -22,8 +22,10 @@ public final class IAssignmentLeftValue__BehaviorDescriptor extends BaseBHDescri
 
   public static final SMethod<SNode> getAssignedType_idOvxlvDWo68 = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getAssignedType").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059404661128L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<String> getAssignedVariableName_idOvxlvEK$cD = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getAssignedVariableName").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059418342185L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObjectType_id719JFn7vGWM = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObjectType").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8091207893493141298L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObject_id7FsYjuMWDYZ = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObject").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8853224985124315071L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD, getRootObjectType_id719JFn7vGWM, getRootObject_id7FsYjuMWDYZ);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }

@@ -17,6 +17,7 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import java.util.UUID;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
@@ -40,7 +41,7 @@ public final class INeedSupportVariable__BehaviorDescriptor extends BaseBHDescri
     // todo create unique suffix (collision probability with UUID and 1000 values generated: ~0.000012 %)
     SPropertyOperations.assign(__thisNode__, PROPS.baseName$24BZ, name);
     SPropertyOperations.assign(var, PROPS.name$MnvL, name + UUID.randomUUID().toString().substring(0, 8));
-    SLinkOperations.setTarget(var, LINKS.type$sXU3, type);
+    SLinkOperations.setTarget(var, LINKS.type$sXU3, SNodeOperations.copyNode(type));
     SLinkOperations.setTarget(var, LINKS.init$$i$n, init);
     SLinkOperations.setTarget(__thisNode__, LINKS.supportVariable$WrxR, var);
   }

@@ -109,9 +109,11 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     b.property("hasEllipsis", 0x4b1eecbba689652fL).type(PrimitiveTypeId.BOOLEAN).origin("5413024092842976559").done();
     b.property("inline", 0x4b1eecbba6896530L).type(PrimitiveTypeId.BOOLEAN).origin("5413024092842976560").done();
+    b.property("needsExitId", 0x28640ed1574cf075L).type(PrimitiveTypeId.BOOLEAN).origin("2910467551463796853").done();
     b.aggregate("revBody", 0x5e81f50da12f79a6L).target(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L).optional(false).ordered(true).multiple(false).origin("6809993550448523686").done();
     b.aggregate("checkpointingVariables", 0x571ea5ef242a50aaL).target(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x571ea5ef247e3b6dL).optional(true).ordered(true).multiple(true).origin("6277637377123569834").done();
     b.aggregate("ellipsisKind", 0x4b1eecbba6896531L).target(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0xc42f172f6d01a6eL).optional(true).ordered(true).multiple(false).origin("5413024092842976561").done();
+    b.alias("reversible");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForReversibleMacro() {
@@ -128,7 +130,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.property("resultIsLValue", 0x42c6127a0bd2ce95L).type(PrimitiveTypeId.BOOLEAN).origin("4811553567285628565").done();
     b.aggregate("arguments", 0x539093cd74777237L).target(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761177adb6L).optional(true).ordered(true).multiple(true).origin("6021475212425916983").done();
     b.aggregate("content", 0x78202c09dd229062L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("8655966904682451042").done();
-    b.alias("#macro");
+    b.alias("#define");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForReversibleMacroArgument() {

@@ -249,7 +249,7 @@
     <property role="TrG5h" value="IfStatementFactory" />
   </node>
   <node concept="37WguZ" id="4W5bsSAQC_V">
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <property role="TrG5h" value="NewStructFactory" />
     <node concept="37WvkG" id="4W5bsSAQC_W" role="37WGs$">
       <ref role="37XkoT" to="kmi:2SCEiO7nznl" resolve="NewStruct" />

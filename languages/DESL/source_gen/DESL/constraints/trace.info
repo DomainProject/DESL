@@ -7,19 +7,20 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/6329021646629104954:jetbrains.mps.baseLanguage.structure.SingleLineComment" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123157:jetbrains.mps.baseLanguage.structure.Statement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
   <root>
     <file name="ConstraintsAspectDescriptor.java">
-      <unit at="15,0,60,0" name="DESL.constraints.ConstraintsAspectDescriptor" />
+      <unit at="15,0,68,0" name="DESL.constraints.ConstraintsAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/1242722346542122427">
     <file name="IHandler_Constraints.java">
-      <node id="1242722346542122427" at="11,82,12,45" concept="10" />
-      <node id="1242722346542122427" at="16,0,17,0" concept="8" trace="IHandler$Jq" />
+      <node id="1242722346542122427" at="11,82,12,45" concept="11" />
+      <node id="1242722346542122427" at="16,0,17,0" concept="9" trace="IHandler$Jq" />
       <node id="1242722346542122427" at="11,0,14,0" concept="1" trace="IHandler_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <scope id="1242722346542122427" at="11,82,12,45" />
       <scope id="1242722346542122427" at="11,0,14,0">
@@ -31,8 +32,8 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/1242722346545449601">
     <file name="EventHandler_Constraints.java">
-      <node id="1242722346545449601" at="11,86,12,49" concept="10" />
-      <node id="1242722346545449601" at="16,0,17,0" concept="8" trace="EventHandler$P0" />
+      <node id="1242722346545449601" at="11,86,12,49" concept="11" />
+      <node id="1242722346545449601" at="16,0,17,0" concept="9" trace="EventHandler$P0" />
       <node id="1242722346545449601" at="11,0,14,0" concept="1" trace="EventHandler_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <scope id="1242722346545449601" at="11,86,12,49" />
       <scope id="1242722346545449601" at="11,0,14,0">
@@ -44,8 +45,8 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/1242722346545451356">
     <file name="ReversibleEventHandler_Constraints.java">
-      <node id="1242722346545451356" at="11,96,12,59" concept="10" />
-      <node id="1242722346545451356" at="16,0,17,0" concept="8" trace="ReversibleEventHandler$Ov" />
+      <node id="1242722346545451356" at="11,96,12,59" concept="11" />
+      <node id="1242722346545451356" at="16,0,17,0" concept="9" trace="ReversibleEventHandler$Ov" />
       <node id="1242722346545451356" at="11,0,14,0" concept="1" trace="ReversibleEventHandler_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <scope id="1242722346545451356" at="11,96,12,59" />
       <scope id="1242722346545451356" at="11,0,14,0">
@@ -57,16 +58,16 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/1888908346007184088">
     <file name="InitTopology_Constraints.java">
-      <node id="1888908346007184088" at="18,86,19,49" concept="10" />
+      <node id="1888908346007184088" at="18,86,19,49" concept="11" />
       <node id="1888908346007184089" at="19,49,20,26" concept="2" />
-      <node id="1888908346007184089" at="24,54,25,57" concept="10" />
+      <node id="1888908346007184089" at="24,54,25,57" concept="11" />
       <node id="1888908346007184089" at="28,114,29,18" concept="6" />
       <node id="1888908346007184327" at="32,117,33,85" concept="2" />
       <node id="1888908346007191672" at="33,85,34,138" concept="2" />
-      <node id="1888908346007184088" at="39,0,40,0" concept="8" trace="InitTopology$gx" />
-      <node id="1888908346007184088" at="43,0,44,0" concept="8" trace="variable$t3Yu" />
-      <node id="1888908346007184088" at="47,0,48,0" concept="8" trace="variableName$Fc4X" />
-      <node id="1888908346007184088" at="48,0,49,0" concept="8" trace="name$MnvL" />
+      <node id="1888908346007184088" at="39,0,40,0" concept="9" trace="InitTopology$gx" />
+      <node id="1888908346007184088" at="43,0,44,0" concept="9" trace="variable$t3Yu" />
+      <node id="1888908346007184088" at="47,0,48,0" concept="9" trace="variableName$Fc4X" />
+      <node id="1888908346007184088" at="48,0,49,0" concept="9" trace="name$MnvL" />
       <node id="1888908346007184089" at="24,0,27,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="1888908346007184088" at="18,0,22,0" concept="1" trace="InitTopology_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="1888908346007184089" at="27,0,31,0" concept="4" trace="validate#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
@@ -100,19 +101,19 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/3471844367036595664">
     <file name="ParameterDocs_Constraints.java">
-      <node id="3471844367036595664" at="20,87,21,50" concept="10" />
+      <node id="3471844367036595664" at="20,87,21,50" concept="11" />
       <node id="3471844367036595665" at="21,50,22,26" concept="2" />
-      <node id="3471844367036595665" at="26,54,27,58" concept="10" />
+      <node id="3471844367036595665" at="26,54,27,58" concept="11" />
       <node id="3471844367036595665" at="30,114,31,18" concept="6" />
       <node id="3471844367036595833" at="34,117,35,86" concept="2" />
       <node id="3471844367036602659" at="35,86,36,139" concept="2" />
       <node id="3471844367036622432" at="36,139,37,160" concept="2" />
-      <node id="3471844367036595664" at="42,0,43,0" concept="8" trace="ParameterDocs$Rr" />
-      <node id="3471844367036595664" at="46,0,47,0" concept="8" trace="parameter$d8oD" />
-      <node id="3471844367036595664" at="47,0,48,0" concept="8" trace="parameterType$haDs" />
-      <node id="3471844367036595664" at="48,0,49,0" concept="8" trace="type$sXU3" />
-      <node id="3471844367036595664" at="52,0,53,0" concept="8" trace="parameterName$haqr" />
-      <node id="3471844367036595664" at="53,0,54,0" concept="8" trace="name$MnvL" />
+      <node id="3471844367036595664" at="42,0,43,0" concept="9" trace="ParameterDocs$Rr" />
+      <node id="3471844367036595664" at="46,0,47,0" concept="9" trace="parameter$d8oD" />
+      <node id="3471844367036595664" at="47,0,48,0" concept="9" trace="parameterType$haDs" />
+      <node id="3471844367036595664" at="48,0,49,0" concept="9" trace="type$sXU3" />
+      <node id="3471844367036595664" at="52,0,53,0" concept="9" trace="parameterName$haqr" />
+      <node id="3471844367036595664" at="53,0,54,0" concept="9" trace="name$MnvL" />
       <node id="3471844367036595665" at="26,0,29,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="3471844367036595664" at="20,0,24,0" concept="1" trace="ParameterDocs_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="3471844367036595665" at="29,0,33,0" concept="4" trace="validate#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
@@ -146,19 +147,19 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/3471844367041254621">
     <file name="FunctionDocs_Constraints.java">
-      <node id="3471844367041254621" at="20,86,21,49" concept="10" />
+      <node id="3471844367041254621" at="20,86,21,49" concept="11" />
       <node id="3471844367041254622" at="21,49,22,26" concept="2" />
-      <node id="3471844367041254622" at="26,54,27,57" concept="10" />
+      <node id="3471844367041254622" at="26,54,27,57" concept="11" />
       <node id="3471844367041254622" at="30,114,31,18" concept="6" />
       <node id="3471844367041254729" at="34,117,35,85" concept="2" />
       <node id="3471844367041260849" at="35,85,36,138" concept="2" />
       <node id="3471844367041285586" at="36,138,37,157" concept="2" />
-      <node id="3471844367041254621" at="42,0,43,0" concept="8" trace="FunctionDocs$I3" />
-      <node id="3471844367041254621" at="46,0,47,0" concept="8" trace="function$KLga" />
-      <node id="3471844367041254621" at="47,0,48,0" concept="8" trace="returnType$hdDU" />
-      <node id="3471844367041254621" at="48,0,49,0" concept="8" trace="type$sXU3" />
-      <node id="3471844367041254621" at="52,0,53,0" concept="8" trace="functionName$h8v$" />
-      <node id="3471844367041254621" at="53,0,54,0" concept="8" trace="name$MnvL" />
+      <node id="3471844367041254621" at="42,0,43,0" concept="9" trace="FunctionDocs$I3" />
+      <node id="3471844367041254621" at="46,0,47,0" concept="9" trace="function$KLga" />
+      <node id="3471844367041254621" at="47,0,48,0" concept="9" trace="returnType$hdDU" />
+      <node id="3471844367041254621" at="48,0,49,0" concept="9" trace="type$sXU3" />
+      <node id="3471844367041254621" at="52,0,53,0" concept="9" trace="functionName$h8v$" />
+      <node id="3471844367041254621" at="53,0,54,0" concept="9" trace="name$MnvL" />
       <node id="3471844367041254622" at="26,0,29,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="3471844367041254621" at="20,0,24,0" concept="1" trace="FunctionDocs_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="3471844367041254622" at="29,0,33,0" concept="4" trace="validate#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
@@ -192,23 +193,23 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/3616715704758546630">
     <file name="EventType_Constraints.java">
-      <node id="3616715704758546630" at="22,83,23,46" concept="10" />
+      <node id="3616715704758546630" at="22,83,23,46" concept="11" />
       <node id="3616715704758546631" at="23,46,24,30" concept="2" />
-      <node id="3616715704758546631" at="28,53,29,60" concept="10" />
+      <node id="3616715704758546631" at="28,53,29,60" concept="11" />
       <node id="3616715704758546631" at="32,68,33,82" concept="2" />
       <node id="3616715704758546981" at="35,88,36,71" concept="2" />
       <node id="3616715704758598277" at="36,71,37,394" concept="2" />
-      <node id="3616715704758546630" at="42,0,43,0" concept="8" trace="EventType$wx" />
-      <node id="3616715704758546630" at="43,0,44,0" concept="8" trace="DESLModel$DK" />
-      <node id="3616715704758546630" at="44,0,45,0" concept="8" trace="ReversibleEventHandler$Ov" />
-      <node id="3616715704758546630" at="48,0,49,0" concept="8" trace="name$MnvL" />
-      <node id="3616715704758546630" at="49,0,50,0" concept="8" trace="eventName$rI8o" />
-      <node id="3616715704758546630" at="53,0,54,0" concept="8" trace="event$w$QT" />
-      <node id="3616715704758546630" at="54,0,55,0" concept="8" trace="event$S19u" />
+      <node id="3616715704758546630" at="42,0,43,0" concept="9" trace="EventType$wx" />
+      <node id="3616715704758546630" at="43,0,44,0" concept="9" trace="DESLModel$DK" />
+      <node id="3616715704758546630" at="44,0,45,0" concept="9" trace="ReversibleEventHandler$Ov" />
+      <node id="3616715704758546630" at="48,0,49,0" concept="9" trace="name$MnvL" />
+      <node id="3616715704758546630" at="49,0,50,0" concept="9" trace="eventName$rI8o" />
+      <node id="3616715704758546630" at="53,0,54,0" concept="9" trace="event$w$QT" />
+      <node id="3616715704758546630" at="54,0,55,0" concept="9" trace="event$S19u" />
       <node id="3616715704758546631" at="28,0,31,0" concept="1" trace="Name_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="3616715704758546630" at="22,0,26,0" concept="1" trace="EventType_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="3616715704758546631" at="31,0,35,0" concept="4" trace="setPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;)V" />
-      <node id="3616715704758546631" at="35,0,39,0" concept="9" trace="staticSetPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)V" />
+      <node id="3616715704758546631" at="35,0,39,0" concept="10" trace="staticSetPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)V" />
       <scope id="3616715704758546631" at="28,53,29,60" />
       <scope id="3616715704758546631" at="32,68,33,82" />
       <scope id="3616715704758546630" at="22,83,24,30" />
@@ -236,8 +237,8 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/3962799356212341774">
     <file name="StateSavingStack_Constraints.java">
-      <node id="3962799356212341774" at="11,90,12,53" concept="10" />
-      <node id="3962799356212341774" at="16,0,17,0" concept="8" trace="StateSavingStack$Md" />
+      <node id="3962799356212341774" at="11,90,12,53" concept="11" />
+      <node id="3962799356212341774" at="16,0,17,0" concept="9" trace="StateSavingStack$Md" />
       <node id="3962799356212341774" at="11,0,14,0" concept="1" trace="StateSavingStack_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <scope id="3962799356212341774" at="11,90,12,53" />
       <scope id="3962799356212341774" at="11,0,14,0">
@@ -249,16 +250,16 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/4839193101007130194">
     <file name="StructDocs_Constraints.java">
-      <node id="4839193101007130194" at="18,84,19,47" concept="10" />
+      <node id="4839193101007130194" at="18,84,19,47" concept="11" />
       <node id="4839193101007130871" at="19,47,20,26" concept="2" />
-      <node id="4839193101007130871" at="24,54,25,55" concept="10" />
+      <node id="4839193101007130871" at="24,54,25,55" concept="11" />
       <node id="4839193101007130871" at="28,114,29,18" concept="6" />
       <node id="4839193101007131093" at="32,117,33,83" concept="2" />
       <node id="4839193101007136521" at="33,83,34,136" concept="2" />
-      <node id="4839193101007130194" at="39,0,40,0" concept="8" trace="StructDocs$6o" />
-      <node id="4839193101007130194" at="43,0,44,0" concept="8" trace="struct$wvo0" />
-      <node id="4839193101007130194" at="47,0,48,0" concept="8" trace="structName$y9BZ" />
-      <node id="4839193101007130194" at="48,0,49,0" concept="8" trace="name$MnvL" />
+      <node id="4839193101007130194" at="39,0,40,0" concept="9" trace="StructDocs$6o" />
+      <node id="4839193101007130194" at="43,0,44,0" concept="9" trace="struct$wvo0" />
+      <node id="4839193101007130194" at="47,0,48,0" concept="9" trace="structName$y9BZ" />
+      <node id="4839193101007130194" at="48,0,49,0" concept="9" trace="name$MnvL" />
       <node id="4839193101007130871" at="24,0,27,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="4839193101007130194" at="18,0,22,0" concept="1" trace="StructDocs_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="4839193101007130871" at="27,0,31,0" concept="4" trace="validate#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
@@ -292,19 +293,19 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/4839193101007162158">
     <file name="StructMemberDocs_Constraints.java">
-      <node id="4839193101007162158" at="20,90,21,53" concept="10" />
+      <node id="4839193101007162158" at="20,90,21,53" concept="11" />
       <node id="4839193101007162702" at="21,53,22,26" concept="2" />
-      <node id="4839193101007162702" at="26,54,27,55" concept="10" />
+      <node id="4839193101007162702" at="26,54,27,55" concept="11" />
       <node id="4839193101007162702" at="30,114,31,18" concept="6" />
       <node id="4839193101007162937" at="34,117,35,83" concept="2" />
       <node id="4839193101007167770" at="35,83,36,136" concept="2" />
       <node id="4839193101007193663" at="36,136,37,157" concept="2" />
-      <node id="4839193101007162158" at="42,0,43,0" concept="8" trace="StructMemberDocs$6R" />
-      <node id="4839193101007162158" at="46,0,47,0" concept="8" trace="member$DfOv" />
-      <node id="4839193101007162158" at="47,0,48,0" concept="8" trace="memberType$Df_u" />
-      <node id="4839193101007162158" at="48,0,49,0" concept="8" trace="type$sXU3" />
-      <node id="4839193101007162158" at="52,0,53,0" concept="8" trace="memberName$Dfmt" />
-      <node id="4839193101007162158" at="53,0,54,0" concept="8" trace="name$MnvL" />
+      <node id="4839193101007162158" at="42,0,43,0" concept="9" trace="StructMemberDocs$6R" />
+      <node id="4839193101007162158" at="46,0,47,0" concept="9" trace="member$DfOv" />
+      <node id="4839193101007162158" at="47,0,48,0" concept="9" trace="memberType$Df_u" />
+      <node id="4839193101007162158" at="48,0,49,0" concept="9" trace="type$sXU3" />
+      <node id="4839193101007162158" at="52,0,53,0" concept="9" trace="memberName$Dfmt" />
+      <node id="4839193101007162158" at="53,0,54,0" concept="9" trace="name$MnvL" />
       <node id="4839193101007162702" at="26,0,29,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="4839193101007162158" at="20,0,24,0" concept="1" trace="StructMemberDocs_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="4839193101007162702" at="29,0,33,0" concept="4" trace="validate#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
@@ -336,24 +337,65 @@
       <unit id="4839193101007162158" at="19,0,56,0" name="DESL.constraints.StructMemberDocs_Constraints" />
     </file>
   </root>
+  <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/4875555076535286733">
+    <file name="Argument_Constraints.java">
+      <node id="4875555076535286733" at="21,82,22,45" concept="11" />
+      <node id="4875555076535286733" at="25,127,26,128" concept="5" />
+      <node id="4875555076535286733" at="26,128,27,0" concept="8" />
+      <node id="4875555076535286733" at="28,55,29,71" concept="2" />
+      <node id="4875555076535286733" at="30,9,31,0" concept="8" />
+      <node id="4875555076535286733" at="31,0,32,22" concept="6" />
+      <node id="4875555076535416889" at="37,128,38,91" concept="6" />
+      <node id="4875555076535286733" at="40,0,41,0" concept="9" trace="canBeChildBreakingPoint" />
+      <node id="4875555076535286733" at="43,0,44,0" concept="9" trace="Argument$d7" />
+      <node id="4875555076535286733" at="44,0,45,0" concept="9" trace="ExternalFunctionPrototype$V4" />
+      <node id="4875555076535286733" at="27,0,30,9" concept="3" />
+      <node id="4875555076535286733" at="37,0,40,0" concept="10" trace="staticCanBeAChild#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
+      <node id="4875555076535286733" at="24,0,34,0" concept="4" trace="invoke#(Ljetbrains/mps/smodel/runtime/ConstraintContext_CanBeChild;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Ljava/lang/Boolean;" />
+      <node id="4875555076535286733" at="22,45,34,7" concept="2" />
+      <node id="4875555076535286733" at="21,0,36,0" concept="1" trace="Argument_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <scope id="4875555076535286733" at="28,55,29,71" />
+      <scope id="4875555076535351562" at="37,128,38,91" />
+      <scope id="4875555076535286733" at="37,0,40,0">
+        <var name="childConcept" id="4875555076535286733" />
+        <var name="link" id="4875555076535286733" />
+        <var name="node" id="4875555076535286733" />
+        <var name="parentNode" id="4875555076535286733" />
+      </scope>
+      <scope id="4875555076535286733" at="25,127,32,22">
+        <var name="result" id="4875555076535286733" />
+      </scope>
+      <scope id="4875555076535286733" at="24,0,34,0">
+        <var name="checkingNodeContext" id="4875555076535286733" />
+        <var name="context" id="4875555076535286733" />
+      </scope>
+      <scope id="4875555076535286733" at="21,82,34,7" />
+      <scope id="4875555076535286733" at="21,0,36,0">
+        <var name="initContext" id="4875555076535286733" />
+      </scope>
+      <unit id="4875555076535286733" at="42,0,46,0" name="DESL.constraints.Argument_Constraints$CONCEPTS" />
+      <unit id="4875555076535286733" at="23,32,34,5" name="DESL.constraints.Argument_Constraints$1" />
+      <unit id="4875555076535286733" at="20,0,47,0" name="DESL.constraints.Argument_Constraints" />
+    </file>
+  </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/6115703933609886670">
     <file name="EventReference_Constraints.java">
-      <node id="6115703933609886670" at="29,88,30,51" concept="10" />
+      <node id="6115703933609886670" at="29,88,30,51" concept="11" />
       <node id="6115703933609886671" at="30,51,31,26" concept="2" />
-      <node id="6115703933609886671" at="35,54,36,53" concept="10" />
+      <node id="6115703933609886671" at="35,54,36,53" concept="11" />
       <node id="6115703933609886671" at="39,114,40,18" concept="6" />
       <node id="6115703933613695778" at="43,117,44,82" concept="2" />
       <node id="6115703933613699922" at="45,7,46,72" concept="5" />
       <node id="6115703933613701993" at="47,75,48,134" concept="2" />
       <node id="6115703933609886671" at="57,61,58,117" concept="6" />
       <node id="6115703933609887449" at="61,78,62,233" concept="6" />
-      <node id="6115703933609886670" at="69,0,70,0" concept="8" trace="EventReference$aR" />
-      <node id="6115703933609886670" at="70,0,71,0" concept="8" trace="IHandler$Jq" />
-      <node id="6115703933609886670" at="71,0,72,0" concept="8" trace="DESLModel$DK" />
-      <node id="6115703933609886670" at="72,0,73,0" concept="8" trace="EventType$wx" />
-      <node id="6115703933609886670" at="76,0,77,0" concept="8" trace="event$S19u" />
-      <node id="6115703933609886670" at="80,0,81,0" concept="8" trace="eventName$rI8o" />
-      <node id="6115703933609886670" at="81,0,82,0" concept="8" trace="name$MnvL" />
+      <node id="6115703933609886670" at="69,0,70,0" concept="9" trace="EventReference$aR" />
+      <node id="6115703933609886670" at="70,0,71,0" concept="9" trace="IHandler$Jq" />
+      <node id="6115703933609886670" at="71,0,72,0" concept="9" trace="DESLModel$DK" />
+      <node id="6115703933609886670" at="72,0,73,0" concept="9" trace="EventType$wx" />
+      <node id="6115703933609886670" at="76,0,77,0" concept="9" trace="event$S19u" />
+      <node id="6115703933609886670" at="80,0,81,0" concept="9" trace="eventName$rI8o" />
+      <node id="6115703933609886670" at="81,0,82,0" concept="9" trace="name$MnvL" />
       <node id="6115703933609886671" at="35,0,38,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="6115703933613699922" at="46,72,49,9" concept="3" />
       <node id="6115703933609886670" at="29,0,33,0" concept="1" trace="EventReference_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
@@ -406,24 +448,24 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/6343394003426729574">
     <file name="ExternalStructDefinition_Constraints.java">
-      <node id="6343394003426729574" at="19,98,20,61" concept="10" />
+      <node id="6343394003426729574" at="19,98,20,61" concept="11" />
       <node id="6343394003426729575" at="20,61,21,30" concept="2" />
-      <node id="6343394003426729575" at="25,53,26,60" concept="10" />
+      <node id="6343394003426729575" at="25,53,26,60" concept="11" />
       <node id="6343394003426729575" at="29,68,30,82" concept="2" />
       <node id="6343394003426762565" at="32,82,33,71" concept="2" />
       <node id="6343394003426729885" at="34,78,35,199" concept="5" />
       <node id="6343394003426743343" at="35,199,36,73" concept="2" />
       <node id="6343394003426824987" at="36,73,37,70" concept="2" />
       <node id="6343394003426791340" at="38,14,39,124" concept="2" />
-      <node id="6343394003426729574" at="45,0,46,0" concept="8" trace="ExternalStructDefinition$8P" />
-      <node id="6343394003426729574" at="49,0,50,0" concept="8" trace="name$MnvL" />
-      <node id="6343394003426729574" at="53,0,54,0" concept="8" trace="declaration$PHIG" />
+      <node id="6343394003426729574" at="45,0,46,0" concept="9" trace="ExternalStructDefinition$8P" />
+      <node id="6343394003426729574" at="49,0,50,0" concept="9" trace="name$MnvL" />
+      <node id="6343394003426729574" at="53,0,54,0" concept="9" trace="declaration$PHIG" />
       <node id="6343394003426791189" at="38,12,40,7" concept="0" />
       <node id="6343394003426729575" at="25,0,28,0" concept="1" trace="Name_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="6343394003426729574" at="19,0,23,0" concept="1" trace="ExternalStructDefinition_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="6343394003426729575" at="28,0,32,0" concept="4" trace="setPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;)V" />
       <node id="6343394003426777066" at="33,71,40,7" concept="3" />
-      <node id="6343394003426729575" at="32,0,42,0" concept="9" trace="staticSetPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)V" />
+      <node id="6343394003426729575" at="32,0,42,0" concept="10" trace="staticSetPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)V" />
       <scope id="6343394003426729575" at="25,53,26,60" />
       <scope id="6343394003426729575" at="29,68,30,82" />
       <scope id="6343394003426791190" at="38,14,39,124" />
@@ -453,17 +495,180 @@
       <unit id="6343394003426729574" at="18,0,56,0" name="DESL.constraints.ExternalStructDefinition_Constraints" />
     </file>
   </root>
+  <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/6891799440672776770">
+    <file name="StateStructAnnotation_Constraints.java">
+      <node id="6891799440672776770" at="29,95,30,58" concept="11" />
+      <node id="6891799440672971252" at="30,58,31,26" concept="2" />
+      <node id="6891799440674887267" at="31,26,32,26" concept="2" />
+      <node id="6891799440672971252" at="36,54,37,56" concept="11" />
+      <node id="6891799440672971252" at="44,61,45,117" concept="6" />
+      <node id="6891799440673627171" at="48,78,49,335" concept="5" />
+      <node id="6891799440674549849" at="49,335,50,146" concept="6" />
+      <node id="6891799440674887267" at="56,54,57,52" concept="11" />
+      <node id="6891799440674887267" at="64,61,65,117" concept="6" />
+      <node id="6891799440695217516" at="70,13,71,108" concept="5" />
+      <node id="6891799440696274148" at="72,81,73,102" concept="6" />
+      <node id="6891799440690862618" at="75,13,76,173" concept="6" />
+      <node id="6891799440676671501" at="77,11,78,34" concept="6" />
+      <node id="6891799440672776770" at="85,0,86,0" concept="9" trace="StateStructAnnotation$Yj" />
+      <node id="6891799440672776770" at="86,0,87,0" concept="9" trace="DESLModel$DK" />
+      <node id="6891799440672776770" at="87,0,88,0" concept="9" trace="IFunctionLike$zN" />
+      <node id="6891799440672776770" at="88,0,89,0" concept="9" trace="FunctionProt$qt" />
+      <node id="6891799440672776770" at="92,0,93,0" concept="9" trace="resolve$FkgI" />
+      <node id="6891799440672776770" at="93,0,94,0" concept="9" trace="key$Oj7M" />
+      <node id="6891799440672776770" at="94,0,95,0" concept="9" trace="args$3Hkf" />
+      <node id="6891799440672776770" at="95,0,96,0" concept="9" trace="arguments$6da0" />
+      <node id="6891799440672971252" at="36,0,39,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="6891799440674887267" at="56,0,59,0" concept="1" trace="RD2#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="6891799440695217516" at="71,108,74,15" concept="3" />
+      <node id="6891799440672971252" at="43,0,47,0" concept="4" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
+      <node id="6891799440674887267" at="63,0,67,0" concept="4" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
+      <node id="6891799440672776770" at="29,0,34,0" concept="1" trace="StateStructAnnotation_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <node id="6891799440672971252" at="47,0,52,0" concept="4" trace="createScope#(Ljetbrains/mps/smodel/runtime/ReferenceConstraintsContext;)Ljetbrains/mps/scope/Scope;" />
+      <node id="6891799440695217516" at="69,101,75,13" concept="0" />
+      <node id="6891799440694746067" at="68,78,77,11" concept="3" />
+      <node id="6891799440672971252" at="41,54,52,8" concept="6" />
+      <node id="6891799440674887267" at="67,0,80,0" concept="4" trace="createScope#(Ljetbrains/mps/smodel/runtime/ReferenceConstraintsContext;)Ljetbrains/mps/scope/Scope;" />
+      <node id="6891799440672971252" at="39,0,54,0" concept="4" trace="getScopeProvider#()Ljetbrains/mps/smodel/runtime/ReferenceScopeProvider;" />
+      <node id="6891799440674887267" at="61,54,80,8" concept="6" />
+      <node id="6891799440674887267" at="59,0,82,0" concept="4" trace="getScopeProvider#()Ljetbrains/mps/smodel/runtime/ReferenceScopeProvider;" />
+      <scope id="6891799440672971252" at="36,54,37,56" />
+      <scope id="6891799440672971252" at="44,61,45,117" />
+      <scope id="6891799440674887267" at="56,54,57,52" />
+      <scope id="6891799440674887267" at="64,61,65,117" />
+      <scope id="6891799440695217520" at="72,81,73,102" />
+      <scope id="6891799440672971252" at="48,78,50,146">
+        <var name="root" id="6891799440673627174" />
+      </scope>
+      <scope id="6891799440672776770" at="29,95,32,26" />
+      <scope id="6891799440672971252" at="36,0,39,0">
+        <var name="container" id="6891799440672971252" />
+      </scope>
+      <scope id="6891799440674887267" at="56,0,59,0">
+        <var name="container" id="6891799440674887267" />
+      </scope>
+      <scope id="6891799440672971252" at="43,0,47,0" />
+      <scope id="6891799440674887267" at="63,0,67,0" />
+      <scope id="6891799440695217516" at="70,13,74,15">
+        <var name="prot" id="6891799440695217516" />
+      </scope>
+      <scope id="6891799440672776770" at="29,0,34,0">
+        <var name="initContext" id="6891799440672776770" />
+      </scope>
+      <scope id="6891799440672971252" at="47,0,52,0">
+        <var name="_context" id="6891799440672971252" />
+      </scope>
+      <scope id="6891799440694746069" at="69,101,76,173" />
+      <scope id="6891799440674887267" at="68,78,78,34" />
+      <scope id="6891799440672971252" at="41,54,52,8" />
+      <scope id="6891799440674887267" at="67,0,80,0">
+        <var name="_context" id="6891799440674887267" />
+      </scope>
+      <scope id="6891799440672971252" at="39,0,54,0" />
+      <scope id="6891799440674887267" at="61,54,80,8" />
+      <scope id="6891799440674887267" at="59,0,82,0" />
+      <unit id="6891799440672776770" at="84,0,90,0" name="DESL.constraints.StateStructAnnotation_Constraints$CONCEPTS" />
+      <unit id="6891799440672776770" at="91,0,97,0" name="DESL.constraints.StateStructAnnotation_Constraints$LINKS" />
+      <unit id="6891799440672971252" at="42,17,52,7" name="DESL.constraints.StateStructAnnotation_Constraints$RD1$1" />
+      <unit id="6891799440674887267" at="62,17,80,7" name="DESL.constraints.StateStructAnnotation_Constraints$RD2$1" />
+      <unit id="6891799440672971252" at="35,0,55,0" name="DESL.constraints.StateStructAnnotation_Constraints$RD1" />
+      <unit id="6891799440674887267" at="55,0,83,0" name="DESL.constraints.StateStructAnnotation_Constraints$RD2" />
+      <unit id="6891799440672776770" at="28,0,98,0" name="DESL.constraints.StateStructAnnotation_Constraints" />
+    </file>
+  </root>
+  <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/7164182121163952681">
+    <file name="MacroVariable_Constraints.java">
+      <node id="7164182121163952681" at="22,87,23,50" concept="11" />
+      <node id="7164182121163952681" at="26,128,27,133" concept="5" />
+      <node id="7164182121163952681" at="27,133,28,0" concept="8" />
+      <node id="7164182121163952681" at="29,55,30,72" concept="2" />
+      <node id="7164182121163952681" at="31,9,32,0" concept="8" />
+      <node id="7164182121163952681" at="32,0,33,22" concept="6" />
+      <node id="7164182121164407669" at="38,128,39,124" concept="6" />
+      <node id="7164182121163952681" at="41,0,42,0" concept="9" trace="canBeParentBreakingPoint" />
+      <node id="7164182121163952681" at="44,0,45,0" concept="9" trace="MacroVariable$z9" />
+      <node id="7164182121163952681" at="45,0,46,0" concept="9" trace="ReversibleExpression$Zd" />
+      <node id="7164182121163952681" at="28,0,31,9" concept="3" />
+      <node id="7164182121163952681" at="38,0,41,0" concept="10" trace="staticCanBeAParent#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
+      <node id="7164182121163952681" at="25,0,35,0" concept="4" trace="invoke#(Ljetbrains/mps/smodel/runtime/ConstraintContext_CanBeParent;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Ljava/lang/Boolean;" />
+      <node id="7164182121163952681" at="23,50,35,7" concept="2" />
+      <node id="7164182121163952681" at="22,0,37,0" concept="1" trace="MacroVariable_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <scope id="7164182121163952681" at="29,55,30,72" />
+      <scope id="7164182121164082337" at="38,128,39,124" />
+      <scope id="7164182121163952681" at="38,0,41,0">
+        <var name="childConcept" id="7164182121163952681" />
+        <var name="childNode" id="7164182121163952681" />
+        <var name="link" id="7164182121163952681" />
+        <var name="node" id="7164182121163952681" />
+      </scope>
+      <scope id="7164182121163952681" at="26,128,33,22">
+        <var name="result" id="7164182121163952681" />
+      </scope>
+      <scope id="7164182121163952681" at="25,0,35,0">
+        <var name="checkingNodeContext" id="7164182121163952681" />
+        <var name="context" id="7164182121163952681" />
+      </scope>
+      <scope id="7164182121163952681" at="22,87,35,7" />
+      <scope id="7164182121163952681" at="22,0,37,0">
+        <var name="initContext" id="7164182121163952681" />
+      </scope>
+      <unit id="7164182121163952681" at="43,0,47,0" name="DESL.constraints.MacroVariable_Constraints$CONCEPTS" />
+      <unit id="7164182121163952681" at="24,23,35,5" name="DESL.constraints.MacroVariable_Constraints$1" />
+      <unit id="7164182121163952681" at="21,0,48,0" name="DESL.constraints.MacroVariable_Constraints" />
+    </file>
+  </root>
+  <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/7164182121179732084">
+    <file name="MacroFunction_Constraints.java">
+      <node id="7164182121179732084" at="20,87,21,50" concept="11" />
+      <node id="7164182121179732084" at="24,127,25,128" concept="5" />
+      <node id="7164182121179732084" at="25,128,26,0" concept="8" />
+      <node id="7164182121179732084" at="27,55,28,71" concept="2" />
+      <node id="7164182121179732084" at="29,9,30,0" concept="8" />
+      <node id="7164182121179732084" at="30,0,31,22" concept="6" />
+      <node id="7164182121179927140" at="36,128,37,49" concept="7" />
+      <node id="7164182121179862194" at="37,49,38,17" concept="6" />
+      <node id="7164182121179732084" at="40,0,41,0" concept="9" trace="canBeChildBreakingPoint" />
+      <node id="7164182121179732084" at="43,0,44,0" concept="9" trace="MacroFunction$$7" />
+      <node id="7164182121179732084" at="26,0,29,9" concept="3" />
+      <node id="7164182121179732084" at="36,0,40,0" concept="10" trace="staticCanBeAChild#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
+      <node id="7164182121179732084" at="23,0,33,0" concept="4" trace="invoke#(Ljetbrains/mps/smodel/runtime/ConstraintContext_CanBeChild;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Ljava/lang/Boolean;" />
+      <node id="7164182121179732084" at="21,50,33,7" concept="2" />
+      <node id="7164182121179732084" at="20,0,35,0" concept="1" trace="MacroFunction_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <scope id="7164182121179732084" at="27,55,28,71" />
+      <scope id="7164182121179796913" at="36,128,38,17" />
+      <scope id="7164182121179732084" at="36,0,40,0">
+        <var name="childConcept" id="7164182121179732084" />
+        <var name="link" id="7164182121179732084" />
+        <var name="node" id="7164182121179732084" />
+        <var name="parentNode" id="7164182121179732084" />
+      </scope>
+      <scope id="7164182121179732084" at="24,127,31,22">
+        <var name="result" id="7164182121179732084" />
+      </scope>
+      <scope id="7164182121179732084" at="23,0,33,0">
+        <var name="checkingNodeContext" id="7164182121179732084" />
+        <var name="context" id="7164182121179732084" />
+      </scope>
+      <scope id="7164182121179732084" at="20,87,33,7" />
+      <scope id="7164182121179732084" at="20,0,35,0">
+        <var name="initContext" id="7164182121179732084" />
+      </scope>
+      <unit id="7164182121179732084" at="42,0,45,0" name="DESL.constraints.MacroFunction_Constraints$CONCEPTS" />
+      <unit id="7164182121179732084" at="22,32,33,5" name="DESL.constraints.MacroFunction_Constraints$1" />
+      <unit id="7164182121179732084" at="19,0,46,0" name="DESL.constraints.MacroFunction_Constraints" />
+    </file>
+  </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/8124770336486653082">
     <file name="InitializeState_Constraints.java">
-      <node id="8124770336486653082" at="25,89,26,52" concept="10" />
+      <node id="8124770336486653082" at="25,89,26,52" concept="11" />
       <node id="8124770336486653083" at="26,52,27,26" concept="2" />
-      <node id="8124770336486653083" at="31,54,32,62" concept="10" />
+      <node id="8124770336486653083" at="31,54,32,62" concept="11" />
       <node id="8124770336486653083" at="39,61,40,117" concept="6" />
       <node id="8124770336486685240" at="43,78,44,254" concept="6" />
-      <node id="8124770336486653082" at="51,0,52,0" concept="8" trace="InitializeState$SQ" />
-      <node id="8124770336486653082" at="52,0,53,0" concept="8" trace="ReversibleFunction$IL" />
-      <node id="8124770336486653082" at="53,0,54,0" concept="8" trace="IVariableDeclaration$O" />
-      <node id="8124770336486653082" at="57,0,58,0" concept="8" trace="stateVariable$Lo8Y" />
+      <node id="8124770336486653082" at="51,0,52,0" concept="9" trace="InitializeState$SQ" />
+      <node id="8124770336486653082" at="52,0,53,0" concept="9" trace="ReversibleFunction$IL" />
+      <node id="8124770336486653082" at="53,0,54,0" concept="9" trace="IVariableDeclaration$O" />
+      <node id="8124770336486653082" at="57,0,58,0" concept="9" trace="stateVariable$Lo8Y" />
       <node id="8124770336486653083" at="31,0,34,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="8124770336486653082" at="25,0,29,0" concept="1" trace="InitializeState_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="8124770336486653083" at="38,0,42,0" concept="4" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
@@ -495,32 +700,31 @@
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/8124770336488932539">
     <file name="ReversibleSendEvent_Constraints.java">
-      <node id="8124770336488932539" at="33,93,34,55" concept="10" />
+      <node id="8124770336488932539" at="33,93,34,55" concept="11" />
       <node id="8124770336488932540" at="34,55,35,26" concept="2" />
       <node id="8124770336488932539" at="38,127,39,128" concept="5" />
-      <node id="8124770336488932539" at="39,128,40,0" concept="7" />
+      <node id="8124770336488932539" at="39,128,40,0" concept="8" />
       <node id="8124770336488932539" at="41,55,42,71" concept="2" />
-      <node id="8124770336488932539" at="43,9,44,0" concept="7" />
+      <node id="8124770336488932539" at="43,9,44,0" concept="8" />
       <node id="8124770336488932539" at="44,0,45,22" concept="6" />
-      <node id="8124770336488932540" at="51,54,52,54" concept="10" />
+      <node id="8124770336488932540" at="51,54,52,54" concept="11" />
       <node id="8124770336488932540" at="59,61,60,117" concept="6" />
-      <node id="2732926576861387951" at="63,78,64,0" concept="7" />
+      <node id="2732926576861387951" at="63,78,64,0" concept="8" />
       <node id="2732926576861388466" at="64,0,65,51" concept="5" />
       <node id="2732926576861390300" at="65,51,66,263" concept="2" />
       <node id="2732926576861423087" at="66,263,67,270" concept="2" />
-      <node id="2732926576861387957" at="67,270,68,0" concept="7" />
+      <node id="2732926576861387957" at="67,270,68,0" concept="8" />
       <node id="8124770336488932879" at="68,0,69,49" concept="6" />
-      <node id="1761118089394815887" at="74,128,75,222" concept="6" />
-      <node id="8124770336488932539" at="77,0,78,0" concept="8" trace="canBeChildBreakingPoint" />
-      <node id="8124770336488932539" at="80,0,81,0" concept="8" trace="ReversibleSendEvent$u" />
-      <node id="8124770336488932539" at="81,0,82,0" concept="8" trace="DESLModel$DK" />
-      <node id="8124770336488932539" at="82,0,83,0" concept="8" trace="EventType$wx" />
-      <node id="8124770336488932539" at="83,0,84,0" concept="8" trace="ReversibleScript$ki" />
-      <node id="8124770336488932539" at="84,0,85,0" concept="8" trace="ReversibleEventHandler$Ov" />
-      <node id="8124770336488932539" at="88,0,89,0" concept="8" trace="event$JXN2" />
+      <node id="4875555076633019335" at="74,128,75,16" concept="6" />
+      <node id="8124770336488932539" at="77,0,78,0" concept="9" trace="canBeChildBreakingPoint" />
+      <node id="8124770336488932539" at="80,0,81,0" concept="9" trace="ReversibleSendEvent$u" />
+      <node id="8124770336488932539" at="81,0,82,0" concept="9" trace="DESLModel$DK" />
+      <node id="8124770336488932539" at="82,0,83,0" concept="9" trace="EventType$wx" />
+      <node id="8124770336488932539" at="83,0,84,0" concept="9" trace="ReversibleScript$ki" />
+      <node id="8124770336488932539" at="87,0,88,0" concept="9" trace="event$JXN2" />
       <node id="8124770336488932539" at="40,0,43,9" concept="3" />
       <node id="8124770336488932540" at="51,0,54,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
-      <node id="8124770336488932539" at="74,0,77,0" concept="9" trace="staticCanBeAChild#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
+      <node id="8124770336488932539" at="74,0,77,0" concept="10" trace="staticCanBeAChild#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
       <node id="8124770336488932540" at="58,0,62,0" concept="4" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
       <node id="8124770336488932540" at="62,0,71,0" concept="4" trace="createScope#(Ljetbrains/mps/smodel/runtime/ReferenceConstraintsContext;)Ljetbrains/mps/scope/Scope;" />
       <node id="8124770336488932539" at="37,0,47,0" concept="4" trace="invoke#(Ljetbrains/mps/smodel/runtime/ConstraintContext_CanBeChild;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Ljava/lang/Boolean;" />
@@ -531,7 +735,7 @@
       <scope id="8124770336488932539" at="41,55,42,71" />
       <scope id="8124770336488932540" at="51,54,52,54" />
       <scope id="8124770336488932540" at="59,61,60,117" />
-      <scope id="1761118089394750178" at="74,128,75,222" />
+      <scope id="1761118089394750178" at="74,128,75,16" />
       <scope id="8124770336488932540" at="51,0,54,0">
         <var name="container" id="8124770336488932540" />
       </scope>
@@ -561,24 +765,24 @@
         <var name="initContext" id="8124770336488932539" />
       </scope>
       <scope id="8124770336488932540" at="54,0,73,0" />
-      <unit id="8124770336488932539" at="87,0,90,0" name="DESL.constraints.ReversibleSendEvent_Constraints$LINKS" />
-      <unit id="8124770336488932539" at="79,0,86,0" name="DESL.constraints.ReversibleSendEvent_Constraints$CONCEPTS" />
+      <unit id="8124770336488932539" at="86,0,89,0" name="DESL.constraints.ReversibleSendEvent_Constraints$LINKS" />
+      <unit id="8124770336488932539" at="79,0,85,0" name="DESL.constraints.ReversibleSendEvent_Constraints$CONCEPTS" />
       <unit id="8124770336488932539" at="36,32,47,5" name="DESL.constraints.ReversibleSendEvent_Constraints$1" />
       <unit id="8124770336488932540" at="57,17,71,7" name="DESL.constraints.ReversibleSendEvent_Constraints$RD1$1" />
       <unit id="8124770336488932540" at="50,0,74,0" name="DESL.constraints.ReversibleSendEvent_Constraints$RD1" />
-      <unit id="8124770336488932539" at="32,0,91,0" name="DESL.constraints.ReversibleSendEvent_Constraints" />
+      <unit id="8124770336488932539" at="32,0,90,0" name="DESL.constraints.ReversibleSendEvent_Constraints" />
     </file>
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/8124770336498465306">
     <file name="ProcessAllocation_Constraints.java">
-      <node id="8124770336498465306" at="24,91,25,54" concept="10" />
+      <node id="8124770336498465306" at="24,91,25,54" concept="11" />
       <node id="8124770336498465307" at="25,54,26,26" concept="2" />
-      <node id="8124770336498465307" at="30,54,31,54" concept="10" />
+      <node id="8124770336498465307" at="30,54,31,54" concept="11" />
       <node id="8124770336498465307" at="38,61,39,117" concept="6" />
       <node id="8124770336499978718" at="42,78,43,124" concept="6" />
-      <node id="8124770336498465306" at="50,0,51,0" concept="8" trace="ProcessAllocation$5Z" />
-      <node id="8124770336498465306" at="54,0,55,0" concept="8" trace="class$8$vc" />
-      <node id="8124770336498465306" at="55,0,56,0" concept="8" trace="classes$SNAM" />
+      <node id="8124770336498465306" at="50,0,51,0" concept="9" trace="ProcessAllocation$5Z" />
+      <node id="8124770336498465306" at="54,0,55,0" concept="9" trace="class$8$vc" />
+      <node id="8124770336498465306" at="55,0,56,0" concept="9" trace="classes$SNAM" />
       <node id="8124770336498465307" at="30,0,33,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
       <node id="8124770336498465306" at="24,0,28,0" concept="1" trace="ProcessAllocation_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <node id="8124770336498465307" at="37,0,41,0" concept="4" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />

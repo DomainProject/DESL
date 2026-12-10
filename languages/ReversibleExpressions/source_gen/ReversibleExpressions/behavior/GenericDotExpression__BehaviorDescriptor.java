@@ -44,8 +44,10 @@ public final class GenericDotExpression__BehaviorDescriptor extends BaseBHDescri
   public static final SMethod<SNode> getLeftmostExpression_id7kzrHkX2a1_ = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getLeftmostExpression").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8440711988753506405L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getAssignedType_idOvxlvDWo68 = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getAssignedType").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059404661128L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<String> getAssignedVariableName_idOvxlvEK$cD = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getAssignedVariableName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059418342185L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObjectType_id719JFn7vGWM = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObjectType").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8091207893493141298L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObject_id7FsYjuMWDYZ = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObject").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8853224985124315071L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getRepresentation_id66uzewbvZAY, getPresentation_idhEwIMiw, renderReadable_id1VQvajLb13M, isLValue_id6iIoqg1yDKH, getPriolevel_id5HxjapwgqKu, getSyntacticallyLeftSideExpression_id6mzZsELnTBJ, setSyntacticallyLeftSideExpression_id6mzZsELnCP6, getCodeForTarget_id1uoAWUPe22W, getLeftmostExpression_id7kzrHkX2a1_, getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getRepresentation_id66uzewbvZAY, getPresentation_idhEwIMiw, renderReadable_id1VQvajLb13M, isLValue_id6iIoqg1yDKH, getPriolevel_id5HxjapwgqKu, getSyntacticallyLeftSideExpression_id6mzZsELnTBJ, setSyntacticallyLeftSideExpression_id6mzZsELnCP6, getCodeForTarget_id1uoAWUPe22W, getLeftmostExpression_id7kzrHkX2a1_, getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD, getRootObjectType_id719JFn7vGWM, getRootObject_id7FsYjuMWDYZ);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -120,7 +122,15 @@ public final class GenericDotExpression__BehaviorDescriptor extends BaseBHDescri
     return SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type"));
   }
   /*package*/ static String getAssignedVariableName_idOvxlvEK$cD(@NotNull SNode __thisNode__) {
-    return ((String) BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(__thisNode__));
+    BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(__thisNode__);
+    return BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI)) + GenericDotExpression__BehaviorDescriptor.getRepresentation_id66uzewbvZAY.invoke(__thisNode__) + BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.target$xbCZ));
+
+  }
+  /*package*/ static SNode getRootObjectType_id719JFn7vGWM(@NotNull SNode __thisNode__) {
+    return (SNode) IAssignmentLeftValue__BehaviorDescriptor.getRootObjectType_id719JFn7vGWM.invoke(SNodeOperations.cast(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI), CONCEPTS.IAssignmentLeftValue$l1));
+  }
+  /*package*/ static SNode getRootObject_id7FsYjuMWDYZ(@NotNull SNode __thisNode__) {
+    return (SNode) IAssignmentLeftValue__BehaviorDescriptor.getRootObject_id7FsYjuMWDYZ.invoke(SNodeOperations.cast(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI), CONCEPTS.IAssignmentLeftValue$l1));
   }
 
   /*package*/ GenericDotExpression__BehaviorDescriptor() {
@@ -159,6 +169,10 @@ public final class GenericDotExpression__BehaviorDescriptor extends BaseBHDescri
         return (T) ((SNode) getAssignedType_idOvxlvDWo68(node));
       case 10:
         return (T) ((String) getAssignedVariableName_idOvxlvEK$cD(node));
+      case 11:
+        return (T) ((SNode) getRootObjectType_id719JFn7vGWM(node));
+      case 12:
+        return (T) ((SNode) getRootObject_id7FsYjuMWDYZ(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -206,5 +220,6 @@ public final class GenericDotExpression__BehaviorDescriptor extends BaseBHDescri
     /*package*/ static final SConcept RuntimeTypeVariable$4a = MetaAdapterFactory.getConcept(0x7a5dda6291404668L, 0xab76d5ed1746f2b2L, 0x113f84956fbL, "jetbrains.mps.lang.typesystem.structure.RuntimeTypeVariable");
     /*package*/ static final SConcept Type$dP = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type");
     /*package*/ static final SConcept ArrayType$WW = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, "com.mbeddr.core.pointers.structure.ArrayType");
+    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
   }
 }

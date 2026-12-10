@@ -16,14 +16,14 @@ import org.jetbrains.mps.openapi.language.SProperty;
 import org.jetbrains.mps.openapi.language.SConcept;
 
 public abstract class StateStructs {
-  public static void stateStructs(SNode root, final TextGenContext ctx) {
+  public static void stateStructs(SNode root, boolean abm, final TextGenContext ctx) {
     final TextGenSupport tgs = new TextGenSupport(ctx);
     for (SNode c : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(root, LINKS.classes$SNAM), CONCEPTS.ClassDefinition$NR))) {
 
       if (SNodeOperations.isInstanceOf(root, CONCEPTS.RootSimM2M$x5) || SNodeOperations.isInstanceOf(root, CONCEPTS.UseM2M$UU)) {
         tgs.append("struct ");
         tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(c, LINKS.stateStruct$NqNO), PROPS.name$MnvL));
-        tgs.append("{");
+        tgs.append(" {");
         tgs.newLine();
         ctx.getBuffer().area().increaseIndent();
         tgs.indent();
@@ -36,7 +36,23 @@ public abstract class StateStructs {
         tgs.append("};");
         tgs.newLine();
       } else {
-        tgs.appendNode(SLinkOperations.getTarget(c, LINKS.stateStruct$NqNO));
+        tgs.append("struct ");
+        tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(c, LINKS.stateStruct$NqNO), PROPS.name$MnvL));
+        tgs.append("{");
+        tgs.newLine();
+        ctx.getBuffer().area().increaseIndent();
+        if (abm) {
+          tgs.indent();
+          tgs.append("struct abm_lp_context *abm;");
+          tgs.newLine();
+        }
+        for (SNode member : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(c, LINKS.stateStruct$NqNO), LINKS.members$C59R))) {
+          tgs.indent();
+          tgs.appendNode(member);
+        }
+        ctx.getBuffer().area().decreaseIndent();
+        tgs.append("};");
+        tgs.newLine();
       }
 
     }

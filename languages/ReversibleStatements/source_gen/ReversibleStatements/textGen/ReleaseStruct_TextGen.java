@@ -49,7 +49,7 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
                 if (SNodeOperations.isInstanceOf(strType, CONCEPTS.StructType$B3)) {
                   if (!(SPropertyOperations.getString(SLinkOperations.getTarget(strType, LINKS.struct$WCsg), PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(structType, LINKS.struct$WCsg), PROPS.name$MnvL)))) {
                     tgs.indent();
-                    ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR) + "->" + SPropertyOperations.getString(structField, PROPS.name$MnvL), SLinkOperations.getTarget(structField, LINKS.type$sXU3), ctx.getPrimaryInput(), ctx);
+                    ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR) + "->" + SPropertyOperations.getString(structField, PROPS.name$MnvL), SLinkOperations.getTarget(structField, LINKS.type$sXU3), ctx.getPrimaryInput(), false, ctx);
                     tgs.indent();
                     tgs.append("rev_free_w(global_me, ");
                     tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR));
@@ -66,7 +66,7 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
 
         // free struct
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx)), CONCEPTS.Type$dP), ctx.getPrimaryInput(), ctx);
+        ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx)), CONCEPTS.Type$dP), ctx.getPrimaryInput(), false, ctx);
         tgs.indent();
         tgs.append("rev_free_w(global_me, ");
         tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR));
@@ -76,7 +76,7 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
       } else {
         // remalloc struct
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(false, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx)), CONCEPTS.Type$dP), ctx.getPrimaryInput(), ctx);
+        ReversibleStatementListUtils.stackStateHandling(false, SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx)), CONCEPTS.Type$dP), ctx.getPrimaryInput(), false, ctx);
         tgs.indent();
         tgs.append("rev_remalloc_w(");
         tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR));
@@ -94,7 +94,7 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
                   if (!(SPropertyOperations.getString(SLinkOperations.getTarget(strType, LINKS.struct$WCsg), PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(structType, LINKS.struct$WCsg), PROPS.name$MnvL)))) {
                     String varToRestore = SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR) + "->" + SPropertyOperations.getString(structField, PROPS.name$MnvL);
                     tgs.indent();
-                    ReversibleStatementListUtils.stackStateHandling(false, varToRestore, SLinkOperations.getTarget(structField, LINKS.type$sXU3), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), ctx);
+                    ReversibleStatementListUtils.stackStateHandling(false, varToRestore, SLinkOperations.getTarget(structField, LINKS.type$sXU3), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), false, ctx);
                     tgs.indent();
                     tgs.append("rev_remalloc_w(");
                     tgs.append(varToRestore);

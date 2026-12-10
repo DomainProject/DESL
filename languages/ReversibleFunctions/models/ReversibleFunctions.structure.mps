@@ -56,6 +56,8 @@
   <node concept="1TIwiD" id="5U1XgQxbKlv">
     <property role="EcuMT" value="6809993550448493919" />
     <property role="TrG5h" value="ReversibleFunction" />
+    <property role="34LRSv" value="reversible" />
+    <property role="R4oN_" value="reversible function" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="5U1XgQxbRAA" role="1TKVEi">
       <property role="IQ2ns" value="6809993550448523686" />
@@ -85,6 +87,11 @@
     <node concept="1TJgyi" id="4GuVbIAymkK" role="1TKVEl">
       <property role="IQ2nx" value="5413024092842976560" />
       <property role="TrG5h" value="inline" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="2x$3H5njf1P" role="1TKVEl">
+      <property role="IQ2nx" value="2910467551463796853" />
+      <property role="TrG5h" value="needsExitId" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
     <node concept="PrWs8" id="4GuVbIAylu$" role="PzmwI">
@@ -143,8 +150,8 @@
   <node concept="1TIwiD" id="2XBKnohhg2f">
     <property role="EcuMT" value="3415911555223847055" />
     <property role="TrG5h" value="ReversibleMacro" />
-    <property role="34LRSv" value="#macro" />
-    <property role="R4oN_" value="a global reversible macro definition" />
+    <property role="34LRSv" value="#define" />
+    <property role="R4oN_" value="function-like macro" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="5eg$WPOtR8R" role="1TKVEi">
       <property role="20lmBu" value="fLJjDmT/aggregation" />

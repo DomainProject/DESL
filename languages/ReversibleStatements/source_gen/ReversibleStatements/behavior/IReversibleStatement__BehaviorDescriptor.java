@@ -13,20 +13,51 @@ import jetbrains.mps.core.aspects.behaviour.AccessPrivileges;
 import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SConcept;
+import org.jetbrains.mps.openapi.language.SProperty;
 
 public final class IReversibleStatement__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, "ReversibleStatements.structure.IReversibleStatement");
 
   public static final SMethod<SNode> getReversibleItem_id5KYvcY4rva$ = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getReversibleItem").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(6646887330767303332L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<Integer> parentThreshold_id2x$3H5tJ8DF = new SMethodBuilder<Integer>(new SJavaCompoundTypeImpl(Integer.TYPE)).name("parentThreshold").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2910467551571774059L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<Boolean> needsExitGuard_id2x$3H5tOqno = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("needsExitGuard").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2910467551573157336L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<String> exitVarOf_id2x$3H5tTXPL = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("exitVarOf").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2910467551574613361L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getReversibleItem_id5KYvcY4rva$);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getReversibleItem_id5KYvcY4rva$, parentThreshold_id2x$3H5tJ8DF, needsExitGuard_id2x$3H5tOqno, exitVarOf_id2x$3H5tTXPL);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
 
+  /*package*/ static int parentThreshold_id2x$3H5tJ8DF(@NotNull SNode __thisNode__) {
+    SNode p = SNodeOperations.getNodeAncestor(__thisNode__, CONCEPTS.IReversibleStatement$hm, false, false);
+    if ((p == null)) {
+      return 0;
+    }
+    return SPropertyOperations.getInteger(p, PROPS.returnsBefore$yaOO);
+  }
+  /*package*/ static boolean needsExitGuard_id2x$3H5tOqno(@NotNull SNode __thisNode__) {
+    if (SNodeOperations.isInstanceOf(__thisNode__, CONCEPTS.ReturnStatement$ow)) {
+      return false;
+    }
+    return SPropertyOperations.getInteger(__thisNode__, PROPS.returnsBefore$yaOO) > ((int) IReversibleStatement__BehaviorDescriptor.parentThreshold_id2x$3H5tJ8DF.invoke(__thisNode__));
+  }
+  /*package*/ static String exitVarOf_id2x$3H5tTXPL(@NotNull SNode __thisNode__) {
+    SNode l = SNodeOperations.getNodeAncestor(__thisNode__, CONCEPTS.IReversibleLoop$k1, false, false);
+    while ((l != null)) {
+      if ((boolean) IReversibleLoop__BehaviorDescriptor.needsExitVar_id1DRnQhoRTxS.invoke(l)) {
+        return IReversibleLoop__BehaviorDescriptor.ownExitVar_id1DRnQhoTqmy.invoke(l);
+      }
+      l = SNodeOperations.getNodeAncestor(l, CONCEPTS.IReversibleLoop$k1, false, false);
+    }
+    return "exit_id";
+  }
 
   /*package*/ IReversibleStatement__BehaviorDescriptor() {
   }
@@ -43,6 +74,12 @@ public final class IReversibleStatement__BehaviorDescriptor extends BaseBHDescri
       throw new BHMethodNotFoundException(this, method);
     }
     switch (methodIndex) {
+      case 1:
+        return (T) ((Integer) parentThreshold_id2x$3H5tJ8DF(node));
+      case 2:
+        return (T) ((Boolean) needsExitGuard_id2x$3H5tOqno(node));
+      case 3:
+        return (T) ((String) exitVarOf_id2x$3H5tTXPL(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -70,5 +107,15 @@ public final class IReversibleStatement__BehaviorDescriptor extends BaseBHDescri
   @Override
   public SAbstractConcept getConcept() {
     return CONCEPT;
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SInterfaceConcept IReversibleStatement$hm = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, "ReversibleStatements.structure.IReversibleStatement");
+    /*package*/ static final SConcept ReturnStatement$ow = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4b1eecbba5015fabL, "ReversibleStatements.structure.ReturnStatement");
+    /*package*/ static final SInterfaceConcept IReversibleLoop$k1 = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, "ReversibleStatements.structure.IReversibleLoop");
+  }
+
+  private static final class PROPS {
+    /*package*/ static final SProperty returnsBefore$yaOO = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, 0x28640ed157b22025L, "returnsBefore");
   }
 }

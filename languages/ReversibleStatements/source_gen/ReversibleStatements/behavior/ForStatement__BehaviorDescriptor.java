@@ -14,11 +14,13 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
+import ReversibleExpressions.behavior.INeedSupportVariable__BehaviorDescriptor;
 import java.util.ArrayList;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.internal.collections.runtime.Sequence;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import ReversibleExpressions.behavior.IVariableReference__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.Expression__BehaviorDescriptor;
 import java.math.BigInteger;
@@ -29,9 +31,9 @@ import jetbrains.mps.lang.smodel.ConceptSwitchIndex;
 import jetbrains.mps.lang.smodel.ConceptSwitchIndexBuilder;
 import jetbrains.mps.smodel.adapter.ids.MetaIdFactory;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SProperty;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
-import org.jetbrains.mps.openapi.language.SProperty;
 
 public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, "ReversibleStatements.structure.ForStatement");
@@ -43,11 +45,15 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
   public static final SMethod<Integer> computeNumberOfIterations_id5jvm5d2Pqj_ = new SMethodBuilder<Integer>(new SJavaCompoundTypeImpl(Integer.TYPE)).name("computeNumberOfIterations").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(6115703933619250405L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
   /*package*/ static final SMethod<Double> getValue_id5jvm5d2Pzhq = new SMethodBuilder<Double>(new SJavaCompoundTypeImpl(Double.TYPE)).name("getValue").modifiers(0, AccessPrivileges.PRIVATE).concept(CONCEPT).baseMethodId(6115703933619287130L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
   public static final SMethod<Integer> getConstantIncrement_idOvxlvGbfbj = new SMethodBuilder<Integer>(new SJavaCompoundTypeImpl(Integer.TYPE)).name("getConstantIncrement").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059442111187L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<Void> handleCopyPaste_id33MO5h9wdZT = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("handleCopyPaste").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3527110518613532665L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getContributedLocalVariables_id3LB9aGm4C$b, isInclusionIndexDependent_id2tBHhziHcNe, getIterationVariableName_id6cRD4M$XPR9, reverseFor_id7z2aqCBZmFa, computeNumberOfIterations_id5jvm5d2Pqj_, getValue_id5jvm5d2Pzhq, getConstantIncrement_idOvxlvGbfbj);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getContributedLocalVariables_id3LB9aGm4C$b, isInclusionIndexDependent_id2tBHhziHcNe, getIterationVariableName_id6cRD4M$XPR9, reverseFor_id7z2aqCBZmFa, computeNumberOfIterations_id5jvm5d2Pqj_, getValue_id5jvm5d2Pzhq, getConstantIncrement_idOvxlvGbfbj, handleCopyPaste_id33MO5h9wdZT);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
     SLinkOperations.setNewChild(__thisNode__, LINKS.body$fofU, null);
+    SNode init = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x620d2cb3076ed664L, "ReversibleExpressions.structure.UnsignedIntegerLiteral"));
+    SPropertyOperations.assign(init, PROPS.value$jw9Y, "0");
+    INeedSupportVariable__BehaviorDescriptor.createVariable_id5xEIMPngWHX.invoke(__thisNode__, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39c4d7aL, "com.mbeddr.core.expressions.structure.UnsignedIntType")), "for_iterations_", init);
   }
 
   /*package*/ static Iterable<SNode> getContributedLocalVariables_id3LB9aGm4C$b(@NotNull SNode __thisNode__, SNode node) {
@@ -176,6 +182,8 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
 
     return 0;
   }
+  /*package*/ static void handleCopyPaste_id33MO5h9wdZT(@NotNull SNode __thisNode__) {
+  }
 
   /*package*/ ForStatement__BehaviorDescriptor() {
   }
@@ -207,6 +215,9 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
         return (T) ((Double) getValue_id5jvm5d2Pzhq(node, (SNode) parameters[0]));
       case 6:
         return (T) ((Integer) getConstantIncrement_idOvxlvGbfbj(node));
+      case 7:
+        handleCopyPaste_id33MO5h9wdZT(node);
+        return null;
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -249,6 +260,11 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
     /*package*/ static final SContainmentLink expression$HKAI = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x29b5b7c4a3763232L, 0x64ae61a4018a9c50L, "expression");
   }
 
+  private static final class PROPS {
+    /*package*/ static final SProperty value$jw9Y = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1eb611a68febd3e5L, 0x1eb611a68fec38b0L, "value");
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
+  }
+
   private static final class CONCEPTS {
     /*package*/ static final SConcept ForVarDecl$3i = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a401870e23L, "ReversibleStatements.structure.ForVarDecl");
     /*package*/ static final SConcept ForVarRef$v6 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x347479252a95b28aL, "ReversibleStatements.structure.ForVarRef");
@@ -262,10 +278,5 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
     /*package*/ static final SConcept DirectPlusAssignmentExpression$O_ = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x350656a10cd18bccL, "ReversibleExpressions.structure.DirectPlusAssignmentExpression");
     /*package*/ static final SConcept PostDecrementExpression$un = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x373071ae5c64aef0L, "ReversibleExpressions.structure.PostDecrementExpression");
     /*package*/ static final SConcept PreDecrementExpression$vl = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x373071ae5c64aef2L, "ReversibleExpressions.structure.PreDecrementExpression");
-  }
-
-  private static final class PROPS {
-    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
-    /*package*/ static final SProperty value$jw9Y = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1eb611a68febd3e5L, 0x1eb611a68fec38b0L, "value");
   }
 }

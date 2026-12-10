@@ -26,7 +26,6 @@ public class LocalVariableDeclaration_TextGen extends TextGenDescriptorBase {
     final TextGenSupport tgs = new TextGenSupport(ctx);
     tgs.createPositionInfo();
 
-    // todo should created messages be saved on the state?  
     boolean saveState = true;
 
     if (!(saveState) || !(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5))) {
@@ -61,7 +60,6 @@ public class LocalVariableDeclaration_TextGen extends TextGenDescriptorBase {
 
     TokenTextGen.genTypeWithName(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.type$sXU3), IIdentifierNamedConcept__BehaviorDescriptor.processedName_id3x8oZgL6CjW.invoke(ctx.getPrimaryInput(), SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.name$MnvL)), ctx);
 
-
     if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5)) {
 
       if (SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.init$41s$) != null) {
@@ -76,11 +74,6 @@ public class LocalVariableDeclaration_TextGen extends TextGenDescriptorBase {
       }
 
       tgs.newLine();
-
-
-      // if the lvd defines a new message, associate the struct checkpoint (created at the beginning of the event handler, with the new message)
-
-
 
     } else {
       tgs.append(";");

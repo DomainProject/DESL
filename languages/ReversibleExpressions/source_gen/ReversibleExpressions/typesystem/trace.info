@@ -462,109 +462,33 @@
       </scope>
     </file>
     <file name="typeof_BinaryOrderedComparisonExpression_InferenceRule.java">
-      <node id="4006257212296688422" at="31,5,32,205" concept="8" />
-      <node id="4006257212296688439" at="34,9,35,210" concept="8" />
-      <node id="1762375172531556559" at="38,15,39,74" concept="8" />
-      <node id="1762375172531556559" at="39,74,40,239" concept="8" />
-      <node id="5554535574210326954" at="44,47,45,78" concept="9" />
-      <node id="5554535574210327010" at="48,47,49,78" concept="9" />
-      <node id="1762375172531556623" at="52,15,53,74" concept="8" />
-      <node id="1762375172531556623" at="53,74,54,240" concept="8" />
-      <node id="4006257212296601191" at="57,13,58,54" concept="8" />
-      <node id="4006257212296601191" at="58,54,59,206" concept="8" />
-      <node id="4006257212296601191" at="59,206,60,468" concept="3" />
-      <node id="4942779806998047525" at="61,13,62,203" concept="8" />
-      <node id="4942779806998049128" at="62,203,63,67" concept="3" />
-      <node id="4006257212296554273" at="64,13,65,54" concept="8" />
-      <node id="4006257212296554273" at="65,54,66,206" concept="8" />
-      <node id="4006257212296554273" at="66,206,67,249" concept="3" />
-      <node id="1762375172531559817" at="74,50,75,57" concept="9" />
-      <node id="1762375172531559817" at="77,68,78,102" concept="9" />
-      <node id="1762375172531559817" at="80,30,81,16" concept="9" />
-      <node id="1762375172531559817" at="85,0,86,0" concept="12" trace="left$KPKR" />
-      <node id="1762375172531559817" at="86,0,87,0" concept="12" trace="right$KPZS" />
-      <node id="1762375172531559817" at="87,0,88,0" concept="12" trace="argument$r2cT" />
-      <node id="1762375172531559817" at="88,0,89,0" concept="12" trace="argument$Iuyp" />
-      <node id="1762375172531559817" at="92,0,93,0" concept="12" trace="IOrdered$CJ" />
-      <node id="1762375172531559817" at="93,0,94,0" concept="12" trace="MeetType$ZG" />
-      <node id="1762375172531559817" at="94,0,95,0" concept="12" trace="JoinType$re" />
-      <node id="1762375172531559817" at="95,0,96,0" concept="12" trace="BinaryOrderedComparisonExpression$5v" />
-      <node id="1762375172531559817" at="99,0,100,0" concept="12" trace="const$VWr7" />
-      <node id="1762375172531559817" at="28,0,30,0" concept="2" trace="typeof_BinaryOrderedComparisonExpression_InferenceRule#()V" />
-      <node id="5554535574210326952" at="44,0,47,0" concept="7" trace="invoke#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/Boolean;" />
-      <node id="5554535574210327008" at="48,0,51,0" concept="7" trace="invoke#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/Boolean;" />
-      <node id="1762375172531559817" at="74,0,77,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="1762375172531559817" at="77,0,80,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="1762375172531559817" at="80,0,83,0" concept="7" trace="overrides#()Z" />
-      <node id="1762375172531556559" at="37,455,41,15" concept="0" />
-      <node id="1762375172531556623" at="51,27,55,15" concept="0" />
-      <node id="4006257212296601191" at="56,13,61,13" concept="0" />
-      <node id="4006257212296554273" at="63,67,68,13" concept="0" />
-      <node id="1762375172531556528" at="36,54,42,13" concept="6" />
-      <node id="1762375172531556621" at="42,13,56,13" concept="6" />
-      <node id="4006257212296688439" at="35,210,69,126" concept="3" />
-      <node id="4006257212296688439" at="33,50,70,9" concept="0" />
-      <node id="4006257212296688422" at="32,205,71,122" concept="3" />
-      <node id="4006257212296688422" at="30,117,72,5" concept="0" />
-      <node id="1762375172531559817" at="30,0,74,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
-      <scope id="1762375172531559817" at="28,67,28,67" />
-      <scope id="5554535574210326953" at="44,47,45,78" />
-      <scope id="5554535574210327009" at="48,47,49,78" />
-      <scope id="1762375172531559817" at="74,50,75,57" />
-      <scope id="1762375172531559817" at="77,68,78,102" />
-      <scope id="1762375172531559817" at="80,30,81,16" />
-      <scope id="1762375172531559817" at="28,0,30,0" />
-      <scope id="1762375172531556559" at="38,15,40,239">
-        <var name="_reporter_2309309498" id="1762375172531556559" />
-        <var name="errorTarget" id="1762375172531556559" />
-      </scope>
-      <scope id="1762375172531556623" at="52,15,54,240">
-        <var name="_reporter_2309309498" id="1762375172531556623" />
-        <var name="errorTarget" id="1762375172531556623" />
-      </scope>
-      <scope id="5554535574210326952" at="44,0,47,0">
-        <var name="rt" id="5554535574210326952" />
-      </scope>
-      <scope id="5554535574210327008" at="48,0,51,0">
-        <var name="rt" id="5554535574210327008" />
-      </scope>
-      <scope id="4006257212296601191" at="57,13,60,468">
-        <var name="_info_12389875345" id="4006257212296601191" />
-        <var name="_nodeToCheck_1029348928467" id="4006257212296601191" />
-      </scope>
-      <scope id="4006257212296554273" at="64,13,67,249">
-        <var name="_info_12389875345" id="4006257212296554273" />
-        <var name="_nodeToCheck_1029348928467" id="4006257212296554273" />
-      </scope>
-      <scope id="1762375172531559817" at="74,0,77,0" />
-      <scope id="1762375172531559817" at="77,0,80,0">
-        <var name="argument" id="1762375172531559817" />
-      </scope>
-      <scope id="1762375172531559817" at="80,0,83,0" />
-      <scope id="1762375172531556529" at="37,455,41,15" />
-      <scope id="1762375172531556622" at="51,27,55,15" />
-      <scope id="4006257212296688440" at="36,54,68,13">
-        <var name="bt" id="4942779806998047528" />
-      </scope>
-      <scope id="4006257212296688439" at="34,9,69,126">
-        <var name="rt" id="4006257212296688439" />
-      </scope>
-      <scope id="4006257212296688423" at="33,50,70,9" />
-      <scope id="4006257212296688422" at="31,5,71,122">
-        <var name="lt" id="4006257212296688422" />
-      </scope>
-      <scope id="1762375172531559818" at="30,117,72,5" />
-      <scope id="1762375172531559817" at="30,0,74,0">
+      <node id="1762375172531559817" at="19,50,20,57" concept="9" />
+      <node id="1762375172531559817" at="22,68,23,102" concept="9" />
+      <node id="1762375172531559817" at="25,30,26,16" concept="9" />
+      <node id="1762375172531559817" at="30,0,31,0" concept="12" trace="BinaryOrderedComparisonExpression$5v" />
+      <node id="1762375172531559817" at="15,0,17,0" concept="2" trace="typeof_BinaryOrderedComparisonExpression_InferenceRule#()V" />
+      <node id="1762375172531559817" at="17,0,19,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="1762375172531559817" at="19,0,22,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1762375172531559817" at="22,0,25,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="1762375172531559817" at="25,0,28,0" concept="7" trace="overrides#()Z" />
+      <scope id="1762375172531559817" at="15,67,15,67" />
+      <scope id="1762375172531559818" at="17,117,17,117" />
+      <scope id="1762375172531559817" at="19,50,20,57" />
+      <scope id="1762375172531559817" at="22,68,23,102" />
+      <scope id="1762375172531559817" at="25,30,26,16" />
+      <scope id="1762375172531559817" at="15,0,17,0" />
+      <scope id="1762375172531559817" at="17,0,19,0">
         <var name="boce" id="1762375172531559817" />
         <var name="status" id="1762375172531559817" />
         <var name="typeCheckingContext" id="1762375172531559817" />
       </scope>
-      <unit id="1762375172531559817" at="98,0,101,0" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule$PROPS" />
-      <unit id="5554535574210326952" at="43,383,47,13" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule$1" />
-      <unit id="5554535574210327008" at="47,297,51,13" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule$2" />
-      <unit id="1762375172531559817" at="84,0,90,0" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule$LINKS" />
-      <unit id="1762375172531559817" at="91,0,97,0" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule$CONCEPTS" />
-      <unit id="1762375172531559817" at="27,0,102,0" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule" />
+      <scope id="1762375172531559817" at="19,0,22,0" />
+      <scope id="1762375172531559817" at="22,0,25,0">
+        <var name="argument" id="1762375172531559817" />
+      </scope>
+      <scope id="1762375172531559817" at="25,0,28,0" />
+      <unit id="1762375172531559817" at="29,0,32,0" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule$CONCEPTS" />
+      <unit id="1762375172531559817" at="14,0,33,0" name="ReversibleExpressions.typesystem.typeof_BinaryOrderedComparisonExpression_InferenceRule" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/1790315438500884202">
@@ -1209,62 +1133,40 @@
       <node id="9116549269032719050" at="53,48,54,36" concept="8" />
       <node id="4038282106533045483" at="54,36,55,55" concept="8" />
       <node id="9116549269032718062" at="55,55,56,0" concept="11" />
-      <node id="4038282106532667627" at="57,11,58,225" concept="8" />
-      <node id="9116549269032603425" at="59,64,60,90" concept="8" />
-      <node id="9116549269032603440" at="60,90,61,90" concept="8" />
-      <node id="9116549269032753969" at="61,90,62,0" concept="11" />
-      <node id="9116549269032603465" at="65,19,66,62" concept="8" />
-      <node id="9116549269032603465" at="66,62,67,212" concept="8" />
-      <node id="9116549269032603465" at="67,212,68,394" concept="3" />
-      <node id="4038282106533053423" at="71,15,72,0" concept="11" />
-      <node id="4038282106533053566" at="72,0,73,90" concept="10" />
-      <node id="182845728207645191" at="75,17,76,259" concept="8" />
-      <node id="9116549269035493087" at="78,21,79,62" concept="8" />
-      <node id="9116549269035493087" at="79,62,80,214" concept="8" />
-      <node id="9116549269035493087" at="80,214,81,328" concept="3" />
-      <node id="7270453972808933748" at="88,9,89,0" concept="11" />
-      <node id="7270453972808934758" at="90,48,91,76" concept="8" />
-      <node id="7270453972808934765" at="91,76,92,76" concept="8" />
-      <node id="7270453972808934755" at="92,76,93,0" concept="11" />
-      <node id="7270453972808948338" at="95,13,96,56" concept="8" />
-      <node id="7270453972808948338" at="96,56,97,206" concept="8" />
-      <node id="7270453972808948338" at="97,206,98,409" concept="3" />
-      <node id="3345835282717896450" at="105,50,106,46" concept="9" />
-      <node id="3345835282717896450" at="108,68,109,102" concept="9" />
-      <node id="3345835282717896450" at="111,30,112,17" concept="9" />
-      <node id="3345835282717896450" at="116,0,117,0" concept="12" trace="arguments$6da0" />
-      <node id="3345835282717896450" at="120,0,121,0" concept="12" trace="IRequiresTypeToBeInferred$3C" />
-      <node id="3345835282717896450" at="121,0,122,0" concept="12" trace="ReversibleFunctionCall$TO" />
+      <node id="7270453972808933748" at="57,9,58,0" concept="11" />
+      <node id="7270453972808934758" at="59,48,60,76" concept="8" />
+      <node id="7270453972808934765" at="60,76,61,76" concept="8" />
+      <node id="7270453972808934755" at="61,76,62,0" concept="11" />
+      <node id="7270453972808948338" at="64,13,65,56" concept="8" />
+      <node id="7270453972808948338" at="65,56,66,206" concept="8" />
+      <node id="7270453972808948338" at="66,206,67,409" concept="3" />
+      <node id="3345835282717896450" at="74,50,75,46" concept="9" />
+      <node id="3345835282717896450" at="77,68,78,102" concept="9" />
+      <node id="3345835282717896450" at="80,30,81,17" concept="9" />
+      <node id="3345835282717896450" at="85,0,86,0" concept="12" trace="arguments$6da0" />
+      <node id="3345835282717896450" at="89,0,90,0" concept="12" trace="IRequiresTypeToBeInferred$3C" />
+      <node id="3345835282717896450" at="90,0,91,0" concept="12" trace="ReversibleFunctionCall$TO" />
       <node id="3345835282717896450" at="26,0,28,0" concept="2" trace="typeof_ReversibleFunctionCall_InferenceRule#()V" />
-      <node id="3345835282717896450" at="105,0,108,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="3345835282717896450" at="108,0,111,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="3345835282717896450" at="111,0,114,0" concept="7" trace="overrides#()Z" />
+      <node id="3345835282717896450" at="74,0,77,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="3345835282717896450" at="77,0,80,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="3345835282717896450" at="80,0,83,0" concept="7" trace="overrides#()Z" />
       <node id="688756255682717084" at="33,37,37,7" concept="0" />
       <node id="205952376338698569" at="44,62,49,13" concept="0" />
-      <node id="9116549269032603465" at="64,71,69,19" concept="0" />
-      <node id="9116549269035493087" at="77,70,82,21" concept="0" />
-      <node id="7270453972808948338" at="94,92,99,13" concept="0" />
+      <node id="4038282106532662572" at="52,14,57,9" concept="4" />
+      <node id="7270453972808948338" at="63,92,68,13" concept="0" />
       <node id="4038282106533053678" at="43,252,50,126" concept="3" />
-      <node id="9116549269032603465" at="63,99,70,17" concept="6" />
-      <node id="182845728207645191" at="76,259,83,133" concept="3" />
-      <node id="7270453972808937043" at="93,0,100,11" concept="6" />
-      <node id="9116549269032603449" at="62,0,71,15" concept="6" />
+      <node id="7270453972808937043" at="62,0,69,11" concept="6" />
       <node id="4038282106533053678" at="41,25,51,9" concept="0" />
-      <node id="182845728207645191" at="74,30,84,17" concept="0" />
-      <node id="4038282106533051431" at="73,90,85,15" concept="6" />
-      <node id="7270453972808934742" at="89,0,101,9" concept="4" />
-      <node id="4038282106532667627" at="58,225,86,128" concept="3" />
-      <node id="4038282106532667627" at="56,0,87,11" concept="0" />
-      <node id="4038282106532662572" at="52,14,88,9" concept="4" />
-      <node id="4038282106533048369" at="52,12,102,7" concept="0" />
-      <node id="4038282106533046360" at="40,0,102,7" concept="6" />
-      <node id="3410453932682553383" at="38,10,103,5" concept="0" />
-      <node id="3410453932682520764" at="32,67,103,5" concept="6" />
-      <node id="3345835282717896450" at="28,0,105,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="7270453972808934742" at="58,0,70,9" concept="4" />
+      <node id="4038282106533048369" at="52,12,71,7" concept="0" />
+      <node id="4038282106533046360" at="40,0,71,7" concept="6" />
+      <node id="3410453932682553383" at="38,10,72,5" concept="0" />
+      <node id="3410453932682520764" at="32,67,72,5" concept="6" />
+      <node id="3345835282717896450" at="28,0,74,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
       <scope id="3345835282717896450" at="26,56,26,56" />
-      <scope id="3345835282717896450" at="105,50,106,46" />
-      <scope id="3345835282717896450" at="108,68,109,102" />
-      <scope id="3345835282717896450" at="111,30,112,17" />
+      <scope id="3345835282717896450" at="74,50,75,46" />
+      <scope id="3345835282717896450" at="77,68,78,102" />
+      <scope id="3345835282717896450" at="80,30,81,17" />
       <scope id="3345835282717896450" at="26,0,28,0" />
       <scope id="688756255682717084" at="34,7,36,412">
         <var name="_reporter_2309309498" id="688756255682717084" />
@@ -1274,76 +1176,54 @@
         <var name="_info_12389875345" id="205952376338698569" />
         <var name="_nodeToCheck_1029348928467" id="205952376338698569" />
       </scope>
-      <scope id="9116549269032603465" at="65,19,68,394">
-        <var name="_info_12389875345" id="9116549269032603465" />
-        <var name="_nodeToCheck_1029348928467" id="9116549269032603465" />
-      </scope>
-      <scope id="9116549269035493087" at="78,21,81,328">
-        <var name="_info_12389875345" id="9116549269035493087" />
-        <var name="_nodeToCheck_1029348928467" id="9116549269035493087" />
-      </scope>
-      <scope id="7270453972808948338" at="95,13,98,409">
-        <var name="_info_12389875345" id="7270453972808948338" />
-        <var name="_nodeToCheck_1029348928467" id="7270453972808948338" />
-      </scope>
-      <scope id="3345835282717896450" at="105,0,108,0" />
-      <scope id="3345835282717896450" at="108,0,111,0">
-        <var name="argument" id="3345835282717896450" />
-      </scope>
-      <scope id="3345835282717896450" at="111,0,114,0" />
-      <scope id="3410453932682520767" at="33,37,37,7" />
-      <scope id="4038282106533053679" at="44,62,49,13" />
-      <scope id="9116549269032603465" at="64,71,69,19" />
-      <scope id="182845728207645193" at="77,70,82,21" />
-      <scope id="7270453972808937044" at="94,92,99,13" />
-      <scope id="9116549269032603450" at="63,99,70,17" />
-      <scope id="4038282106533053678" at="42,9,50,126">
-        <var name="returnType" id="4038282106533053678" />
-      </scope>
-      <scope id="182845728207645191" at="75,17,83,133">
-        <var name="returnType" id="182845728207645191" />
-      </scope>
-      <scope id="4038282106533046362" at="41,25,51,9" />
-      <scope id="4038282106533051432" at="74,30,84,17" />
-      <scope id="7270453972808934743" at="90,48,100,11">
-        <var name="actual" id="7270453972808934766" />
-        <var name="formal" id="7270453972808934759" />
-      </scope>
-      <scope id="7270453972808934742" at="89,0,101,9">
-        <var name="i" id="7270453972808934815" />
-      </scope>
-      <scope id="4038282106532667629" at="59,64,85,15">
-        <var name="actual" id="9116549269032603441" />
-        <var name="formal" id="9116549269032603426" />
-      </scope>
-      <scope id="4038282106532667627" at="57,11,86,128">
-        <var name="actualType" id="4038282106532667627" />
-      </scope>
-      <scope id="4038282106532662574" at="53,48,87,11">
+      <scope id="4038282106532662574" at="53,48,56,0">
         <var name="actualIndex" id="9116549269032719051" />
         <var name="isLastOne" id="4038282106533045486" />
       </scope>
-      <scope id="4038282106532662572" at="52,14,88,9">
+      <scope id="7270453972808948338" at="64,13,67,409">
+        <var name="_info_12389875345" id="7270453972808948338" />
+        <var name="_nodeToCheck_1029348928467" id="7270453972808948338" />
+      </scope>
+      <scope id="3345835282717896450" at="74,0,77,0" />
+      <scope id="3345835282717896450" at="77,0,80,0">
+        <var name="argument" id="3345835282717896450" />
+      </scope>
+      <scope id="3345835282717896450" at="80,0,83,0" />
+      <scope id="3410453932682520767" at="33,37,37,7" />
+      <scope id="4038282106533053679" at="44,62,49,13" />
+      <scope id="4038282106532662572" at="52,14,57,9">
         <var name="i" id="3771938117205604033" />
       </scope>
-      <scope id="4038282106533048370" at="52,14,101,9" />
-      <scope id="3410453932682553384" at="38,12,102,7">
+      <scope id="7270453972808937044" at="63,92,68,13" />
+      <scope id="4038282106533053678" at="42,9,50,126">
+        <var name="returnType" id="4038282106533053678" />
+      </scope>
+      <scope id="4038282106533046362" at="41,25,51,9" />
+      <scope id="7270453972808934743" at="59,48,69,11">
+        <var name="actual" id="7270453972808934766" />
+        <var name="formal" id="7270453972808934759" />
+      </scope>
+      <scope id="7270453972808934742" at="58,0,70,9">
+        <var name="i" id="7270453972808934815" />
+      </scope>
+      <scope id="4038282106533048370" at="52,14,70,9" />
+      <scope id="3410453932682553384" at="38,12,71,7">
         <var name="smaller" id="4038282106533038089" />
       </scope>
-      <scope id="3345835282717896451" at="28,117,103,5">
+      <scope id="3345835282717896451" at="28,117,72,5">
         <var name="actualCount" id="688756255682700130" />
         <var name="actuals" id="205952376339753028" />
         <var name="formalCount" id="688756255682700122" />
         <var name="formals" id="9116549269032601842" />
       </scope>
-      <scope id="3345835282717896450" at="28,0,105,0">
+      <scope id="3345835282717896450" at="28,0,74,0">
         <var name="call" id="3345835282717896450" />
         <var name="status" id="3345835282717896450" />
         <var name="typeCheckingContext" id="3345835282717896450" />
       </scope>
-      <unit id="3345835282717896450" at="115,0,118,0" name="ReversibleExpressions.typesystem.typeof_ReversibleFunctionCall_InferenceRule$LINKS" />
-      <unit id="3345835282717896450" at="119,0,123,0" name="ReversibleExpressions.typesystem.typeof_ReversibleFunctionCall_InferenceRule$CONCEPTS" />
-      <unit id="3345835282717896450" at="25,0,124,0" name="ReversibleExpressions.typesystem.typeof_ReversibleFunctionCall_InferenceRule" />
+      <unit id="3345835282717896450" at="84,0,87,0" name="ReversibleExpressions.typesystem.typeof_ReversibleFunctionCall_InferenceRule$LINKS" />
+      <unit id="3345835282717896450" at="88,0,92,0" name="ReversibleExpressions.typesystem.typeof_ReversibleFunctionCall_InferenceRule$CONCEPTS" />
+      <unit id="3345835282717896450" at="25,0,93,0" name="ReversibleExpressions.typesystem.typeof_ReversibleFunctionCall_InferenceRule" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/3390250080488381930">
@@ -1916,60 +1796,33 @@
       </scope>
     </file>
     <file name="typeof_BitwiseNotExpression_InferenceRule.java">
-      <node id="1603409843976973608" at="26,5,27,228" concept="8" />
-      <node id="1603409843977573294" at="29,106,30,17" concept="9" />
-      <node id="1603409843977579124" at="33,257,34,19" concept="9" />
-      <node id="1603409843974243941" at="37,9,38,68" concept="8" />
-      <node id="1603409843974243941" at="38,68,39,314" concept="8" />
-      <node id="4813231556431877192" at="44,50,45,44" concept="9" />
-      <node id="4813231556431877192" at="47,68,48,102" concept="9" />
-      <node id="4813231556431877192" at="50,30,51,17" concept="9" />
-      <node id="4813231556431877192" at="55,0,56,0" concept="12" trace="expression$HKAI" />
-      <node id="4813231556431877192" at="56,0,57,0" concept="12" trace="argument$r2cT" />
-      <node id="4813231556431877192" at="60,0,61,0" concept="12" trace="INumber$C8" />
-      <node id="4813231556431877192" at="61,0,62,0" concept="12" trace="MeetType$ZG" />
-      <node id="4813231556431877192" at="62,0,63,0" concept="12" trace="BitwiseNotExpression$Aq" />
-      <node id="4813231556431877192" at="23,0,25,0" concept="2" trace="typeof_BitwiseNotExpression_InferenceRule#()V" />
-      <node id="1603409843974147535" at="28,51,31,9" concept="6" />
-      <node id="1603409843977578797" at="32,107,35,11" concept="6" />
-      <node id="4813231556431877192" at="44,0,47,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="4813231556431877192" at="47,0,50,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="4813231556431877192" at="50,0,53,0" concept="7" trace="overrides#()Z" />
-      <node id="1603409843974243941" at="36,9,40,9" concept="0" />
-      <node id="1603409843977550142" at="31,9,36,9" concept="6" />
-      <node id="1603409843976973608" at="27,228,41,122" concept="3" />
-      <node id="1603409843976973608" at="25,133,42,5" concept="0" />
-      <node id="4813231556431877192" at="25,0,44,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
-      <scope id="4813231556431877192" at="23,54,23,54" />
-      <scope id="1603409843974147537" at="29,106,30,17" />
-      <scope id="1603409843977578798" at="33,257,34,19" />
-      <scope id="4813231556431877192" at="44,50,45,44" />
-      <scope id="4813231556431877192" at="47,68,48,102" />
-      <scope id="4813231556431877192" at="50,30,51,17" />
-      <scope id="4813231556431877192" at="23,0,25,0" />
-      <scope id="1603409843974243941" at="37,9,39,314">
-        <var name="_reporter_2309309498" id="1603409843974243941" />
-        <var name="errorTarget" id="1603409843974243941" />
-      </scope>
-      <scope id="1603409843977550144" at="32,107,35,11" />
-      <scope id="4813231556431877192" at="44,0,47,0" />
-      <scope id="4813231556431877192" at="47,0,50,0">
-        <var name="argument" id="4813231556431877192" />
-      </scope>
-      <scope id="4813231556431877192" at="50,0,53,0" />
-      <scope id="1603409843976973613" at="28,51,40,9" />
-      <scope id="1603409843976973608" at="26,5,41,122">
-        <var name="tpe" id="1603409843976973608" />
-      </scope>
-      <scope id="4813231556431877193" at="25,133,42,5" />
-      <scope id="4813231556431877192" at="25,0,44,0">
+      <node id="4813231556431877192" at="19,50,20,44" concept="9" />
+      <node id="4813231556431877192" at="22,68,23,102" concept="9" />
+      <node id="4813231556431877192" at="25,30,26,17" concept="9" />
+      <node id="4813231556431877192" at="30,0,31,0" concept="12" trace="BitwiseNotExpression$Aq" />
+      <node id="4813231556431877192" at="15,0,17,0" concept="2" trace="typeof_BitwiseNotExpression_InferenceRule#()V" />
+      <node id="4813231556431877192" at="17,0,19,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="4813231556431877192" at="19,0,22,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="4813231556431877192" at="22,0,25,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="4813231556431877192" at="25,0,28,0" concept="7" trace="overrides#()Z" />
+      <scope id="4813231556431877192" at="15,54,15,54" />
+      <scope id="4813231556431877193" at="17,133,17,133" />
+      <scope id="4813231556431877192" at="19,50,20,44" />
+      <scope id="4813231556431877192" at="22,68,23,102" />
+      <scope id="4813231556431877192" at="25,30,26,17" />
+      <scope id="4813231556431877192" at="15,0,17,0" />
+      <scope id="4813231556431877192" at="17,0,19,0">
         <var name="bitwiseNotExpression" id="4813231556431877192" />
         <var name="status" id="4813231556431877192" />
         <var name="typeCheckingContext" id="4813231556431877192" />
       </scope>
-      <unit id="4813231556431877192" at="54,0,58,0" name="ReversibleExpressions.typesystem.typeof_BitwiseNotExpression_InferenceRule$LINKS" />
-      <unit id="4813231556431877192" at="59,0,64,0" name="ReversibleExpressions.typesystem.typeof_BitwiseNotExpression_InferenceRule$CONCEPTS" />
-      <unit id="4813231556431877192" at="22,0,65,0" name="ReversibleExpressions.typesystem.typeof_BitwiseNotExpression_InferenceRule" />
+      <scope id="4813231556431877192" at="19,0,22,0" />
+      <scope id="4813231556431877192" at="22,0,25,0">
+        <var name="argument" id="4813231556431877192" />
+      </scope>
+      <scope id="4813231556431877192" at="25,0,28,0" />
+      <unit id="4813231556431877192" at="29,0,32,0" name="ReversibleExpressions.typesystem.typeof_BitwiseNotExpression_InferenceRule$CONCEPTS" />
+      <unit id="4813231556431877192" at="14,0,33,0" name="ReversibleExpressions.typesystem.typeof_BitwiseNotExpression_InferenceRule" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/5420066315456266911">
@@ -2296,87 +2149,33 @@
       </scope>
     </file>
     <file name="typeof_GenericMemberRef_InferenceRule.java">
-      <node id="7034214596258950407" at="25,5,26,310" concept="8" />
-      <node id="7034214596258950409" at="28,9,29,231" concept="8" />
-      <node id="7034214596258950411" at="30,62,31,139" concept="8" />
-      <node id="7034214596258950427" at="32,119,33,212" concept="8" />
-      <node id="7034214596258950437" at="34,79,35,73" concept="3" />
-      <node id="7034214596258950448" at="37,82,38,76" concept="3" />
-      <node id="7034214596258950467" at="41,156,42,73" concept="3" />
-      <node id="7034214596258950479" at="44,159,45,76" concept="3" />
-      <node id="7034214596258950489" at="48,13,49,66" concept="8" />
-      <node id="7034214596258950489" at="49,66,50,206" concept="8" />
-      <node id="7034214596258950489" at="50,206,51,251" concept="3" />
-      <node id="5718859801808980763" at="58,50,59,40" concept="9" />
-      <node id="5718859801808980763" at="61,68,62,102" concept="9" />
-      <node id="5718859801808980763" at="64,30,65,17" concept="9" />
-      <node id="5718859801808980763" at="69,0,70,0" concept="12" trace="GenericDotExpression$ia" />
-      <node id="5718859801808980763" at="70,0,71,0" concept="12" trace="Type$dP" />
-      <node id="5718859801808980763" at="71,0,72,0" concept="12" trace="PointerType$HX" />
-      <node id="5718859801808980763" at="72,0,73,0" concept="12" trace="GenericMemberRef$Ue" />
-      <node id="5718859801808980763" at="76,0,77,0" concept="12" trace="expression$HKAI" />
-      <node id="5718859801808980763" at="77,0,78,0" concept="12" trace="member$gCRV" />
-      <node id="5718859801808980763" at="78,0,79,0" concept="12" trace="baseType$zMGV" />
-      <node id="5718859801808980763" at="82,0,83,0" concept="12" trace="const$VWr7" />
-      <node id="5718859801808980763" at="83,0,84,0" concept="12" trace="volatile$hJNe" />
-      <node id="5718859801808980763" at="22,0,24,0" concept="2" trace="typeof_GenericMemberRef_InferenceRule#()V" />
-      <node id="7034214596258950435" at="33,212,36,15" concept="6" />
-      <node id="7034214596258950446" at="36,15,39,15" concept="6" />
-      <node id="7034214596258950465" at="40,20,43,15" concept="6" />
-      <node id="7034214596258950477" at="43,15,46,15" concept="6" />
-      <node id="5718859801808980763" at="58,0,61,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="5718859801808980763" at="61,0,64,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="5718859801808980763" at="64,0,67,0" concept="7" trace="overrides#()Z" />
-      <node id="7034214596258950489" at="47,13,52,13" concept="0" />
-      <node id="7034214596258950463" at="40,18,47,13" concept="0" />
-      <node id="7034214596258950417" at="31,139,47,13" concept="6" />
-      <node id="7034214596258950409" at="29,231,53,126" concept="3" />
-      <node id="7034214596258950409" at="27,56,54,9" concept="0" />
-      <node id="7034214596258950407" at="26,310,55,122" concept="3" />
-      <node id="7034214596258950407" at="24,129,56,5" concept="0" />
-      <node id="5718859801808980763" at="24,0,58,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
-      <scope id="5718859801808980763" at="22,50,22,50" />
-      <scope id="7034214596258950436" at="34,79,35,73" />
-      <scope id="7034214596258950447" at="37,82,38,76" />
-      <scope id="7034214596258950466" at="41,156,42,73" />
-      <scope id="7034214596258950478" at="44,159,45,76" />
-      <scope id="5718859801808980763" at="58,50,59,40" />
-      <scope id="5718859801808980763" at="61,68,62,102" />
-      <scope id="5718859801808980763" at="64,30,65,17" />
-      <scope id="5718859801808980763" at="22,0,24,0" />
-      <scope id="7034214596258950489" at="48,13,51,251">
-        <var name="_info_12389875345" id="7034214596258950489" />
-        <var name="_nodeToCheck_1029348928467" id="7034214596258950489" />
-      </scope>
-      <scope id="5718859801808980763" at="58,0,61,0" />
-      <scope id="5718859801808980763" at="61,0,64,0">
-        <var name="argument" id="5718859801808980763" />
-      </scope>
-      <scope id="5718859801808980763" at="64,0,67,0" />
-      <scope id="7034214596258950464" at="40,20,46,15" />
-      <scope id="7034214596258950418" at="32,119,39,15">
-        <var name="baseType" id="7034214596258950428" />
-      </scope>
-      <scope id="7034214596258950410" at="30,62,52,13">
-        <var name="copy" id="7034214596258950412" />
-      </scope>
-      <scope id="7034214596258950409" at="28,9,53,126">
-        <var name="memberType" id="7034214596258950409" />
-      </scope>
-      <scope id="7034214596258950408" at="27,56,54,9" />
-      <scope id="7034214596258950407" at="25,5,55,122">
-        <var name="exprType" id="7034214596258950407" />
-      </scope>
-      <scope id="5718859801808980764" at="24,129,56,5" />
-      <scope id="5718859801808980763" at="24,0,58,0">
+      <node id="5718859801808980763" at="19,50,20,40" concept="9" />
+      <node id="5718859801808980763" at="22,68,23,102" concept="9" />
+      <node id="5718859801808980763" at="25,30,26,17" concept="9" />
+      <node id="5718859801808980763" at="30,0,31,0" concept="12" trace="GenericMemberRef$Ue" />
+      <node id="5718859801808980763" at="15,0,17,0" concept="2" trace="typeof_GenericMemberRef_InferenceRule#()V" />
+      <node id="5718859801808980763" at="17,0,19,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="5718859801808980763" at="19,0,22,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="5718859801808980763" at="22,0,25,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="5718859801808980763" at="25,0,28,0" concept="7" trace="overrides#()Z" />
+      <scope id="5718859801808980763" at="15,50,15,50" />
+      <scope id="5718859801808980764" at="17,129,17,129" />
+      <scope id="5718859801808980763" at="19,50,20,40" />
+      <scope id="5718859801808980763" at="22,68,23,102" />
+      <scope id="5718859801808980763" at="25,30,26,17" />
+      <scope id="5718859801808980763" at="15,0,17,0" />
+      <scope id="5718859801808980763" at="17,0,19,0">
         <var name="genericMemberRef" id="5718859801808980763" />
         <var name="status" id="5718859801808980763" />
         <var name="typeCheckingContext" id="5718859801808980763" />
       </scope>
-      <unit id="5718859801808980763" at="81,0,85,0" name="ReversibleExpressions.typesystem.typeof_GenericMemberRef_InferenceRule$PROPS" />
-      <unit id="5718859801808980763" at="75,0,80,0" name="ReversibleExpressions.typesystem.typeof_GenericMemberRef_InferenceRule$LINKS" />
-      <unit id="5718859801808980763" at="68,0,74,0" name="ReversibleExpressions.typesystem.typeof_GenericMemberRef_InferenceRule$CONCEPTS" />
-      <unit id="5718859801808980763" at="21,0,86,0" name="ReversibleExpressions.typesystem.typeof_GenericMemberRef_InferenceRule" />
+      <scope id="5718859801808980763" at="19,0,22,0" />
+      <scope id="5718859801808980763" at="22,0,25,0">
+        <var name="argument" id="5718859801808980763" />
+      </scope>
+      <scope id="5718859801808980763" at="25,0,28,0" />
+      <unit id="5718859801808980763" at="29,0,32,0" name="ReversibleExpressions.typesystem.typeof_GenericMemberRef_InferenceRule$CONCEPTS" />
+      <unit id="5718859801808980763" at="14,0,33,0" name="ReversibleExpressions.typesystem.typeof_GenericMemberRef_InferenceRule" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/5718859801822689250">

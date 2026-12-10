@@ -38,8 +38,11 @@ public final class GlobalVarRef__BehaviorDescriptor extends BaseBHDescriptor {
   public static final SMethod<Object> evaluateStatically_id6OxpEKG0KPv = new SMethodBuilder<Object>(new SJavaCompoundTypeImpl(Object.class)).name("evaluateStatically").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7863679314024402271L).languageId(0x81d97714ff227fb0L, 0x61c69711ed614850L).build2();
   public static final SMethod<SNode> getAssignedType_idOvxlvDWo68 = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getAssignedType").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059404661128L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<String> getAssignedVariableName_idOvxlvEK$cD = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getAssignedVariableName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059418342185L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObjectType_id719JFn7vGWM = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObjectType").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8091207893493141298L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObject_id7FsYjuMWDYZ = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObject").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8853224985124315071L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<String> getPresentation_idhEwIMiw = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getPresentation").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(1213877396640L).languageId(0x9b92103b95ca8c0cL, 0xceab519525ea4f22L).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(rebindToProxy_id7jSUHHvkApb, referencedModuleContent_id7jSUHHvkAph, getVariable_id1LDGRqyQFAf, renderReadable_id1VQvajLb13M, getVariableName_id79Sp4cYA0X2, evaluateStatically_id6OxpEKG0KPv, getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(rebindToProxy_id7jSUHHvkApb, referencedModuleContent_id7jSUHHvkAph, getVariable_id1LDGRqyQFAf, renderReadable_id1VQvajLb13M, getVariableName_id79Sp4cYA0X2, evaluateStatically_id6OxpEKG0KPv, getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD, getRootObjectType_id719JFn7vGWM, getRootObject_id7FsYjuMWDYZ, getPresentation_idhEwIMiw);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -75,6 +78,15 @@ public final class GlobalVarRef__BehaviorDescriptor extends BaseBHDescriptor {
   /*package*/ static String getAssignedVariableName_idOvxlvEK$cD(@NotNull SNode __thisNode__) {
     return SPropertyOperations.getString(SLinkOperations.getTarget(__thisNode__, LINKS.var$Q_mg), PROPS.name$MnvL);
   }
+  /*package*/ static SNode getRootObjectType_id719JFn7vGWM(@NotNull SNode __thisNode__) {
+    return SNodeOperations.copyNode(SLinkOperations.getTarget(SLinkOperations.getTarget(__thisNode__, LINKS.var$Q_mg), LINKS.type$sXU3));
+  }
+  /*package*/ static SNode getRootObject_id7FsYjuMWDYZ(@NotNull SNode __thisNode__) {
+    return SNodeOperations.copyNode(__thisNode__);
+  }
+  /*package*/ static String getPresentation_idhEwIMiw(@NotNull SNode __thisNode__) {
+    return SPropertyOperations.getString(SLinkOperations.getTarget(__thisNode__, LINKS.var$Q_mg), PROPS.name$MnvL);
+  }
 
   /*package*/ GlobalVarRef__BehaviorDescriptor() {
   }
@@ -108,6 +120,12 @@ public final class GlobalVarRef__BehaviorDescriptor extends BaseBHDescriptor {
         return (T) ((SNode) getAssignedType_idOvxlvDWo68(node));
       case 7:
         return (T) ((String) getAssignedVariableName_idOvxlvEK$cD(node));
+      case 8:
+        return (T) ((SNode) getRootObjectType_id719JFn7vGWM(node));
+      case 9:
+        return (T) ((SNode) getRootObject_id7FsYjuMWDYZ(node));
+      case 10:
+        return (T) ((String) getPresentation_idhEwIMiw(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }

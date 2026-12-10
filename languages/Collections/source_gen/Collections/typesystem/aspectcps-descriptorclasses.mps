@@ -7,16 +7,17 @@
   <languages />
   <imports>
     <import index="xuvy" ref="r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)" />
+    <import index="2gg1" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.errors(MPS.Core/)" />
+    <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" />
+    <import index="zavc" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.errors.messageTargets(MPS.Core/)" />
+    <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" />
     <import index="mj1t" ref="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)" />
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" />
-    <import index="2gg1" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.errors(MPS.Core/)" />
     <import index="qurh" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.lang.typesystem.runtime(MPS.Core/)" />
     <import index="mj1l" ref="r:c371cf98-dcc8-4a43-8eb8-8a8096de18b2(com.mbeddr.core.expressions.structure)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="u78q" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.typesystem.inference(MPS.Core/)" />
-    <import index="zavc" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.errors.messageTargets(MPS.Core/)" />
-    <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
     <import index="yq40" ref="r:152b3fc0-83a1-4bab-a8cd-565eb8483785(com.mbeddr.core.pointers.structure)" />
   </imports>
   <registry>
@@ -149,6 +150,9 @@
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
+      <concept id="1138411891628" name="jetbrains.mps.lang.smodel.structure.SNodeOperation" flags="nn" index="eCIE_">
+        <child id="1144104376918" name="parameter" index="1xVPHs" />
+      </concept>
       <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
       <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
@@ -157,6 +161,7 @@
       <concept id="1145404486709" name="jetbrains.mps.lang.smodel.structure.SemanticDowncastExpression" flags="nn" index="2JrnkZ">
         <child id="1145404616321" name="leftExpression" index="2JrQYb" />
       </concept>
+      <concept id="1171305280644" name="jetbrains.mps.lang.smodel.structure.Node_GetDescendantsOperation" flags="nn" index="2Rf3mk" />
       <concept id="2644386474300074836" name="jetbrains.mps.lang.smodel.structure.ConceptIdRefExpression" flags="nn" index="35c_gC">
         <reference id="2644386474300074837" name="conceptDeclaration" index="35c_gD" />
       </concept>
@@ -165,6 +170,9 @@
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
       <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
+      <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
+        <child id="1207343664468" name="conceptArgument" index="ri$Ld" />
+      </concept>
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2" />
       <concept id="1138056143562" name="jetbrains.mps.lang.smodel.structure.SLinkAccess" flags="nn" index="3TrEf2">
@@ -179,6 +187,9 @@
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
+    </language>
+    <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
+      <concept id="1176501494711" name="jetbrains.mps.baseLanguage.collections.structure.IsNotEmptyOperation" flags="nn" index="3GX2aA" />
     </language>
   </registry>
   <node concept="39dXUE" id="0">
@@ -848,88 +859,88 @@
         <uo k="s:originTrace" v="n:3267310691329516618" />
         <node concept="3clFbJ" id="3w" role="3cqZAp">
           <uo k="s:originTrace" v="n:3267310691329516628" />
-          <node concept="2OqwBi" id="3y" role="3clFbw">
+          <node concept="2OqwBi" id="3z" role="3clFbw">
             <uo k="s:originTrace" v="n:3267310691329530441" />
-            <node concept="2OqwBi" id="3$" role="2Oq$k0">
+            <node concept="2OqwBi" id="3_" role="2Oq$k0">
               <uo k="s:originTrace" v="n:3267310691329525073" />
-              <node concept="2OqwBi" id="3A" role="2Oq$k0">
+              <node concept="2OqwBi" id="3B" role="2Oq$k0">
                 <uo k="s:originTrace" v="n:3267310691329518910" />
-                <node concept="37vLTw" id="3C" role="2Oq$k0">
+                <node concept="37vLTw" id="3D" role="2Oq$k0">
                   <ref role="3cqZAo" node="3o" resolve="forEachItemInCollection" />
                   <uo k="s:originTrace" v="n:3267310691329517758" />
                 </node>
-                <node concept="3TrEf2" id="3D" role="2OqNvi">
+                <node concept="3TrEf2" id="3E" role="2OqNvi">
                   <ref role="3Tt5mk" to="mj1t:2PnOsd7sg04" resolve="variable" />
                   <uo k="s:originTrace" v="n:3267310691329523096" />
                 </node>
               </node>
-              <node concept="3TrEf2" id="3B" role="2OqNvi">
+              <node concept="3TrEf2" id="3C" role="2OqNvi">
                 <ref role="3Tt5mk" to="mj1l:hEaDaGor64" resolve="type" />
                 <uo k="s:originTrace" v="n:3267310691329529214" />
               </node>
             </node>
-            <node concept="3w_OXm" id="3_" role="2OqNvi">
+            <node concept="3w_OXm" id="3A" role="2OqNvi">
               <uo k="s:originTrace" v="n:3267310691329531945" />
             </node>
           </node>
-          <node concept="3clFbS" id="3z" role="3clFbx">
+          <node concept="3clFbS" id="3$" role="3clFbx">
             <uo k="s:originTrace" v="n:3267310691329516630" />
-            <node concept="9aQIb" id="3E" role="3cqZAp">
+            <node concept="9aQIb" id="3F" role="3cqZAp">
               <uo k="s:originTrace" v="n:3267310691329532284" />
-              <node concept="3clFbS" id="3F" role="9aQI4">
-                <node concept="3cpWs8" id="3H" role="3cqZAp">
-                  <node concept="3cpWsn" id="3J" role="3cpWs9">
+              <node concept="3clFbS" id="3G" role="9aQI4">
+                <node concept="3cpWs8" id="3I" role="3cqZAp">
+                  <node concept="3cpWsn" id="3K" role="3cpWs9">
                     <property role="TrG5h" value="errorTarget" />
                     <property role="3TUv4t" value="true" />
-                    <node concept="3uibUv" id="3K" role="1tU5fm">
+                    <node concept="3uibUv" id="3L" role="1tU5fm">
                       <ref role="3uigEE" to="zavc:~MessageTarget" resolve="MessageTarget" />
                     </node>
-                    <node concept="2ShNRf" id="3L" role="33vP2m">
-                      <node concept="1pGfFk" id="3M" role="2ShVmc">
+                    <node concept="2ShNRf" id="3M" role="33vP2m">
+                      <node concept="1pGfFk" id="3N" role="2ShVmc">
                         <ref role="37wK5l" to="zavc:~NodeMessageTarget.&lt;init&gt;()" resolve="NodeMessageTarget" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3cpWs8" id="3I" role="3cqZAp">
-                  <node concept="3cpWsn" id="3N" role="3cpWs9">
+                <node concept="3cpWs8" id="3J" role="3cqZAp">
+                  <node concept="3cpWsn" id="3O" role="3cpWs9">
                     <property role="TrG5h" value="_reporter_2309309498" />
-                    <node concept="3uibUv" id="3O" role="1tU5fm">
+                    <node concept="3uibUv" id="3P" role="1tU5fm">
                       <ref role="3uigEE" to="2gg1:~IErrorReporter" resolve="IErrorReporter" />
                     </node>
-                    <node concept="2OqwBi" id="3P" role="33vP2m">
-                      <node concept="3VmV3z" id="3Q" role="2Oq$k0">
+                    <node concept="2OqwBi" id="3Q" role="33vP2m">
+                      <node concept="3VmV3z" id="3R" role="2Oq$k0">
                         <property role="3VnrPo" value="typeCheckingContext" />
-                        <node concept="3uibUv" id="3S" role="3Vn4Tt">
+                        <node concept="3uibUv" id="3T" role="3Vn4Tt">
                           <ref role="3uigEE" to="u78q:~TypeCheckingContext" resolve="TypeCheckingContext" />
                         </node>
                       </node>
-                      <node concept="liA8E" id="3R" role="2OqNvi">
+                      <node concept="liA8E" id="3S" role="2OqNvi">
                         <ref role="37wK5l" to="u78q:~TypeCheckingContext.reportTypeError(org.jetbrains.mps.openapi.model.SNode,java.lang.String,java.lang.String,java.lang.String,jetbrains.mps.errors.QuickFixProvider,jetbrains.mps.errors.messageTargets.MessageTarget)" resolve="reportTypeError" />
-                        <node concept="37vLTw" id="3T" role="37wK5m">
+                        <node concept="37vLTw" id="3U" role="37wK5m">
                           <ref role="3cqZAo" node="3o" resolve="forEachItemInCollection" />
                           <uo k="s:originTrace" v="n:3267310691329532312" />
                         </node>
-                        <node concept="Xl_RD" id="3U" role="37wK5m">
+                        <node concept="Xl_RD" id="3V" role="37wK5m">
                           <property role="Xl_RC" value="Invalid collection selected" />
                           <uo k="s:originTrace" v="n:3267310691329532293" />
                         </node>
-                        <node concept="Xl_RD" id="3V" role="37wK5m">
+                        <node concept="Xl_RD" id="3W" role="37wK5m">
                           <property role="Xl_RC" value="r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)" />
                         </node>
-                        <node concept="Xl_RD" id="3W" role="37wK5m">
+                        <node concept="Xl_RD" id="3X" role="37wK5m">
                           <property role="Xl_RC" value="3267310691329532284" />
                         </node>
-                        <node concept="10Nm6u" id="3X" role="37wK5m" />
-                        <node concept="37vLTw" id="3Y" role="37wK5m">
-                          <ref role="3cqZAo" node="3J" resolve="errorTarget" />
+                        <node concept="10Nm6u" id="3Y" role="37wK5m" />
+                        <node concept="37vLTw" id="3Z" role="37wK5m">
+                          <ref role="3cqZAo" node="3K" resolve="errorTarget" />
                         </node>
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="6wLe0" id="3G" role="lGtFl">
+              <node concept="6wLe0" id="3H" role="lGtFl">
                 <property role="6wLej" value="3267310691329532284" />
                 <property role="6wLeW" value="r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)" />
               </node>
@@ -938,98 +949,187 @@
         </node>
         <node concept="3clFbJ" id="3x" role="3cqZAp">
           <uo k="s:originTrace" v="n:3616715704757081602" />
-          <node concept="3clFbS" id="3Z" role="3clFbx">
+          <node concept="3clFbS" id="40" role="3clFbx">
             <uo k="s:originTrace" v="n:3616715704757081604" />
-            <node concept="9aQIb" id="41" role="3cqZAp">
+            <node concept="9aQIb" id="42" role="3cqZAp">
               <uo k="s:originTrace" v="n:3616715704757109176" />
-              <node concept="3clFbS" id="42" role="9aQI4">
-                <node concept="3cpWs8" id="44" role="3cqZAp">
-                  <node concept="3cpWsn" id="46" role="3cpWs9">
+              <node concept="3clFbS" id="43" role="9aQI4">
+                <node concept="3cpWs8" id="45" role="3cqZAp">
+                  <node concept="3cpWsn" id="47" role="3cpWs9">
                     <property role="TrG5h" value="errorTarget" />
                     <property role="3TUv4t" value="true" />
-                    <node concept="3uibUv" id="47" role="1tU5fm">
+                    <node concept="3uibUv" id="48" role="1tU5fm">
                       <ref role="3uigEE" to="zavc:~MessageTarget" resolve="MessageTarget" />
                     </node>
-                    <node concept="2ShNRf" id="48" role="33vP2m">
-                      <node concept="1pGfFk" id="49" role="2ShVmc">
+                    <node concept="2ShNRf" id="49" role="33vP2m">
+                      <node concept="1pGfFk" id="4a" role="2ShVmc">
                         <ref role="37wK5l" to="zavc:~NodeMessageTarget.&lt;init&gt;()" resolve="NodeMessageTarget" />
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3cpWs8" id="45" role="3cqZAp">
-                  <node concept="3cpWsn" id="4a" role="3cpWs9">
+                <node concept="3cpWs8" id="46" role="3cqZAp">
+                  <node concept="3cpWsn" id="4b" role="3cpWs9">
                     <property role="TrG5h" value="_reporter_2309309498" />
-                    <node concept="3uibUv" id="4b" role="1tU5fm">
+                    <node concept="3uibUv" id="4c" role="1tU5fm">
                       <ref role="3uigEE" to="2gg1:~IErrorReporter" resolve="IErrorReporter" />
                     </node>
-                    <node concept="2OqwBi" id="4c" role="33vP2m">
-                      <node concept="3VmV3z" id="4d" role="2Oq$k0">
+                    <node concept="2OqwBi" id="4d" role="33vP2m">
+                      <node concept="3VmV3z" id="4e" role="2Oq$k0">
                         <property role="3VnrPo" value="typeCheckingContext" />
-                        <node concept="3uibUv" id="4f" role="3Vn4Tt">
+                        <node concept="3uibUv" id="4g" role="3Vn4Tt">
                           <ref role="3uigEE" to="u78q:~TypeCheckingContext" resolve="TypeCheckingContext" />
                         </node>
                       </node>
-                      <node concept="liA8E" id="4e" role="2OqNvi">
+                      <node concept="liA8E" id="4f" role="2OqNvi">
                         <ref role="37wK5l" to="u78q:~TypeCheckingContext.reportTypeError(org.jetbrains.mps.openapi.model.SNode,java.lang.String,java.lang.String,java.lang.String,jetbrains.mps.errors.QuickFixProvider,jetbrains.mps.errors.messageTargets.MessageTarget)" resolve="reportTypeError" />
-                        <node concept="37vLTw" id="4g" role="37wK5m">
+                        <node concept="37vLTw" id="4h" role="37wK5m">
                           <ref role="3cqZAo" node="3o" resolve="forEachItemInCollection" />
                           <uo k="s:originTrace" v="n:3616715704757109270" />
                         </node>
-                        <node concept="Xl_RD" id="4h" role="37wK5m">
+                        <node concept="Xl_RD" id="4i" role="37wK5m">
                           <property role="Xl_RC" value="Iteration variable must be a pointer" />
                           <uo k="s:originTrace" v="n:3616715704757109188" />
                         </node>
-                        <node concept="Xl_RD" id="4i" role="37wK5m">
+                        <node concept="Xl_RD" id="4j" role="37wK5m">
                           <property role="Xl_RC" value="r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)" />
                         </node>
-                        <node concept="Xl_RD" id="4j" role="37wK5m">
+                        <node concept="Xl_RD" id="4k" role="37wK5m">
                           <property role="Xl_RC" value="3616715704757109176" />
                         </node>
-                        <node concept="10Nm6u" id="4k" role="37wK5m" />
-                        <node concept="37vLTw" id="4l" role="37wK5m">
-                          <ref role="3cqZAo" node="46" resolve="errorTarget" />
+                        <node concept="10Nm6u" id="4l" role="37wK5m" />
+                        <node concept="37vLTw" id="4m" role="37wK5m">
+                          <ref role="3cqZAo" node="47" resolve="errorTarget" />
                         </node>
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="6wLe0" id="43" role="lGtFl">
+              <node concept="6wLe0" id="44" role="lGtFl">
                 <property role="6wLej" value="3616715704757109176" />
                 <property role="6wLeW" value="r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)" />
               </node>
             </node>
           </node>
-          <node concept="3fqX7Q" id="40" role="3clFbw">
+          <node concept="3fqX7Q" id="41" role="3clFbw">
             <uo k="s:originTrace" v="n:3616715704757107937" />
-            <node concept="2OqwBi" id="4m" role="3fr31v">
+            <node concept="2OqwBi" id="4n" role="3fr31v">
               <uo k="s:originTrace" v="n:3616715704757107939" />
-              <node concept="2OqwBi" id="4n" role="2Oq$k0">
+              <node concept="2OqwBi" id="4o" role="2Oq$k0">
                 <uo k="s:originTrace" v="n:3616715704757107940" />
-                <node concept="2OqwBi" id="4p" role="2Oq$k0">
+                <node concept="2OqwBi" id="4q" role="2Oq$k0">
                   <uo k="s:originTrace" v="n:3616715704757107941" />
-                  <node concept="37vLTw" id="4r" role="2Oq$k0">
+                  <node concept="37vLTw" id="4s" role="2Oq$k0">
                     <ref role="3cqZAo" node="3o" resolve="forEachItemInCollection" />
                     <uo k="s:originTrace" v="n:3616715704757107942" />
                   </node>
-                  <node concept="3TrEf2" id="4s" role="2OqNvi">
+                  <node concept="3TrEf2" id="4t" role="2OqNvi">
                     <ref role="3Tt5mk" to="mj1t:2PnOsd7sg04" resolve="variable" />
                     <uo k="s:originTrace" v="n:3616715704757107943" />
                   </node>
                 </node>
-                <node concept="3TrEf2" id="4q" role="2OqNvi">
+                <node concept="3TrEf2" id="4r" role="2OqNvi">
                   <ref role="3Tt5mk" to="mj1l:hEaDaGor64" resolve="type" />
                   <uo k="s:originTrace" v="n:3616715704757107944" />
                 </node>
               </node>
-              <node concept="1mIQ4w" id="4o" role="2OqNvi">
+              <node concept="1mIQ4w" id="4p" role="2OqNvi">
                 <uo k="s:originTrace" v="n:3616715704757107945" />
-                <node concept="chp4Y" id="4t" role="cj9EA">
+                <node concept="chp4Y" id="4u" role="cj9EA">
                   <ref role="cht4Q" to="yq40:fwMInzpHoK" resolve="PointerType" />
                   <uo k="s:originTrace" v="n:3616715704757107946" />
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="3y" role="3cqZAp">
+          <uo k="s:originTrace" v="n:1907097851798174538" />
+          <node concept="3clFbS" id="4v" role="3clFbx">
+            <uo k="s:originTrace" v="n:1907097851798174540" />
+            <node concept="9aQIb" id="4x" role="3cqZAp">
+              <uo k="s:originTrace" v="n:1907097851798581371" />
+              <node concept="3clFbS" id="4y" role="9aQI4">
+                <node concept="3cpWs8" id="4$" role="3cqZAp">
+                  <node concept="3cpWsn" id="4A" role="3cpWs9">
+                    <property role="TrG5h" value="errorTarget" />
+                    <property role="3TUv4t" value="true" />
+                    <node concept="3uibUv" id="4B" role="1tU5fm">
+                      <ref role="3uigEE" to="zavc:~MessageTarget" resolve="MessageTarget" />
+                    </node>
+                    <node concept="2ShNRf" id="4C" role="33vP2m">
+                      <node concept="1pGfFk" id="4D" role="2ShVmc">
+                        <ref role="37wK5l" to="zavc:~NodeMessageTarget.&lt;init&gt;()" resolve="NodeMessageTarget" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node concept="3cpWs8" id="4_" role="3cqZAp">
+                  <node concept="3cpWsn" id="4E" role="3cpWs9">
+                    <property role="TrG5h" value="_reporter_2309309498" />
+                    <node concept="3uibUv" id="4F" role="1tU5fm">
+                      <ref role="3uigEE" to="2gg1:~IErrorReporter" resolve="IErrorReporter" />
+                    </node>
+                    <node concept="2OqwBi" id="4G" role="33vP2m">
+                      <node concept="3VmV3z" id="4H" role="2Oq$k0">
+                        <property role="3VnrPo" value="typeCheckingContext" />
+                        <node concept="3uibUv" id="4J" role="3Vn4Tt">
+                          <ref role="3uigEE" to="u78q:~TypeCheckingContext" resolve="TypeCheckingContext" />
+                        </node>
+                      </node>
+                      <node concept="liA8E" id="4I" role="2OqNvi">
+                        <ref role="37wK5l" to="u78q:~TypeCheckingContext.reportTypeError(org.jetbrains.mps.openapi.model.SNode,java.lang.String,java.lang.String,java.lang.String,jetbrains.mps.errors.QuickFixProvider,jetbrains.mps.errors.messageTargets.MessageTarget)" resolve="reportTypeError" />
+                        <node concept="37vLTw" id="4K" role="37wK5m">
+                          <ref role="3cqZAo" node="3o" resolve="forEachItemInCollection" />
+                          <uo k="s:originTrace" v="n:1907097851799433382" />
+                        </node>
+                        <node concept="Xl_RD" id="4L" role="37wK5m">
+                          <property role="Xl_RC" value="Return is not supported within forEachItemInCollection" />
+                          <uo k="s:originTrace" v="n:1907097851798581383" />
+                        </node>
+                        <node concept="Xl_RD" id="4M" role="37wK5m">
+                          <property role="Xl_RC" value="r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)" />
+                        </node>
+                        <node concept="Xl_RD" id="4N" role="37wK5m">
+                          <property role="Xl_RC" value="1907097851798581371" />
+                        </node>
+                        <node concept="10Nm6u" id="4O" role="37wK5m" />
+                        <node concept="37vLTw" id="4P" role="37wK5m">
+                          <ref role="3cqZAo" node="4A" resolve="errorTarget" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="6wLe0" id="4z" role="lGtFl">
+                <property role="6wLej" value="1907097851798581371" />
+                <property role="6wLeW" value="r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)" />
+              </node>
+            </node>
+          </node>
+          <node concept="2OqwBi" id="4w" role="3clFbw">
+            <uo k="s:originTrace" v="n:1907097851798407866" />
+            <node concept="2OqwBi" id="4Q" role="2Oq$k0">
+              <uo k="s:originTrace" v="n:1907097851798241628" />
+              <node concept="37vLTw" id="4S" role="2Oq$k0">
+                <ref role="3cqZAo" node="3o" resolve="forEachItemInCollection" />
+                <uo k="s:originTrace" v="n:1907097851798174549" />
+              </node>
+              <node concept="2Rf3mk" id="4T" role="2OqNvi">
+                <uo k="s:originTrace" v="n:1907097851798249458" />
+                <node concept="1xMEDy" id="4U" role="1xVPHs">
+                  <uo k="s:originTrace" v="n:1907097851798249460" />
+                  <node concept="chp4Y" id="4V" role="ri$Ld">
+                    <ref role="cht4Q" to="kmi:4GuVbI_0lYF" resolve="ReturnStatement" />
+                    <uo k="s:originTrace" v="n:1907097851798316443" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3GX2aA" id="4R" role="2OqNvi">
+              <uo k="s:originTrace" v="n:1907097851798515877" />
             </node>
           </node>
         </node>
@@ -1041,72 +1141,72 @@
     <node concept="3clFb_" id="3e" role="jymVt">
       <property role="TrG5h" value="getApplicableConcept" />
       <uo k="s:originTrace" v="n:3267310691329516617" />
-      <node concept="3bZ5Sz" id="4u" role="3clF45">
+      <node concept="3bZ5Sz" id="4W" role="3clF45">
         <uo k="s:originTrace" v="n:3267310691329516617" />
       </node>
-      <node concept="3clFbS" id="4v" role="3clF47">
+      <node concept="3clFbS" id="4X" role="3clF47">
         <uo k="s:originTrace" v="n:3267310691329516617" />
-        <node concept="3cpWs6" id="4x" role="3cqZAp">
+        <node concept="3cpWs6" id="4Z" role="3cqZAp">
           <uo k="s:originTrace" v="n:3267310691329516617" />
-          <node concept="35c_gC" id="4y" role="3cqZAk">
+          <node concept="35c_gC" id="50" role="3cqZAk">
             <ref role="35c_gD" to="mj1t:2mriF_PpuDu" resolve="ForEachItemInCollection" />
             <uo k="s:originTrace" v="n:3267310691329516617" />
           </node>
         </node>
       </node>
-      <node concept="3Tm1VV" id="4w" role="1B3o_S">
+      <node concept="3Tm1VV" id="4Y" role="1B3o_S">
         <uo k="s:originTrace" v="n:3267310691329516617" />
       </node>
     </node>
     <node concept="3clFb_" id="3f" role="jymVt">
       <property role="TrG5h" value="isApplicableAndPattern" />
       <uo k="s:originTrace" v="n:3267310691329516617" />
-      <node concept="37vLTG" id="4z" role="3clF46">
+      <node concept="37vLTG" id="51" role="3clF46">
         <property role="TrG5h" value="argument" />
         <uo k="s:originTrace" v="n:3267310691329516617" />
-        <node concept="3Tqbb2" id="4B" role="1tU5fm">
+        <node concept="3Tqbb2" id="55" role="1tU5fm">
           <uo k="s:originTrace" v="n:3267310691329516617" />
         </node>
       </node>
-      <node concept="3clFbS" id="4$" role="3clF47">
+      <node concept="3clFbS" id="52" role="3clF47">
         <uo k="s:originTrace" v="n:3267310691329516617" />
-        <node concept="9aQIb" id="4C" role="3cqZAp">
+        <node concept="9aQIb" id="56" role="3cqZAp">
           <uo k="s:originTrace" v="n:3267310691329516617" />
-          <node concept="3clFbS" id="4D" role="9aQI4">
+          <node concept="3clFbS" id="57" role="9aQI4">
             <uo k="s:originTrace" v="n:3267310691329516617" />
-            <node concept="3cpWs6" id="4E" role="3cqZAp">
+            <node concept="3cpWs6" id="58" role="3cqZAp">
               <uo k="s:originTrace" v="n:3267310691329516617" />
-              <node concept="2ShNRf" id="4F" role="3cqZAk">
+              <node concept="2ShNRf" id="59" role="3cqZAk">
                 <uo k="s:originTrace" v="n:3267310691329516617" />
-                <node concept="1pGfFk" id="4G" role="2ShVmc">
+                <node concept="1pGfFk" id="5a" role="2ShVmc">
                   <ref role="37wK5l" to="qurh:~IsApplicableStatus.&lt;init&gt;(boolean,jetbrains.mps.lang.pattern.GeneratedMatchingPattern)" resolve="IsApplicableStatus" />
                   <uo k="s:originTrace" v="n:3267310691329516617" />
-                  <node concept="2OqwBi" id="4H" role="37wK5m">
+                  <node concept="2OqwBi" id="5b" role="37wK5m">
                     <uo k="s:originTrace" v="n:3267310691329516617" />
-                    <node concept="2OqwBi" id="4J" role="2Oq$k0">
+                    <node concept="2OqwBi" id="5d" role="2Oq$k0">
                       <uo k="s:originTrace" v="n:3267310691329516617" />
-                      <node concept="liA8E" id="4L" role="2OqNvi">
+                      <node concept="liA8E" id="5f" role="2OqNvi">
                         <ref role="37wK5l" to="mhbf:~SNode.getConcept()" resolve="getConcept" />
                         <uo k="s:originTrace" v="n:3267310691329516617" />
                       </node>
-                      <node concept="2JrnkZ" id="4M" role="2Oq$k0">
+                      <node concept="2JrnkZ" id="5g" role="2Oq$k0">
                         <uo k="s:originTrace" v="n:3267310691329516617" />
-                        <node concept="37vLTw" id="4N" role="2JrQYb">
-                          <ref role="3cqZAo" node="4z" resolve="argument" />
+                        <node concept="37vLTw" id="5h" role="2JrQYb">
+                          <ref role="3cqZAo" node="51" resolve="argument" />
                           <uo k="s:originTrace" v="n:3267310691329516617" />
                         </node>
                       </node>
                     </node>
-                    <node concept="liA8E" id="4K" role="2OqNvi">
+                    <node concept="liA8E" id="5e" role="2OqNvi">
                       <ref role="37wK5l" to="c17a:~SAbstractConcept.isSubConceptOf(org.jetbrains.mps.openapi.language.SAbstractConcept)" resolve="isSubConceptOf" />
                       <uo k="s:originTrace" v="n:3267310691329516617" />
-                      <node concept="1rXfSq" id="4O" role="37wK5m">
+                      <node concept="1rXfSq" id="5i" role="37wK5m">
                         <ref role="37wK5l" node="3e" resolve="getApplicableConcept" />
                         <uo k="s:originTrace" v="n:3267310691329516617" />
                       </node>
                     </node>
                   </node>
-                  <node concept="10Nm6u" id="4I" role="37wK5m">
+                  <node concept="10Nm6u" id="5c" role="37wK5m">
                     <uo k="s:originTrace" v="n:3267310691329516617" />
                   </node>
                 </node>
@@ -1115,30 +1215,30 @@
           </node>
         </node>
       </node>
-      <node concept="3uibUv" id="4_" role="3clF45">
+      <node concept="3uibUv" id="53" role="3clF45">
         <ref role="3uigEE" to="qurh:~IsApplicableStatus" resolve="IsApplicableStatus" />
         <uo k="s:originTrace" v="n:3267310691329516617" />
       </node>
-      <node concept="3Tm1VV" id="4A" role="1B3o_S">
+      <node concept="3Tm1VV" id="54" role="1B3o_S">
         <uo k="s:originTrace" v="n:3267310691329516617" />
       </node>
     </node>
     <node concept="3clFb_" id="3g" role="jymVt">
       <property role="TrG5h" value="overrides" />
       <uo k="s:originTrace" v="n:3267310691329516617" />
-      <node concept="3clFbS" id="4P" role="3clF47">
+      <node concept="3clFbS" id="5j" role="3clF47">
         <uo k="s:originTrace" v="n:3267310691329516617" />
-        <node concept="3cpWs6" id="4S" role="3cqZAp">
+        <node concept="3cpWs6" id="5m" role="3cqZAp">
           <uo k="s:originTrace" v="n:3267310691329516617" />
-          <node concept="3clFbT" id="4T" role="3cqZAk">
+          <node concept="3clFbT" id="5n" role="3cqZAk">
             <uo k="s:originTrace" v="n:3267310691329516617" />
           </node>
         </node>
       </node>
-      <node concept="10P_77" id="4Q" role="3clF45">
+      <node concept="10P_77" id="5k" role="3clF45">
         <uo k="s:originTrace" v="n:3267310691329516617" />
       </node>
-      <node concept="3Tm1VV" id="4R" role="1B3o_S">
+      <node concept="3Tm1VV" id="5l" role="1B3o_S">
         <uo k="s:originTrace" v="n:3267310691329516617" />
       </node>
     </node>

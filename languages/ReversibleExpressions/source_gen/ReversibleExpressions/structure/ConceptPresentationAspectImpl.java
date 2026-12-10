@@ -74,6 +74,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_INumberOperation;
   private ConceptPresentation props_INumericLiteral;
   private ConceptPresentation props_IOnlyInInitialization;
+  private ConceptPresentation props_IPersistentWrite;
   private ConceptPresentation props_IPrintable;
   private ConceptPresentation props_IRequireStdArgHeader;
   private ConceptPresentation props_IRequiresTypeToBeInferred;
@@ -595,6 +596,12 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_IOnlyInInitialization = cpb.create();
         }
         return props_IOnlyInInitialization;
+      case LanguageConceptSwitch.IPersistentWrite:
+        if (props_IPersistentWrite == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          props_IPersistentWrite = cpb.create();
+        }
+        return props_IPersistentWrite;
       case LanguageConceptSwitch.IPrintable:
         if (props_IPrintable == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -875,7 +882,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
         if (props_SizeOfExpr == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
           cpb.shortDesc("get the size of a type");
-          cpb.rawPresentation("sizeof[");
+          cpb.rawPresentation("sizeof");
           props_SizeOfExpr = cpb.create();
         }
         return props_SizeOfExpr;

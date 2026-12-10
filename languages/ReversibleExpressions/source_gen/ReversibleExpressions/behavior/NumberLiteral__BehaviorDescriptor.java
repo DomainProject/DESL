@@ -43,6 +43,8 @@ public final class NumberLiteral__BehaviorDescriptor extends BaseBHDescriptor {
       return BigInteger.ZERO;
     }
 
+    boolean hasFloatSuffix = false;
+
     String value = SPropertyOperations.getString(__thisNode__, PROPS.value$jw9Y);
     String upperCase = value.toUpperCase();
     if (upperCase.endsWith("ULL")) {
@@ -51,8 +53,12 @@ public final class NumberLiteral__BehaviorDescriptor extends BaseBHDescriptor {
       value = value.substring(0, value.length() - 2);
     } else if (upperCase.endsWith("U") || upperCase.endsWith("L") || upperCase.endsWith("F")) {
       value = value.substring(0, value.length() - 1);
+    } else if (upperCase.endsWith("F")) {
+      value = value.substring(0, value.length() - 1);
+      hasFloatSuffix = true;
     }
-    if (value.indexOf(".") < 0) {
+
+    if (value.indexOf(".") < 0 && !(hasFloatSuffix)) {
       try {
         return new BigInteger(value);
       } catch (NumberFormatException e) {

@@ -22,6 +22,16 @@
       </concept>
     </language>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
+      <concept id="3348158742936976480" name="jetbrains.mps.lang.structure.structure.EnumerationMemberDeclaration" flags="ng" index="25R33">
+        <property id="1421157252384165432" name="memberId" index="3tVfz5" />
+      </concept>
+      <concept id="3348158742936976479" name="jetbrains.mps.lang.structure.structure.EnumerationDeclaration" flags="ng" index="25R3W">
+        <reference id="1075010451642646892" name="defaultMember" index="1H5jkz" />
+        <child id="3348158742936976577" name="members" index="25R1y" />
+      </concept>
+      <concept id="1082978164218" name="jetbrains.mps.lang.structure.structure.DataTypeDeclaration" flags="ng" index="AxPO6">
+        <property id="7791109065626895363" name="datatypeId" index="3F6X1D" />
+      </concept>
       <concept id="1169125787135" name="jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration" flags="ig" index="PkWjJ">
         <property id="6714410169261853888" name="conceptId" index="EcuMT" />
         <property id="4628067390765907488" name="conceptShortDescription" index="R4oN_" />
@@ -362,6 +372,21 @@
       <property role="TrG5h" value="extern" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="1TJgyi" id="SAv2zN1Dyy" role="1TKVEl">
+      <property role="IQ2nx" value="1019638880963827874" />
+      <property role="TrG5h" value="needed" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="SAv2zN6QEg" role="1TKVEl">
+      <property role="IQ2nx" value="1019638880965192336" />
+      <property role="TrG5h" value="kind" />
+      <ref role="AX2Wp" node="SAv2zN2CZr" resolve="LVDKind" />
+    </node>
+    <node concept="1TJgyi" id="SAv2zNYTa7" role="1TKVEl">
+      <property role="IQ2nx" value="1019638880979882631" />
+      <property role="TrG5h" value="role" />
+      <ref role="AX2Wp" node="SAv2zNWEp4" resolve="LVDRole" />
+    </node>
     <node concept="1TJgyj" id="3CmSUB7Fw7R" role="1TKVEi">
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="init" />
@@ -446,13 +471,6 @@
     <property role="34LRSv" value="do" />
     <property role="EcuMT" value="8441331188640899788" />
     <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
-    <node concept="1TJgyj" id="7k_CvRMnubd" role="1TKVEi">
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20kJfa" value="condition" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <property role="IQ2ns" value="8441331188640899789" />
-      <ref role="20lvS9" to="mj1l:7FQByU3CrCM" resolve="Expression" />
-    </node>
     <node concept="1TJgyj" id="7k_CvRMnube" role="1TKVEi">
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="body" />
@@ -468,6 +486,9 @@
     </node>
     <node concept="PrWs8" id="7HkFchP0Cf7" role="PzmwI">
       <ref role="PrY4T" node="7HkFchP0Cf3" resolve="ILoopStatement" />
+    </node>
+    <node concept="PrWs8" id="1CCahR6Mpxj" role="PzmwI">
+      <ref role="PrY4T" node="6cRD4M$orRO" resolve="IReversibleLoop" />
     </node>
   </node>
   <node concept="1TIwiD" id="6iIoqg1xIpQ">
@@ -607,9 +628,6 @@
     </node>
     <node concept="PrWs8" id="7HkFchP0Cf9" role="PzmwI">
       <ref role="PrY4T" node="7HkFchP0Cf3" resolve="ILoopStatement" />
-    </node>
-    <node concept="PrWs8" id="4aG7XNWiqyD" role="PzmwI">
-      <ref role="PrY4T" to="ib4b:5xEIMPngWHC" resolve="INeedSupportVariable" />
     </node>
     <node concept="PrWs8" id="6cRD4M$o_0G" role="PzmwI">
       <ref role="PrY4T" node="6cRD4M$orRO" resolve="IReversibleLoop" />
@@ -937,6 +955,11 @@
     <node concept="PrWs8" id="5w9EkGCEEdj" role="PzmwI">
       <ref role="PrY4T" node="5w9EkGCEEdi" resolve="IReversibleStatement" />
     </node>
+    <node concept="1TJgyi" id="7FsYjuLYphL" role="1TKVEl">
+      <property role="IQ2nx" value="8853224985107993713" />
+      <property role="TrG5h" value="disableInversion" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
   <node concept="1TIwiD" id="3CmSUB7Fp_l">
     <property role="TrG5h" value="ReversibleStatementList" />
@@ -1011,6 +1034,16 @@
     <property role="EcuMT" value="7149363582556290548" />
     <property role="3GE5qa" value="loopsNStuff" />
     <property role="TrG5h" value="IReversibleLoop" />
+    <node concept="1TJgyi" id="2x$3H5nzZM1" role="1TKVEl">
+      <property role="IQ2nx" value="2910467551468190849" />
+      <property role="TrG5h" value="hasReturnInside" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="2x$3H5pU6o1" role="1TKVEl">
+      <property role="IQ2nx" value="2910467551507539457" />
+      <property role="TrG5h" value="iterationCounterVarName" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
     <node concept="1TJgyj" id="6cRD4M$orS0" role="1TKVEi">
       <property role="IQ2ns" value="7149363582556290560" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
@@ -1023,6 +1056,12 @@
       <property role="20kJfa" value="condition" />
       <property role="IQ2ns" value="7254843406768606787" />
       <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="PrWs8" id="2x$3H5qtAht" role="PrDN$">
+      <ref role="PrY4T" to="ib4b:5xEIMPngWHC" resolve="INeedSupportVariable" />
+    </node>
+    <node concept="PrWs8" id="1DRnQhpqirJ" role="PrDN$">
+      <ref role="PrY4T" node="5w9EkGCEEdi" resolve="IReversibleStatement" />
     </node>
   </node>
   <node concept="1TIwiD" id="5suDuW$vzHH">
@@ -1052,10 +1091,15 @@
     <node concept="PrWs8" id="4C$bp8FvtWj" role="PzmwI">
       <ref role="PrY4T" node="4C$bp8FvtWi" resolve="IInterruptExecution" />
     </node>
+    <node concept="1TJgyi" id="2x$3H5mrV6i" role="1TKVEl">
+      <property role="IQ2nx" value="2910467551449297298" />
+      <property role="TrG5h" value="id" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
   </node>
   <node concept="1TIwiD" id="4W5bsSB0lzp">
     <property role="EcuMT" value="5694007667320772825" />
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <property role="TrG5h" value="AllocateStruct" />
     <property role="34LRSv" value="allocate" />
     <property role="R4oN_" value="allocate memory for a new struct" />
@@ -1070,19 +1114,19 @@
       <property role="IQ2ns" value="2480493532294757823" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="sizeOf" />
-      <ref role="20lvS9" to="mj1l:7FQByU3CrCM" resolve="Expression" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
     </node>
   </node>
   <node concept="PlHQZ" id="21ygb7Us$bV">
     <property role="EcuMT" value="2333498690086519547" />
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <property role="TrG5h" value="IAllocationVariable" />
   </node>
   <node concept="1TIwiD" id="2SCEiO7nznl">
     <property role="EcuMT" value="3326094335675348437" />
     <property role="TrG5h" value="NewStruct" />
     <property role="34LRSv" value="new struct" />
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <ref role="1TJDcQ" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
     <node concept="PrWs8" id="4W5bsSAQAtZ" role="PzmwI">
       <ref role="PrY4T" to="ib4b:2vgMet5CGud" resolve="IDestructiveOperation" />
@@ -1091,7 +1135,7 @@
   <node concept="1TIwiD" id="BBY2rYonzQ">
     <property role="EcuMT" value="713811912321759478" />
     <property role="TrG5h" value="ReleaseStruct" />
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <property role="34LRSv" value="release" />
     <property role="R4oN_" value="release struct memory" />
     <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
@@ -1122,6 +1166,11 @@
     <property role="TrG5h" value="IReversibleStatement" />
     <node concept="PrWs8" id="7kzrHkWQlHt" role="PrDN$">
       <ref role="PrY4T" node="5rI5N7ZmrVr" resolve="IReversible" />
+    </node>
+    <node concept="1TJgyi" id="2x$3H5nGy0_" role="1TKVEl">
+      <property role="IQ2nx" value="2910467551470428197" />
+      <property role="TrG5h" value="returnsBefore" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
     </node>
   </node>
   <node concept="1TIwiD" id="7IOFtafNdkc">
@@ -1169,6 +1218,152 @@
     </node>
     <node concept="PrWs8" id="31j7fEOriAs" role="PzmwI">
       <ref role="PrY4T" to="ib4b:iknc85$OO0" resolve="IAssignmentLike" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="1668n1ZmIlY">
+    <property role="EcuMT" value="1262733512580719998" />
+    <property role="TrG5h" value="AbortStatement" />
+    <property role="34LRSv" value="abort" />
+    <property role="R4oN_" value="abort execution" />
+    <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
+    <node concept="PrWs8" id="1668n1ZtqsN" role="PzmwI">
+      <ref role="PrY4T" node="1668n1ZrFEl" resolve="ITerminateExecution" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="1668n1ZrFEl">
+    <property role="EcuMT" value="1262733512582019733" />
+    <property role="TrG5h" value="ITerminateExecution" />
+  </node>
+  <node concept="1TIwiD" id="4eDsSa_CCvH">
+    <property role="EcuMT" value="4875555076567107565" />
+    <property role="3GE5qa" value="memManagement" />
+    <property role="TrG5h" value="Reallocate" />
+    <property role="34LRSv" value="reallocate" />
+    <property role="R4oN_" value="reallocate allocated memory" />
+    <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
+    <node concept="1TJgyj" id="4eDsSa_H61F" role="1TKVEi">
+      <property role="IQ2ns" value="4875555076568277099" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="newSize" />
+      <ref role="20lvS9" to="mj1l:7FQByU3CrCM" resolve="Expression" />
+    </node>
+    <node concept="PrWs8" id="4eDsSa_FQH$" role="PzmwI">
+      <ref role="PrY4T" to="rdv6:7FTvvGPSfVC" resolve="IAllocateMemory" />
+    </node>
+    <node concept="PrWs8" id="4eDsSa_Vuro" role="PzmwI">
+      <ref role="PrY4T" node="7kzrHkUVoYW" resolve="IDefineStateSaving" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="4eDsSaAOOnR">
+    <property role="EcuMT" value="4875555076587079159" />
+    <property role="3GE5qa" value="memManagement" />
+    <property role="TrG5h" value="Memmove" />
+    <property role="34LRSv" value="memmove" />
+    <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
+    <node concept="1TJgyj" id="4eDsSaAZeVd" role="1TKVEi">
+      <property role="IQ2ns" value="4875555076589809357" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="dest" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="1TJgyj" id="4eDsSaB1tGe" role="1TKVEi">
+      <property role="IQ2ns" value="4875555076590394126" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="src" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="1TJgyj" id="4eDsSaB1tGf" role="1TKVEi">
+      <property role="IQ2ns" value="4875555076590394127" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="count" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="PrWs8" id="4eDsSaARyRi" role="PzmwI">
+      <ref role="PrY4T" node="7kzrHkUVoYW" resolve="IDefineStateSaving" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="1CCahRaqrSI">
+    <property role="EcuMT" value="1884801651981270574" />
+    <property role="TrG5h" value="PrintfStatement" />
+    <property role="34LRSv" value="printf" />
+    <property role="R4oN_" value="print something!" />
+    <property role="3GE5qa" value="printf" />
+    <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
+    <node concept="1TJgyj" id="1CCahRbu$_n" role="1TKVEi">
+      <property role="IQ2ns" value="1884801651999131991" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="format" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="1CCahRg_zqR" resolve="PrintfFormatString" />
+    </node>
+    <node concept="1TJgyj" id="1CCahRatqfo" role="1TKVEi">
+      <property role="IQ2ns" value="1884801651982050264" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="arguments" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="1CCahRg_zqR">
+    <property role="EcuMT" value="1884801652084848311" />
+    <property role="TrG5h" value="PrintfFormatString" />
+    <property role="3GE5qa" value="printf" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="1CCahRgB2Ac" role="1TKVEl">
+      <property role="IQ2nx" value="1884801652085238156" />
+      <property role="TrG5h" value="string" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+  </node>
+  <node concept="25R3W" id="SAv2zN2CZr">
+    <property role="3F6X1D" value="1019638880964087771" />
+    <property role="3GE5qa" value="localvar" />
+    <property role="TrG5h" value="LVDKind" />
+    <ref role="1H5jkz" node="SAv2zN2CZs" resolve="UNKNOWN" />
+    <node concept="25R33" id="SAv2zN2CZs" role="25R1y">
+      <property role="3tVfz5" value="1019638880964087772" />
+      <property role="TrG5h" value="UNKNOWN" />
+    </node>
+    <node concept="25R33" id="SAv2zN3Sjz" role="25R1y">
+      <property role="3tVfz5" value="1019638880964412643" />
+      <property role="TrG5h" value="IGNORE" />
+    </node>
+    <node concept="25R33" id="SAv2zN48aM" role="25R1y">
+      <property role="3tVfz5" value="1019638880964477618" />
+      <property role="TrG5h" value="RECOMPUTE" />
+    </node>
+    <node concept="25R33" id="SAv2zN4o21" role="25R1y">
+      <property role="3tVfz5" value="1019638880964542593" />
+      <property role="TrG5h" value="SAVE" />
+    </node>
+    <node concept="25R33" id="SAv2zN4BTg" role="25R1y">
+      <property role="3tVfz5" value="1019638880964607568" />
+      <property role="TrG5h" value="PARAM" />
+    </node>
+  </node>
+  <node concept="25R3W" id="SAv2zNWEp4">
+    <property role="3F6X1D" value="1019638880979297860" />
+    <property role="3GE5qa" value="localvar" />
+    <property role="TrG5h" value="LVDRole" />
+    <ref role="1H5jkz" node="SAv2zNY9$s" resolve="NONE" />
+    <node concept="25R33" id="SAv2zNWEp5" role="25R1y">
+      <property role="3tVfz5" value="1019638880979297861" />
+      <property role="TrG5h" value="DEF" />
+    </node>
+    <node concept="25R33" id="SAv2zNXpYK" role="25R1y">
+      <property role="3tVfz5" value="1019638880979492784" />
+      <property role="TrG5h" value="USE_REV" />
+    </node>
+    <node concept="25R33" id="SAv2zNXDPZ" role="25R1y">
+      <property role="3tVfz5" value="1019638880979557759" />
+      <property role="TrG5h" value="USE_FWD" />
+    </node>
+    <node concept="25R33" id="SAv2zNY9$s" role="25R1y">
+      <property role="3tVfz5" value="1019638880979687708" />
+      <property role="TrG5h" value="NONE" />
     </node>
   </node>
 </model>

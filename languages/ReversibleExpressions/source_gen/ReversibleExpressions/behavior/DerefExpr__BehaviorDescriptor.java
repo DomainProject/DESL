@@ -16,18 +16,22 @@ import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 
 public final class DerefExpr__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x226c7bb9b43bcba7L, "ReversibleExpressions.structure.DerefExpr");
 
   public static final SMethod<SNode> getAssignedType_idOvxlvDWo68 = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getAssignedType").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059404661128L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<String> getAssignedVariableName_idOvxlvEK$cD = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getAssignedVariableName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059418342185L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObjectType_id719JFn7vGWM = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObjectType").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8091207893493141298L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getRootObject_id7FsYjuMWDYZ = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRootObject").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8853224985124315071L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getAssignedType_idOvxlvDWo68, getAssignedVariableName_idOvxlvEK$cD, getRootObjectType_id719JFn7vGWM, getRootObject_id7FsYjuMWDYZ);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -37,6 +41,12 @@ public final class DerefExpr__BehaviorDescriptor extends BaseBHDescriptor {
   }
   /*package*/ static String getAssignedVariableName_idOvxlvEK$cD(@NotNull SNode __thisNode__) {
     return (String) BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI));
+  }
+  /*package*/ static SNode getRootObjectType_id719JFn7vGWM(@NotNull SNode __thisNode__) {
+    return (SNode) IAssignmentLeftValue__BehaviorDescriptor.getRootObjectType_id719JFn7vGWM.invoke(SNodeOperations.cast(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI), CONCEPTS.IAssignmentLeftValue$l1));
+  }
+  /*package*/ static SNode getRootObject_id7FsYjuMWDYZ(@NotNull SNode __thisNode__) {
+    return (SNode) IAssignmentLeftValue__BehaviorDescriptor.getRootObject_id7FsYjuMWDYZ.invoke(SNodeOperations.cast(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI), CONCEPTS.IAssignmentLeftValue$l1));
   }
 
   /*package*/ DerefExpr__BehaviorDescriptor() {
@@ -58,6 +68,10 @@ public final class DerefExpr__BehaviorDescriptor extends BaseBHDescriptor {
         return (T) ((SNode) getAssignedType_idOvxlvDWo68(node));
       case 1:
         return (T) ((String) getAssignedVariableName_idOvxlvEK$cD(node));
+      case 2:
+        return (T) ((SNode) getRootObjectType_id719JFn7vGWM(node));
+      case 3:
+        return (T) ((SNode) getRootObject_id7FsYjuMWDYZ(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -89,5 +103,9 @@ public final class DerefExpr__BehaviorDescriptor extends BaseBHDescriptor {
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink expression$HKAI = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x29b5b7c4a3763232L, 0x64ae61a4018a9c50L, "expression");
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
   }
 }

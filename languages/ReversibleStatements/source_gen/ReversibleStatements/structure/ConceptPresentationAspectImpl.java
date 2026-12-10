@@ -9,6 +9,7 @@ import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import jetbrains.mps.smodel.runtime.ConceptPresentationBuilder;
 
 public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase {
+  private ConceptPresentation props_AbortStatement;
   private ConceptPresentation props_AbstractItem;
   private ConceptPresentation props_AllocateStruct;
   private ConceptPresentation props_AnyNodeItem;
@@ -54,6 +55,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_IReversibleStatement;
   private ConceptPresentation props_IStatmentListContainer;
   private ConceptPresentation props_IStructuredInitExpression;
+  private ConceptPresentation props_ITerminateExecution;
   private ConceptPresentation props_ITypeContainingType;
   private ConceptPresentation props_IValueLike;
   private ConceptPresentation props_IfStatement;
@@ -63,10 +65,14 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_LocalVariableDeclaration;
   private ConceptPresentation props_LogStatement;
   private ConceptPresentation props_Memcpy;
+  private ConceptPresentation props_Memmove;
   private ConceptPresentation props_NewStruct;
   private ConceptPresentation props_NotParsedStatement;
   private ConceptPresentation props_PragmaStatement;
   private ConceptPresentation props_Prefix;
+  private ConceptPresentation props_PrintfFormatString;
+  private ConceptPresentation props_PrintfStatement;
+  private ConceptPresentation props_Reallocate;
   private ConceptPresentation props_ReleaseStruct;
   private ConceptPresentation props_ReturnStatement;
   private ConceptPresentation props_ReversibleStatement;
@@ -84,6 +90,14 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   public ConceptPresentation getDescriptor(SAbstractConcept c) {
     StructureAspectDescriptor structureDescriptor = (StructureAspectDescriptor) myLanguageRuntime.getAspect(jetbrains.mps.smodel.runtime.StructureAspectDescriptor.class);
     switch (structureDescriptor.internalIndex(c)) {
+      case LanguageConceptSwitch.AbortStatement:
+        if (props_AbortStatement == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("abort execution");
+          cpb.rawPresentation("abort");
+          props_AbortStatement = cpb.create();
+        }
+        return props_AbortStatement;
       case LanguageConceptSwitch.AbstractItem:
         if (props_AbstractItem == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -396,6 +410,12 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_IStructuredInitExpression = cpb.create();
         }
         return props_IStructuredInitExpression;
+      case LanguageConceptSwitch.ITerminateExecution:
+        if (props_ITerminateExecution == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          props_ITerminateExecution = cpb.create();
+        }
+        return props_ITerminateExecution;
       case LanguageConceptSwitch.ITypeContainingType:
         if (props_ITypeContainingType == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -460,6 +480,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_Memcpy = cpb.create();
         }
         return props_Memcpy;
+      case LanguageConceptSwitch.Memmove:
+        if (props_Memmove == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("memmove");
+          props_Memmove = cpb.create();
+        }
+        return props_Memmove;
       case LanguageConceptSwitch.NewStruct:
         if (props_NewStruct == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -488,6 +515,29 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_Prefix = cpb.create();
         }
         return props_Prefix;
+      case LanguageConceptSwitch.PrintfFormatString:
+        if (props_PrintfFormatString == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("PrintfFormatString");
+          props_PrintfFormatString = cpb.create();
+        }
+        return props_PrintfFormatString;
+      case LanguageConceptSwitch.PrintfStatement:
+        if (props_PrintfStatement == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("print something!");
+          cpb.rawPresentation("printf");
+          props_PrintfStatement = cpb.create();
+        }
+        return props_PrintfStatement;
+      case LanguageConceptSwitch.Reallocate:
+        if (props_Reallocate == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("reallocate allocated memory");
+          cpb.rawPresentation("reallocate");
+          props_Reallocate = cpb.create();
+        }
+        return props_Reallocate;
       case LanguageConceptSwitch.ReleaseStruct:
         if (props_ReleaseStruct == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

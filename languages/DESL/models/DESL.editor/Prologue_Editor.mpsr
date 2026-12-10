@@ -3,7 +3,7 @@
   <persistence version="9" />
   <imports>
     <import index="rdv6" ref="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)" implicit="true" />
-    <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" implicit="true" />
+    <import index="w8o" ref="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor">
@@ -64,7 +64,7 @@
           <ref role="1NtTu8" to="rdv6:4Kp$R2v6T2d" resolve="function" />
           <node concept="1sVBvm" id="4Kp$R2v9PFp" role="1sWHZn">
             <node concept="3F1sOY" id="4Kp$R2v9PFq" role="2wV5jI">
-              <ref role="1NtTu8" to="x27k:3CmSUB7Fp_k" resolve="body" />
+              <ref role="1NtTu8" to="w8o:5U1XgQxbRAA" resolve="revBody" />
             </node>
           </node>
         </node>

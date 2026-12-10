@@ -19,7 +19,10 @@ public class LogStatement_TextGen extends TextGenDescriptorBase {
     tgs.createPositionInfo();
     tgs.append("printf(\"");
     tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.text$OohJ));
-    tgs.append("\n\");");
+    tgs.append("\");");
+    tgs.newLine();
+    tgs.indent();
+    tgs.append("puts(\"\");");
     tgs.newLine();
     tgs.indent();
     tgs.append("fflush(stdout);");

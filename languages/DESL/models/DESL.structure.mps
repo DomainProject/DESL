@@ -204,8 +204,8 @@
     <property role="EcuMT" value="3297662491775979728" />
     <property role="TrG5h" value="ReversibleEventHandler" />
     <property role="3GE5qa" value="handler" />
-    <property role="34LRSv" value="ReversibleEventHandler" />
     <property role="R4oN_" value="reversible event handler" />
+    <property role="34LRSv" value="reversible" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6x5yTHtG3Mw" role="1TKVEi">
       <property role="IQ2ns" value="7513565052745563296" />
@@ -235,6 +235,8 @@
     <property role="EcuMT" value="7513565052744821879" />
     <property role="TrG5h" value="ReversibleSendEvent" />
     <property role="3GE5qa" value="event" />
+    <property role="34LRSv" value="SendEvent" />
+    <property role="R4oN_" value="send an event" />
     <ref role="1TJDcQ" to="kmi:3CmSUB7FmO3" resolve="ReversibleStatement" />
     <node concept="1TJgyj" id="6WEXYDDrxit" role="1TKVEi">
       <property role="IQ2ns" value="8010487473395078301" />
@@ -289,26 +291,39 @@
     <property role="EcuMT" value="8013817401928196748" />
     <property role="TrG5h" value="ExternalFunctionPrototype" />
     <property role="3GE5qa" value="externalFunction" />
+    <property role="34LRSv" value="extern" />
+    <property role="R4oN_" value="external function prototype" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6WQN7vgOlul" role="1TKVEi">
       <property role="IQ2ns" value="8013817401928931221" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="prototype" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" to="x27k:5_l8w1EmTvw" resolve="FunctionPrototype" />
+      <ref role="20lvS9" node="38VFcKt73Jp" resolve="FunctionProt" />
     </node>
     <node concept="1TJgyj" id="7FTvvGPqUvK" role="1TKVEi">
       <property role="IQ2ns" value="8861252259714672624" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="reversePrototype" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" to="x27k:5_l8w1EmTvw" resolve="FunctionPrototype" />
+      <ref role="20lvS9" node="38VFcKt73Jp" resolve="FunctionProt" />
+    </node>
+    <node concept="1TJgyj" id="38VFcKs5GVi" role="1TKVEi">
+      <property role="IQ2ns" value="3619676718166888146" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="annotation" />
+      <ref role="20lvS9" node="38VFcKs4tME" resolve="FunctionAnnotation" />
     </node>
     <node concept="PrWs8" id="6WQN7vgLz3z" role="PzmwI">
       <ref role="PrY4T" node="6WQN7vgLz3x" resolve="IExternalFunction" />
     </node>
     <node concept="PrWs8" id="3FrLjqo22yn" role="PzmwI">
       <ref role="PrY4T" node="3FrLjqnY3c2" resolve="IExternal" />
+    </node>
+    <node concept="1TJgyi" id="1668n1ZJ2_s" role="1TKVEl">
+      <property role="IQ2nx" value="1262733512587094364" />
+      <property role="TrG5h" value="isReversible" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
   </node>
   <node concept="PlHQZ" id="6WQN7vgLz3x">
@@ -410,6 +425,8 @@
     <property role="EcuMT" value="6343394003426723191" />
     <property role="TrG5h" value="StructDefinition" />
     <property role="3GE5qa" value="structDefinition" />
+    <property role="34LRSv" value="struct" />
+    <property role="R4oN_" value="struct definition" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="5w8gNN4_WlV" role="PzmwI">
       <ref role="PrY4T" node="5w8gNN4_WlS" resolve="IStructDefinition" />
@@ -426,11 +443,19 @@
     <property role="EcuMT" value="6343394003426723192" />
     <property role="TrG5h" value="IStructDefinition" />
     <property role="3GE5qa" value="structDefinition" />
+    <node concept="1TJgyj" id="38VFcKssg6k" role="1TKVEi">
+      <property role="IQ2ns" value="3619676718172799380" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="annotation" />
+      <ref role="20lvS9" node="38VFcKshQLe" resolve="StructAnnotation" />
+    </node>
   </node>
   <node concept="1TIwiD" id="5w8gNN4_WlT">
     <property role="EcuMT" value="6343394003426723193" />
     <property role="TrG5h" value="ExternalStructDefinition" />
     <property role="3GE5qa" value="structDefinition" />
+    <property role="34LRSv" value="struct" />
+    <property role="R4oN_" value="external struct definition" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="5w8gNN4A5OF" role="1TKVEi">
       <property role="IQ2ns" value="6343394003426762027" />
@@ -690,6 +715,8 @@
     <property role="EcuMT" value="8378102908621580613" />
     <property role="TrG5h" value="MacroVariable" />
     <property role="3GE5qa" value="macro" />
+    <property role="34LRSv" value="#define" />
+    <property role="R4oN_" value="object-like macro" />
     <ref role="1TJDcQ" to="x27k:3ilck8KpYYm" resolve="GlobalConstantDeclaration" />
     <node concept="PrWs8" id="7h503jg8_1w" role="PzmwI">
       <ref role="PrY4T" node="7h503jg3A_4" resolve="IMacro" />
@@ -699,6 +726,8 @@
     <property role="EcuMT" value="8378102908621580615" />
     <property role="TrG5h" value="MacroFunction" />
     <property role="3GE5qa" value="macro" />
+    <property role="34LRSv" value="#define" />
+    <property role="R4oN_" value="function-like macro" />
     <ref role="1TJDcQ" to="x27k:5eg$WPOtR8F" resolve="GlobalConstantFunctionDeclaration" />
     <node concept="PrWs8" id="7h503jg8_1v" role="PzmwI">
       <ref role="PrY4T" node="7h503jg3A_4" resolve="IMacro" />
@@ -708,6 +737,8 @@
     <property role="EcuMT" value="2928601933955109360" />
     <property role="3GE5qa" value="macro" />
     <property role="TrG5h" value="ExternalMacro" />
+    <property role="34LRSv" value="#define" />
+    <property role="R4oN_" value="external macro" />
     <ref role="1TJDcQ" to="x27k:5IYyAOzCrre" resolve="GlobalVariableDeclaration" />
     <node concept="PrWs8" id="2y$uZ59UD7L" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
@@ -1219,8 +1250,8 @@
     <property role="EcuMT" value="1242722346529531465" />
     <property role="3GE5qa" value="handler" />
     <property role="TrG5h" value="EventHandler" />
-    <property role="34LRSv" value="EventHandler" />
     <property role="R4oN_" value="event handler" />
+    <property role="34LRSv" value="handler" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="14Z2mfjll4z" role="PzmwI">
       <ref role="PrY4T" node="5ikxYnoy$ah" resolve="IHandler" />
@@ -1327,13 +1358,21 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="function" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" to="x27k:5_l8w1EmTvx" resolve="Function" />
+      <ref role="20lvS9" to="w8o:5U1XgQxbKlv" resolve="ReversibleFunction" />
+    </node>
+    <node concept="1TJgyj" id="SAv2zLJbhb" role="1TKVEi">
+      <property role="IQ2ns" value="1019638880942208075" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="reversedFunction" />
+      <ref role="20lvS9" to="w8o:5U1XgQxbKlv" resolve="ReversibleFunction" />
     </node>
   </node>
   <node concept="1TIwiD" id="3FrLjqnD1pX">
     <property role="EcuMT" value="4241200312362473085" />
     <property role="3GE5qa" value="configuration" />
     <property role="TrG5h" value="ExternalGlobalVarDecl" />
+    <property role="34LRSv" value="extern" />
+    <property role="R4oN_" value="external global variable declaration" />
     <ref role="1TJDcQ" to="x27k:5IYyAOzCrre" resolve="GlobalVariableDeclaration" />
     <node concept="PrWs8" id="3FrLjqnFY2m" role="PzmwI">
       <ref role="PrY4T" node="4IxwvG8woHX" resolve="IGlobalVarDecl" />
@@ -1349,6 +1388,184 @@
       <property role="IQ2nx" value="4241200312368371728" />
       <property role="TrG5h" value="header" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="38VFcKs4tME">
+    <property role="EcuMT" value="3619676718166564010" />
+    <property role="3GE5qa" value="externalFunction" />
+    <property role="TrG5h" value="FunctionAnnotation" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+  </node>
+  <node concept="25R3W" id="38VFcKs9WFE">
+    <property role="3F6X1D" value="3619676718168001258" />
+    <property role="3GE5qa" value="externalFunction" />
+    <property role="TrG5h" value="AnnotationType" />
+    <node concept="25R33" id="38VFcKs9WFF" role="25R1y">
+      <property role="3tVfz5" value="3619676718168001259" />
+      <property role="TrG5h" value="pure" />
+    </node>
+    <node concept="25R33" id="38VFcKsbbOj" role="25R1y">
+      <property role="3tVfz5" value="3619676718168325395" />
+      <property role="TrG5h" value="ignore" />
+    </node>
+    <node concept="25R33" id="38VFcKsbFua" role="25R1y">
+      <property role="3tVfz5" value="3619676718168455050" />
+      <property role="TrG5h" value="allocates" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="38VFcKshQLe">
+    <property role="EcuMT" value="3619676718170074190" />
+    <property role="3GE5qa" value="structDefinition" />
+    <property role="TrG5h" value="StructAnnotation" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="5Y$_LeNz$nC" role="1TKVEi">
+      <property role="IQ2ns" value="6891799440656319976" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="annotation" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="5Y$_LeN2wnC" resolve="IStructAnnotation" />
+    </node>
+  </node>
+  <node concept="25R3W" id="38VFcKsiAg0">
+    <property role="3F6X1D" value="3619676718170268672" />
+    <property role="3GE5qa" value="structDefinition" />
+    <property role="TrG5h" value="StructAnnotationType" />
+    <node concept="25R33" id="38VFcKsiAg1" role="25R1y">
+      <property role="3tVfz5" value="3619676718170268673" />
+      <property role="TrG5h" value="state" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="38VFcKt73Jp">
+    <property role="EcuMT" value="3619676718184020953" />
+    <property role="3GE5qa" value="externalFunction" />
+    <property role="TrG5h" value="FunctionProt" />
+    <ref role="1TJDcQ" to="x27k:5_l8w1EmTvw" resolve="FunctionPrototype" />
+    <node concept="1TJgyj" id="38VFcKtT7T8" role="1TKVEi">
+      <property role="IQ2ns" value="3619676718197145160" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="args" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="38VFcKtgzon" resolve="Argument" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="38VFcKtgzon">
+    <property role="EcuMT" value="3619676718186509847" />
+    <property role="3GE5qa" value="externalFunction" />
+    <property role="TrG5h" value="Argument" />
+    <ref role="1TJDcQ" to="x27k:6Q7bJ$$my3n" resolve="Argument" />
+    <node concept="1TJgyj" id="38VFcKtMn2r" role="1TKVEi">
+      <property role="IQ2ns" value="3619676718195372187" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="annotation" />
+      <ref role="20lvS9" node="38VFcKtm4Qb" resolve="ArgumentAnnotation" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="38VFcKtm4Qb">
+    <property role="EcuMT" value="3619676718187957643" />
+    <property role="3GE5qa" value="externalFunction" />
+    <property role="TrG5h" value="ArgumentAnnotation" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyi" id="38VFcKtr1oJ" role="1TKVEl">
+      <property role="IQ2nx" value="3619676718189254191" />
+      <property role="TrG5h" value="type" />
+      <ref role="AX2Wp" node="38VFcKtoMWp" resolve="ArgumentAnnotationType" />
+    </node>
+    <node concept="1TJgyi" id="38VFcKtrx2A" role="1TKVEl">
+      <property role="IQ2nx" value="3619676718189383846" />
+      <property role="TrG5h" value="argIndex" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+    </node>
+  </node>
+  <node concept="25R3W" id="38VFcKtoMWp">
+    <property role="3F6X1D" value="3619676718188670745" />
+    <property role="3GE5qa" value="externalFunction" />
+    <property role="TrG5h" value="ArgumentAnnotationType" />
+    <node concept="25R33" id="38VFcKtoMWq" role="25R1y">
+      <property role="3tVfz5" value="3619676718188670746" />
+      <property role="TrG5h" value="RESULT" />
+    </node>
+    <node concept="25R33" id="38VFcKtpMg7" role="25R1y">
+      <property role="3tVfz5" value="3619676718188930055" />
+      <property role="TrG5h" value="FORWARD_ARG" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="5Y$_LeN1x3V">
+    <property role="EcuMT" value="6891799440647393531" />
+    <property role="3GE5qa" value="structDefinition" />
+    <property role="TrG5h" value="StateStructAnnotation" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="5Y$_LeN3Jwg" role="PzmwI">
+      <ref role="PrY4T" node="5Y$_LeN2wnC" resolve="IStructAnnotation" />
+    </node>
+    <node concept="1TJgyj" id="5Y$_LeOhvFo" role="1TKVEi">
+      <property role="IQ2ns" value="6891799440668359384" />
+      <property role="20kJfa" value="resolve" />
+      <ref role="20lvS9" to="x27k:71UKpntnl7M" resolve="IFunctionLike" />
+    </node>
+    <node concept="1TJgyj" id="5Y$_LeOxAEg" role="1TKVEi">
+      <property role="IQ2ns" value="6891799440672582288" />
+      <property role="20kJfa" value="key" />
+      <ref role="20lvS9" to="x27k:7kKaL9x4DZT" resolve="IArgumentLike" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="5Y$_LeN2wnC">
+    <property role="EcuMT" value="6891799440647652840" />
+    <property role="3GE5qa" value="structDefinition" />
+    <property role="TrG5h" value="IStructAnnotation" />
+  </node>
+  <node concept="1TIwiD" id="4gzBeu5bSIC">
+    <property role="EcuMT" value="4909940536949836712" />
+    <property role="TrG5h" value="ABMInitSimulation" />
+    <property role="3GE5qa" value="abm" />
+    <property role="34LRSv" value="AbmInitSimulation" />
+    <ref role="1TJDcQ" to="c4fa:3CmSUB7FmO3" resolve="Statement" />
+    <node concept="1TJgyj" id="4gzBeu5dnGc" role="1TKVEi">
+      <property role="IQ2ns" value="4909940536950225676" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="geom" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="mj1l:7FQByU3CrCM" resolve="Expression" />
+    </node>
+    <node concept="1TJgyj" id="4gzBeu5eQDJ" role="1TKVEi">
+      <property role="IQ2ns" value="4909940536950614639" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="width" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="mj1l:7FQByU3CrCM" resolve="Expression" />
+    </node>
+    <node concept="1TJgyj" id="4gzBeu5eQDK" role="1TKVEi">
+      <property role="IQ2ns" value="4909940536950614640" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="height" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="mj1l:7FQByU3CrCM" resolve="Expression" />
+    </node>
+    <node concept="1TJgyj" id="4gzBeu5g_sf" role="1TKVEi">
+      <property role="IQ2ns" value="4909940536951068431" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="neighbour_data_size" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="mj1l:7FQByU3CrCM" resolve="Expression" />
+    </node>
+    <node concept="1TJgyj" id="4gzBeu5Gcxd" role="1TKVEi">
+      <property role="IQ2ns" value="4909940536958306381" />
+      <property role="20kJfa" value="class" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="44nDDj_Ic6w" resolve="ClassDefinition" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="4gzBeu8iOoh">
+    <property role="EcuMT" value="4909940537001985553" />
+    <property role="3GE5qa" value="typeDefinition" />
+    <property role="TrG5h" value="ExternalEnum" />
+    <ref role="1TJDcQ" to="clbe:7D99css6O0r" resolve="EnumDeclaration" />
+    <node concept="1TJgyi" id="4gzBeu8kzaJ" role="1TKVEl">
+      <property role="IQ2nx" value="4909940537002439343" />
+      <property role="TrG5h" value="headerName" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+    <node concept="PrWs8" id="4gzBeu8r1q1" role="PzmwI">
+      <ref role="PrY4T" node="4IxwvG8sUS_" resolve="ITypeDefinition" />
     </node>
   </node>
 </model>

@@ -33,8 +33,10 @@ public final class IReversibleLoop__BehaviorDescriptor extends BaseBHDescriptor 
   public static final SMethod<String> getIterationVariableName_id6cRD4M$XPR9 = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getIterationVariableName").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7149363582566096329L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
   public static final SMethod<String> createAdditionalVariable_id6cRD4M$XPZ_ = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("createAdditionalVariable").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7149363582566096869L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""), SMethodBuilder.createJavaParameter(String.class, ""), SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
   public static final SMethod<Void> updateAdditionalVariableType_id5wlskT_l0e7 = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("updateAdditionalVariableType").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(6347103831369974663L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""), SMethodBuilder.createJavaParameter(String.class, ""));
+  public static final SMethod<Boolean> needsExitVar_id1DRnQhoRTxS = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("needsExitVar").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(1907097851807111288L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<String> ownExitVar_id1DRnQhoTqmy = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("ownExitVar").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(1907097851807507874L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getIterationVariableName_id6cRD4M$XPR9, createAdditionalVariable_id6cRD4M$XPZ_, updateAdditionalVariableType_id5wlskT_l0e7);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getIterationVariableName_id6cRD4M$XPR9, createAdditionalVariable_id6cRD4M$XPZ_, updateAdditionalVariableType_id5wlskT_l0e7, needsExitVar_id1DRnQhoRTxS, ownExitVar_id1DRnQhoTqmy);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -59,6 +61,12 @@ public final class IReversibleLoop__BehaviorDescriptor extends BaseBHDescriptor 
 
     LogContext.with(IReversibleLoop__BehaviorDescriptor.class, null, null, null).info(log);
   }
+  /*package*/ static boolean needsExitVar_id1DRnQhoRTxS(@NotNull SNode __thisNode__) {
+    return SPropertyOperations.getBoolean(__thisNode__, PROPS.hasReturnInside$fvSC);
+  }
+  /*package*/ static String ownExitVar_id1DRnQhoTqmy(@NotNull SNode __thisNode__) {
+    return "exit_" + SPropertyOperations.getString(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL);
+  }
 
   /*package*/ IReversibleLoop__BehaviorDescriptor() {
   }
@@ -80,6 +88,10 @@ public final class IReversibleLoop__BehaviorDescriptor extends BaseBHDescriptor 
       case 2:
         updateAdditionalVariableType_id5wlskT_l0e7(node, (SNode) parameters[0], (String) parameters[1]);
         return null;
+      case 3:
+        return (T) ((Boolean) needsExitVar_id1DRnQhoRTxS(node));
+      case 4:
+        return (T) ((String) ownExitVar_id1DRnQhoTqmy(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -115,11 +127,13 @@ public final class IReversibleLoop__BehaviorDescriptor extends BaseBHDescriptor 
     /*package*/ static final SContainmentLink additionalVariables$en7t = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x6337a44ca461be00L, "additionalVariables");
     /*package*/ static final SContainmentLink baseType$zMGV = MetaAdapterFactory.getContainmentLink(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x6bbcdccef5e46755L, 0x6bbcdccef5e46756L, "baseType");
     /*package*/ static final SContainmentLink sizeExpr$S0Eu = MetaAdapterFactory.getContainmentLink(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, 0x1429cfd56a064333L, "sizeExpr");
+    /*package*/ static final SContainmentLink supportVariable$WrxR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x586abb2d5743cb69L, "supportVariable");
   }
 
   private static final class PROPS {
     /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
     /*package*/ static final SProperty value$qZmE = MetaAdapterFactory.getProperty(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x1eb611a68febd3e5L, 0x1eb611a68fec38b0L, "value");
+    /*package*/ static final SProperty hasReturnInside$fvSC = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x28640ed1578ffc81L, "hasReturnInside");
   }
 
   private static final class CONCEPTS {

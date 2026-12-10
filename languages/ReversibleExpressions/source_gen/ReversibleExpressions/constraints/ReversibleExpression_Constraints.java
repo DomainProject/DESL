@@ -39,7 +39,10 @@ public class ReversibleExpression_Constraints extends BaseConstraintsDescriptor 
     if (SNodeOperations.isInstanceOf(node, CONCEPTS.IDestructiveOperation$SP)) {
       return !(SNodeOperations.isInstanceOf(parentNode, CONCEPTS.ReversibleMacroArg$Ip)) && (SNodeOperations.getNodeAncestor(node, CONCEPTS.ReversibleMacroArg$Ip, false, false) == null);
     }
-    if ((SNodeOperations.getNodeAncestor(node, CONCEPTS.Function$K8, false, false) != null)) {
+    if ((SNodeOperations.getNodeAncestor(parentNode, CONCEPTS.Function$K8, true, false) != null)) {
+      return false;
+    }
+    if ((SNodeOperations.getNodeAncestor(parentNode, CONCEPTS.InitExpression$6z, true, false) != null)) {
       return false;
     }
     return true;
@@ -51,5 +54,6 @@ public class ReversibleExpression_Constraints extends BaseConstraintsDescriptor 
     /*package*/ static final SConcept ReversibleMacroArg$Ip = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x68ce0d48c3998717L, "ReversibleExpressions.structure.ReversibleMacroArg");
     /*package*/ static final SInterfaceConcept IDestructiveOperation$SP = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
     /*package*/ static final SConcept Function$K8 = MetaAdapterFactory.getConcept(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x595522006a5b97e1L, "com.mbeddr.core.modules.structure.Function");
+    /*package*/ static final SConcept InitExpression$6z = MetaAdapterFactory.getConcept(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x7ad4c4c8a2db08a1L, "com.mbeddr.core.statements.structure.InitExpression");
   }
 }

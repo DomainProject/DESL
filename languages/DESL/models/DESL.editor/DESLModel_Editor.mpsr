@@ -89,17 +89,6 @@
         <child id="1068499141038" name="actualArgument" index="37wK5m" />
       </concept>
     </language>
-    <language id="602c36ad-cc55-47ff-8c40-73d7f12f035c" name="jetbrains.mps.lang.editor.forms">
-      <concept id="312429380032619384" name="jetbrains.mps.lang.editor.forms.structure.CellModel_Checkbox" flags="ng" index="2yq9I_">
-        <reference id="3696012239575138271" name="propertyDeclaration" index="225u1j" />
-        <child id="8215612579904156902" name="label" index="2fqkNU" />
-        <child id="1340057216891284122" name="ui" index="1563LE" />
-      </concept>
-      <concept id="1340057216891283515" name="jetbrains.mps.lang.editor.forms.structure.CheckboxUI_Text" flags="ng" index="1563Vb">
-        <property id="1340057216891283520" name="falseText" index="1563UK" />
-        <property id="1340057216891283518" name="trueText" index="1563Ve" />
-      </concept>
-    </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
@@ -113,6 +102,13 @@
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="1165595910856" name="jetbrains.mps.baseLanguage.collections.structure.GetLastOperation" flags="nn" index="1yVyf7" />
+    </language>
+    <language id="b1ab8c10-c118-4755-bf2a-cebab35cf533" name="jetbrains.mps.lang.editor.tooltips">
+      <concept id="1285659875393567816" name="jetbrains.mps.lang.editor.tooltips.structure.CellModel_Tooltip" flags="ng" index="1v6uyg">
+        <property id="4804083432920625643" name="lazy" index="2oejA6" />
+        <child id="3877544518697818164" name="tooltipCell" index="wsdo6" />
+        <child id="9185659875393569181" name="visibleCell" index="1j7Clw" />
+      </concept>
     </language>
   </registry>
   <node concept="24kQdi" id="1znE8iC$ZJB">
@@ -137,31 +133,6 @@
           <property role="VOm3f" value="true" />
         </node>
         <node concept="lj46D" id="5ikxYnpTMnf" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-      </node>
-      <node concept="2yq9I_" id="5ikxYnpTKr6" role="3EZMnx">
-        <ref role="225u1j" to="rdv6:5ikxYnpTHZB" resolve="requiresReversibleHandlers" />
-        <node concept="1563Vb" id="5ikxYnpYEsn" role="1563LE">
-          <property role="1563UK" value="[ ]" />
-          <property role="1563Ve" value="[x]" />
-        </node>
-        <node concept="pVoyu" id="5ikxYnpTL8x" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-        <node concept="lj46D" id="5ikxYnpTL8y" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-        <node concept="3F0ifn" id="5ikxYnpYEsp" role="2fqkNU">
-          <property role="3F0ifm" value="Requires reversible handlers" />
-        </node>
-      </node>
-      <node concept="PMmxH" id="5ikxYnpTMFC" role="3EZMnx">
-        <ref role="PMmxG" node="1znE8iDq08M" resolve="DESModelSpacer" />
-        <node concept="pVoyu" id="5ikxYnpTMFD" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-        <node concept="lj46D" id="5ikxYnpTMFE" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
       </node>
@@ -429,22 +400,32 @@
           <property role="VOm3f" value="true" />
         </node>
       </node>
-      <node concept="3F0ifn" id="55CRo9GH51e" role="3EZMnx">
-        <property role="3F0ifm" value="Message Struct:" />
-        <node concept="pVoyu" id="55CRo9GHl4U" role="3F10Kt">
-          <property role="VOm3f" value="true" />
+      <node concept="1v6uyg" id="6dGiqU87SEz" role="3EZMnx">
+        <property role="2oejA6" value="true" />
+        <node concept="3F0ifn" id="6dGiqU8cmAh" role="wsdo6">
+          <property role="3F0ifm" value="This struct defines the payload of the messages exchanged between LPs." />
         </node>
-        <node concept="lj46D" id="55CRo9GHl4V" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-      </node>
-      <node concept="3F1sOY" id="6RAcTY_pcZP" role="3EZMnx">
-        <ref role="1NtTu8" to="rdv6:6RAcTY_pbVo" resolve="messageStruct" />
-        <node concept="pVoyu" id="6RAcTY_pdzL" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
-        <node concept="lj46D" id="6RAcTY_pdzM" role="3F10Kt">
-          <property role="VOm3f" value="true" />
+        <node concept="3EZMnI" id="6dGiqU89BA2" role="1j7Clw">
+          <node concept="3F0ifn" id="55CRo9GH51e" role="3EZMnx">
+            <property role="3F0ifm" value="Message Struct:" />
+            <node concept="pVoyu" id="55CRo9GHl4U" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+            <node concept="lj46D" id="55CRo9GHl4V" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="3F1sOY" id="6RAcTY_pcZP" role="3EZMnx">
+            <ref role="1NtTu8" to="rdv6:6RAcTY_pbVo" resolve="messageStruct" />
+            <node concept="pVoyu" id="6RAcTY_pdzL" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+            <node concept="lj46D" id="6RAcTY_pdzM" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="2iRkQZ" id="6dGiqU89BA5" role="2iSdaV" />
+          <node concept="VPM3Z" id="6dGiqU89BA6" role="3F10Kt" />
         </node>
       </node>
       <node concept="PMmxH" id="1znE8iC$ZL4" role="3EZMnx">

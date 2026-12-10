@@ -12,6 +12,7 @@ import jetbrains.mps.errors.messageTargets.MessageTarget;
 import jetbrains.mps.errors.messageTargets.NodeMessageTarget;
 import jetbrains.mps.errors.IErrorReporter;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
@@ -33,6 +34,12 @@ public class check_ForEachItemInCollection_NonTypesystemRule extends AbstractNon
         IErrorReporter _reporter_2309309498 = typeCheckingContext.reportTypeError(forEachItemInCollection, "Iteration variable must be a pointer", "r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)", "3616715704757109176", null, errorTarget);
       }
     }
+    if (ListSequence.fromList(SNodeOperations.getNodeDescendants(forEachItemInCollection, CONCEPTS.ReturnStatement$ow, false, new SAbstractConcept[]{})).isNotEmpty()) {
+      {
+        final MessageTarget errorTarget = new NodeMessageTarget();
+        IErrorReporter _reporter_2309309498 = typeCheckingContext.reportTypeError(forEachItemInCollection, "Return is not supported within forEachItemInCollection", "r:f7027455-26e7-41b0-8d35-b674745aad0f(Collections.typesystem)", "1907097851798581371", null, errorTarget);
+      }
+    }
   }
   public SAbstractConcept getApplicableConcept() {
     return CONCEPTS.ForEachItemInCollection$TU;
@@ -51,6 +58,7 @@ public class check_ForEachItemInCollection_NonTypesystemRule extends AbstractNon
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept PointerType$HX = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType");
+    /*package*/ static final SConcept ReturnStatement$ow = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4b1eecbba5015fabL, "ReversibleStatements.structure.ReturnStatement");
     /*package*/ static final SConcept ForEachItemInCollection$TU = MetaAdapterFactory.getConcept(0x99e1808be2d74c11L, 0xa40f23376c03dda3L, 0x259b4ab97565ea5eL, "Collections.structure.ForEachItemInCollection");
   }
 }

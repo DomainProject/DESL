@@ -3,8 +3,8 @@
   <persistence version="9" />
   <imports>
     <import index="rdv6" ref="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)" implicit="true" />
-    <import index="cl6c" ref="r:890ea833-37c9-445e-a04d-3b69ce24aa30(com.mbeddr.core.modules.editor)" implicit="true" />
     <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" implicit="true" />
+    <import index="cl6c" ref="r:890ea833-37c9-445e-a04d-3b69ce24aa30(com.mbeddr.core.modules.editor)" implicit="true" />
   </imports>
   <registry>
     <language id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor">
@@ -54,7 +54,7 @@
         <node concept="3EZMnI" id="7h503jfUzMS" role="3EZMnx">
           <node concept="VPM3Z" id="7h503jfUzMU" role="3F10Kt" />
           <node concept="PMmxH" id="7h503jfU$cf" role="3EZMnx">
-            <ref role="PMmxG" to="cl6c:6Q7bJ$$mLHH" resolve="functionSignature" />
+            <ref role="PMmxG" node="5c9I0O2nxAa" resolve="deslFunctionSignature" />
           </node>
           <node concept="3F1sOY" id="7h503jfU$ch" role="3EZMnx">
             <ref role="1NtTu8" to="x27k:3CmSUB7Fp_k" resolve="body" />

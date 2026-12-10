@@ -14,10 +14,13 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SConcept;
 
 public final class UnaryPrePosModificationExpression__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x632cdd5acfb8529eL, "ReversibleExpressions.structure.UnaryPrePosModificationExpression");
@@ -25,8 +28,10 @@ public final class UnaryPrePosModificationExpression__BehaviorDescriptor extends
   public static final SMethod<Boolean> isSideeffectFree_id6SENleF$SRD = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("isSideeffectFree").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7938383052438474217L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getLValue_id4e6KBjFr$6P = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getLValue").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4865790254842266037L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getRValue_id4e6KBjFr_Au = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getRValue").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4865790254842272158L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> lValueOf_id4o53lRl4DgN = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("lValueOf").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5045453654196393011L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Boolean> computeDestructive_id4C0Fwt1rboQ = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("computeDestructive").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5332453304992314934L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isSideeffectFree_id6SENleF$SRD, getLValue_id4e6KBjFr$6P, getRValue_id4e6KBjFr_Au);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isSideeffectFree_id6SENleF$SRD, getLValue_id4e6KBjFr$6P, getRValue_id4e6KBjFr_Au, lValueOf_id4o53lRl4DgN, computeDestructive_id4C0Fwt1rboQ);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -39,6 +44,12 @@ public final class UnaryPrePosModificationExpression__BehaviorDescriptor extends
   }
   /*package*/ static SNode getRValue_id4e6KBjFr_Au(@NotNull SNode __thisNode__) {
     return null;
+  }
+  /*package*/ static SNode lValueOf_id4o53lRl4DgN(@NotNull SNode __thisNode__) {
+    return SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI);
+  }
+  /*package*/ static boolean computeDestructive_id4C0Fwt1rboQ(@NotNull SNode __thisNode__) {
+    return SNodeOperations.isInstanceOf(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI), CONCEPTS.IAssignmentLeftValue$l1)), CONCEPTS.DoubleType$Lm);
   }
 
   /*package*/ UnaryPrePosModificationExpression__BehaviorDescriptor() {
@@ -62,6 +73,10 @@ public final class UnaryPrePosModificationExpression__BehaviorDescriptor extends
         return (T) ((SNode) getLValue_id4e6KBjFr$6P(node));
       case 2:
         return (T) ((SNode) getRValue_id4e6KBjFr_Au(node));
+      case 3:
+        return (T) ((SNode) lValueOf_id4o53lRl4DgN(node));
+      case 4:
+        return (T) ((Boolean) computeDestructive_id4C0Fwt1rboQ(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -93,5 +108,10 @@ public final class UnaryPrePosModificationExpression__BehaviorDescriptor extends
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink expression$HKAI = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x29b5b7c4a3763232L, 0x64ae61a4018a9c50L, "expression");
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
+    /*package*/ static final SConcept DoubleType$Lm = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7b064baaf4444619L, "com.mbeddr.core.expressions.structure.DoubleType");
   }
 }

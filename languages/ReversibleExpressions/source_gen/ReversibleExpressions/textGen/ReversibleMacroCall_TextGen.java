@@ -65,7 +65,7 @@ public class ReversibleMacroCall_TextGen extends TextGenDescriptorBase {
             {
               final SNode varRef = SLinkOperations.getTarget(ListSequence.fromList(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.actuals$QKpS)).getElement(paramToSaveIndex), LINKS.actual$n_Ao);
               if (SNodeOperations.isInstanceOf(varRef, CONCEPTS.IVariableReference$WR)) {
-                ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef), PROPS.name$MnvL), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef)), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), ctx);
+                ReversibleStatementListUtils.stackStateHandling(true, SPropertyOperations.getString(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef), PROPS.name$MnvL), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef)), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), false, ctx);
               }
             }
           } else {
@@ -88,7 +88,7 @@ public class ReversibleMacroCall_TextGen extends TextGenDescriptorBase {
             tgs.newLine();
             ctx.getBuffer().area().increaseIndent();
             tgs.indent();
-            ReversibleStatementListUtils.stackStateHandling(true, stateParameterName + "->" + SPropertyOperations.getString(memberToSave, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(memberToSave, LINKS.type$sXU3), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), ctx);
+            ReversibleStatementListUtils.stackStateHandling(true, stateParameterName + "->" + SPropertyOperations.getString(memberToSave, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(memberToSave, LINKS.type$sXU3), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), false, ctx);
             ctx.getBuffer().area().decreaseIndent();
             tgs.indent();
             tgs.append("}");
@@ -123,7 +123,7 @@ public class ReversibleMacroCall_TextGen extends TextGenDescriptorBase {
             {
               final SNode varRef = SLinkOperations.getTarget(ListSequence.fromList(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.actuals$QKpS)).getElement(paramToSaveIndex), LINKS.actual$n_Ao);
               if (SNodeOperations.isInstanceOf(varRef, CONCEPTS.IVariableReference$WR)) {
-                ReversibleStatementListUtils.stackStateHandling(false, SPropertyOperations.getString(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef), PROPS.name$MnvL), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef)), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), ctx);
+                ReversibleStatementListUtils.stackStateHandling(false, SPropertyOperations.getString(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef), PROPS.name$MnvL), SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef)), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), false, ctx);
               }
             }
           } else {
@@ -136,17 +136,17 @@ public class ReversibleMacroCall_TextGen extends TextGenDescriptorBase {
             String iteratorName = "i" + UUID.randomUUID().toString().substring(0, 4);
             tgs.append("for (int ");
             tgs.append(iteratorName);
-            tgs.append(" = 0; ");
-            tgs.append(iteratorName);
-            tgs.append(" < ");
+            tgs.append(" = ");
             tgs.appendNode(arraySize);
-            tgs.append("; ");
+            tgs.append(" - 1; ");
             tgs.append(iteratorName);
-            tgs.append("++) {");
+            tgs.append(" >= 0; ");
+            tgs.append(iteratorName);
+            tgs.append("--) {");
             tgs.newLine();
             ctx.getBuffer().area().increaseIndent();
             tgs.indent();
-            ReversibleStatementListUtils.stackStateHandling(false, stateParameterName + "->" + SPropertyOperations.getString(memberToSave, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(memberToSave, LINKS.type$sXU3), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), ctx);
+            ReversibleStatementListUtils.stackStateHandling(false, stateParameterName + "->" + SPropertyOperations.getString(memberToSave, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(memberToSave, LINKS.type$sXU3), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.Type$dP), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ReversibleStatement$s8), false, ctx);
             ctx.getBuffer().area().decreaseIndent();
             tgs.indent();
             tgs.append("}");
@@ -172,7 +172,7 @@ public class ReversibleMacroCall_TextGen extends TextGenDescriptorBase {
             }
           }
         }
-        tgs.append(")");
+        tgs.append(");");
       }
     }
     if (tgs.needPositions()) {

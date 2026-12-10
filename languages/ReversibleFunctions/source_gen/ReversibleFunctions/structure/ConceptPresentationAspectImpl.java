@@ -39,6 +39,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
       case LanguageConceptSwitch.ReversibleFunction:
         if (props_ReversibleFunction == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("reversible function");
           cpb.presentationByName();
           props_ReversibleFunction = cpb.create();
         }
@@ -46,7 +47,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
       case LanguageConceptSwitch.ReversibleMacro:
         if (props_ReversibleMacro == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
-          cpb.shortDesc("a global reversible macro definition");
+          cpb.shortDesc("function-like macro");
           cpb.presentationByName();
           props_ReversibleMacro = cpb.create();
         }

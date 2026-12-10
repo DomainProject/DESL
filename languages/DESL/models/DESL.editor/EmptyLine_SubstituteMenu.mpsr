@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model ref="r:b9d4912c-8e8b-4f1b-b887-99265d0b4cdb(DESL.editor)" content="root">
+  <persistence version="9" />
+  <imports>
+    <import index="rdv6" ref="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)" implicit="true" />
+  </imports>
+  <registry>
+    <language id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor">
+      <concept id="5991739802479784073" name="jetbrains.mps.lang.editor.structure.MenuTypeDefault" flags="ng" index="22hDWj" />
+      <concept id="2000375450116423800" name="jetbrains.mps.lang.editor.structure.SubstituteMenu" flags="ng" index="22mcaB" />
+      <concept id="1630016958697344083" name="jetbrains.mps.lang.editor.structure.IMenu_Concept" flags="ngI" index="2ZABuq">
+        <reference id="6591946374543067572" name="conceptDeclaration" index="aqKnT" />
+        <child id="5991739802479788259" name="type" index="22hAXT" />
+      </concept>
+    </language>
+  </registry>
+  <node concept="22mcaB" id="6dGiqU6REzB">
+    <ref role="aqKnT" to="rdv6:6UO3mnN3AwS" resolve="EmptyLine" />
+    <node concept="22hDWj" id="6dGiqU6Sadu" role="22hAXT" />
+  </node>
+</model>
+

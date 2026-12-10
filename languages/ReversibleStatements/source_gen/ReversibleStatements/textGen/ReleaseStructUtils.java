@@ -73,10 +73,10 @@ public abstract class ReleaseStructUtils {
           tgs.append(iteratorName);
           tgs.append("--) ");
         }
-        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(m, LINKS.type$sXU3), CONCEPTS.ArrayType$WW), LINKS.baseType$zMGV), CONCEPTS.Type$dP), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), ctx);
+        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(m, LINKS.type$sXU3), CONCEPTS.ArrayType$WW), LINKS.baseType$zMGV), CONCEPTS.Type$dP), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), false, ctx);
       } else {
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL), SLinkOperations.getTarget(m, LINKS.type$sXU3), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), ctx);
+        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL), SLinkOperations.getTarget(m, LINKS.type$sXU3), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), false, ctx);
       }
     }
   }

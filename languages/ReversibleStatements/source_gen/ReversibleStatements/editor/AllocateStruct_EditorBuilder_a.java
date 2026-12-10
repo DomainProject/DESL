@@ -12,7 +12,7 @@ import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
 import jetbrains.mps.openapi.editor.style.Style;
 import jetbrains.mps.editor.runtime.style.StyleImpl;
-import jetbrains.mps.lang.structure.editor.structure_StyleSheet.KeywordStyleClass;
+import DESL.editor.SimpleDESStylesheet_StyleSheet.KeywordStyleClass;
 import com.mbeddr.core.base.editor.mbeddrBaseStyles_StyleSheet.BracesStyleClass;
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
 import jetbrains.mps.lang.editor.cellProviders.SingleRoleCellProvider;

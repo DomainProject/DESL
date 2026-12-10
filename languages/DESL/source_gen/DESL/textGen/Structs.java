@@ -8,22 +8,44 @@ import jetbrains.mps.text.impl.TextGenSupport;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
+import org.jetbrains.mps.openapi.language.SProperty;
 import org.jetbrains.mps.openapi.language.SConcept;
 
 public abstract class Structs {
   public static void structs(SNode root, final TextGenContext ctx) {
     final TextGenSupport tgs = new TextGenSupport(ctx);
     for (SNode struct : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(root, LINKS.structs$JAXN), CONCEPTS.StructDefinition$7R))) {
-      tgs.appendNode(struct);
+      tgs.append("typedef struct ");
+      tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(struct, LINKS.struct$10Oz), PROPS.name$MnvL));
+      tgs.append(" {");
       tgs.newLine();
+      ctx.getBuffer().area().increaseIndent();
+      for (SNode member : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(struct, LINKS.struct$10Oz), LINKS.members$C59R))) {
+        tgs.indent();
+        tgs.appendNode(member);
+      }
+      ctx.getBuffer().area().decreaseIndent();
+      tgs.append("} ");
+      tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(struct, LINKS.struct$10Oz), PROPS.name$MnvL));
+      tgs.append(";");
+      tgs.newLine();
+      tgs.newLine();
+
     }
-    tgs.newLine();
   }
 
   private static final class LINKS {
+    /*package*/ static final SContainmentLink struct$10Oz = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c577L, 0x5808433cc497c57dL, "struct");
+    /*package*/ static final SContainmentLink members$C59R = MetaAdapterFactory.getContainmentLink(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x6285e27d4ff6c9f5L, 0x6285e27d4ff7db92L, "members");
     /*package*/ static final SContainmentLink structs$JAXN = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x6e7ca07799a0fb0fL, "structs");
+  }
+
+  private static final class PROPS {
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
   }
 
   private static final class CONCEPTS {

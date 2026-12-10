@@ -152,7 +152,7 @@
       <node id="5299412300796104639" at="61,37,62,214" concept="5" />
       <node id="5299412300796110708" at="62,214,63,0" concept="8" />
       <node id="5299412300796119814" at="65,13,66,204" concept="5" />
-      <node id="5299412300796160310" at="67,89,68,509" concept="1" />
+      <node id="5299412300796160310" at="67,89,68,516" concept="1" />
       <node id="5299412300798944425" at="71,18,72,132" concept="7" />
       <node id="5299412300798945772" at="72,132,73,707" concept="5" />
       <node id="5299412300799239854" at="73,707,74,0" concept="8" />
@@ -172,8 +172,8 @@
       <node id="5299412300799271241" at="87,32,88,26" concept="1" />
       <node id="5299412300796211410" at="88,26,89,52" concept="1" />
       <node id="7760936942311733753" at="89,52,90,25" concept="1" />
-      <node id="5299412300799276169" at="90,25,91,486" concept="1" />
-      <node id="5299412300796211410" at="91,486,92,52" concept="1" />
+      <node id="5299412300799276169" at="90,25,91,493" concept="1" />
+      <node id="5299412300796211410" at="91,493,92,52" concept="1" />
       <node id="5299412300799275542" at="92,52,93,25" concept="1" />
       <node id="5299412300799275542" at="93,25,94,28" concept="1" />
       <node id="5299412300799275636" at="94,28,95,26" concept="1" />
@@ -192,7 +192,7 @@
       <node id="5299412300799316180" at="119,37,120,214" concept="5" />
       <node id="5299412300799316189" at="120,214,121,0" concept="8" />
       <node id="5299412300799316192" at="123,13,124,204" concept="5" />
-      <node id="5299412300799316203" at="125,89,126,510" concept="1" />
+      <node id="5299412300799316203" at="125,89,126,517" concept="1" />
       <node id="5299412300799316233" at="129,18,130,137" concept="7" />
       <node id="5299412300799316258" at="130,137,131,707" concept="5" />
       <node id="5299412300799316299" at="131,707,132,0" concept="8" />
@@ -202,18 +202,18 @@
       <node id="5299412300799316309" at="135,49,136,85" concept="5" />
       <node id="5299412300799316322" at="136,85,137,36" concept="1" />
       <node id="5299412300799316323" at="137,36,138,37" concept="1" />
-      <node id="5299412300799316325" at="138,37,139,33" concept="1" />
-      <node id="5299412300799316326" at="139,33,140,37" concept="1" />
-      <node id="5299412300799316328" at="140,37,141,30" concept="1" />
-      <node id="5299412300799316329" at="141,30,142,38" concept="1" />
-      <node id="5299412300799316331" at="142,38,143,29" concept="1" />
-      <node id="5299412300799316332" at="143,29,144,37" concept="1" />
+      <node id="5299412300799316325" at="138,37,139,30" concept="1" />
+      <node id="692718842038715303" at="139,30,140,38" concept="1" />
+      <node id="692718842038910854" at="140,38,141,33" concept="1" />
+      <node id="5299412300799316326" at="141,33,142,37" concept="1" />
+      <node id="5299412300799316328" at="142,37,143,34" concept="1" />
+      <node id="5299412300799316332" at="143,34,144,37" concept="1" />
       <node id="5299412300799316334" at="144,37,145,32" concept="1" />
       <node id="5299412300799316335" at="145,32,146,26" concept="1" />
       <node id="5299412300799316232" at="146,26,147,52" concept="1" />
       <node id="8017251528252320639" at="147,52,148,25" concept="1" />
-      <node id="5299412300799316339" at="148,25,149,487" concept="1" />
-      <node id="5299412300799316232" at="149,487,150,52" concept="1" />
+      <node id="5299412300799316339" at="148,25,149,494" concept="1" />
+      <node id="5299412300799316232" at="149,494,150,52" concept="1" />
       <node id="5299412300799316365" at="150,52,151,25" concept="1" />
       <node id="5299412300799316365" at="151,25,152,28" concept="1" />
       <node id="5299412300799316366" at="152,28,153,26" concept="1" />
@@ -229,7 +229,7 @@
       <node id="2333498690167891865" at="166,110,167,74" concept="5" />
       <node id="2333498690167891865" at="168,41,169,33" concept="1" />
       <node id="2333498690167891865" at="170,35,171,30" concept="1" />
-      <node id="2333498690167891870" at="174,9,175,24" concept="1" />
+      <node id="2333498690167891870" at="174,9,175,25" concept="1" />
       <node id="1964272224270702791" at="178,30,179,181" concept="1" />
       <node id="1964272224270702791" at="184,0,185,0" concept="9" trace="ReversibleEventHandler$Ov" />
       <node id="1964272224270702791" at="185,0,186,0" concept="9" trace="ReversibleFunction$IL" />
@@ -287,9 +287,9 @@
       <node id="2333498690167866226" at="55,0,177,5" concept="3" />
       <node id="1964272224270702791" at="31,0,182,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
       <scope id="5299412300799390949" at="47,33,48,28" />
-      <scope id="5299412300796119818" at="67,89,68,509" />
+      <scope id="5299412300796119818" at="67,89,68,516" />
       <scope id="2333498690167890037" at="108,33,109,28" />
-      <scope id="5299412300799316201" at="125,89,126,510" />
+      <scope id="5299412300799316201" at="125,89,126,517" />
       <scope id="2333498690167891865" at="170,35,171,30" />
       <scope id="1964272224270702791" at="178,30,179,181" />
       <scope id="5299412300799390949" at="45,39,49,11" />
@@ -325,7 +325,7 @@
         <var name="lastItem" id="2333498690167891865" />
       </scope>
       <scope id="5299412300799384845" at="39,35,53,13" />
-      <scope id="2333498690167891851" at="161,14,175,24" />
+      <scope id="2333498690167891851" at="161,14,175,25" />
       <scope id="5299412300796211410" at="71,18,96,0">
         <var name="arraySize" id="5299412300798945775" />
         <var name="iteratorName" id="5299412300799241055" />
@@ -494,148 +494,185 @@
   </root>
   <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/3345835282713166804">
     <file name="ReversibleFunctionCall_TextGen.java">
-      <node id="3345835282713166804" at="27,54,28,55" concept="5" />
-      <node id="3345835282713166804" at="28,55,29,29" concept="1" />
-      <node id="8247522966989871824" at="29,29,30,0" concept="8" />
-      <node id="3345835282713166857" at="31,86,32,136" concept="1" />
-      <node id="3345835282713172865" at="32,136,33,22" concept="1" />
-      <node id="3345835282713173404" at="34,7,35,108" concept="5" />
-      <node id="3345835282713173404" at="35,108,36,72" concept="5" />
-      <node id="3345835282713173404" at="37,39,38,31" concept="1" />
-      <node id="3345835282713173404" at="39,33,40,29" concept="1" />
-      <node id="5700404508685639476" at="44,12,45,0" concept="8" />
-      <node id="5700404508697071580" at="45,0,46,147" concept="7" />
-      <node id="5700404508685708231" at="46,147,47,85" concept="7" />
-      <node id="5700404508686615591" at="47,85,48,81" concept="5" />
-      <node id="5700404508691496005" at="50,236,51,218" concept="5" />
-      <node id="5700404508687729197" at="51,218,52,23" concept="1" />
-      <node id="5700404508687729197" at="52,23,53,311" concept="1" />
-      <node id="5700404508691106800" at="53,311,54,26" concept="1" />
-      <node id="5700404508691172002" at="54,26,55,27" concept="1" />
-      <node id="5700404508692424629" at="55,27,56,26" concept="1" />
-      <node id="5700404508692425319" at="56,26,57,24" concept="1" />
-      <node id="5700404508692554841" at="57,24,58,63" concept="1" />
-      <node id="5700404508682520017" at="60,7,61,0" concept="8" />
-      <node id="8861252259717972185" at="62,143,63,393" concept="5" />
-      <node id="8861252259714689030" at="63,393,64,134" concept="1" />
-      <node id="8861252259714703128" at="64,134,65,24" concept="1" />
-      <node id="5700404508682911510" at="66,9,67,110" concept="5" />
-      <node id="5700404508682911510" at="67,110,68,74" concept="5" />
-      <node id="5700404508682911510" at="69,41,70,33" concept="1" />
-      <node id="5700404508682911510" at="71,35,72,31" concept="1" />
-      <node id="8247522966989878025" at="76,14,77,21" concept="1" />
-      <node id="8247522966989878025" at="77,21,78,138" concept="1" />
-      <node id="8247522966989878031" at="78,138,79,32" concept="1" />
-      <node id="5700404508693085513" at="79,32,80,18" concept="5" />
-      <node id="5700404508693343379" at="82,238,83,76" concept="1" />
-      <node id="5700404508684227739" at="84,18,85,35" concept="1" />
-      <node id="5700404508685317063" at="87,165,88,29" concept="1" />
-      <node id="3962799356229706583" at="93,221,94,0" concept="8" />
-      <node id="3962799356229725783" at="95,241,96,34" concept="1" />
-      <node id="3962799356219116961" at="98,307,99,32" concept="1" />
-      <node id="3962799356219117160" at="100,16,101,31" concept="1" />
-      <node id="3962799356229706585" at="103,7,104,0" concept="8" />
-      <node id="3345835282713217096" at="105,5,106,20" concept="1" />
-      <node id="8247522966989871826" at="106,20,107,0" concept="8" />
-      <node id="3345835282713166804" at="108,30,109,181" concept="1" />
-      <node id="3345835282713166804" at="114,0,115,0" concept="9" trace="function$EyYZ" />
-      <node id="3345835282713166804" at="115,0,116,0" concept="9" trace="actuals$EywX" />
-      <node id="3345835282713166804" at="116,0,117,0" concept="9" trace="arguments$6da0" />
-      <node id="3345835282713166804" at="117,0,118,0" concept="9" trace="type$sXU3" />
-      <node id="3345835282713166804" at="118,0,119,0" concept="9" trace="prototype$lY0a" />
-      <node id="3345835282713166804" at="119,0,120,0" concept="9" trace="reversePrototype$Ibmx" />
-      <node id="3345835282713166804" at="123,0,124,0" concept="9" trace="name$MnvL" />
-      <node id="3345835282713166804" at="124,0,125,0" concept="9" trace="isForward$pAg5" />
-      <node id="3345835282713166804" at="125,0,126,0" concept="9" trace="eventName$rI8o" />
-      <node id="3345835282713166804" at="129,0,130,0" concept="9" trace="IDestructiveOperation$SP" />
-      <node id="3345835282713166804" at="130,0,131,0" concept="9" trace="Argument$9m" />
-      <node id="3345835282713166804" at="131,0,132,0" concept="9" trace="DESLModel$DK" />
-      <node id="3345835282713166804" at="132,0,133,0" concept="9" trace="ExternalFunctionPrototype$V4" />
-      <node id="3345835282713166804" at="133,0,134,0" concept="9" trace="FunctionPrototype$JD" />
-      <node id="3345835282713166804" at="134,0,135,0" concept="9" trace="ReversibleEventHandler$Ov" />
-      <node id="3345835282713166804" at="135,0,136,0" concept="9" trace="ReversibleFunction$IL" />
-      <node id="3345835282713166804" at="136,0,137,0" concept="9" trace="TraceableConcept$L" />
-      <node id="5700404508684163123" at="84,16,86,11" concept="0" />
-      <node id="3962799356219117009" at="100,14,102,9" concept="0" />
-      <node id="3345835282713173404" at="38,31,41,11" concept="3" />
-      <node id="5700404508682911510" at="70,33,73,13" concept="3" />
-      <node id="5700404508684628362" at="86,11,89,11" concept="3" />
-      <node id="3345835282713166804" at="107,0,110,5" concept="3" />
-      <node id="5700404508683696859" at="81,124,86,11" concept="3" />
-      <node id="3962799356219065170" at="97,14,102,9" concept="3" />
-      <node id="3345835282713173404" at="36,72,42,9" concept="2" />
-      <node id="5700404508682911510" at="68,74,74,11" concept="2" />
-      <node id="3962799356229725884" at="97,12,103,7" concept="0" />
-      <node id="3962799356229707476" at="94,0,103,7" concept="3" />
-      <node id="3345835282713173404" at="33,22,43,7" concept="0" />
-      <node id="5700404508687332813" at="49,122,59,9" concept="3" />
-      <node id="5700404508682911510" at="65,24,75,9" concept="0" />
-      <node id="5700404508683562328" at="80,18,90,9" concept="2" />
-      <node id="5700404508687200447" at="48,81,60,7" concept="2" />
-      <node id="3962799356221444679" at="92,5,105,5" concept="3" />
-      <node id="8861252259714720056" at="76,12,91,7" concept="0" />
-      <node id="8861252259714705283" at="61,0,91,7" concept="3" />
-      <node id="8247522966989877487" at="44,10,92,5" concept="0" />
-      <node id="8247522966989872389" at="30,0,92,5" concept="3" />
-      <node id="3345835282713166804" at="26,0,112,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
-      <scope id="3345835282713173404" at="39,33,40,29" />
-      <scope id="5700404508682911510" at="71,35,72,31" />
-      <scope id="5700404508683696861" at="82,238,83,76" />
-      <scope id="5700404508684163124" at="84,18,85,35" />
-      <scope id="5700404508684628364" at="87,165,88,29" />
-      <scope id="3962799356229707478" at="95,241,96,34" />
-      <scope id="3962799356219065172" at="98,307,99,32" />
-      <scope id="3962799356219117010" at="100,16,101,31" />
-      <scope id="3345835282713166804" at="108,30,109,181" />
-      <scope id="3345835282713173404" at="37,39,41,11" />
-      <scope id="5700404508682911510" at="69,41,73,13" />
-      <scope id="3962799356229725885" at="97,14,102,9" />
-      <scope id="3345835282713173404" at="36,72,42,9">
+      <node id="3345835282713166804" at="28,54,29,55" concept="5" />
+      <node id="3345835282713166804" at="29,55,30,29" concept="1" />
+      <node id="1262733512703665905" at="30,29,31,0" concept="8" />
+      <node id="8247522966989871824" at="31,0,32,0" concept="8" />
+      <node id="1884801651952999728" at="32,0,33,136" concept="5" />
+      <node id="1884801651952922192" at="33,136,34,0" concept="8" />
+      <node id="2171107723818321769" at="35,114,36,0" concept="8" />
+      <node id="2171107723818725769" at="37,93,38,139" concept="1" />
+      <node id="2171107723870375484" at="38,139,39,15" concept="6" />
+      <node id="3345835282713166857" at="40,14,41,138" concept="1" />
+      <node id="3345835282713172865" at="41,138,42,24" concept="1" />
+      <node id="3345835282713173404" at="43,9,44,110" concept="5" />
+      <node id="3345835282713173404" at="44,110,45,74" concept="5" />
+      <node id="3345835282713173404" at="46,41,47,33" concept="1" />
+      <node id="3345835282713173404" at="48,35,49,31" concept="1" />
+      <node id="3962799356229725783" at="54,349,55,38" concept="1" />
+      <node id="3962799356219116961" at="57,311,58,36" concept="1" />
+      <node id="3962799356219117160" at="59,20,60,35" concept="1" />
+      <node id="1262733512728263860" at="62,11,63,0" concept="8" />
+      <node id="7058760725731521517" at="65,7,66,0" concept="8" />
+      <node id="1262733512704673801" at="66,0,67,0" concept="8" />
+      <node id="1262733512705204430" at="68,12,69,0" concept="8" />
+      <node id="5700404508697071580" at="69,0,70,147" concept="7" />
+      <node id="5700404508685708231" at="70,147,71,85" concept="7" />
+      <node id="5700404508686615591" at="71,85,72,81" concept="5" />
+      <node id="5700404508691496005" at="74,236,75,218" concept="5" />
+      <node id="5700404508687729197" at="75,218,76,23" concept="1" />
+      <node id="5700404508687729197" at="76,23,77,311" concept="1" />
+      <node id="5700404508691106800" at="77,311,78,26" concept="1" />
+      <node id="5700404508691172002" at="78,26,79,27" concept="1" />
+      <node id="5700404508692424629" at="79,27,80,26" concept="1" />
+      <node id="5700404508692425319" at="80,26,81,24" concept="1" />
+      <node id="5700404508692554841" at="81,24,82,63" concept="1" />
+      <node id="7058760725784225887" at="84,7,85,0" concept="8" />
+      <node id="7058760725784366111" at="85,0,86,149" concept="7" />
+      <node id="7058760725785179006" at="87,7,88,97" concept="5" />
+      <node id="7058760725785918978" at="89,75,90,0" concept="8" />
+      <node id="7058760725787141728" at="91,169,92,19" concept="6" />
+      <node id="7058760725788439547" at="93,11,94,0" concept="8" />
+      <node id="7058760725792495497" at="94,0,95,23" concept="1" />
+      <node id="7058760725792495497" at="95,23,96,219" concept="1" />
+      <node id="7058760725793126366" at="96,219,97,26" concept="1" />
+      <node id="7058760725792354190" at="97,26,98,0" concept="8" />
+      <node id="7058760725788571547" at="98,0,99,61" concept="7" />
+      <node id="2171107723918968150" at="101,389,102,144" concept="1" />
+      <node id="7058760725800848966" at="102,144,103,33" concept="1" />
+      <node id="7058760725800978717" at="103,33,104,149" concept="1" />
+      <node id="2171107723821752806" at="105,391,106,145" concept="1" />
+      <node id="2171107723820058767" at="107,20,108,65" concept="7" />
+      <node id="6148518269337587368" at="108,65,109,144" concept="1" />
+      <node id="7058760725803316442" at="111,288,112,31" concept="1" />
+      <node id="7058760725803316507" at="114,11,115,0" concept="8" />
+      <node id="7058760725803398020" at="115,0,116,27" concept="1" />
+      <node id="7058760725803527809" at="116,27,117,24" concept="1" />
+      <node id="7058760725788228742" at="117,24,118,0" concept="8" />
+      <node id="7058760725788298255" at="118,0,119,17" concept="6" />
+      <node id="1262733512739230090" at="121,7,122,0" concept="8" />
+      <node id="8247522966989878025" at="122,0,123,19" concept="1" />
+      <node id="8247522966989878025" at="123,19,124,136" concept="1" />
+      <node id="8247522966989878031" at="124,136,125,30" concept="1" />
+      <node id="5700404508693085513" at="125,30,126,16" concept="5" />
+      <node id="5700404508693343379" at="128,236,129,74" concept="1" />
+      <node id="5700404508684227739" at="130,16,131,33" concept="1" />
+      <node id="5700404508685317063" at="133,163,134,27" concept="1" />
+      <node id="1262733512728940946" at="137,5,138,0" concept="8" />
+      <node id="1262733512728943840" at="138,0,139,0" concept="8" />
+      <node id="3345835282713217096" at="139,0,140,20" concept="1" />
+      <node id="8247522966989871826" at="140,20,141,0" concept="8" />
+      <node id="3345835282713166804" at="142,30,143,181" concept="1" />
+      <node id="3345835282713166804" at="148,0,149,0" concept="9" trace="RossM2M$aQ" />
+      <node id="3345835282713166804" at="149,0,150,0" concept="9" trace="Prologue$Vw" />
+      <node id="3345835282713166804" at="150,0,151,0" concept="9" trace="ReversibleFunction$IL" />
+      <node id="3345835282713166804" at="151,0,152,0" concept="9" trace="ReversibleEventHandler$Ov" />
+      <node id="3345835282713166804" at="152,0,153,0" concept="9" trace="IDestructiveOperation$SP" />
+      <node id="3345835282713166804" at="153,0,154,0" concept="9" trace="Argument$9m" />
+      <node id="3345835282713166804" at="154,0,155,0" concept="9" trace="FunctionProt$qt" />
+      <node id="3345835282713166804" at="155,0,156,0" concept="9" trace="ExternalFunctionPrototype$V4" />
+      <node id="3345835282713166804" at="156,0,157,0" concept="9" trace="TraceableConcept$L" />
+      <node id="3345835282713166804" at="160,0,161,0" concept="9" trace="resultVar$kycm" />
+      <node id="3345835282713166804" at="161,0,162,0" concept="9" trace="function$EyYZ" />
+      <node id="3345835282713166804" at="162,0,163,0" concept="9" trace="actuals$EywX" />
+      <node id="3345835282713166804" at="163,0,164,0" concept="9" trace="arguments$6da0" />
+      <node id="3345835282713166804" at="164,0,165,0" concept="9" trace="type$sXU3" />
+      <node id="3345835282713166804" at="165,0,166,0" concept="9" trace="reversePrototype$Ibmx" />
+      <node id="3345835282713166804" at="166,0,167,0" concept="9" trace="annotation$cUxw" />
+      <node id="3345835282713166804" at="167,0,168,0" concept="9" trace="args$3Hkf" />
+      <node id="3345835282713166804" at="171,0,172,0" concept="9" trace="name$MnvL" />
+      <node id="3345835282713166804" at="172,0,173,0" concept="9" trace="eventName$rI8o" />
+      <node id="3345835282713166804" at="173,0,174,0" concept="9" trace="isForward$pAg5" />
+      <node id="3345835282713166804" at="174,0,175,0" concept="9" trace="isReversible$Q46w" />
+      <node id="3345835282713166804" at="175,0,176,0" concept="9" trace="type$BpIX" />
+      <node id="3345835282713166804" at="176,0,177,0" concept="9" trace="argIndex$RhcL" />
+      <node id="3962799356219117009" at="59,18,61,13" concept="0" />
+      <node id="5700404508684163123" at="130,14,132,9" concept="0" />
+      <node id="3345835282713173404" at="47,33,50,13" concept="3" />
+      <node id="7058760725785985950" at="90,0,93,11" concept="3" />
+      <node id="2171107723820824494" at="107,18,110,13" concept="0" />
+      <node id="7058760725802503773" at="110,13,113,13" concept="3" />
+      <node id="5700404508684628362" at="132,9,135,9" concept="3" />
+      <node id="3345835282713166804" at="141,0,144,5" concept="3" />
+      <node id="3962799356219065170" at="56,18,61,13" concept="3" />
+      <node id="5700404508683696859" at="127,122,132,9" concept="3" />
+      <node id="3345835282713173404" at="45,74,51,11" concept="2" />
+      <node id="3962799356229725884" at="56,16,62,11" concept="0" />
+      <node id="3962799356229707476" at="53,171,62,11" concept="3" />
+      <node id="3345835282713173404" at="42,24,52,9" concept="0" />
+      <node id="5700404508687332813" at="73,122,83,9" concept="3" />
+      <node id="7058760725785713583" at="100,247,110,13" concept="3" />
+      <node id="5700404508683562328" at="126,16,136,7" concept="2" />
+      <node id="1262733512728263859" at="52,9,64,9" concept="3" />
+      <node id="5700404508687200447" at="72,81,84,7" concept="2" />
+      <node id="7058760725785713571" at="99,61,114,11" concept="2" />
+      <node id="2171107723819060924" at="40,12,65,7" concept="0" />
+      <node id="2171107723818388200" at="36,0,65,7" concept="3" />
+      <node id="7058760725785179006" at="88,97,120,9" concept="3" />
+      <node id="7058760725785179006" at="86,149,121,7" concept="0" />
+      <node id="8247522966989877487" at="68,10,137,5" concept="0" />
+      <node id="8247522966989872389" at="34,0,137,5" concept="3" />
+      <node id="3345835282713166804" at="27,0,146,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <scope id="3345835282713173404" at="48,35,49,31" />
+      <scope id="3962799356229707478" at="54,349,55,38" />
+      <scope id="3962799356219065172" at="57,311,58,36" />
+      <scope id="3962799356219117010" at="59,20,60,35" />
+      <scope id="7058760725785985952" at="91,169,92,19" />
+      <scope id="2171107723820058766" at="105,391,106,145" />
+      <scope id="7058760725802503775" at="111,288,112,31" />
+      <scope id="5700404508683696861" at="128,236,129,74" />
+      <scope id="5700404508684163124" at="130,16,131,33" />
+      <scope id="5700404508684628364" at="133,163,134,27" />
+      <scope id="3345835282713166804" at="142,30,143,181" />
+      <scope id="2171107723818388202" at="37,93,39,15" />
+      <scope id="2171107723820824495" at="107,20,109,144" />
+      <scope id="7058760725785713599" at="101,389,104,149" />
+      <scope id="3345835282713173404" at="46,41,50,13" />
+      <scope id="3962799356229725885" at="56,18,61,13" />
+      <scope id="3345835282713173404" at="45,74,51,11">
         <var name="item" id="3345835282713173404" />
       </scope>
-      <scope id="5700404508682911510" at="68,74,74,11">
-        <var name="item" id="5700404508682911510" />
-      </scope>
-      <scope id="3345835282713173404" at="34,7,42,9">
+      <scope id="3345835282713173404" at="43,9,51,11">
         <var name="collection" id="3345835282713173404" />
         <var name="lastItem" id="3345835282713173404" />
       </scope>
-      <scope id="5700404508687332815" at="50,236,58,63">
+      <scope id="5700404508687332815" at="74,236,82,63">
         <var name="name" id="5700404508691496008" />
       </scope>
-      <scope id="5700404508682911510" at="66,9,74,11">
-        <var name="collection" id="5700404508682911510" />
-        <var name="lastItem" id="5700404508682911510" />
-      </scope>
-      <scope id="5700404508683562334" at="81,124,89,11" />
-      <scope id="5700404508687200453" at="49,122,59,9" />
-      <scope id="5700404508683562328" at="80,18,90,9">
+      <scope id="5700404508683562334" at="127,122,135,9" />
+      <scope id="1262733512728263861" at="53,171,63,0" />
+      <scope id="5700404508687200453" at="73,122,83,9" />
+      <scope id="5700404508683562328" at="126,16,136,7">
         <var name="actual" id="5700404508683562330" />
       </scope>
-      <scope id="3962799356221444681" at="93,221,104,0" />
-      <scope id="8247522966989872391" at="31,86,43,7" />
-      <scope id="5700404508687200447" at="48,81,60,7">
+      <scope id="5700404508687200447" at="72,81,84,7">
         <var name="actual" id="5700404508687200449" />
       </scope>
-      <scope id="8861252259714705285" at="62,143,75,9">
-        <var name="prototype" id="8861252259717972188" />
+      <scope id="7058760725785713582" at="100,247,113,13" />
+      <scope id="7058760725785713571" at="99,61,114,11">
+        <var name="arg" id="7058760725785713572" />
       </scope>
-      <scope id="8861252259714720057" at="76,14,90,9">
+      <scope id="2171107723819060925" at="40,14,64,9" />
+      <scope id="7058760725785179010" at="89,75,119,17" />
+      <scope id="8247522966989872391" at="35,114,67,0" />
+      <scope id="7058760725785179006" at="87,7,120,9">
+        <var name="prot" id="7058760725785179006" />
+      </scope>
+      <scope id="8247522966989877488" at="68,12,136,7">
         <var name="i" id="5700404508693085516" />
-      </scope>
-      <scope id="8247522966989877488" at="44,12,91,7">
         <var name="placeholders" id="5700404508686615594" />
       </scope>
-      <scope id="3345835282713166804" at="27,54,110,5">
+      <scope id="3345835282713166804" at="28,54,144,5">
+        <var name="requiresReversibility" id="1884801651952999731" />
         <var name="tgs" id="3345835282713166804" />
       </scope>
-      <scope id="3345835282713166804" at="26,0,112,0">
+      <scope id="3345835282713166804" at="27,0,146,0">
         <var name="ctx" id="3345835282713166804" />
       </scope>
-      <unit id="3345835282713166804" at="122,0,127,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$PROPS" />
-      <unit id="3345835282713166804" at="113,0,121,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$LINKS" />
-      <unit id="3345835282713166804" at="128,0,138,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$CONCEPTS" />
-      <unit id="3345835282713166804" at="25,0,139,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen" />
+      <unit id="3345835282713166804" at="170,0,178,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$PROPS" />
+      <unit id="3345835282713166804" at="159,0,169,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$LINKS" />
+      <unit id="3345835282713166804" at="147,0,158,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$CONCEPTS" />
+      <unit id="3345835282713166804" at="26,0,179,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="3345835282713166804" at="74,56,75,52" concept="6" />
@@ -1357,83 +1394,78 @@
   </root>
   <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/8118534740657855740">
     <file name="BinaryExpression_TextGen.java">
-      <node id="8118534740657855740" at="26,54,27,55" concept="5" />
-      <node id="8118534740657855740" at="27,55,28,29" concept="1" />
-      <node id="7551988231298980489" at="28,29,29,0" concept="8" />
-      <node id="7551988231298990428" at="29,0,30,206" concept="5" />
-      <node id="8247522966970567978" at="30,206,31,0" concept="8" />
-      <node id="8247522966970567597" at="31,0,32,159" concept="7" />
-      <node id="8861252259734270698" at="32,159,33,296" concept="5" />
-      <node id="7551988231298989160" at="33,296,34,0" concept="8" />
-      <node id="7641769780021758835" at="35,106,36,58" concept="7" />
-      <node id="7641769780021828397" at="37,187,38,40" concept="1" />
-      <node id="7641769780024834480" at="38,40,39,24" concept="1" />
-      <node id="7641769780021828761" at="39,24,40,22" concept="1" />
-      <node id="1249544251952694420" at="41,7,42,13" concept="6" />
-      <node id="1249544251952663945" at="43,5,44,0" concept="8" />
-      <node id="4132737653861533498" at="45,197,46,22" concept="1" />
-      <node id="8118534740657855745" at="46,22,47,88" concept="1" />
-      <node id="4132737653861533500" at="47,88,48,22" concept="1" />
-      <node id="4132737653861533505" at="49,12,50,88" concept="1" />
-      <node id="4865790254797107497" at="51,5,52,0" concept="8" />
-      <node id="7551988231309992313" at="53,112,54,22" concept="1" />
-      <node id="7551988231309992314" at="54,22,55,101" concept="1" />
-      <node id="7551988231309992320" at="55,101,56,22" concept="1" />
-      <node id="7551988231309993641" at="57,34,58,22" concept="1" />
-      <node id="7551988231309993642" at="58,22,59,119" concept="1" />
-      <node id="7551988231309993646" at="59,119,60,22" concept="1" />
-      <node id="7551988231309995276" at="61,12,62,24" concept="1" />
-      <node id="4865790254797103294" at="63,5,64,0" concept="8" />
-      <node id="4132737653861533514" at="66,200,67,24" concept="1" />
-      <node id="4132737653861533515" at="67,24,68,91" concept="1" />
-      <node id="4132737653861533519" at="68,91,69,24" concept="1" />
-      <node id="4132737653861533529" at="70,14,71,91" concept="1" />
-      <node id="8118534740657855740" at="74,30,75,181" concept="1" />
-      <node id="8118534740657855740" at="80,0,81,0" concept="9" trace="disableStateSaving$rNjh" />
-      <node id="8118534740657855740" at="81,0,82,0" concept="9" trace="isForward$pAg5" />
-      <node id="8118534740657855740" at="85,0,86,0" concept="9" trace="IDestructiveOperation$SP" />
-      <node id="8118534740657855740" at="86,0,87,0" concept="9" trace="IBinArithmetic$8B" />
-      <node id="8118534740657855740" at="87,0,88,0" concept="9" trace="ReversibleFunctionCall$TO" />
-      <node id="8118534740657855740" at="88,0,89,0" concept="9" trace="TraceableConcept$L" />
-      <node id="8118534740657855740" at="92,0,93,0" concept="9" trace="left$KPKR" />
-      <node id="8118534740657855740" at="93,0,94,0" concept="9" trace="right$KPZS" />
-      <node id="4132737653861533501" at="49,10,51,5" concept="0" />
-      <node id="7551988231309994519" at="61,10,63,5" concept="0" />
-      <node id="4132737653861533526" at="70,12,72,7" concept="0" />
-      <node id="8118534740657855740" at="73,5,76,5" concept="3" />
-      <node id="7641769780021820795" at="36,58,41,7" concept="2" />
-      <node id="4132737653861533437" at="44,0,51,5" concept="3" />
-      <node id="4132737653861533511" at="65,106,72,7" concept="3" />
-      <node id="1249544251952685597" at="34,0,43,5" concept="3" />
-      <node id="7551988231299025924" at="64,0,73,5" concept="3" />
-      <node id="7551988231309984462" at="52,0,63,5" concept="3" />
-      <node id="8118534740657855740" at="25,0,78,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
-      <scope id="4132737653861533502" at="49,12,50,88" />
-      <scope id="7551988231309994520" at="61,12,62,24" />
-      <scope id="4132737653861533527" at="70,14,71,91" />
-      <scope id="8118534740657855740" at="74,30,75,181" />
-      <scope id="7641769780021820801" at="37,187,40,22" />
-      <scope id="4132737653861533438" at="45,197,48,22" />
-      <scope id="7551988231309984464" at="53,112,56,22" />
-      <scope id="7551988231309992470" at="57,34,60,22" />
-      <scope id="4132737653861533512" at="66,200,69,24" />
-      <scope id="7641769780021820795" at="36,58,41,7">
-        <var name="revFunctionCall" id="7641769780021820797" />
-      </scope>
-      <scope id="1249544251952685599" at="35,106,42,13" />
-      <scope id="7551988231299025926" at="65,106,72,7" />
-      <scope id="8118534740657855740" at="26,54,76,5">
-        <var name="isDestructive" id="7551988231298990431" />
-        <var name="reversibilityNotNeeded" id="8861252259734270701" />
+      <node id="8118534740657855740" at="22,54,23,55" concept="5" />
+      <node id="8118534740657855740" at="23,55,24,29" concept="1" />
+      <node id="7551988231298980489" at="24,29,25,0" concept="8" />
+      <node id="7551988231298990428" at="25,0,26,423" concept="5" />
+      <node id="8247522966970567978" at="26,423,27,0" concept="8" />
+      <node id="8247522966970567597" at="27,0,28,226" concept="7" />
+      <node id="2439080454648889769" at="28,226,29,373" concept="5" />
+      <node id="2439080454648824488" at="29,373,30,0" concept="8" />
+      <node id="1249544251952694420" at="31,104,32,13" concept="6" />
+      <node id="1249544251952663945" at="33,5,34,0" concept="8" />
+      <node id="4132737653861533498" at="35,197,36,22" concept="1" />
+      <node id="8118534740657855745" at="36,22,37,88" concept="1" />
+      <node id="4132737653861533500" at="37,88,38,22" concept="1" />
+      <node id="4132737653861533505" at="39,12,40,88" concept="1" />
+      <node id="4865790254797107497" at="41,5,42,0" concept="8" />
+      <node id="7551988231309992313" at="43,112,44,22" concept="1" />
+      <node id="7551988231309992314" at="44,22,45,101" concept="1" />
+      <node id="7551988231309992320" at="45,101,46,22" concept="1" />
+      <node id="7551988231309993641" at="47,32,48,22" concept="1" />
+      <node id="7551988231309993642" at="48,22,49,119" concept="1" />
+      <node id="7551988231309993646" at="49,119,50,22" concept="1" />
+      <node id="7551988231309995276" at="51,12,52,24" concept="1" />
+      <node id="4865790254797103294" at="53,5,54,0" concept="8" />
+      <node id="4132737653861533514" at="56,200,57,24" concept="1" />
+      <node id="4132737653861533515" at="57,24,58,91" concept="1" />
+      <node id="4132737653861533519" at="58,91,59,24" concept="1" />
+      <node id="4132737653861533529" at="60,14,61,91" concept="1" />
+      <node id="8118534740657855740" at="64,30,65,181" concept="1" />
+      <node id="8118534740657855740" at="70,0,71,0" concept="9" trace="IDestructiveOperation$SP" />
+      <node id="8118534740657855740" at="71,0,72,0" concept="9" trace="IPersistentWrite$Ac" />
+      <node id="8118534740657855740" at="72,0,73,0" concept="9" trace="IBinArithmetic$8B" />
+      <node id="8118534740657855740" at="73,0,74,0" concept="9" trace="ReversibleMacro$EH" />
+      <node id="8118534740657855740" at="74,0,75,0" concept="9" trace="TraceableConcept$L" />
+      <node id="8118534740657855740" at="78,0,79,0" concept="9" trace="disableStateSaving$rNjh" />
+      <node id="8118534740657855740" at="79,0,80,0" concept="9" trace="saveOldValue$BelL" />
+      <node id="8118534740657855740" at="80,0,81,0" concept="9" trace="isForward$pAg5" />
+      <node id="8118534740657855740" at="84,0,85,0" concept="9" trace="expr$YTeC" />
+      <node id="8118534740657855740" at="85,0,86,0" concept="9" trace="content$L7Vn" />
+      <node id="8118534740657855740" at="86,0,87,0" concept="9" trace="left$KPKR" />
+      <node id="8118534740657855740" at="87,0,88,0" concept="9" trace="right$KPZS" />
+      <node id="4132737653861533501" at="39,10,41,5" concept="0" />
+      <node id="7551988231309994519" at="51,10,53,5" concept="0" />
+      <node id="4132737653861533526" at="60,12,62,7" concept="0" />
+      <node id="1249544251952685597" at="30,0,33,5" concept="3" />
+      <node id="8118534740657855740" at="63,5,66,5" concept="3" />
+      <node id="4132737653861533437" at="34,0,41,5" concept="3" />
+      <node id="4132737653861533511" at="55,104,62,7" concept="3" />
+      <node id="7551988231299025924" at="54,0,63,5" concept="3" />
+      <node id="7551988231309984462" at="42,0,53,5" concept="3" />
+      <node id="8118534740657855740" at="21,0,68,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <scope id="1249544251952685599" at="31,104,32,13" />
+      <scope id="4132737653861533502" at="39,12,40,88" />
+      <scope id="7551988231309994520" at="51,12,52,24" />
+      <scope id="4132737653861533527" at="60,14,61,91" />
+      <scope id="8118534740657855740" at="64,30,65,181" />
+      <scope id="4132737653861533438" at="35,197,38,22" />
+      <scope id="7551988231309984464" at="43,112,46,22" />
+      <scope id="7551988231309992470" at="47,32,50,22" />
+      <scope id="4132737653861533512" at="56,200,59,24" />
+      <scope id="7551988231299025926" at="55,104,62,7" />
+      <scope id="8118534740657855740" at="22,54,66,5">
+        <var name="reversibilityNotNeeded" id="2439080454648889772" />
+        <var name="skipReverse" id="7551988231298990431" />
         <var name="tgs" id="8118534740657855740" />
       </scope>
-      <scope id="8118534740657855740" at="25,0,78,0">
+      <scope id="8118534740657855740" at="21,0,68,0">
         <var name="ctx" id="8118534740657855740" />
       </scope>
-      <unit id="8118534740657855740" at="79,0,83,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen$PROPS" />
-      <unit id="8118534740657855740" at="91,0,95,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen$LINKS" />
-      <unit id="8118534740657855740" at="84,0,90,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen$CONCEPTS" />
-      <unit id="8118534740657855740" at="24,0,96,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen" />
+      <unit id="8118534740657855740" at="77,0,82,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen$PROPS" />
+      <unit id="8118534740657855740" at="83,0,89,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen$LINKS" />
+      <unit id="8118534740657855740" at="69,0,76,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen$CONCEPTS" />
+      <unit id="8118534740657855740" at="20,0,90,0" name="ReversibleExpressions.textGen.BinaryExpression_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="8118534740657855740" at="24,50,25,46" concept="6" />

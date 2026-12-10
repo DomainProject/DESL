@@ -14,11 +14,13 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SConcept;
 
 public final class ReversibleFunctionCall__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x2e6ecb766f1587b4L, "ReversibleExpressions.structure.ReversibleFunctionCall");
@@ -37,6 +39,12 @@ public final class ReversibleFunctionCall__BehaviorDescriptor extends BaseBHDesc
     return SLinkOperations.getTarget(__thisNode__, LINKS.function$EyYZ);
   }
   /*package*/ static List<SNode> getFormals_id2TIMRpJob12(@NotNull SNode __thisNode__) {
+    {
+      final SNode prot = SLinkOperations.getTarget(__thisNode__, LINKS.function$EyYZ);
+      if (SNodeOperations.isInstanceOf(prot, CONCEPTS.FunctionProt$qt)) {
+        return SLinkOperations.getChildren(prot, LINKS.args$3Hkf);
+      }
+    }
     return SLinkOperations.getChildren(SLinkOperations.getTarget(__thisNode__, LINKS.function$EyYZ), LINKS.arguments$6da0);
   }
   /*package*/ static List<SNode> getActuals_id2TIMRpJodKn(@NotNull SNode __thisNode__) {
@@ -100,8 +108,13 @@ public final class ReversibleFunctionCall__BehaviorDescriptor extends BaseBHDesc
 
   private static final class LINKS {
     /*package*/ static final SReferenceLink function$EyYZ = MetaAdapterFactory.getReferenceLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x2e6ecb766f1587b4L, 0x2e6ecb766f15bfbaL, "function");
+    /*package*/ static final SContainmentLink args$3Hkf = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L, 0x323baccc1de47e48L, "args");
     /*package*/ static final SContainmentLink arguments$6da0 = MetaAdapterFactory.getContainmentLink(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x707ac195dd5d51f2L, 0x4f39f90935e92f45L, "arguments");
     /*package*/ static final SContainmentLink actuals$EywX = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x2e6ecb766f1587b4L, 0x2e6ecb766f15bfb8L, "actuals");
     /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SConcept FunctionProt$qt = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L, "DESL.structure.FunctionProt");
   }
 }

@@ -34,8 +34,9 @@ public final class AssignmentExpr__BehaviorDescriptor extends BaseBHDescriptor {
   public static final SMethod<Void> setSyntacticallyRightSideExpression_id4e6KBjFhve$ = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("setSyntacticallyRightSideExpression").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4865790254839624612L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
   public static final SMethod<Void> handleCopyPaste_id33MO5h9wdZT = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("handleCopyPaste").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3527110518613532665L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<String> getBaseName_id2vgMet5LndN = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getBaseName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2869013858268574579L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> lValueOf_id4o53lRl4DgN = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("lValueOf").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5045453654196393011L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isSideeffectFree_id6SENleF$SRD, getPriolevel_id5HxjapwgqKu, getLValue_id4e6KBjFhjRD, getRValue_id4e6KBjFhm$F, canPropagateUnmatchedParenthesisUp_id6mzZsELnszz, setSyntacticallyLeftSideExpression_id4e6KBjFhtFd, setSyntacticallyRightSideExpression_id4e6KBjFhve$, handleCopyPaste_id33MO5h9wdZT, getBaseName_id2vgMet5LndN);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isSideeffectFree_id6SENleF$SRD, getPriolevel_id5HxjapwgqKu, getLValue_id4e6KBjFhjRD, getRValue_id4e6KBjFhm$F, canPropagateUnmatchedParenthesisUp_id6mzZsELnszz, setSyntacticallyLeftSideExpression_id4e6KBjFhtFd, setSyntacticallyRightSideExpression_id4e6KBjFhve$, handleCopyPaste_id33MO5h9wdZT, getBaseName_id2vgMet5LndN, lValueOf_id4o53lRl4DgN);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -65,6 +66,9 @@ public final class AssignmentExpr__BehaviorDescriptor extends BaseBHDescriptor {
   }
   /*package*/ static String getBaseName_id2vgMet5LndN(@NotNull SNode __thisNode__) {
     return "assignment_var_";
+  }
+  /*package*/ static SNode lValueOf_id4o53lRl4DgN(@NotNull SNode __thisNode__) {
+    return SLinkOperations.getTarget(__thisNode__, LINKS.left$KPKR);
   }
 
   /*package*/ AssignmentExpr__BehaviorDescriptor() {
@@ -101,6 +105,8 @@ public final class AssignmentExpr__BehaviorDescriptor extends BaseBHDescriptor {
         return null;
       case 8:
         return (T) ((String) getBaseName_id2vgMet5LndN(node));
+      case 9:
+        return (T) ((SNode) lValueOf_id4o53lRl4DgN(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }

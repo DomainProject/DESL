@@ -54,37 +54,6 @@ public class typeof_ReversibleFunctionCall_InferenceRule extends AbstractInferen
           final int actualIndex = i;
           final boolean isLastOne = (actualIndex == 0);
 
-          {
-            final SNode actualType = typeCheckingContext.typeOf(ListSequence.fromList(actuals).getElement(actualIndex), "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "4038282106532667892", true);
-            typeCheckingContext.whenConcrete(actualType, () -> {
-              final SNode formal = ListSequence.fromList(formals).getElement(actualIndex);
-              final SNode actual = ListSequence.fromList(actuals).getElement(actualIndex);
-
-              if (!(SNodeOperations.isInstanceOf(actual, CONCEPTS.IRequiresTypeToBeInferred$3C))) {
-                if (!(typeCheckingContext.isSingleTypeComputation())) {
-                  {
-                    SNode _nodeToCheck_1029348928467 = actual;
-                    EquationInfo _info_12389875345 = new EquationInfo(_nodeToCheck_1029348928467, null, "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "9116549269032603465", 0, null);
-                    typeCheckingContext.createLessThanInequality((SNode) typeCheckingContext.typeOf(actual, "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "9116549269032603467", true), (SNode) typeCheckingContext.typeOf(formal, "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "9116549269032603470", true), true, true, _info_12389875345);
-                  }
-                }
-              }
-
-              // add when_concrete on the returnType after the last argument type is known
-              if (isLastOne) {
-                {
-                  final SNode returnType = typeCheckingContext.typeOf(ReversibleFunctionCall__BehaviorDescriptor.getReturnType_id2TIMRpJoBIg.invoke(call), "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "182845728207646093", true);
-                  typeCheckingContext.whenConcrete(returnType, () -> {
-                    {
-                      SNode _nodeToCheck_1029348928467 = call;
-                      EquationInfo _info_12389875345 = new EquationInfo(_nodeToCheck_1029348928467, null, "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "9116549269035493087", 0, null);
-                      typeCheckingContext.createGreaterThanInequality((SNode) typeCheckingContext.typeOf(_nodeToCheck_1029348928467, "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "9116549269035493090", true), (SNode) typeCheckingContext.getExpandedNode(returnType), false, true, _info_12389875345);
-                    }
-                  }, "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "182845728207645191", false, false);
-                }
-              }
-            }, "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "4038282106532667627", false, false);
-          }
         }
 
         for (int i = smaller - 1; i >= 0; i--) {

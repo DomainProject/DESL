@@ -72,10 +72,10 @@ public class CreateArray_TextGen extends TextGenDescriptorBase {
         tgs.append("));");
         tgs.newLine();
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(true, arrayName, SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ExpressionStatement$L7), ctx);
+        ReversibleStatementListUtils.stackStateHandling(true, arrayName, SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ExpressionStatement$L7), false, ctx);
       } else {
 
-        ReversibleStatementListUtils.stackStateHandling(false, arrayName, SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ExpressionStatement$L7), ctx);
+        ReversibleStatementListUtils.stackStateHandling(false, arrayName, SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3), SNodeOperations.cast(SNodeOperations.getParent(ctx.getPrimaryInput()), CONCEPTS.ExpressionStatement$L7), false, ctx);
         tgs.indent();
         tgs.append("rev_free_w(me, ");
         tgs.append(arrayName);

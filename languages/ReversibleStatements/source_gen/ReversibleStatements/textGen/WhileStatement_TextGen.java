@@ -72,7 +72,7 @@ public class WhileStatement_TextGen extends TextGenDescriptorBase {
       } else {
         tgs.indent();
       }
-      ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5), SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL), SNodeOperations.copyNode(SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3)), SNodeOperations.copyNode(ctx.getPrimaryInput()), ctx);
+      ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5), SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL), SNodeOperations.copyNode(SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3)), SNodeOperations.copyNode(ctx.getPrimaryInput()), false, ctx);
 
     } else {
 
@@ -80,7 +80,9 @@ public class WhileStatement_TextGen extends TextGenDescriptorBase {
       tgs.newLine();
 
       tgs.indent();
-      ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5), SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL), SNodeOperations.copyNode(SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3)), SNodeOperations.copyNode(ctx.getPrimaryInput()), ctx);
+      ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5), SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL), SNodeOperations.copyNode(SLinkOperations.getTarget(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), LINKS.type$sXU3)), SNodeOperations.copyNode(ctx.getPrimaryInput()), false, ctx);
+
+      ReversibleStatementListUtils.exitVarDeclaration(ctx.getPrimaryInput(), ctx);
 
       String iteratorName = "i_while_" + SNodeOperations.getIndexInParent(ctx.getPrimaryInput());
 
@@ -93,11 +95,17 @@ public class WhileStatement_TextGen extends TextGenDescriptorBase {
       tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL));
       tgs.append("; ");
       tgs.append(iteratorName);
-      tgs.append("++)");
+      tgs.append("++) {");
       tgs.newLine();
       tgs.indent();
-      tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$7sGD));
+      ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$7sGD), ctx);
 
+      tgs.indent();
+      ReversibleStatementListUtils.exitVarReset(ctx.getPrimaryInput(), ctx);
+
+      tgs.indent();
+      tgs.append("}");
+      tgs.newLine();
     }
 
 

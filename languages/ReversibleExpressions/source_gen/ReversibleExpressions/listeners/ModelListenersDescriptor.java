@@ -13,9 +13,8 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
-import jetbrains.mps.baseLanguage.logging.rt.LogContext;
-import ReversibleExpressions.behavior.IAssignmentLeftValue__BehaviorDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
+import ReversibleExpressions.behavior.IAssignmentLeftValue__BehaviorDescriptor;
 import ReversibleStatements.behavior.IReversibleLoop__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableReference__BehaviorDescriptor;
@@ -64,15 +63,15 @@ public class ModelListenersDescriptor implements IModelListenersDescriptor {
           final SNode destructiveOperation = instance;
           if (SNodeOperations.isInstanceOf(destructiveOperation, CONCEPTS.IDestructiveOperation$SP)) {
 
-            LogContext.with(ModelListenersDescriptor.class, null, null, null).info("Destructive operation");
-
+            if (SNodeOperations.isInstanceOf(child, CONCEPTS.LocalVarRef$O3)) {
+              SPropertyOperations.assign(instance, PROPS.skipStateSaving$3wRV, true);
+            }
 
             SLinkOperations.setTarget(SLinkOperations.getTarget(destructiveOperation, LINKS.supportVariable$WrxR), LINKS.type$sXU3, IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(child, CONCEPTS.IAssignmentLeftValue$l1)));
             SPropertyOperations.assign(destructiveOperation, PROPS.variableToSaveName$udlR, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(SNodeOperations.cast(child, CONCEPTS.IAssignmentLeftValue$l1)));
             if (isContainedInLoop) {
               IReversibleLoop__BehaviorDescriptor.updateAdditionalVariableType_id5wlskT_l0e7.invoke(loopAncestor, IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(child, CONCEPTS.IAssignmentLeftValue$l1)), SPropertyOperations.getString(destructiveOperation, PROPS.loopArrayName$wAd5));
             }
-
 
             SLinkOperations.setTarget(SLinkOperations.getTarget(destructiveOperation, LINKS.supportVariable$WrxR), LINKS.init$$i$n, SNodeOperations.copyNode(child));
           }
@@ -134,6 +133,7 @@ public class ModelListenersDescriptor implements IModelListenersDescriptor {
   }
 
   private static final class PROPS {
+    /*package*/ static final SProperty skipStateSaving$3wRV = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x75236ed53cd866f2L, "skipStateSaving");
     /*package*/ static final SProperty variableToSaveName$udlR = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, 0x1b427f2e4b08b057L, "variableToSaveName");
     /*package*/ static final SProperty loopArrayName$wAd5 = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x6337a44ca4f72dbfL, "loopArrayName");
   }

@@ -9,7 +9,6 @@
     <import index="mj1l" ref="r:c371cf98-dcc8-4a43-8eb8-8a8096de18b2(com.mbeddr.core.expressions.structure)" implicit="true" />
     <import index="ib4b" ref="r:539823a2-87c6-4a7e-abc8-d6fc586848eb(ReversibleExpressions.structure)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
-    <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
@@ -147,7 +146,7 @@
       <property role="IQ2ns" value="4422567906092916645" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="destVariable" />
-      <ref role="20lvS9" to="c4fa:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
+      <ref role="20lvS9" to="kmi:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
     </node>
     <node concept="PrWs8" id="7h503jfTBwg" role="PzmwI">
       <ref role="PrY4T" node="7h503jfTyeG" resolve="IGetFirstElementInCollection" />

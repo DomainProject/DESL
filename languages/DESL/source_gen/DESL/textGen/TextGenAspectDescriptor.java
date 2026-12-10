@@ -25,6 +25,8 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
   @Override
   public TextGenDescriptor getDescriptor(@NotNull SAbstractConcept concept) {
     switch (myIndex.index(concept)) {
+      case LanguageConceptSwitch.ABMInitSimulation:
+        return new ABMInitSimulation_TextGen();
       case LanguageConceptSwitch.ClassDefinition:
         return new ClassDefinition_TextGen();
       case LanguageConceptSwitch.CreateArray:

@@ -22,6 +22,7 @@
     <import index="o8zo" ref="r:314576fc-3aee-4386-a0a5-a38348ac317d(jetbrains.mps.scope)" />
     <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" />
     <import index="mhbf" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.model(MPS.OpenAPI/)" />
+    <import index="mj1t" ref="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)" />
     <import index="vs0r" ref="r:f7764ca4-8c75-4049-922b-08516400a727(com.mbeddr.core.base.structure)" />
     <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" />
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" />
@@ -332,7 +333,7 @@
     </language>
   </registry>
   <node concept="312cEu" id="0">
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <property role="TrG5h" value="AllocateStruct_Constraints" />
     <uo k="s:originTrace" v="n:2333498690086485584" />
     <node concept="3Tm1VV" id="1" role="1B3o_S">
@@ -4130,7 +4131,7 @@
     </node>
   </node>
   <node concept="312cEu" id="h5">
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <property role="TrG5h" value="NewStruct_Constraints" />
     <uo k="s:originTrace" v="n:3326094335675350371" />
     <node concept="3Tm1VV" id="h6" role="1B3o_S">
@@ -4868,7 +4869,7 @@
     </node>
   </node>
   <node concept="312cEu" id="kl">
-    <property role="3GE5qa" value="structManagement" />
+    <property role="3GE5qa" value="memManagement" />
     <property role="TrG5h" value="ReleaseStruct_Constraints" />
     <uo k="s:originTrace" v="n:713811912321759511" />
     <node concept="3Tm1VV" id="km" role="1B3o_S">
@@ -5725,30 +5726,59 @@
         <uo k="s:originTrace" v="n:5413024092817338507" />
         <node concept="3clFbF" id="o3" role="3cqZAp">
           <uo k="s:originTrace" v="n:5413024092817338816" />
-          <node concept="2OqwBi" id="o4" role="3clFbG">
-            <uo k="s:originTrace" v="n:8237807170236180709" />
-            <node concept="2OqwBi" id="o5" role="2Oq$k0">
-              <uo k="s:originTrace" v="n:8237807170236180710" />
-              <node concept="37vLTw" id="o7" role="2Oq$k0">
-                <ref role="3cqZAo" node="o0" resolve="parentNode" />
-                <uo k="s:originTrace" v="n:8237807170236180711" />
-              </node>
-              <node concept="2Xjw5R" id="o8" role="2OqNvi">
-                <uo k="s:originTrace" v="n:8237807170236180712" />
-                <node concept="1xMEDy" id="o9" role="1xVPHs">
-                  <uo k="s:originTrace" v="n:8237807170236180713" />
-                  <node concept="chp4Y" id="ob" role="ri$Ld">
-                    <ref role="cht4Q" to="w8o:5U1XgQxbKlv" resolve="ReversibleFunction" />
-                    <uo k="s:originTrace" v="n:5413024092900594705" />
+          <node concept="1Wc70l" id="o4" role="3clFbG">
+            <uo k="s:originTrace" v="n:1907097851799699669" />
+            <node concept="2OqwBi" id="o5" role="3uHU7w">
+              <uo k="s:originTrace" v="n:1907097851800032407" />
+              <node concept="2OqwBi" id="o7" role="2Oq$k0">
+                <uo k="s:originTrace" v="n:1907097851799766123" />
+                <node concept="37vLTw" id="o9" role="2Oq$k0">
+                  <ref role="3cqZAo" node="o0" resolve="parentNode" />
+                  <uo k="s:originTrace" v="n:1907097851799765236" />
+                </node>
+                <node concept="2Xjw5R" id="oa" role="2OqNvi">
+                  <uo k="s:originTrace" v="n:1907097851799832986" />
+                  <node concept="1xMEDy" id="ob" role="1xVPHs">
+                    <uo k="s:originTrace" v="n:1907097851799832988" />
+                    <node concept="chp4Y" id="od" role="ri$Ld">
+                      <ref role="cht4Q" to="mj1t:2mriF_PpuDu" resolve="ForEachItemInCollection" />
+                      <uo k="s:originTrace" v="n:1907097851800029412" />
+                    </node>
+                  </node>
+                  <node concept="1xIGOp" id="oc" role="1xVPHs">
+                    <uo k="s:originTrace" v="n:1907097851800167610" />
                   </node>
                 </node>
-                <node concept="1xIGOp" id="oa" role="1xVPHs">
-                  <uo k="s:originTrace" v="n:8237807170236180715" />
-                </node>
+              </node>
+              <node concept="3w_OXm" id="o8" role="2OqNvi">
+                <uo k="s:originTrace" v="n:1907097851800101488" />
               </node>
             </node>
-            <node concept="3x8VRR" id="o6" role="2OqNvi">
-              <uo k="s:originTrace" v="n:8237807170236180716" />
+            <node concept="2OqwBi" id="o6" role="3uHU7B">
+              <uo k="s:originTrace" v="n:8237807170236180709" />
+              <node concept="2OqwBi" id="oe" role="2Oq$k0">
+                <uo k="s:originTrace" v="n:8237807170236180710" />
+                <node concept="37vLTw" id="og" role="2Oq$k0">
+                  <ref role="3cqZAo" node="o0" resolve="parentNode" />
+                  <uo k="s:originTrace" v="n:8237807170236180711" />
+                </node>
+                <node concept="2Xjw5R" id="oh" role="2OqNvi">
+                  <uo k="s:originTrace" v="n:8237807170236180712" />
+                  <node concept="1xMEDy" id="oi" role="1xVPHs">
+                    <uo k="s:originTrace" v="n:8237807170236180713" />
+                    <node concept="chp4Y" id="ok" role="ri$Ld">
+                      <ref role="cht4Q" to="w8o:5U1XgQxbKlv" resolve="ReversibleFunction" />
+                      <uo k="s:originTrace" v="n:5413024092900594705" />
+                    </node>
+                  </node>
+                  <node concept="1xIGOp" id="oj" role="1xVPHs">
+                    <uo k="s:originTrace" v="n:8237807170236180715" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3x8VRR" id="of" role="2OqNvi">
+                <uo k="s:originTrace" v="n:8237807170236180716" />
+              </node>
             </node>
           </node>
         </node>
@@ -5756,7 +5786,7 @@
       <node concept="37vLTG" id="nZ" role="3clF46">
         <property role="TrG5h" value="node" />
         <uo k="s:originTrace" v="n:5413024092817338505" />
-        <node concept="3uibUv" id="oc" role="1tU5fm">
+        <node concept="3uibUv" id="ol" role="1tU5fm">
           <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
           <uo k="s:originTrace" v="n:5413024092817338505" />
         </node>
@@ -5764,7 +5794,7 @@
       <node concept="37vLTG" id="o0" role="3clF46">
         <property role="TrG5h" value="parentNode" />
         <uo k="s:originTrace" v="n:5413024092817338505" />
-        <node concept="3uibUv" id="od" role="1tU5fm">
+        <node concept="3uibUv" id="om" role="1tU5fm">
           <ref role="3uigEE" to="mhbf:~SNode" resolve="SNode" />
           <uo k="s:originTrace" v="n:5413024092817338505" />
         </node>
@@ -5772,7 +5802,7 @@
       <node concept="37vLTG" id="o1" role="3clF46">
         <property role="TrG5h" value="childConcept" />
         <uo k="s:originTrace" v="n:5413024092817338505" />
-        <node concept="3uibUv" id="oe" role="1tU5fm">
+        <node concept="3uibUv" id="on" role="1tU5fm">
           <ref role="3uigEE" to="c17a:~SAbstractConcept" resolve="SAbstractConcept" />
           <uo k="s:originTrace" v="n:5413024092817338505" />
         </node>
@@ -5780,7 +5810,7 @@
       <node concept="37vLTG" id="o2" role="3clF46">
         <property role="TrG5h" value="link" />
         <uo k="s:originTrace" v="n:5413024092817338505" />
-        <node concept="3uibUv" id="of" role="1tU5fm">
+        <node concept="3uibUv" id="oo" role="1tU5fm">
           <ref role="3uigEE" to="c17a:~SContainmentLink" resolve="SContainmentLink" />
           <uo k="s:originTrace" v="n:5413024092817338505" />
         </node>

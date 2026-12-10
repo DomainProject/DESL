@@ -1848,43 +1848,33 @@
       </scope>
     </file>
     <file name="check_LocalVariableDeclaration_NonTypesystemRule.java">
-      <node id="8925232076493334182" at="24,7,25,66" concept="6" />
-      <node id="8925232076493334182" at="25,66,26,342" concept="6" />
-      <node id="8925232076493264822" at="30,50,31,48" concept="7" />
-      <node id="8925232076493264822" at="33,68,34,102" concept="7" />
-      <node id="8925232076493264822" at="36,30,37,17" concept="7" />
-      <node id="8925232076493264822" at="41,0,42,0" concept="10" trace="ReversibleFunctionCall$TO" />
-      <node id="8925232076493264822" at="42,0,43,0" concept="10" trace="LocalVariableDeclaration$7E" />
-      <node id="8925232076493264822" at="20,0,22,0" concept="1" trace="check_LocalVariableDeclaration_NonTypesystemRule#()V" />
-      <node id="8925232076493264822" at="30,0,33,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8925232076493264822" at="33,0,36,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="8925232076493264822" at="36,0,39,0" concept="5" trace="overrides#()Z" />
-      <node id="8925232076493334182" at="23,155,27,7" concept="0" />
-      <node id="8925232076493265099" at="22,116,28,5" concept="4" />
-      <node id="8925232076493264822" at="22,0,30,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
-      <scope id="8925232076493264822" at="20,61,20,61" />
-      <scope id="8925232076493264822" at="30,50,31,48" />
-      <scope id="8925232076493264822" at="33,68,34,102" />
-      <scope id="8925232076493264822" at="36,30,37,17" />
-      <scope id="8925232076493264822" at="20,0,22,0" />
-      <scope id="8925232076493334182" at="24,7,26,342">
-        <var name="_reporter_2309309498" id="8925232076493334182" />
-        <var name="errorTarget" id="8925232076493334182" />
-      </scope>
-      <scope id="8925232076493264822" at="30,0,33,0" />
-      <scope id="8925232076493264822" at="33,0,36,0">
-        <var name="argument" id="8925232076493264822" />
-      </scope>
-      <scope id="8925232076493264822" at="36,0,39,0" />
-      <scope id="8925232076493265101" at="23,155,27,7" />
-      <scope id="8925232076493264823" at="22,116,28,5" />
-      <scope id="8925232076493264822" at="22,0,30,0">
+      <node id="8925232076493264822" at="19,50,20,48" concept="7" />
+      <node id="8925232076493264822" at="22,68,23,102" concept="7" />
+      <node id="8925232076493264822" at="25,30,26,17" concept="7" />
+      <node id="8925232076493264822" at="30,0,31,0" concept="10" trace="LocalVariableDeclaration$7E" />
+      <node id="8925232076493264822" at="15,0,17,0" concept="1" trace="check_LocalVariableDeclaration_NonTypesystemRule#()V" />
+      <node id="8925232076493264822" at="17,0,19,0" concept="5" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="8925232076493264822" at="19,0,22,0" concept="5" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8925232076493264822" at="22,0,25,0" concept="5" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="8925232076493264822" at="25,0,28,0" concept="5" trace="overrides#()Z" />
+      <scope id="8925232076493264822" at="15,61,15,61" />
+      <scope id="8925232076493264823" at="17,116,17,116" />
+      <scope id="8925232076493264822" at="19,50,20,48" />
+      <scope id="8925232076493264822" at="22,68,23,102" />
+      <scope id="8925232076493264822" at="25,30,26,17" />
+      <scope id="8925232076493264822" at="15,0,17,0" />
+      <scope id="8925232076493264822" at="17,0,19,0">
         <var name="lvd" id="8925232076493264822" />
         <var name="status" id="8925232076493264822" />
         <var name="typeCheckingContext" id="8925232076493264822" />
       </scope>
-      <unit id="8925232076493264822" at="40,0,44,0" name="ReversibleStatements.typesystem.check_LocalVariableDeclaration_NonTypesystemRule$CONCEPTS" />
-      <unit id="8925232076493264822" at="19,0,45,0" name="ReversibleStatements.typesystem.check_LocalVariableDeclaration_NonTypesystemRule" />
+      <scope id="8925232076493264822" at="19,0,22,0" />
+      <scope id="8925232076493264822" at="22,0,25,0">
+        <var name="argument" id="8925232076493264822" />
+      </scope>
+      <scope id="8925232076493264822" at="25,0,28,0" />
+      <unit id="8925232076493264822" at="29,0,32,0" name="ReversibleStatements.typesystem.check_LocalVariableDeclaration_NonTypesystemRule$CONCEPTS" />
+      <unit id="8925232076493264822" at="14,0,33,0" name="ReversibleStatements.typesystem.check_LocalVariableDeclaration_NonTypesystemRule" />
     </file>
   </root>
 </debug-info>

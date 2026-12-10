@@ -20,6 +20,7 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="vs0r" ref="r:f7764ca4-8c75-4049-922b-08516400a727(com.mbeddr.core.base.structure)" />
     <import index="w8o" ref="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)" implicit="true" />
+    <import index="r4ju" ref="r:b9d4912c-8e8b-4f1b-b887-99265d0b4cdb(DESL.editor)" implicit="true" />
     <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
   </imports>
@@ -38,7 +39,6 @@
         <child id="1140524464359" name="emptyCellModel" index="2czzBI" />
       </concept>
       <concept id="1106270549637" name="jetbrains.mps.lang.editor.structure.CellLayout_Horizontal" flags="nn" index="2iRfu4" />
-      <concept id="1106270571710" name="jetbrains.mps.lang.editor.structure.CellLayout_Vertical" flags="nn" index="2iRkQZ" />
       <concept id="1237303669825" name="jetbrains.mps.lang.editor.structure.CellLayout_Indent" flags="nn" index="l2Vlx" />
       <concept id="1237308012275" name="jetbrains.mps.lang.editor.structure.IndentLayoutNewLineStyleClassItem" flags="ln" index="ljvvj" />
       <concept id="1237375020029" name="jetbrains.mps.lang.editor.structure.IndentLayoutNewLineChildrenStyleClassItem" flags="ln" index="pj6Ft" />
@@ -169,17 +169,6 @@
       </concept>
       <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
     </language>
-    <language id="602c36ad-cc55-47ff-8c40-73d7f12f035c" name="jetbrains.mps.lang.editor.forms">
-      <concept id="312429380032619384" name="jetbrains.mps.lang.editor.forms.structure.CellModel_Checkbox" flags="ng" index="2yq9I_">
-        <reference id="3696012239575138271" name="propertyDeclaration" index="225u1j" />
-        <child id="8215612579904156902" name="label" index="2fqkNU" />
-        <child id="1340057216891284122" name="ui" index="1563LE" />
-      </concept>
-      <concept id="1340057216891283515" name="jetbrains.mps.lang.editor.forms.structure.CheckboxUI_Text" flags="ng" index="1563Vb">
-        <property id="1340057216891283520" name="falseText" index="1563UK" />
-        <property id="1340057216891283518" name="trueText" index="1563Ve" />
-      </concept>
-    </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="4705942098322609812" name="jetbrains.mps.lang.smodel.structure.EnumMember_IsOperation" flags="ng" index="21noJN">
         <child id="4705942098322609813" name="member" index="21noJM" />
@@ -216,37 +205,28 @@
   </registry>
   <node concept="24kQdi" id="5U1XgQxe2uo">
     <ref role="1XX52x" to="w8o:5U1XgQxbKlv" resolve="ReversibleFunction" />
-    <node concept="3EZMnI" id="5U1XgQxe2uq" role="2wV5jI">
-      <node concept="2yq9I_" id="2TIMRpJEmm2" role="3EZMnx">
-        <ref role="225u1j" to="w8o:2XBKnohik4U" resolve="expand" />
-        <node concept="1563Vb" id="2TIMRpJEmm4" role="1563LE">
-          <property role="1563UK" value="[ ]" />
-          <property role="1563Ve" value="[x]" />
-        </node>
-        <node concept="3F0ifn" id="2TIMRpJEmm5" role="2fqkNU">
-          <property role="3F0ifm" value="Create Reversed Function" />
-        </node>
+    <node concept="3EZMnI" id="6Q7bJ$$mU2H" role="2wV5jI">
+      <property role="S$Qs1" value="false" />
+      <node concept="3F0ifn" id="5c9I0O1RbZ$" role="3EZMnx">
+        <property role="3F0ifm" value="reversible" />
+        <ref role="1k5W1q" to="r4ju:2R3DD23u1NA" resolve="Keyword" />
       </node>
-      <node concept="2iRkQZ" id="5U1XgQxe2ur" role="2iSdaV" />
-      <node concept="3EZMnI" id="6Q7bJ$$mU2H" role="3EZMnx">
-        <property role="S$Qs1" value="false" />
-        <node concept="PMmxH" id="6Q7bJ$$mU2M" role="3EZMnx">
-          <ref role="PMmxG" node="5U1XgQzF6wq" resolve="revFunctionSignature" />
-        </node>
-        <node concept="3F1sOY" id="6iIoqg1xKSY" role="3EZMnx">
-          <ref role="1NtTu8" to="w8o:5U1XgQxbRAA" resolve="revBody" />
-          <ref role="1ERwB7" to="cl6c:3b1kLoLNYfJ" resolve="deleteFunction" />
-          <node concept="VPM3Z" id="2I09F8VKxA6" role="3F10Kt">
-            <property role="VOm3f" value="false" />
-          </node>
-          <node concept="ljvvj" id="7apEgWbIFgk" role="3F10Kt">
-            <property role="VOm3f" value="true" />
-          </node>
-        </node>
-        <node concept="l2Vlx" id="7apEgWbIFgl" role="2iSdaV" />
-        <node concept="VPM3Z" id="s0$Uf$vorV" role="3F10Kt">
+      <node concept="PMmxH" id="6Q7bJ$$mU2M" role="3EZMnx">
+        <ref role="PMmxG" node="5U1XgQzF6wq" resolve="revFunctionSignature" />
+      </node>
+      <node concept="3F1sOY" id="6iIoqg1xKSY" role="3EZMnx">
+        <ref role="1NtTu8" to="w8o:5U1XgQxbRAA" resolve="revBody" />
+        <ref role="1ERwB7" to="cl6c:3b1kLoLNYfJ" resolve="deleteFunction" />
+        <node concept="VPM3Z" id="2I09F8VKxA6" role="3F10Kt">
           <property role="VOm3f" value="false" />
         </node>
+        <node concept="ljvvj" id="7apEgWbIFgk" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="l2Vlx" id="7apEgWbIFgl" role="2iSdaV" />
+      <node concept="VPM3Z" id="s0$Uf$vorV" role="3F10Kt">
+        <property role="VOm3f" value="false" />
       </node>
     </node>
   </node>

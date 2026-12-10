@@ -4,15 +4,19 @@ package ReversibleStatements.structure;
 
 import jetbrains.mps.smodel.runtime.BaseStructureAspectDescriptor;
 import jetbrains.mps.smodel.runtime.ConceptDescriptor;
+import jetbrains.mps.smodel.runtime.EnumerationDescriptor;
 import java.util.Collection;
 import java.util.Arrays;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.smodel.adapter.ids.SConceptId;
+import jetbrains.mps.smodel.runtime.DataTypeDescriptor;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import jetbrains.mps.smodel.runtime.impl.ConceptDescriptorBuilder2;
 import jetbrains.mps.smodel.adapter.ids.PrimitiveTypeId;
+import jetbrains.mps.smodel.adapter.ids.MetaIdFactory;
 
 public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
+  /*package*/ final ConceptDescriptor myConceptAbortStatement = createDescriptorForAbortStatement();
   /*package*/ final ConceptDescriptor myConceptAbstractItem = createDescriptorForAbstractItem();
   /*package*/ final ConceptDescriptor myConceptAllocateStruct = createDescriptorForAllocateStruct();
   /*package*/ final ConceptDescriptor myConceptAnyNodeItem = createDescriptorForAnyNodeItem();
@@ -58,6 +62,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptIReversibleStatement = createDescriptorForIReversibleStatement();
   /*package*/ final ConceptDescriptor myConceptIStatmentListContainer = createDescriptorForIStatmentListContainer();
   /*package*/ final ConceptDescriptor myConceptIStructuredInitExpression = createDescriptorForIStructuredInitExpression();
+  /*package*/ final ConceptDescriptor myConceptITerminateExecution = createDescriptorForITerminateExecution();
   /*package*/ final ConceptDescriptor myConceptITypeContainingType = createDescriptorForITypeContainingType();
   /*package*/ final ConceptDescriptor myConceptIValueLike = createDescriptorForIValueLike();
   /*package*/ final ConceptDescriptor myConceptIfStatement = createDescriptorForIfStatement();
@@ -67,10 +72,14 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptLocalVariableDeclaration = createDescriptorForLocalVariableDeclaration();
   /*package*/ final ConceptDescriptor myConceptLogStatement = createDescriptorForLogStatement();
   /*package*/ final ConceptDescriptor myConceptMemcpy = createDescriptorForMemcpy();
+  /*package*/ final ConceptDescriptor myConceptMemmove = createDescriptorForMemmove();
   /*package*/ final ConceptDescriptor myConceptNewStruct = createDescriptorForNewStruct();
   /*package*/ final ConceptDescriptor myConceptNotParsedStatement = createDescriptorForNotParsedStatement();
   /*package*/ final ConceptDescriptor myConceptPragmaStatement = createDescriptorForPragmaStatement();
   /*package*/ final ConceptDescriptor myConceptPrefix = createDescriptorForPrefix();
+  /*package*/ final ConceptDescriptor myConceptPrintfFormatString = createDescriptorForPrintfFormatString();
+  /*package*/ final ConceptDescriptor myConceptPrintfStatement = createDescriptorForPrintfStatement();
+  /*package*/ final ConceptDescriptor myConceptReallocate = createDescriptorForReallocate();
   /*package*/ final ConceptDescriptor myConceptReleaseStruct = createDescriptorForReleaseStruct();
   /*package*/ final ConceptDescriptor myConceptReturnStatement = createDescriptorForReturnStatement();
   /*package*/ final ConceptDescriptor myConceptReversibleStatement = createDescriptorForReversibleStatement();
@@ -82,6 +91,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptSwitchStatement = createDescriptorForSwitchStatement();
   /*package*/ final ConceptDescriptor myConceptWaitBusy = createDescriptorForWaitBusy();
   /*package*/ final ConceptDescriptor myConceptWhileStatement = createDescriptorForWhileStatement();
+  /*package*/ final EnumerationDescriptor myEnumerationLVDKind = new EnumerationDescriptor_LVDKind();
+  /*package*/ final EnumerationDescriptor myEnumerationLVDRole = new EnumerationDescriptor_LVDRole();
   private final LanguageConceptSwitch myIndexSwitch;
 
   public StructureAspectDescriptor() {
@@ -98,22 +109,24 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     deps.extendedLanguage(0xd4280a54f6df4383L, 0xaa41d1b2bffa7eb1L, "com.mbeddr.core.base");
     deps.extendedLanguage(0xc4765525912b41b9L, 0xace4ce3b88117666L, "DESL");
     deps.extendedLanguage(0x9ded098bad6a4657L, 0xbfd948636cfe8bc3L, "jetbrains.mps.lang.traceable");
-    deps.aggregatedLanguage(0x61c69711ed614850L, 0x81d97714ff227fb0L, "com.mbeddr.core.expressions");
-    deps.aggregatedLanguage(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, "jetbrains.mps.lang.core");
-    deps.aggregatedLanguage(0xd4280a54f6df4383L, 0xaa41d1b2bffa7eb1L, "com.mbeddr.core.base");
     deps.aggregatedLanguage(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, "ReversibleExpressions");
+    deps.aggregatedLanguage(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, "jetbrains.mps.lang.core");
+    deps.aggregatedLanguage(0x61c69711ed614850L, 0x81d97714ff227fb0L, "com.mbeddr.core.expressions");
+    deps.aggregatedLanguage(0xd4280a54f6df4383L, 0xaa41d1b2bffa7eb1L, "com.mbeddr.core.base");
     deps.aggregatedLanguage(0xa9d696470840491eL, 0xbf392eb0805d2011L, "com.mbeddr.core.statements");
   }
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptAbstractItem, myConceptAllocateStruct, myConceptAnyNodeItem, myConceptArbitraryFunctionCall, myConceptArbitraryTextAttributePrefix, myConceptArbitraryTextExpression, myConceptArbitraryTextItem, myConceptArbitraryTextType, myConceptArgumentRef, myConceptBreakStatement, myConceptCheckpointLocalVarRef, myConceptCommentStatement, myConceptCommentedElseIfPart, myConceptCommentedElsePart, myConceptCommentedStatement, myConceptCommentedSwitchMember, myConceptContinueStatement, myConceptDesignatedInitializer, myConceptDoWhileStatement, myConceptElseIfPart, myConceptElsePart, myConceptEmptyStatement, myConceptExpressionStatement, myConceptForStatement, myConceptForVarDecl, myConceptForVarRef, myConceptIAllocationVariable, myConceptIAllowsIncompleteTypes, myConceptIBreakContainer, myConceptICFGNode, myConceptICFGRelevantNode, myConceptICanBeStoredInRegister, myConceptIDefineStateSaving, myConceptIForLike, myConceptIHasPrefixes, myConceptIIndependentInitExpression, myConceptIInitAwareType, myConceptIInterruptExecution, myConceptILocalVarScopeProvider, myConceptILoopStatement, myConceptIReversible, myConceptIReversibleLoop, myConceptIReversibleStatement, myConceptIStatmentListContainer, myConceptIStructuredInitExpression, myConceptITypeContainingType, myConceptIValueLike, myConceptIfStatement, myConceptInitExpression, myConceptIterator, myConceptLocalVarRef, myConceptLocalVariableDeclaration, myConceptLogStatement, myConceptMemcpy, myConceptNewStruct, myConceptNotParsedStatement, myConceptPragmaStatement, myConceptPrefix, myConceptReleaseStruct, myConceptReturnStatement, myConceptReversibleStatement, myConceptReversibleStatementList, myConceptSimpleAttributePrefix, myConceptSwitchCase, myConceptSwitchDefault, myConceptSwitchMember, myConceptSwitchStatement, myConceptWaitBusy, myConceptWhileStatement);
+    return Arrays.asList(myConceptAbortStatement, myConceptAbstractItem, myConceptAllocateStruct, myConceptAnyNodeItem, myConceptArbitraryFunctionCall, myConceptArbitraryTextAttributePrefix, myConceptArbitraryTextExpression, myConceptArbitraryTextItem, myConceptArbitraryTextType, myConceptArgumentRef, myConceptBreakStatement, myConceptCheckpointLocalVarRef, myConceptCommentStatement, myConceptCommentedElseIfPart, myConceptCommentedElsePart, myConceptCommentedStatement, myConceptCommentedSwitchMember, myConceptContinueStatement, myConceptDesignatedInitializer, myConceptDoWhileStatement, myConceptElseIfPart, myConceptElsePart, myConceptEmptyStatement, myConceptExpressionStatement, myConceptForStatement, myConceptForVarDecl, myConceptForVarRef, myConceptIAllocationVariable, myConceptIAllowsIncompleteTypes, myConceptIBreakContainer, myConceptICFGNode, myConceptICFGRelevantNode, myConceptICanBeStoredInRegister, myConceptIDefineStateSaving, myConceptIForLike, myConceptIHasPrefixes, myConceptIIndependentInitExpression, myConceptIInitAwareType, myConceptIInterruptExecution, myConceptILocalVarScopeProvider, myConceptILoopStatement, myConceptIReversible, myConceptIReversibleLoop, myConceptIReversibleStatement, myConceptIStatmentListContainer, myConceptIStructuredInitExpression, myConceptITerminateExecution, myConceptITypeContainingType, myConceptIValueLike, myConceptIfStatement, myConceptInitExpression, myConceptIterator, myConceptLocalVarRef, myConceptLocalVariableDeclaration, myConceptLogStatement, myConceptMemcpy, myConceptMemmove, myConceptNewStruct, myConceptNotParsedStatement, myConceptPragmaStatement, myConceptPrefix, myConceptPrintfFormatString, myConceptPrintfStatement, myConceptReallocate, myConceptReleaseStruct, myConceptReturnStatement, myConceptReversibleStatement, myConceptReversibleStatementList, myConceptSimpleAttributePrefix, myConceptSwitchCase, myConceptSwitchDefault, myConceptSwitchMember, myConceptSwitchStatement, myConceptWaitBusy, myConceptWhileStatement);
   }
 
   @Override
   @Nullable
   public ConceptDescriptor getDescriptor(SConceptId id) {
     switch (myIndexSwitch.index(id)) {
+      case LanguageConceptSwitch.AbortStatement:
+        return myConceptAbortStatement;
       case LanguageConceptSwitch.AbstractItem:
         return myConceptAbstractItem;
       case LanguageConceptSwitch.AllocateStruct:
@@ -204,6 +217,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptIStatmentListContainer;
       case LanguageConceptSwitch.IStructuredInitExpression:
         return myConceptIStructuredInitExpression;
+      case LanguageConceptSwitch.ITerminateExecution:
+        return myConceptITerminateExecution;
       case LanguageConceptSwitch.ITypeContainingType:
         return myConceptITypeContainingType;
       case LanguageConceptSwitch.IValueLike:
@@ -222,6 +237,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptLogStatement;
       case LanguageConceptSwitch.Memcpy:
         return myConceptMemcpy;
+      case LanguageConceptSwitch.Memmove:
+        return myConceptMemmove;
       case LanguageConceptSwitch.NewStruct:
         return myConceptNewStruct;
       case LanguageConceptSwitch.NotParsedStatement:
@@ -230,6 +247,12 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptPragmaStatement;
       case LanguageConceptSwitch.Prefix:
         return myConceptPrefix;
+      case LanguageConceptSwitch.PrintfFormatString:
+        return myConceptPrintfFormatString;
+      case LanguageConceptSwitch.PrintfStatement:
+        return myConceptPrintfStatement;
+      case LanguageConceptSwitch.Reallocate:
+        return myConceptReallocate;
       case LanguageConceptSwitch.ReleaseStruct:
         return myConceptReleaseStruct;
       case LanguageConceptSwitch.ReturnStatement:
@@ -257,11 +280,26 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     }
   }
 
+  @Override
+  public Collection<DataTypeDescriptor> getDataTypeDescriptors() {
+    return Arrays.asList(myEnumerationLVDKind, myEnumerationLVDRole);
+  }
 
   /*package*/ int internalIndex(SAbstractConcept c) {
     return myIndexSwitch.index(c);
   }
 
+  private static ConceptDescriptor createDescriptorForAbortStatement() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "AbortStatement", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x118621707f5ae57eL);
+    b.class_(false, false, false);
+    // extends: ReversibleStatements.structure.ReversibleStatement
+    b.super_(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L);
+    b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x118621707f6eba95L);
+    b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/1262733512580719998");
+    b.version(3);
+    b.alias("abort");
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForAbstractItem() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "AbstractItem", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0xa59139396a1f537L);
     b.class_(false, true, false);
@@ -278,7 +316,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x75236ed53aed8fbcL);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/5694007667320772825");
     b.version(3);
-    b.aggregate("sizeOf", 0x226c7bb9b4153dbfL).target(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("2480493532294757823").done();
+    b.aggregate("sizeOf", 0x226c7bb9b4153dbfL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("2480493532294757823").done();
     b.alias("allocate");
     return b.create();
   }
@@ -473,9 +511,9 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x7525a1fdf25d507dL);
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1d0c3765e2e2fcf8L);
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x7b54acc4750283c3L);
+    b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/8441331188640899788");
     b.version(3);
-    b.aggregate("condition", 0x7525a1fdf25de2cdL).target(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("8441331188640899789").done();
     b.aggregate("body", 0x7525a1fdf25de2ceL).target(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L).optional(false).ordered(true).multiple(false).origin("8441331188640899790").done();
     b.alias("do");
     return b.create();
@@ -681,8 +719,12 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   private static ConceptDescriptor createDescriptorForIReversibleLoop() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "IReversibleLoop", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L);
     b.interface_();
+    b.parent(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L);
+    b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/7149363582556290548");
     b.version(3);
+    b.property("hasReturnInside", 0x28640ed1578ffc81L).type(PrimitiveTypeId.BOOLEAN).origin("2910467551468190849").done();
+    b.property("iterationCounterVarName", 0x28640ed159e86601L).type(PrimitiveTypeId.STRING).origin("2910467551507539457").done();
     b.aggregate("additionalVariables", 0x6337a44ca461be00L).target(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad96e6L).optional(true).ordered(true).multiple(true).origin("7149363582556290560").done();
     b.aggregate("condition", 0x64ae61a401870e43L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("7254843406768606787").done();
     return b.create();
@@ -693,6 +735,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/6343787690397967186");
     b.version(3);
+    b.property("returnsBefore", 0x28640ed157b22025L).type(PrimitiveTypeId.INTEGER).origin("2910467551470428197").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForIStatmentListContainer() {
@@ -708,6 +751,13 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x479c34ecb3e934c3L);
     b.parent(0xd4280a54f6df4383L, 0xaa41d1b2bffa7eb1L, 0x3588b64556af2180L);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/4115720392370607692");
+    b.version(3);
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForITerminateExecution() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "ITerminateExecution", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x118621707f6eba95L);
+    b.interface_();
+    b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/1262733512582019733");
     b.version(3);
     return b.create();
   }
@@ -793,6 +843,9 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     b.property("static", 0x394f433631987f7eL).type(PrimitiveTypeId.BOOLEAN).origin("4129593283361406846").done();
     b.property("extern", 0x706f9277156aec25L).type(PrimitiveTypeId.BOOLEAN).origin("8101855294820903973").done();
+    b.property("needed", 0xe267c28f30698a2L).type(PrimitiveTypeId.BOOLEAN).origin("1019638880963827874").done();
+    b.property("kind", 0xe267c28f31b6a90L).type(MetaIdFactory.dataTypeId(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0xe267c28f30a8fdbL)).origin("1019638880965192336").done();
+    b.property("role", 0xe267c28f3fb9287L).type(MetaIdFactory.dataTypeId(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0xe267c28f3f2a644L)).origin("1019638880979882631").done();
     b.aggregate("init", 0x3a16e3a9c7ae01f7L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("4185783222026502647").done();
     b.alias("local var");
     return b.create();
@@ -820,6 +873,20 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.aggregate("destination", 0x1870bf924e7cebcfL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("1761118089404804047").done();
     b.aggregate("size", 0x1870bf924e81d55aL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("1761118089405125978").done();
     b.alias("memcpy");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForMemmove() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "Memmove", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x43a97382a6d345f7L);
+    b.class_(false, false, false);
+    // extends: ReversibleStatements.structure.ReversibleStatement
+    b.super_(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L);
+    b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x75236ed53aed8fbcL);
+    b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/4875555076587079159");
+    b.version(3);
+    b.aggregate("dest", 0x43a97382a6fceecdL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("4875555076589809357").done();
+    b.aggregate("src", 0x43a97382a705db0eL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("4875555076590394126").done();
+    b.aggregate("count", 0x43a97382a705db0fL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("4875555076590394127").done();
+    b.alias("memmove");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForNewStruct() {
@@ -861,6 +928,39 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     return b.create();
   }
+  private static ConceptDescriptor createDescriptorForPrintfFormatString() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "PrintfFormatString", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1a28291dd09636b7L);
+    b.class_(false, false, false);
+    b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/1884801652084848311");
+    b.version(3);
+    b.property("string", 0x1a28291dd09c298cL).type(PrimitiveTypeId.STRING).origin("1884801652085238156").done();
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForPrintfStatement() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "PrintfStatement", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1a28291dca69be2eL);
+    b.class_(false, false, false);
+    // extends: ReversibleStatements.structure.ReversibleStatement
+    b.super_(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L);
+    b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/1884801651981270574");
+    b.version(3);
+    b.aggregate("format", 0x1a28291dcb7a4957L).target(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1a28291dd09636b7L).optional(false).ordered(true).multiple(false).origin("1884801651999131991").done();
+    b.aggregate("arguments", 0x1a28291dca75a3d8L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(true).origin("1884801651982050264").done();
+    b.alias("printf");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForReallocate() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "Reallocate", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x43a97382a5a287edL);
+    b.class_(false, false, false);
+    // extends: ReversibleStatements.structure.ReversibleStatement
+    b.super_(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L);
+    b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7af97dfb35e0fee8L);
+    b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x75236ed53aed8fbcL);
+    b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/4875555076567107565");
+    b.version(3);
+    b.aggregate("newSize", 0x43a97382a5b4606bL).target(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("4875555076568277099").done();
+    b.alias("reallocate");
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForReleaseStruct() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "ReleaseStruct", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L);
     b.class_(false, false, false);
@@ -882,6 +982,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4a242d922b7ddf12L);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/5413024092817285035");
     b.version(3);
+    b.property("id", 0x28640ed1566fb192L).type(PrimitiveTypeId.INTEGER).origin("2910467551449297298").done();
     b.aggregate("expression", 0x4b1eecbba5015faeL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("5413024092817285038").done();
     b.alias("return");
     return b.create();
@@ -897,6 +998,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/4185783222026464515");
     b.version(3);
+    b.property("disableInversion", 0x7adcf937b1f99471L).type(PrimitiveTypeId.BOOLEAN).origin("8853224985107993713").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForReversibleStatementList() {
@@ -995,7 +1097,6 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1d0c3765e2e2fcf8L);
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5f5c402aa7667ef3L);
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x7b54acc4750283c3L);
-    b.parent(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L);
     b.parent(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/8441331188640771826");
     b.version(3);

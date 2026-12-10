@@ -58,6 +58,7 @@ public class GenericMemberRef_Constraints extends BaseConstraintsDescriptor {
 
           if (SNodeOperations.isInstanceOf(enclosingNode, CONCEPTS.GenericDotExpression$ia)) {
             SNode en = SNodeOperations.cast(enclosingNode, CONCEPTS.GenericDotExpression$ia);
+
             SNode ct = TypecheckingFacade.getFromContext().getTypeOf(SLinkOperations.getTarget(en, LINKS.expression$HKAI));
 
             {
@@ -78,10 +79,35 @@ public class GenericMemberRef_Constraints extends BaseConstraintsDescriptor {
               }
             }
 
+            {
+              final SNode aae = SLinkOperations.getTarget(en, LINKS.expression$HKAI);
+              if (SNodeOperations.isInstanceOf(aae, CONCEPTS.ArrayAccessExpression$xX)) {
+                {
+                  final SNode varRef = SLinkOperations.getTarget(aae, LINKS.expression$HKAI);
+                  if (SNodeOperations.isInstanceOf(varRef, CONCEPTS.IVariableReference$Kb)) {
+                    ct = IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef));
+                  }
+                }
+                {
+                  final SNode gde = SLinkOperations.getTarget(aae, LINKS.expression$HKAI);
+                  if (SNodeOperations.isInstanceOf(gde, CONCEPTS.GenericDotExpression$ia)) {
+                    {
+                      final SNode gmr = SLinkOperations.getTarget(gde, LINKS.target$xbCZ);
+                      if (SNodeOperations.isInstanceOf(gmr, CONCEPTS.GenericMemberRef$Ue)) {
+                        ct = SLinkOperations.getTarget(SLinkOperations.getTarget(gmr, LINKS.member$gCRV), LINKS.type$sXU3);
+                      }
+                    }
+                  }
+                }
+              }
+            }
+
             if (SNodeOperations.isInstanceOf(ct, CONCEPTS.SUType$qX)) {
               ListSequence.fromList(res).addSequence(ListSequence.fromList(SUDeclaration__BehaviorDescriptor.membersIncludingTransparent_id7TdHRrCpjWZ.invoke(SUType__BehaviorDescriptor.getSUDeclaration_id3bHYGwztGSo.invoke(SNodeOperations.cast(ct, CONCEPTS.SUType$qX)))));
             } else if (SNodeOperations.isInstanceOf(ct, CONCEPTS.PointerType$HX) && SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SNodeOperations.cast(ct, CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.SUType$qX)) {
               ListSequence.fromList(res).addSequence(ListSequence.fromList(SUDeclaration__BehaviorDescriptor.membersIncludingTransparent_id7TdHRrCpjWZ.invoke(SUType__BehaviorDescriptor.getSUDeclaration_id3bHYGwztGSo.invoke(SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(ct, CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.SUType$qX)))));
+            } else if (SNodeOperations.isInstanceOf(ct, CONCEPTS.ArrayType$WW) && SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SNodeOperations.cast(ct, CONCEPTS.ArrayType$WW), LINKS.baseType$zMGV), CONCEPTS.SUType$qX)) {
+              ListSequence.fromList(res).addSequence(ListSequence.fromList(SUDeclaration__BehaviorDescriptor.membersIncludingTransparent_id7TdHRrCpjWZ.invoke(SUType__BehaviorDescriptor.getSUDeclaration_id3bHYGwztGSo.invoke(SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(ct, CONCEPTS.ArrayType$WW), LINKS.baseType$zMGV), CONCEPTS.SUType$qX)))));
             }
           }
           return new NamedElementsScope(ListSequence.fromList(res).where((it) -> !(SPropertyOperations.getBoolean(it, PROPS.transparent$YPca))));
@@ -94,8 +120,10 @@ public class GenericMemberRef_Constraints extends BaseConstraintsDescriptor {
     /*package*/ static final SConcept GenericMemberRef$Ue = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4f5d78b09e1b9a5fL, "ReversibleExpressions.structure.GenericMemberRef");
     /*package*/ static final SConcept GenericDotExpression$ia = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x401df715da462c0cL, "ReversibleExpressions.structure.GenericDotExpression");
     /*package*/ static final SInterfaceConcept IVariableReference$Kb = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1c69b376a2dab98aL, "ReversibleExpressions.structure.IVariableReference");
+    /*package*/ static final SConcept ArrayAccessExpression$xX = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4f5d78b09fe52de9L, "ReversibleExpressions.structure.ArrayAccessExpression");
     /*package*/ static final SConcept SUType$qX = MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x32edfac823765e9dL, "com.mbeddr.core.udt.structure.SUType");
     /*package*/ static final SConcept PointerType$HX = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType");
+    /*package*/ static final SConcept ArrayType$WW = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, "com.mbeddr.core.pointers.structure.ArrayType");
   }
 
   private static final class LINKS {

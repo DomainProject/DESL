@@ -3,7 +3,9 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1082485599095:jetbrains.mps.baseLanguage.structure.BlockStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081855346303:jetbrains.mps.baseLanguage.structure.BreakStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1082113931046:jetbrains.mps.baseLanguage.structure.ContinueStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1144231330558:jetbrains.mps.baseLanguage.structure.ForStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1144226303539:jetbrains.mps.baseLanguage.structure.ForeachStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123159:jetbrains.mps.baseLanguage.structure.IfStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
@@ -13,45 +15,45 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
   <root>
     <file name="TypesystemDescriptor.java">
-      <unit at="8,0,32,0" name="DESL.typesystem.TypesystemDescriptor" />
+      <unit at="8,0,36,0" name="DESL.typesystem.TypesystemDescriptor" />
     </file>
   </root>
   <root nodeRef="r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)/2035552184181850839">
     <file name="TypesystemDescriptor.java">
-      <node id="2035552184181850839" at="18,5,19,91" concept="7" />
-      <node id="2035552184181850839" at="19,91,20,55" concept="3" />
+      <node id="2035552184181850839" at="18,5,19,91" concept="9" />
+      <node id="2035552184181850839" at="19,91,20,55" concept="4" />
       <node id="2035552184181850839" at="17,5,21,5" concept="0" />
       <scope id="2035552184181850839" at="18,5,20,55">
         <var name="nonTypesystemRule" id="2035552184181850839" />
       </scope>
     </file>
     <file name="check_DESModel_NonTypesystemRule.java">
-      <node id="2035552184181923886" at="26,7,27,66" concept="7" />
-      <node id="2035552184181923886" at="27,66,28,237" concept="7" />
-      <node id="1761118089422552629" at="30,5,31,0" concept="9" />
-      <node id="1761118089425729952" at="33,7,34,66" concept="7" />
-      <node id="1761118089425729952" at="34,66,35,312" concept="7" />
-      <node id="2035552184181850839" at="39,50,40,33" concept="8" />
-      <node id="2035552184181850839" at="42,68,43,102" concept="8" />
-      <node id="2035552184181850839" at="45,30,46,17" concept="8" />
-      <node id="2035552184181850839" at="50,0,51,0" concept="10" trace="startup$LlvU" />
-      <node id="2035552184181850839" at="51,0,52,0" concept="10" trace="messageStruct$xVlJ" />
-      <node id="2035552184181850839" at="52,0,53,0" concept="10" trace="members$C59R" />
-      <node id="2035552184181850839" at="53,0,54,0" concept="10" trace="type$sXU3" />
-      <node id="2035552184181850839" at="54,0,55,0" concept="10" trace="sizeExpr$S0Eu" />
-      <node id="2035552184181850839" at="58,0,59,0" concept="10" trace="StartupFunction$EL" />
-      <node id="2035552184181850839" at="59,0,60,0" concept="10" trace="Member$J1" />
-      <node id="2035552184181850839" at="60,0,61,0" concept="10" trace="ArrayType$WW" />
-      <node id="2035552184181850839" at="61,0,62,0" concept="10" trace="DESLModel$DK" />
+      <node id="2035552184181923886" at="26,7,27,66" concept="9" />
+      <node id="2035552184181923886" at="27,66,28,237" concept="9" />
+      <node id="1761118089422552629" at="30,5,31,0" concept="11" />
+      <node id="1761118089425729952" at="33,7,34,66" concept="9" />
+      <node id="1761118089425729952" at="34,66,35,312" concept="9" />
+      <node id="2035552184181850839" at="39,50,40,33" concept="10" />
+      <node id="2035552184181850839" at="42,68,43,102" concept="10" />
+      <node id="2035552184181850839" at="45,30,46,17" concept="10" />
+      <node id="2035552184181850839" at="50,0,51,0" concept="12" trace="startup$LlvU" />
+      <node id="2035552184181850839" at="51,0,52,0" concept="12" trace="messageStruct$xVlJ" />
+      <node id="2035552184181850839" at="52,0,53,0" concept="12" trace="members$C59R" />
+      <node id="2035552184181850839" at="53,0,54,0" concept="12" trace="type$sXU3" />
+      <node id="2035552184181850839" at="54,0,55,0" concept="12" trace="sizeExpr$S0Eu" />
+      <node id="2035552184181850839" at="58,0,59,0" concept="12" trace="StartupFunction$EL" />
+      <node id="2035552184181850839" at="59,0,60,0" concept="12" trace="Member$J1" />
+      <node id="2035552184181850839" at="60,0,61,0" concept="12" trace="ArrayType$WW" />
+      <node id="2035552184181850839" at="61,0,62,0" concept="12" trace="DESLModel$DK" />
       <node id="2035552184181850839" at="22,0,24,0" concept="2" trace="check_DESModel_NonTypesystemRule#()V" />
-      <node id="2035552184181850839" at="39,0,42,0" concept="6" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="2035552184181850839" at="42,0,45,0" concept="6" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="2035552184181850839" at="45,0,48,0" concept="6" trace="overrides#()Z" />
+      <node id="2035552184181850839" at="39,0,42,0" concept="8" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="2035552184181850839" at="42,0,45,0" concept="8" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="2035552184181850839" at="45,0,48,0" concept="8" trace="overrides#()Z" />
       <node id="2035552184181923886" at="25,159,29,7" concept="0" />
       <node id="1761118089425729952" at="32,473,36,7" concept="0" />
-      <node id="2035552184181850861" at="24,121,30,5" concept="5" />
-      <node id="1761118089422552647" at="31,0,37,5" concept="5" />
-      <node id="2035552184181850839" at="24,0,39,0" concept="6" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="2035552184181850861" at="24,121,30,5" concept="7" />
+      <node id="1761118089422552647" at="31,0,37,5" concept="7" />
+      <node id="2035552184181850839" at="24,0,39,0" concept="8" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
       <scope id="2035552184181850839" at="22,45,22,45" />
       <scope id="2035552184181850839" at="39,50,40,33" />
       <scope id="2035552184181850839" at="42,68,43,102" />
@@ -85,39 +87,39 @@
   </root>
   <root nodeRef="r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)/2088979449565548905">
     <file name="TypesystemDescriptor.java">
-      <node id="2088979449565548905" at="14,5,15,94" concept="7" />
-      <node id="2088979449565548905" at="15,94,16,55" concept="3" />
+      <node id="2088979449565548905" at="14,5,15,94" concept="9" />
+      <node id="2088979449565548905" at="15,94,16,55" concept="4" />
       <node id="2088979449565548905" at="13,5,17,5" concept="0" />
       <scope id="2088979449565548905" at="14,5,16,55">
         <var name="nonTypesystemRule" id="2088979449565548905" />
       </scope>
     </file>
     <file name="check_CreateArray_NonTypesystemRule.java">
-      <node id="2333498690114915600" at="28,5,29,97" concept="7" />
-      <node id="2333498690105367003" at="32,11,33,70" concept="7" />
-      <node id="2333498690105367003" at="33,70,34,236" concept="7" />
-      <node id="2088979449565561415" at="38,5,39,0" concept="9" />
-      <node id="2088979449565579730" at="41,7,42,66" concept="7" />
-      <node id="2088979449565579730" at="42,66,43,235" concept="7" />
-      <node id="2088979449565548905" at="47,50,48,35" concept="8" />
-      <node id="2088979449565548905" at="50,68,51,102" concept="8" />
-      <node id="2088979449565548905" at="53,30,54,17" concept="8" />
-      <node id="2088979449565548905" at="58,0,59,0" concept="10" trace="allocationVariable$GPxN" />
-      <node id="2088979449565548905" at="59,0,60,0" concept="10" trace="size$QIgu" />
-      <node id="2088979449565548905" at="63,0,64,0" concept="10" trace="IVariableReference$Kb" />
-      <node id="2088979449565548905" at="64,0,65,0" concept="10" trace="PointerType$HX" />
-      <node id="2088979449565548905" at="65,0,66,0" concept="10" trace="CreateArray$_5" />
+      <node id="2333498690114915600" at="28,5,29,97" concept="9" />
+      <node id="2333498690105367003" at="32,11,33,70" concept="9" />
+      <node id="2333498690105367003" at="33,70,34,236" concept="9" />
+      <node id="2088979449565561415" at="38,5,39,0" concept="11" />
+      <node id="2088979449565579730" at="41,7,42,66" concept="9" />
+      <node id="2088979449565579730" at="42,66,43,235" concept="9" />
+      <node id="2088979449565548905" at="47,50,48,35" concept="10" />
+      <node id="2088979449565548905" at="50,68,51,102" concept="10" />
+      <node id="2088979449565548905" at="53,30,54,17" concept="10" />
+      <node id="2088979449565548905" at="58,0,59,0" concept="12" trace="allocationVariable$GPxN" />
+      <node id="2088979449565548905" at="59,0,60,0" concept="12" trace="size$QIgu" />
+      <node id="2088979449565548905" at="63,0,64,0" concept="12" trace="IVariableReference$Kb" />
+      <node id="2088979449565548905" at="64,0,65,0" concept="12" trace="PointerType$HX" />
+      <node id="2088979449565548905" at="65,0,66,0" concept="12" trace="CreateArray$_5" />
       <node id="2088979449565548905" at="25,0,27,0" concept="2" trace="check_CreateArray_NonTypesystemRule#()V" />
-      <node id="2088979449565548905" at="47,0,50,0" concept="6" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="2088979449565548905" at="50,0,53,0" concept="6" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="2088979449565548905" at="53,0,56,0" concept="6" trace="overrides#()Z" />
+      <node id="2088979449565548905" at="47,0,50,0" concept="8" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="2088979449565548905" at="50,0,53,0" concept="8" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="2088979449565548905" at="53,0,56,0" concept="8" trace="overrides#()Z" />
       <node id="2333498690105367003" at="31,231,35,11" concept="0" />
       <node id="2088979449565579730" at="40,156,44,7" concept="0" />
-      <node id="2333498690105368879" at="30,81,36,9" concept="5" />
-      <node id="2088979449565561686" at="39,0,45,5" concept="5" />
-      <node id="2333498690114915600" at="29,97,37,7" concept="5" />
+      <node id="2333498690105368879" at="30,81,36,9" concept="7" />
+      <node id="2088979449565561686" at="39,0,45,5" concept="7" />
+      <node id="2333498690114915600" at="29,97,37,7" concept="7" />
       <node id="2333498690114915600" at="27,124,38,5" concept="0" />
-      <node id="2088979449565548905" at="27,0,47,0" concept="6" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="2088979449565548905" at="27,0,47,0" concept="8" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
       <scope id="2088979449565548905" at="25,48,25,48" />
       <scope id="2088979449565548905" at="47,50,48,35" />
       <scope id="2088979449565548905" at="50,68,51,102" />
@@ -155,94 +157,94 @@
   </root>
   <root nodeRef="r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)/2899166571737532317">
     <file name="TypesystemDescriptor.java">
-      <node id="2899166571737532317" at="26,5,27,102" concept="7" />
-      <node id="2899166571737532317" at="27,102,28,55" concept="3" />
-      <node id="2899166571737532317" at="25,5,29,5" concept="0" />
-      <scope id="2899166571737532317" at="26,5,28,55">
+      <node id="2899166571737532317" at="30,5,31,102" concept="9" />
+      <node id="2899166571737532317" at="31,102,32,55" concept="4" />
+      <node id="2899166571737532317" at="29,5,33,5" concept="0" />
+      <scope id="2899166571737532317" at="30,5,32,55">
         <var name="nonTypesystemRule" id="2899166571737532317" />
       </scope>
     </file>
     <file name="check_ReversibleSendEvent_NonTypesystemRule.java">
-      <node id="2899166571737542297" at="33,119,34,0" concept="9" />
-      <node id="2899166571737542379" at="35,7,36,77" concept="7" />
-      <node id="2899166571737551508" at="37,83,38,0" concept="9" />
-      <node id="2899166571737553332" at="38,0,39,31" concept="7" />
-      <node id="2899166571737553493" at="40,230,41,283" concept="3" />
-      <node id="2899166571737566377" at="42,18,43,188" concept="3" />
-      <node id="2899166571737568972" at="44,11,45,0" concept="9" />
-      <node id="2899166571737569659" at="46,11,47,52" concept="7" />
-      <node id="2899166571737898843" at="49,212,50,38" concept="7" />
-      <node id="2899166571739836141" at="50,38,51,0" concept="9" />
-      <node id="3482158799983687881" at="53,171,54,215" concept="7" />
-      <node id="3482158799983882192" at="54,215,55,0" concept="9" />
-      <node id="3482158799982498450" at="56,21,57,51" concept="7" />
-      <node id="3482158799984610398" at="59,25,60,100" concept="7" />
-      <node id="3482158799985007791" at="61,98,62,36" concept="3" />
-      <node id="3482158799985336151" at="67,21,68,46" concept="7" />
-      <node id="3482158799985727660" at="70,25,71,88" concept="7" />
-      <node id="3482158799986124320" at="72,98,73,36" concept="3" />
-      <node id="3482158799985206160" at="77,21,78,0" concept="9" />
-      <node id="2899166571737808727" at="79,21,80,100" concept="7" />
-      <node id="2899166571737899630" at="83,291,84,41" concept="3" />
+      <node id="2899166571737542297" at="33,119,34,0" concept="11" />
+      <node id="2899166571737542379" at="35,7,36,77" concept="9" />
+      <node id="2899166571737551508" at="37,83,38,0" concept="11" />
+      <node id="2899166571737553332" at="38,0,39,31" concept="9" />
+      <node id="2899166571737553493" at="40,230,41,283" concept="4" />
+      <node id="2899166571737566377" at="42,18,43,188" concept="4" />
+      <node id="2899166571737568972" at="44,11,45,0" concept="11" />
+      <node id="2899166571737569659" at="46,11,47,52" concept="9" />
+      <node id="2899166571737898843" at="49,212,50,38" concept="9" />
+      <node id="2899166571739836141" at="50,38,51,0" concept="11" />
+      <node id="3482158799983687881" at="53,171,54,215" concept="9" />
+      <node id="3482158799983882192" at="54,215,55,0" concept="11" />
+      <node id="3482158799982498450" at="56,21,57,51" concept="9" />
+      <node id="3482158799984610398" at="59,25,60,100" concept="9" />
+      <node id="3482158799985007791" at="61,98,62,36" concept="4" />
+      <node id="3482158799985336151" at="67,21,68,46" concept="9" />
+      <node id="3482158799985727660" at="70,25,71,88" concept="9" />
+      <node id="3482158799986124320" at="72,98,73,36" concept="4" />
+      <node id="3482158799985206160" at="77,21,78,0" concept="11" />
+      <node id="2899166571737808727" at="79,21,80,100" concept="9" />
+      <node id="2899166571737899630" at="83,291,84,41" concept="4" />
       <node id="2899166571737903116" at="84,41,85,34" concept="1" />
-      <node id="2899166571737753567" at="91,17,92,0" concept="9" />
-      <node id="2899166571737908507" at="94,19,95,78" concept="7" />
-      <node id="2899166571737908507" at="95,78,96,308" concept="7" />
-      <node id="2899166571737542343" at="103,7,104,0" concept="9" />
-      <node id="2899166571737532317" at="107,50,108,42" concept="8" />
-      <node id="2899166571737532317" at="110,68,111,102" concept="8" />
-      <node id="2899166571737532317" at="113,30,114,17" concept="8" />
-      <node id="2899166571737532317" at="118,0,119,0" concept="10" trace="with$_CC9" />
-      <node id="2899166571737532317" at="119,0,120,0" concept="10" trace="baseType$zMGV" />
-      <node id="2899166571737532317" at="120,0,121,0" concept="10" trace="destination$VGYr" />
-      <node id="2899166571737532317" at="121,0,122,0" concept="10" trace="left$KPKR" />
-      <node id="2899166571737532317" at="122,0,123,0" concept="10" trace="expression$HKAI" />
-      <node id="2899166571737532317" at="123,0,124,0" concept="10" trace="target$xbCZ" />
-      <node id="2899166571737532317" at="124,0,125,0" concept="10" trace="member$gCRV" />
-      <node id="2899166571737532317" at="125,0,126,0" concept="10" trace="struct$WCsg" />
-      <node id="2899166571737532317" at="126,0,127,0" concept="10" trace="members$C59R" />
-      <node id="2899166571737532317" at="130,0,131,0" concept="10" trace="NullExpression$rn" />
-      <node id="2899166571737532317" at="131,0,132,0" concept="10" trace="IVariableReference$WR" />
-      <node id="2899166571737532317" at="132,0,133,0" concept="10" trace="PointerType$HX" />
-      <node id="2899166571737532317" at="133,0,134,0" concept="10" trace="StructType$B3" />
-      <node id="2899166571737532317" at="134,0,135,0" concept="10" trace="Memcpy$e8" />
-      <node id="2899166571737532317" at="135,0,136,0" concept="10" trace="GenericDotExpression$ia" />
-      <node id="2899166571737532317" at="136,0,137,0" concept="10" trace="AssignmentExpr$aj" />
-      <node id="2899166571737532317" at="137,0,138,0" concept="10" trace="GenericMemberRef$Ue" />
-      <node id="2899166571737532317" at="138,0,139,0" concept="10" trace="IAssignmentLike$Qo" />
-      <node id="2899166571737532317" at="139,0,140,0" concept="10" trace="ReversibleStatementList$qe" />
-      <node id="2899166571737532317" at="140,0,141,0" concept="10" trace="Member$J1" />
-      <node id="2899166571737532317" at="141,0,142,0" concept="10" trace="ReversibleSendEvent$u" />
-      <node id="2899166571737532317" at="145,0,146,0" concept="10" trace="name$MnvL" />
+      <node id="2899166571737753567" at="91,17,92,0" concept="11" />
+      <node id="2899166571737908507" at="94,19,95,78" concept="9" />
+      <node id="2899166571737908507" at="95,78,96,308" concept="9" />
+      <node id="2899166571737542343" at="103,7,104,0" concept="11" />
+      <node id="2899166571737532317" at="107,50,108,42" concept="10" />
+      <node id="2899166571737532317" at="110,68,111,102" concept="10" />
+      <node id="2899166571737532317" at="113,30,114,17" concept="10" />
+      <node id="2899166571737532317" at="118,0,119,0" concept="12" trace="with$_CC9" />
+      <node id="2899166571737532317" at="119,0,120,0" concept="12" trace="baseType$zMGV" />
+      <node id="2899166571737532317" at="120,0,121,0" concept="12" trace="destination$VGYr" />
+      <node id="2899166571737532317" at="121,0,122,0" concept="12" trace="left$KPKR" />
+      <node id="2899166571737532317" at="122,0,123,0" concept="12" trace="expression$HKAI" />
+      <node id="2899166571737532317" at="123,0,124,0" concept="12" trace="target$xbCZ" />
+      <node id="2899166571737532317" at="124,0,125,0" concept="12" trace="member$gCRV" />
+      <node id="2899166571737532317" at="125,0,126,0" concept="12" trace="struct$WCsg" />
+      <node id="2899166571737532317" at="126,0,127,0" concept="12" trace="members$C59R" />
+      <node id="2899166571737532317" at="130,0,131,0" concept="12" trace="NullExpression$rn" />
+      <node id="2899166571737532317" at="131,0,132,0" concept="12" trace="IVariableReference$WR" />
+      <node id="2899166571737532317" at="132,0,133,0" concept="12" trace="PointerType$HX" />
+      <node id="2899166571737532317" at="133,0,134,0" concept="12" trace="StructType$B3" />
+      <node id="2899166571737532317" at="134,0,135,0" concept="12" trace="Memcpy$e8" />
+      <node id="2899166571737532317" at="135,0,136,0" concept="12" trace="GenericDotExpression$ia" />
+      <node id="2899166571737532317" at="136,0,137,0" concept="12" trace="AssignmentExpr$aj" />
+      <node id="2899166571737532317" at="137,0,138,0" concept="12" trace="GenericMemberRef$Ue" />
+      <node id="2899166571737532317" at="138,0,139,0" concept="12" trace="IAssignmentLike$Qo" />
+      <node id="2899166571737532317" at="139,0,140,0" concept="12" trace="ReversibleStatementList$qe" />
+      <node id="2899166571737532317" at="140,0,141,0" concept="12" trace="Member$J1" />
+      <node id="2899166571737532317" at="141,0,142,0" concept="12" trace="ReversibleSendEvent$u" />
+      <node id="2899166571737532317" at="145,0,146,0" concept="12" trace="name$MnvL" />
       <node id="2899166571737532317" at="30,0,32,0" concept="2" trace="check_ReversibleSendEvent_NonTypesystemRule#()V" />
       <node id="2899166571737551396" at="42,16,44,11" concept="0" />
-      <node id="3482158799984610398" at="60,100,63,27" concept="5" />
-      <node id="3482158799985727660" at="71,88,74,27" concept="5" />
-      <node id="2899166571737532317" at="107,0,110,0" concept="6" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="2899166571737532317" at="110,0,113,0" concept="6" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="2899166571737532317" at="113,0,116,0" concept="6" trace="overrides#()Z" />
-      <node id="2899166571737841336" at="82,196,86,27" concept="5" />
+      <node id="3482158799984610398" at="60,100,63,27" concept="7" />
+      <node id="3482158799985727660" at="71,88,74,27" concept="7" />
+      <node id="2899166571737532317" at="107,0,110,0" concept="8" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="2899166571737532317" at="110,0,113,0" concept="8" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="2899166571737532317" at="113,0,116,0" concept="8" trace="overrides#()Z" />
+      <node id="2899166571737841336" at="82,196,86,27" concept="7" />
       <node id="2899166571737908507" at="93,31,97,19" concept="0" />
-      <node id="2899166571737543682" at="39,31,44,11" concept="5" />
+      <node id="2899166571737543682" at="39,31,44,11" concept="7" />
       <node id="3482158799984610398" at="58,85,64,25" concept="0" />
       <node id="3482158799985727660" at="69,88,75,25" concept="0" />
-      <node id="2899166571737825702" at="81,100,87,25" concept="5" />
-      <node id="2899166571737907852" at="92,0,98,17" concept="5" />
-      <node id="3482158799982498450" at="57,51,65,23" concept="5" />
-      <node id="3482158799985336151" at="68,46,76,23" concept="5" />
-      <node id="2899166571737808727" at="80,100,88,23" concept="5" />
+      <node id="2899166571737825702" at="81,100,87,25" concept="7" />
+      <node id="2899166571737907852" at="92,0,98,17" concept="7" />
+      <node id="3482158799982498450" at="57,51,65,23" concept="7" />
+      <node id="3482158799985336151" at="68,46,76,23" concept="7" />
+      <node id="2899166571737808727" at="80,100,88,23" concept="7" />
       <node id="3482158799982498450" at="55,0,66,21" concept="0" />
       <node id="3482158799985336151" at="66,21,77,21" concept="0" />
       <node id="2899166571737808727" at="78,0,89,21" concept="0" />
-      <node id="2899166571737757649" at="52,178,90,19" concept="4" />
-      <node id="2899166571739837277" at="51,0,91,17" concept="4" />
-      <node id="2899166571737569197" at="48,83,99,15" concept="4" />
-      <node id="2899166571737569659" at="47,52,100,13" concept="5" />
+      <node id="2899166571737757649" at="52,178,90,19" concept="6" />
+      <node id="2899166571739837277" at="51,0,91,17" concept="6" />
+      <node id="2899166571737569197" at="48,83,99,15" concept="6" />
+      <node id="2899166571737569659" at="47,52,100,13" concept="7" />
       <node id="2899166571737569659" at="45,0,101,11" concept="0" />
-      <node id="2899166571737542379" at="36,77,102,9" concept="5" />
+      <node id="2899166571737542379" at="36,77,102,9" concept="7" />
       <node id="2899166571737542379" at="34,0,103,7" concept="0" />
-      <node id="2899166571737532342" at="32,116,105,5" concept="5" />
-      <node id="2899166571737532317" at="32,0,107,0" concept="6" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="2899166571737532342" at="32,116,105,5" concept="7" />
+      <node id="2899166571737532317" at="32,0,107,0" concept="8" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
       <scope id="2899166571737532317" at="30,56,30,56" />
       <scope id="2899166571737543684" at="40,230,41,283" />
       <scope id="2899166571737551397" at="42,18,43,188" />
@@ -323,110 +325,101 @@
   </root>
   <root nodeRef="r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)/5299412300796288314">
     <file name="TypesystemDescriptor.java">
-      <node id="5299412300796288314" at="10,5,11,98" concept="7" />
-      <node id="5299412300796288314" at="11,98,12,55" concept="3" />
+      <node id="5299412300796288314" at="10,5,11,98" concept="9" />
+      <node id="5299412300796288314" at="11,98,12,55" concept="4" />
       <node id="5299412300796288314" at="9,33,13,5" concept="0" />
       <scope id="5299412300796288314" at="10,5,12,55">
         <var name="nonTypesystemRule" id="5299412300796288314" />
       </scope>
     </file>
     <file name="check_ClassDefinition_NonTypesystemRule.java">
-      <node id="5299412300796572049" at="31,9,32,68" concept="7" />
-      <node id="5299412300796572049" at="32,68,33,288" concept="7" />
-      <node id="5299412300796288314" at="38,50,39,39" concept="8" />
-      <node id="5299412300796288314" at="41,68,42,102" concept="8" />
-      <node id="5299412300796288314" at="44,30,45,17" concept="8" />
-      <node id="5299412300796288314" at="49,0,50,0" concept="10" trace="CreateArray$_5" />
-      <node id="5299412300796288314" at="50,0,51,0" concept="10" trace="GenericDotExpression$ia" />
-      <node id="5299412300796288314" at="51,0,52,0" concept="10" trace="GenericMemberRef$Ue" />
-      <node id="5299412300796288314" at="52,0,53,0" concept="10" trace="Member$J1" />
-      <node id="5299412300796288314" at="53,0,54,0" concept="10" trace="PointerType$HX" />
-      <node id="5299412300796288314" at="54,0,55,0" concept="10" trace="ClassDefinition$NR" />
-      <node id="5299412300796288314" at="58,0,59,0" concept="10" trace="allocationVariable$GPxN" />
-      <node id="5299412300796288314" at="59,0,60,0" concept="10" trace="target$xbCZ" />
-      <node id="5299412300796288314" at="60,0,61,0" concept="10" trace="member$gCRV" />
-      <node id="5299412300796288314" at="61,0,62,0" concept="10" trace="stateStruct$NqNO" />
-      <node id="5299412300796288314" at="62,0,63,0" concept="10" trace="members$C59R" />
-      <node id="5299412300796288314" at="63,0,64,0" concept="10" trace="type$sXU3" />
-      <node id="5299412300796288314" at="67,0,68,0" concept="10" trace="name$MnvL" />
-      <node id="5299412300796288314" at="26,0,28,0" concept="2" trace="check_ClassDefinition_NonTypesystemRule#()V" />
-      <node id="5299412300796288314" at="38,0,41,0" concept="6" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="5299412300796288314" at="41,0,44,0" concept="6" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="5299412300796288314" at="44,0,47,0" concept="6" trace="overrides#()Z" />
-      <node id="5299412300796572049" at="30,558,34,9" concept="0" />
-      <node id="5299412300796410264" at="29,324,35,7" concept="5" />
-      <node id="5299412300796301150" at="28,114,36,5" concept="4" />
-      <node id="5299412300796288314" at="28,0,38,0" concept="6" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
-      <scope id="5299412300796288314" at="26,52,26,52" />
-      <scope id="5299412300796288314" at="38,50,39,39" />
-      <scope id="5299412300796288314" at="41,68,42,102" />
-      <scope id="5299412300796288314" at="44,30,45,17" />
-      <scope id="5299412300796288314" at="26,0,28,0" />
-      <scope id="5299412300796572049" at="31,9,33,288">
-        <var name="_reporter_2309309498" id="5299412300796572049" />
-        <var name="errorTarget" id="5299412300796572049" />
-      </scope>
-      <scope id="5299412300796288314" at="38,0,41,0" />
-      <scope id="5299412300796288314" at="41,0,44,0">
+      <node id="5299412300796288314" at="29,50,30,39" concept="10" />
+      <node id="5299412300796288314" at="32,68,33,102" concept="10" />
+      <node id="5299412300796288314" at="35,30,36,17" concept="10" />
+      <node id="5299412300796288314" at="40,0,41,0" concept="12" trace="CreateArray$_5" />
+      <node id="5299412300796288314" at="41,0,42,0" concept="12" trace="GenericDotExpression$ia" />
+      <node id="5299412300796288314" at="42,0,43,0" concept="12" trace="GenericMemberRef$Ue" />
+      <node id="5299412300796288314" at="43,0,44,0" concept="12" trace="Member$J1" />
+      <node id="5299412300796288314" at="44,0,45,0" concept="12" trace="PointerType$HX" />
+      <node id="5299412300796288314" at="45,0,46,0" concept="12" trace="ClassDefinition$NR" />
+      <node id="5299412300796288314" at="49,0,50,0" concept="12" trace="allocationVariable$GPxN" />
+      <node id="5299412300796288314" at="50,0,51,0" concept="12" trace="target$xbCZ" />
+      <node id="5299412300796288314" at="51,0,52,0" concept="12" trace="member$gCRV" />
+      <node id="5299412300796288314" at="52,0,53,0" concept="12" trace="stateStruct$NqNO" />
+      <node id="5299412300796288314" at="53,0,54,0" concept="12" trace="members$C59R" />
+      <node id="5299412300796288314" at="54,0,55,0" concept="12" trace="type$sXU3" />
+      <node id="5299412300796288314" at="21,0,23,0" concept="2" trace="check_ClassDefinition_NonTypesystemRule#()V" />
+      <node id="5299412300796410264" at="24,324,26,7" concept="7" />
+      <node id="5299412300796288314" at="29,0,32,0" concept="8" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="5299412300796288314" at="32,0,35,0" concept="8" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="5299412300796288314" at="35,0,38,0" concept="8" trace="overrides#()Z" />
+      <node id="5299412300796301150" at="23,114,27,5" concept="6" />
+      <node id="5299412300796288314" at="23,0,29,0" concept="8" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="5299412300796288314" at="21,52,21,52" />
+      <scope id="5299412300796410266" at="25,558,25,558" />
+      <scope id="5299412300796288314" at="29,50,30,39" />
+      <scope id="5299412300796288314" at="32,68,33,102" />
+      <scope id="5299412300796288314" at="35,30,36,17" />
+      <scope id="5299412300796288314" at="21,0,23,0" />
+      <scope id="5299412300796301156" at="24,324,26,7" />
+      <scope id="5299412300796288314" at="29,0,32,0" />
+      <scope id="5299412300796288314" at="32,0,35,0">
         <var name="argument" id="5299412300796288314" />
       </scope>
-      <scope id="5299412300796288314" at="44,0,47,0" />
-      <scope id="5299412300796410266" at="30,558,34,9" />
-      <scope id="5299412300796301156" at="29,324,35,7" />
-      <scope id="5299412300796288315" at="28,114,36,5" />
-      <scope id="5299412300796301150" at="28,114,36,5">
+      <scope id="5299412300796288314" at="35,0,38,0" />
+      <scope id="5299412300796288315" at="23,114,27,5" />
+      <scope id="5299412300796301150" at="23,114,27,5">
         <var name="ptrMember" id="5299412300796301152" />
       </scope>
-      <scope id="5299412300796288314" at="28,0,38,0">
+      <scope id="5299412300796288314" at="23,0,29,0">
         <var name="c" id="5299412300796288314" />
         <var name="status" id="5299412300796288314" />
         <var name="typeCheckingContext" id="5299412300796288314" />
       </scope>
-      <unit id="5299412300796288314" at="66,0,69,0" name="DESL.typesystem.check_ClassDefinition_NonTypesystemRule$PROPS" />
-      <unit id="5299412300796288314" at="48,0,56,0" name="DESL.typesystem.check_ClassDefinition_NonTypesystemRule$CONCEPTS" />
-      <unit id="5299412300796288314" at="57,0,65,0" name="DESL.typesystem.check_ClassDefinition_NonTypesystemRule$LINKS" />
-      <unit id="5299412300796288314" at="25,0,70,0" name="DESL.typesystem.check_ClassDefinition_NonTypesystemRule" />
+      <unit id="5299412300796288314" at="39,0,47,0" name="DESL.typesystem.check_ClassDefinition_NonTypesystemRule$CONCEPTS" />
+      <unit id="5299412300796288314" at="48,0,56,0" name="DESL.typesystem.check_ClassDefinition_NonTypesystemRule$LINKS" />
+      <unit id="5299412300796288314" at="20,0,57,0" name="DESL.typesystem.check_ClassDefinition_NonTypesystemRule" />
     </file>
   </root>
   <root nodeRef="r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)/6749275141377621352">
     <file name="TypesystemDescriptor.java">
-      <node id="6749275141377621352" at="22,5,23,100" concept="7" />
-      <node id="6749275141377621352" at="23,100,24,55" concept="3" />
-      <node id="6749275141377621352" at="21,5,25,5" concept="0" />
-      <scope id="6749275141377621352" at="22,5,24,55">
+      <node id="6749275141377621352" at="26,5,27,100" concept="9" />
+      <node id="6749275141377621352" at="27,100,28,55" concept="4" />
+      <node id="6749275141377621352" at="25,5,29,5" concept="0" />
+      <scope id="6749275141377621352" at="26,5,28,55">
         <var name="nonTypesystemRule" id="6749275141377621352" />
       </scope>
     </file>
     <file name="check_IExternalFunction_NonTypesystemRule.java">
-      <node id="6749275141377767262" at="29,130,30,305" concept="7" />
-      <node id="6749275141377766967" at="30,305,31,0" concept="9" />
-      <node id="6749275141377649882" at="33,7,34,48" concept="7" />
-      <node id="6749275141377824613" at="37,13,38,72" concept="7" />
-      <node id="6749275141377824613" at="38,72,39,240" concept="7" />
-      <node id="6749275141379190397" at="44,5,45,0" concept="9" />
-      <node id="6749275141377621352" at="47,50,48,41" concept="8" />
-      <node id="6749275141377621352" at="50,68,51,102" concept="8" />
-      <node id="6749275141377621352" at="53,30,54,17" concept="8" />
-      <node id="6749275141377621352" at="58,0,59,0" concept="10" trace="DESLModel$DK" />
-      <node id="6749275141377621352" at="59,0,60,0" concept="10" trace="ReversibleFunction$IL" />
-      <node id="6749275141377621352" at="60,0,61,0" concept="10" trace="PointerType$HX" />
-      <node id="6749275141377621352" at="61,0,62,0" concept="10" trace="IExternalFunction$rD" />
-      <node id="6749275141377621352" at="65,0,66,0" concept="10" trace="arguments$6da0" />
-      <node id="6749275141377621352" at="66,0,67,0" concept="10" trace="type$sXU3" />
-      <node id="6749275141377621352" at="67,0,68,0" concept="10" trace="baseType$zMGV" />
-      <node id="6749275141377621352" at="68,0,69,0" concept="10" trace="messageStruct$xVlJ" />
-      <node id="6749275141377621352" at="69,0,70,0" concept="10" trace="externalFunctions$LqEg" />
-      <node id="6749275141377621352" at="73,0,74,0" concept="10" trace="name$MnvL" />
+      <node id="6749275141377767262" at="29,130,30,305" concept="9" />
+      <node id="6749275141377766967" at="30,305,31,0" concept="11" />
+      <node id="6749275141377649882" at="33,7,34,48" concept="9" />
+      <node id="6749275141377824613" at="37,13,38,72" concept="9" />
+      <node id="6749275141377824613" at="38,72,39,240" concept="9" />
+      <node id="6749275141379190397" at="44,5,45,0" concept="11" />
+      <node id="6749275141377621352" at="47,50,48,41" concept="10" />
+      <node id="6749275141377621352" at="50,68,51,102" concept="10" />
+      <node id="6749275141377621352" at="53,30,54,17" concept="10" />
+      <node id="6749275141377621352" at="58,0,59,0" concept="12" trace="DESLModel$DK" />
+      <node id="6749275141377621352" at="59,0,60,0" concept="12" trace="ReversibleFunction$IL" />
+      <node id="6749275141377621352" at="60,0,61,0" concept="12" trace="PointerType$HX" />
+      <node id="6749275141377621352" at="61,0,62,0" concept="12" trace="IExternalFunction$rD" />
+      <node id="6749275141377621352" at="65,0,66,0" concept="12" trace="arguments$6da0" />
+      <node id="6749275141377621352" at="66,0,67,0" concept="12" trace="type$sXU3" />
+      <node id="6749275141377621352" at="67,0,68,0" concept="12" trace="baseType$zMGV" />
+      <node id="6749275141377621352" at="68,0,69,0" concept="12" trace="messageStruct$xVlJ" />
+      <node id="6749275141377621352" at="69,0,70,0" concept="12" trace="externalFunctions$LqEg" />
+      <node id="6749275141377621352" at="73,0,74,0" concept="12" trace="name$MnvL" />
       <node id="6749275141377621352" at="27,0,29,0" concept="2" trace="check_IExternalFunction_NonTypesystemRule#()V" />
-      <node id="6749275141377621352" at="47,0,50,0" concept="6" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="6749275141377621352" at="50,0,53,0" concept="6" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="6749275141377621352" at="53,0,56,0" concept="6" trace="overrides#()Z" />
+      <node id="6749275141377621352" at="47,0,50,0" concept="8" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="6749275141377621352" at="50,0,53,0" concept="8" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="6749275141377621352" at="53,0,56,0" concept="8" trace="overrides#()Z" />
       <node id="6749275141377824613" at="36,647,40,13" concept="0" />
-      <node id="6749275141377649968" at="35,84,41,11" concept="5" />
-      <node id="6749275141377649882" at="34,48,42,9" concept="5" />
+      <node id="6749275141377649968" at="35,84,41,11" concept="7" />
+      <node id="6749275141377649882" at="34,48,42,9" concept="7" />
       <node id="6749275141377649882" at="32,83,43,7" concept="0" />
-      <node id="6749275141379193174" at="31,0,44,5" concept="5" />
-      <node id="6749275141377621352" at="29,0,47,0" concept="6" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="6749275141379193174" at="31,0,44,5" concept="7" />
+      <node id="6749275141377621352" at="29,0,47,0" concept="8" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
       <scope id="6749275141377621352" at="27,54,27,54" />
       <scope id="6749275141377621352" at="47,50,48,41" />
       <scope id="6749275141377621352" at="50,68,51,102" />
@@ -459,6 +452,150 @@
       <unit id="6749275141377621352" at="57,0,63,0" name="DESL.typesystem.check_IExternalFunction_NonTypesystemRule$CONCEPTS" />
       <unit id="6749275141377621352" at="64,0,71,0" name="DESL.typesystem.check_IExternalFunction_NonTypesystemRule$LINKS" />
       <unit id="6749275141377621352" at="26,0,76,0" name="DESL.typesystem.check_IExternalFunction_NonTypesystemRule" />
+    </file>
+  </root>
+  <root nodeRef="r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)/8777758382110567372">
+    <file name="TypesystemDescriptor.java">
+      <node id="8777758382110567372" at="22,5,23,108" concept="9" />
+      <node id="8777758382110567372" at="23,108,24,55" concept="4" />
+      <node id="8777758382110567372" at="21,5,25,5" concept="0" />
+      <scope id="8777758382110567372" at="22,5,24,55">
+        <var name="nonTypesystemRule" id="8777758382110567372" />
+      </scope>
+    </file>
+    <file name="check_ExternalFunctionPrototype_NonTypesystemRule.java">
+      <node id="2171107723787079402" at="29,71,30,0" concept="11" />
+      <node id="2171107723787144361" at="30,0,31,33" concept="9" />
+      <node id="3619676718235993633" at="31,33,32,0" concept="11" />
+      <node id="3619676718238417170" at="34,85,35,19" concept="3" />
+      <node id="2171107723787403800" at="36,9,37,0" concept="11" />
+      <node id="2171107723787468656" at="37,0,38,29" concept="4" />
+      <node id="2171107723787403801" at="38,29,39,0" concept="11" />
+      <node id="3619676718239926197" at="42,13,43,72" concept="9" />
+      <node id="3619676718239926197" at="43,72,44,278" concept="9" />
+      <node id="3619676718244186086" at="50,13,51,72" concept="9" />
+      <node id="3619676718244186086" at="51,72,52,232" concept="9" />
+      <node id="3619676718244781619" at="56,13,57,72" concept="9" />
+      <node id="3619676718244781619" at="57,72,58,236" concept="9" />
+      <node id="2171107723787602802" at="62,7,63,0" concept="11" />
+      <node id="4909940536937636246" at="65,9,66,68" concept="9" />
+      <node id="4909940536937636246" at="66,68,67,262" concept="9" />
+      <node id="3619676718236621955" at="69,7,70,0" concept="11" />
+      <node id="3619676718236058462" at="70,0,71,0" concept="11" />
+      <node id="8777758382114068725" at="73,9,74,68" concept="9" />
+      <node id="8777758382114068725" at="74,68,75,263" concept="9" />
+      <node id="8777758382115516816" at="78,168,79,238" concept="9" />
+      <node id="8777758382116815083" at="79,238,80,245" concept="9" />
+      <node id="8777758382118153675" at="82,11,83,70" concept="9" />
+      <node id="8777758382118153675" at="83,70,84,265" concept="9" />
+      <node id="8777758382118218564" at="85,11,86,17" concept="10" />
+      <node id="8777758382110567372" at="91,50,92,49" concept="10" />
+      <node id="8777758382110567372" at="94,68,95,102" concept="10" />
+      <node id="8777758382110567372" at="97,30,98,17" concept="10" />
+      <node id="8777758382110567372" at="102,0,103,0" concept="12" trace="isReversible$Q46w" />
+      <node id="8777758382110567372" at="103,0,104,0" concept="12" trace="type$BpIX" />
+      <node id="8777758382110567372" at="104,0,105,0" concept="12" trace="argIndex$RhcL" />
+      <node id="8777758382110567372" at="105,0,106,0" concept="12" trace="name$MnvL" />
+      <node id="8777758382110567372" at="109,0,110,0" concept="12" trace="annotation$cUxw" />
+      <node id="8777758382110567372" at="110,0,111,0" concept="12" trace="prototype$lY0a" />
+      <node id="8777758382110567372" at="111,0,112,0" concept="12" trace="type$sXU3" />
+      <node id="8777758382110567372" at="112,0,113,0" concept="12" trace="args$3Hkf" />
+      <node id="8777758382110567372" at="113,0,114,0" concept="12" trace="reversePrototype$Ibmx" />
+      <node id="8777758382110567372" at="114,0,115,0" concept="12" trace="arguments$6da0" />
+      <node id="8777758382110567372" at="118,0,119,0" concept="12" trace="VoidType$8n" />
+      <node id="8777758382110567372" at="119,0,120,0" concept="12" trace="VoidType$GT" />
+      <node id="8777758382110567372" at="120,0,121,0" concept="12" trace="Argument$9m" />
+      <node id="8777758382110567372" at="121,0,122,0" concept="12" trace="ExternalFunctionPrototype$V4" />
+      <node id="8777758382110567372" at="26,0,28,0" concept="2" trace="check_ExternalFunctionPrototype_NonTypesystemRule#()V" />
+      <node id="3619676718238064091" at="33,161,36,9" concept="7" />
+      <node id="8777758382110567372" at="91,0,94,0" concept="8" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8777758382110567372" at="94,0,97,0" concept="8" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="8777758382110567372" at="97,0,100,0" concept="8" trace="overrides#()Z" />
+      <node id="3619676718239926197" at="41,317,45,13" concept="0" />
+      <node id="3619676718244186086" at="49,134,53,13" concept="0" />
+      <node id="3619676718244781619" at="55,266,59,13" concept="0" />
+      <node id="4909940536937636246" at="64,170,68,9" concept="0" />
+      <node id="8777758382114068725" at="72,292,76,9" concept="0" />
+      <node id="8777758382118153675" at="81,332,85,11" concept="0" />
+      <node id="3619676718238482017" at="40,320,46,11" concept="7" />
+      <node id="3619676718242639313" at="48,325,54,11" concept="7" />
+      <node id="3619676718242075395" at="54,11,60,11" concept="7" />
+      <node id="2171107723787603318" at="63,0,69,7" concept="7" />
+      <node id="8777758382111898171" at="71,0,77,7" concept="7" />
+      <node id="8777758382115387118" at="80,245,87,9" concept="7" />
+      <node id="3619676718237095701" at="39,0,47,9" concept="7" />
+      <node id="8777758382114912292" at="77,7,88,7" concept="5" />
+      <node id="3619676718241806401" at="47,9,61,9" concept="7" />
+      <node id="3619676718236687297" at="32,0,62,7" concept="6" />
+      <node id="8777758382110761884" at="28,116,89,5" concept="7" />
+      <node id="8777758382110567372" at="28,0,91,0" concept="8" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="8777758382110567372" at="26,62,26,62" />
+      <scope id="3619676718238064093" at="34,85,35,19" />
+      <scope id="8777758382110567372" at="91,50,92,49" />
+      <scope id="8777758382110567372" at="94,68,95,102" />
+      <scope id="8777758382110567372" at="97,30,98,17" />
+      <scope id="8777758382110567372" at="26,0,28,0" />
+      <scope id="3619676718239926197" at="42,13,44,278">
+        <var name="_reporter_2309309498" id="3619676718239926197" />
+        <var name="errorTarget" id="3619676718239926197" />
+      </scope>
+      <scope id="3619676718244186086" at="50,13,52,232">
+        <var name="_reporter_2309309498" id="3619676718244186086" />
+        <var name="errorTarget" id="3619676718244186086" />
+      </scope>
+      <scope id="3619676718244781619" at="56,13,58,236">
+        <var name="_reporter_2309309498" id="3619676718244781619" />
+        <var name="errorTarget" id="3619676718244781619" />
+      </scope>
+      <scope id="4909940536937636246" at="65,9,67,262">
+        <var name="_reporter_2309309498" id="4909940536937636246" />
+        <var name="errorTarget" id="4909940536937636246" />
+      </scope>
+      <scope id="8777758382114068725" at="73,9,75,263">
+        <var name="_reporter_2309309498" id="8777758382114068725" />
+        <var name="errorTarget" id="8777758382114068725" />
+      </scope>
+      <scope id="8777758382118153675" at="82,11,84,265">
+        <var name="_reporter_2309309498" id="8777758382118153675" />
+        <var name="errorTarget" id="8777758382118153675" />
+      </scope>
+      <scope id="8777758382110567372" at="91,0,94,0" />
+      <scope id="8777758382110567372" at="94,0,97,0">
+        <var name="argument" id="8777758382110567372" />
+      </scope>
+      <scope id="8777758382110567372" at="97,0,100,0" />
+      <scope id="3619676718238482019" at="41,317,45,13" />
+      <scope id="3619676718242639315" at="49,134,53,13" />
+      <scope id="3619676718242075397" at="55,266,59,13" />
+      <scope id="2171107723787603320" at="64,170,68,9" />
+      <scope id="8777758382111898173" at="72,292,76,9" />
+      <scope id="8777758382115387120" at="81,332,86,17" />
+      <scope id="3619676718237095703" at="40,320,46,11" />
+      <scope id="8777758382114912294" at="78,168,87,9">
+        <var name="forwardArg" id="8777758382115516819" />
+        <var name="reverseArg" id="8777758382116815084" />
+      </scope>
+      <scope id="8777758382114912292" at="77,7,88,7">
+        <var name="i" id="8777758382114912295" />
+      </scope>
+      <scope id="3619676718241806411" at="48,325,60,11" />
+      <scope id="3619676718236687303" at="33,161,61,9" />
+      <scope id="3619676718236687297" at="32,0,62,7">
+        <var name="reverseArg" id="3619676718236687299" />
+      </scope>
+      <scope id="8777758382110761886" at="29,71,88,7">
+        <var name="annotatedArguments" id="2171107723787144364" />
+      </scope>
+      <scope id="8777758382110567373" at="28,116,89,5" />
+      <scope id="8777758382110567372" at="28,0,91,0">
+        <var name="efp" id="8777758382110567372" />
+        <var name="status" id="8777758382110567372" />
+        <var name="typeCheckingContext" id="8777758382110567372" />
+      </scope>
+      <unit id="8777758382110567372" at="101,0,107,0" name="DESL.typesystem.check_ExternalFunctionPrototype_NonTypesystemRule$PROPS" />
+      <unit id="8777758382110567372" at="117,0,123,0" name="DESL.typesystem.check_ExternalFunctionPrototype_NonTypesystemRule$CONCEPTS" />
+      <unit id="8777758382110567372" at="108,0,116,0" name="DESL.typesystem.check_ExternalFunctionPrototype_NonTypesystemRule$LINKS" />
+      <unit id="8777758382110567372" at="25,0,124,0" name="DESL.typesystem.check_ExternalFunctionPrototype_NonTypesystemRule" />
     </file>
   </root>
 </debug-info>

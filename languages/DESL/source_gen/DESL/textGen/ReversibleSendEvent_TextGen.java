@@ -121,7 +121,7 @@ public class ReversibleSendEvent_TextGen extends TextGenDescriptorBase {
         tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.to$WtFs));
         tgs.append(", ");
         tgs.append(eventName);
-        tgs.append("_timestamp -  now, lp);");
+        tgs.append("_timestamp -  now, global_lp);");
         tgs.newLine();
         tgs.indent();
         tgs.appendNode(messageType);

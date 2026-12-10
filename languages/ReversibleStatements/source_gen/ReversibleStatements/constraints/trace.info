@@ -312,17 +312,18 @@
       <node id="5413024092817338505" at="28,55,29,71" concept="2" />
       <node id="5413024092817338505" at="30,9,31,0" concept="8" />
       <node id="5413024092817338505" at="31,0,32,22" concept="7" />
-      <node id="5413024092817338816" at="37,128,38,110" concept="7" />
+      <node id="5413024092817338816" at="37,128,38,217" concept="7" />
       <node id="5413024092817338505" at="40,0,41,0" concept="9" trace="canBeChildBreakingPoint" />
       <node id="5413024092817338505" at="43,0,44,0" concept="9" trace="ReturnStatement$ow" />
-      <node id="5413024092817338505" at="44,0,45,0" concept="9" trace="ReversibleFunction$IL" />
+      <node id="5413024092817338505" at="44,0,45,0" concept="9" trace="ForEachItemInCollection$TU" />
+      <node id="5413024092817338505" at="45,0,46,0" concept="9" trace="ReversibleFunction$IL" />
       <node id="5413024092817338505" at="27,0,30,9" concept="4" />
       <node id="5413024092817338505" at="37,0,40,0" concept="10" trace="staticCanBeAChild#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Lorg/jetbrains/mps/openapi/language/SContainmentLink;)Z" />
       <node id="5413024092817338505" at="24,0,34,0" concept="5" trace="invoke#(Ljetbrains/mps/smodel/runtime/ConstraintContext_CanBeChild;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Ljava/lang/Boolean;" />
       <node id="5413024092817338505" at="22,52,34,7" concept="2" />
       <node id="5413024092817338505" at="21,0,36,0" concept="1" trace="ReturnStatement_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
       <scope id="5413024092817338505" at="28,55,29,71" />
-      <scope id="5413024092817338507" at="37,128,38,110" />
+      <scope id="5413024092817338507" at="37,128,38,217" />
       <scope id="5413024092817338505" at="37,0,40,0">
         <var name="childConcept" id="5413024092817338505" />
         <var name="link" id="5413024092817338505" />
@@ -340,9 +341,9 @@
       <scope id="5413024092817338505" at="21,0,36,0">
         <var name="initContext" id="5413024092817338505" />
       </scope>
-      <unit id="5413024092817338505" at="42,0,46,0" name="ReversibleStatements.constraints.ReturnStatement_Constraints$CONCEPTS" />
+      <unit id="5413024092817338505" at="42,0,47,0" name="ReversibleStatements.constraints.ReturnStatement_Constraints$CONCEPTS" />
       <unit id="5413024092817338505" at="23,32,34,5" name="ReversibleStatements.constraints.ReturnStatement_Constraints$1" />
-      <unit id="5413024092817338505" at="20,0,47,0" name="ReversibleStatements.constraints.ReturnStatement_Constraints" />
+      <unit id="5413024092817338505" at="20,0,48,0" name="ReversibleStatements.constraints.ReturnStatement_Constraints" />
     </file>
   </root>
   <root nodeRef="r:b1228d9b-8e2c-4c06-8c54-62acd072f382(ReversibleStatements.constraints)/5470497459579431079">

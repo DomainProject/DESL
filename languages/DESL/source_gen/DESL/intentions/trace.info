@@ -12,7 +12,202 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
   <root>
     <file name="IntentionsDescriptor.java">
-      <unit at="18,0,68,0" name="DESL.intentions.IntentionsDescriptor" />
+      <unit at="18,0,86,0" name="DESL.intentions.IntentionsDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:82324c7e-502f-4c1e-82ff-000ec785c25b(DESL.intentions)/3619676718173188346">
+    <file name="CreateStructAnnotation_Intention.java">
+      <node id="3619676718173188346" at="22,0,23,0" concept="2" trace="myCachedExecutable" />
+      <node id="3619676718173188346" at="24,45,25,129" concept="9" />
+      <node id="3619676718173188346" at="29,35,30,36" concept="7" />
+      <node id="3619676718173188346" at="34,35,35,17" concept="7" />
+      <node id="3619676718173188346" at="39,37,40,105" concept="1" />
+      <node id="3619676718173188346" at="41,5,42,30" concept="7" />
+      <node id="3619676718173448135" at="49,87,50,33" concept="7" />
+      <node id="3619676718173708411" at="54,78,55,224" concept="1" />
+      <node id="3619676718173188346" at="59,86,60,18" concept="7" />
+      <node id="3619676718173188346" at="66,48,67,51" concept="7" />
+      <node id="3619676718173188346" at="73,0,74,0" concept="8" trace="annotation$uKc0" />
+      <node id="3619676718173188346" at="45,0,47,0" concept="0" trace="IntentionImplementation#()V" />
+      <node id="3619676718173188346" at="24,0,27,0" concept="0" trace="CreateStructAnnotation_Intention#()V" />
+      <node id="3619676718173188346" at="38,99,41,5" concept="4" />
+      <node id="3619676718173188346" at="28,0,32,0" concept="5" trace="getPresentation#()Ljava/lang/String;" />
+      <node id="3619676718173188346" at="33,0,37,0" concept="5" trace="isSurroundWith#()Z" />
+      <node id="3619676718173188346" at="48,0,52,0" concept="5" trace="getDescription#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/lang/String;" />
+      <node id="3619676718173188346" at="53,0,57,0" concept="5" trace="execute#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="3619676718173188346" at="58,0,62,0" concept="5" trace="isApplicable#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Z" />
+      <node id="3619676718173188346" at="65,0,69,0" concept="5" trace="getDescriptor#()Ljetbrains/mps/openapi/intentions/IntentionDescriptor;" />
+      <node id="3619676718173188346" at="38,0,44,0" concept="5" trace="instances#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/util/Collection;" />
+      <scope id="3619676718173188346" at="45,38,45,38" />
+      <scope id="3619676718173188346" at="24,45,25,129" />
+      <scope id="3619676718173188346" at="29,35,30,36" />
+      <scope id="3619676718173188346" at="34,35,35,17" />
+      <scope id="3619676718173188346" at="39,37,40,105" />
+      <scope id="3619676718173188348" at="49,87,50,33" />
+      <scope id="3619676718173188350" at="54,78,55,224" />
+      <scope id="3619676718173188346" at="59,86,60,18" />
+      <scope id="3619676718173188346" at="66,48,67,51" />
+      <scope id="3619676718173188346" at="45,0,47,0" />
+      <scope id="3619676718173188346" at="24,0,27,0" />
+      <scope id="3619676718173188346" at="28,0,32,0" />
+      <scope id="3619676718173188346" at="33,0,37,0" />
+      <scope id="3619676718173188346" at="38,99,42,30" />
+      <scope id="3619676718173188346" at="48,0,52,0">
+        <var name="editorContext" id="3619676718173188346" />
+        <var name="node" id="3619676718173188346" />
+      </scope>
+      <scope id="3619676718173188346" at="53,0,57,0">
+        <var name="editorContext" id="3619676718173188346" />
+        <var name="node" id="3619676718173188346" />
+      </scope>
+      <scope id="3619676718173188346" at="58,0,62,0">
+        <var name="editorContext" id="3619676718173188346" />
+        <var name="node" id="3619676718173188346" />
+      </scope>
+      <scope id="3619676718173188346" at="65,0,69,0" />
+      <scope id="3619676718173188346" at="38,0,44,0">
+        <var name="context" id="3619676718173188346" />
+        <var name="node" id="3619676718173188346" />
+      </scope>
+      <unit id="3619676718173188346" at="72,0,75,0" name="DESL.intentions.CreateStructAnnotation_Intention$LINKS" />
+      <unit id="3619676718173188346" at="44,0,71,0" name="DESL.intentions.CreateStructAnnotation_Intention$IntentionImplementation" />
+      <unit id="3619676718173188346" at="21,0,76,0" name="DESL.intentions.CreateStructAnnotation_Intention" />
+    </file>
+    <file name="IntentionsDescriptor.java">
+      <node id="3619676718173188346" at="61,47,62,65" concept="1" />
+      <node id="3619676718173188346" at="78,59,79,51" concept="1" />
+    </file>
+  </root>
+  <root nodeRef="r:82324c7e-502f-4c1e-82ff-000ec785c25b(DESL.intentions)/3619676718196165894">
+    <file name="AnnotateArgumentAsArgIndex_Intention.java">
+      <node id="3619676718196165894" at="25,0,26,0" concept="2" trace="myCachedExecutable" />
+      <node id="3619676718196165894" at="27,49,28,129" concept="9" />
+      <node id="3619676718196165894" at="32,35,33,40" concept="7" />
+      <node id="3619676718196165894" at="37,35,38,17" concept="7" />
+      <node id="3619676718196165894" at="42,37,43,105" concept="1" />
+      <node id="3619676718196165894" at="44,5,45,30" concept="7" />
+      <node id="3619676718196425691" at="52,87,53,53" concept="7" />
+      <node id="3619676718196555929" at="57,78,58,226" concept="1" />
+      <node id="3619676718203729743" at="58,226,59,312" concept="1" />
+      <node id="3619676718196165894" at="63,86,64,18" concept="7" />
+      <node id="3619676718196165894" at="70,48,71,55" concept="7" />
+      <node id="3619676718196165894" at="77,0,78,0" concept="8" trace="annotation$cUxw" />
+      <node id="3619676718196165894" at="81,0,82,0" concept="8" trace="type$BpIX" />
+      <node id="3619676718196165894" at="48,0,50,0" concept="0" trace="IntentionImplementation#()V" />
+      <node id="3619676718196165894" at="27,0,30,0" concept="0" trace="AnnotateArgumentAsArgIndex_Intention#()V" />
+      <node id="3619676718196165894" at="41,99,44,5" concept="4" />
+      <node id="3619676718196165894" at="31,0,35,0" concept="5" trace="getPresentation#()Ljava/lang/String;" />
+      <node id="3619676718196165894" at="36,0,40,0" concept="5" trace="isSurroundWith#()Z" />
+      <node id="3619676718196165894" at="51,0,55,0" concept="5" trace="getDescription#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/lang/String;" />
+      <node id="3619676718196165894" at="62,0,66,0" concept="5" trace="isApplicable#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Z" />
+      <node id="3619676718196165894" at="69,0,73,0" concept="5" trace="getDescriptor#()Ljetbrains/mps/openapi/intentions/IntentionDescriptor;" />
+      <node id="3619676718196165894" at="56,0,61,0" concept="5" trace="execute#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="3619676718196165894" at="41,0,47,0" concept="5" trace="instances#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/util/Collection;" />
+      <scope id="3619676718196165894" at="48,38,48,38" />
+      <scope id="3619676718196165894" at="27,49,28,129" />
+      <scope id="3619676718196165894" at="32,35,33,40" />
+      <scope id="3619676718196165894" at="37,35,38,17" />
+      <scope id="3619676718196165894" at="42,37,43,105" />
+      <scope id="3619676718196165896" at="52,87,53,53" />
+      <scope id="3619676718196165894" at="63,86,64,18" />
+      <scope id="3619676718196165894" at="70,48,71,55" />
+      <scope id="3619676718196165894" at="48,0,50,0" />
+      <scope id="3619676718196165898" at="57,78,59,312" />
+      <scope id="3619676718196165894" at="27,0,30,0" />
+      <scope id="3619676718196165894" at="31,0,35,0" />
+      <scope id="3619676718196165894" at="36,0,40,0" />
+      <scope id="3619676718196165894" at="41,99,45,30" />
+      <scope id="3619676718196165894" at="51,0,55,0">
+        <var name="editorContext" id="3619676718196165894" />
+        <var name="node" id="3619676718196165894" />
+      </scope>
+      <scope id="3619676718196165894" at="62,0,66,0">
+        <var name="editorContext" id="3619676718196165894" />
+        <var name="node" id="3619676718196165894" />
+      </scope>
+      <scope id="3619676718196165894" at="69,0,73,0" />
+      <scope id="3619676718196165894" at="56,0,61,0">
+        <var name="editorContext" id="3619676718196165894" />
+        <var name="node" id="3619676718196165894" />
+      </scope>
+      <scope id="3619676718196165894" at="41,0,47,0">
+        <var name="context" id="3619676718196165894" />
+        <var name="node" id="3619676718196165894" />
+      </scope>
+      <unit id="3619676718196165894" at="76,0,79,0" name="DESL.intentions.AnnotateArgumentAsArgIndex_Intention$LINKS" />
+      <unit id="3619676718196165894" at="80,0,83,0" name="DESL.intentions.AnnotateArgumentAsArgIndex_Intention$PROPS" />
+      <unit id="3619676718196165894" at="47,0,75,0" name="DESL.intentions.AnnotateArgumentAsArgIndex_Intention$IntentionImplementation" />
+      <unit id="3619676718196165894" at="24,0,84,0" name="DESL.intentions.AnnotateArgumentAsArgIndex_Intention" />
+    </file>
+    <file name="IntentionsDescriptor.java">
+      <node id="3619676718196165894" at="37,47,38,69" concept="1" />
+      <node id="3619676718196165894" at="79,51,80,55" concept="1" />
+    </file>
+  </root>
+  <root nodeRef="r:82324c7e-502f-4c1e-82ff-000ec785c25b(DESL.intentions)/3619676718207730231">
+    <file name="AnnotateArgAsResult_Intention.java">
+      <node id="3619676718207730231" at="25,0,26,0" concept="2" trace="myCachedExecutable" />
+      <node id="3619676718207730231" at="27,42,28,129" concept="9" />
+      <node id="3619676718207730231" at="32,35,33,33" concept="7" />
+      <node id="3619676718207730231" at="37,35,38,17" concept="7" />
+      <node id="3619676718207730231" at="42,37,43,105" concept="1" />
+      <node id="3619676718207730231" at="44,5,45,30" concept="7" />
+      <node id="3619676718208054823" at="52,87,53,43" concept="7" />
+      <node id="3619676718208314703" at="57,78,58,226" concept="1" />
+      <node id="3619676718208452658" at="58,226,59,307" concept="1" />
+      <node id="3619676718207730231" at="63,86,64,18" concept="7" />
+      <node id="3619676718207730231" at="70,48,71,48" concept="7" />
+      <node id="3619676718207730231" at="77,0,78,0" concept="8" trace="annotation$cUxw" />
+      <node id="3619676718207730231" at="81,0,82,0" concept="8" trace="type$BpIX" />
+      <node id="3619676718207730231" at="48,0,50,0" concept="0" trace="IntentionImplementation#()V" />
+      <node id="3619676718207730231" at="27,0,30,0" concept="0" trace="AnnotateArgAsResult_Intention#()V" />
+      <node id="3619676718207730231" at="41,99,44,5" concept="4" />
+      <node id="3619676718207730231" at="31,0,35,0" concept="5" trace="getPresentation#()Ljava/lang/String;" />
+      <node id="3619676718207730231" at="36,0,40,0" concept="5" trace="isSurroundWith#()Z" />
+      <node id="3619676718207730231" at="51,0,55,0" concept="5" trace="getDescription#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/lang/String;" />
+      <node id="3619676718207730231" at="62,0,66,0" concept="5" trace="isApplicable#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Z" />
+      <node id="3619676718207730231" at="69,0,73,0" concept="5" trace="getDescriptor#()Ljetbrains/mps/openapi/intentions/IntentionDescriptor;" />
+      <node id="3619676718207730231" at="56,0,61,0" concept="5" trace="execute#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="3619676718207730231" at="41,0,47,0" concept="5" trace="instances#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/util/Collection;" />
+      <scope id="3619676718207730231" at="48,38,48,38" />
+      <scope id="3619676718207730231" at="27,42,28,129" />
+      <scope id="3619676718207730231" at="32,35,33,33" />
+      <scope id="3619676718207730231" at="37,35,38,17" />
+      <scope id="3619676718207730231" at="42,37,43,105" />
+      <scope id="3619676718207730233" at="52,87,53,43" />
+      <scope id="3619676718207730231" at="63,86,64,18" />
+      <scope id="3619676718207730231" at="70,48,71,48" />
+      <scope id="3619676718207730231" at="48,0,50,0" />
+      <scope id="3619676718207730235" at="57,78,59,307" />
+      <scope id="3619676718207730231" at="27,0,30,0" />
+      <scope id="3619676718207730231" at="31,0,35,0" />
+      <scope id="3619676718207730231" at="36,0,40,0" />
+      <scope id="3619676718207730231" at="41,99,45,30" />
+      <scope id="3619676718207730231" at="51,0,55,0">
+        <var name="editorContext" id="3619676718207730231" />
+        <var name="node" id="3619676718207730231" />
+      </scope>
+      <scope id="3619676718207730231" at="62,0,66,0">
+        <var name="editorContext" id="3619676718207730231" />
+        <var name="node" id="3619676718207730231" />
+      </scope>
+      <scope id="3619676718207730231" at="69,0,73,0" />
+      <scope id="3619676718207730231" at="56,0,61,0">
+        <var name="editorContext" id="3619676718207730231" />
+        <var name="node" id="3619676718207730231" />
+      </scope>
+      <scope id="3619676718207730231" at="41,0,47,0">
+        <var name="context" id="3619676718207730231" />
+        <var name="node" id="3619676718207730231" />
+      </scope>
+      <unit id="3619676718207730231" at="76,0,79,0" name="DESL.intentions.AnnotateArgAsResult_Intention$LINKS" />
+      <unit id="3619676718207730231" at="80,0,83,0" name="DESL.intentions.AnnotateArgAsResult_Intention$PROPS" />
+      <unit id="3619676718207730231" at="47,0,75,0" name="DESL.intentions.AnnotateArgAsResult_Intention$IntentionImplementation" />
+      <unit id="3619676718207730231" at="24,0,84,0" name="DESL.intentions.AnnotateArgAsResult_Intention" />
+    </file>
+    <file name="IntentionsDescriptor.java">
+      <node id="3619676718207730231" at="38,69,39,62" concept="1" />
+      <node id="3619676718207730231" at="80,55,81,48" concept="1" />
     </file>
   </root>
   <root nodeRef="r:82324c7e-502f-4c1e-82ff-000ec785c25b(DESL.intentions)/7312148809882581076">
@@ -85,14 +280,14 @@
       <unit id="7312148809882581076" at="25,0,88,0" name="DESL.intentions.AddDocumentationToFunction_Intention" />
     </file>
     <file name="IntentionsDescriptor.java">
-      <node id="7312148809882581076" at="37,47,38,69" concept="1" />
-      <node id="7312148809882581076" at="59,52,60,55" concept="1" />
+      <node id="7312148809882581076" at="45,47,46,69" concept="1" />
+      <node id="7312148809882581076" at="74,52,75,55" concept="1" />
     </file>
   </root>
   <root nodeRef="r:82324c7e-502f-4c1e-82ff-000ec785c25b(DESL.intentions)/7312148809884717305">
     <file name="IntentionsDescriptor.java">
-      <node id="7312148809884717305" at="38,69,39,74" concept="1" />
-      <node id="7312148809884717305" at="60,55,61,60" concept="1" />
+      <node id="7312148809884717305" at="46,69,47,74" concept="1" />
+      <node id="7312148809884717305" at="75,55,76,60" concept="1" />
     </file>
     <file name="RemoveDocumentationFromFunction_Intention.java">
       <node id="7312148809884717305" at="18,0,19,0" concept="2" trace="myCachedExecutable" />
@@ -215,14 +410,14 @@
       <unit id="8419620242269873853" at="17,0,67,0" name="DESL.intentions.AddDocumentationToHandler_Intention" />
     </file>
     <file name="IntentionsDescriptor.java">
-      <node id="8419620242269873853" at="45,47,46,68" concept="1" />
-      <node id="8419620242269873853" at="61,60,62,54" concept="1" />
+      <node id="8419620242269873853" at="53,47,54,68" concept="1" />
+      <node id="8419620242269873853" at="76,60,77,54" concept="1" />
     </file>
   </root>
   <root nodeRef="r:82324c7e-502f-4c1e-82ff-000ec785c25b(DESL.intentions)/8419620242269972486">
     <file name="IntentionsDescriptor.java">
-      <node id="8419620242269972486" at="46,68,47,73" concept="1" />
-      <node id="8419620242269972486" at="62,54,63,59" concept="1" />
+      <node id="8419620242269972486" at="54,68,55,73" concept="1" />
+      <node id="8419620242269972486" at="77,54,78,59" concept="1" />
     </file>
     <file name="RemoveDocumentationFromHandler_Intention.java">
       <node id="8419620242269972486" at="18,0,19,0" concept="2" trace="myCachedExecutable" />

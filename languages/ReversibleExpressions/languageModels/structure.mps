@@ -943,6 +943,9 @@
   <node concept="PlHQZ" id="iknc85$OO0">
     <property role="TrG5h" value="IAssignmentLike" />
     <property role="EcuMT" value="329990661091839232" />
+    <node concept="PrWs8" id="4o53lRl8tE0" role="PrDN$">
+      <ref role="PrY4T" node="4o53lRl2acI" resolve="IPersistentWrite" />
+    </node>
   </node>
   <node concept="PlHQZ" id="5cz2Y91jmyg">
     <property role="EcuMT" value="5990644995718998160" />
@@ -1127,6 +1130,12 @@
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="7FQByU3CrCM" resolve="ReversibleExpression" />
     </node>
+    <node concept="1TJgyj" id="1SxkJz6zujt" role="1TKVEi">
+      <property role="IQ2ns" value="2171107723805844701" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="resultVar" />
+      <ref role="20lvS9" to="c4fa:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
+    </node>
   </node>
   <node concept="1TIwiD" id="2TIMRpJxVFr">
     <property role="EcuMT" value="3345835282720602843" />
@@ -1270,7 +1279,7 @@
   <node concept="1TIwiD" id="2nHjzRMFS1G">
     <property role="EcuMT" value="2732926576855318636" />
     <property role="TrG5h" value="SizeOfExpr" />
-    <property role="34LRSv" value="sizeof[" />
+    <property role="34LRSv" value="sizeof" />
     <property role="R4oN_" value="get the size of a type" />
     <ref role="1TJDcQ" node="7FQByU3CrCM" resolve="ReversibleExpression" />
     <node concept="1TJgyj" id="2nHjzRMFS1J" role="1TKVEi">
@@ -1362,6 +1371,20 @@
   <node concept="PlHQZ" id="OvxlvDLtec">
     <property role="EcuMT" value="945621059401798540" />
     <property role="TrG5h" value="IAssignmentLeftValue" />
+  </node>
+  <node concept="PlHQZ" id="4o53lRl2acI">
+    <property role="EcuMT" value="5045453654195741486" />
+    <property role="TrG5h" value="IPersistentWrite" />
+    <node concept="1TJgyi" id="4o53lRl39MN" role="1TKVEl">
+      <property role="IQ2nx" value="5045453654196001971" />
+      <property role="TrG5h" value="needsSavedAddress" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="1TJgyi" id="4C0Fwt1pTCL" role="1TKVEl">
+      <property role="IQ2nx" value="5332453304991980081" />
+      <property role="TrG5h" value="saveOldValue" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
   </node>
 </model>
 
