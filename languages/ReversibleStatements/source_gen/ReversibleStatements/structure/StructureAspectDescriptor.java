@@ -725,7 +725,6 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     b.property("hasReturnInside", 0x28640ed1578ffc81L).type(PrimitiveTypeId.BOOLEAN).origin("2910467551468190849").done();
     b.property("iterationCounterVarName", 0x28640ed159e86601L).type(PrimitiveTypeId.STRING).origin("2910467551507539457").done();
-    b.aggregate("additionalVariables", 0x6337a44ca461be00L).target(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad96e6L).optional(true).ordered(true).multiple(true).origin("7149363582556290560").done();
     b.aggregate("condition", 0x64ae61a401870e43L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("7254843406768606787").done();
     return b.create();
   }
@@ -867,6 +866,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     // extends: ReversibleStatements.structure.ReversibleStatement
     b.super_(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L);
     b.parent(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4945cc205934d00L);
+    b.parent(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x863acc678348447L);
     b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/1761118089404160185");
     b.version(3);
     b.aggregate("source", 0x1870bf924e78fdc6L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("1761118089404546502").done();

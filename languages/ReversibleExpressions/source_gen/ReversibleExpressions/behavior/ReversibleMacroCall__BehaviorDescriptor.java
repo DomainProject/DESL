@@ -23,6 +23,7 @@ import java.util.Objects;
 import com.mbeddr.core.modules.behavior.ITypeDeclaration__BehaviorDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.baseLanguage.logging.rt.LogContext;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
@@ -30,6 +31,7 @@ import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SProperty;
 
 public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1b427f2e49d1fe84L, "ReversibleExpressions.structure.ReversibleMacroCall");
@@ -39,8 +41,10 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
   public static final SMethod<SNode> getUpdatedStateField_id4AbiQzVhgdw = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getUpdatedStateField").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5299412300795806560L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2(SMethodBuilder.createJavaParameter(Integer.TYPE, ""));
   public static final SMethod<String> getBaseName_id2vgMet5LndN = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getBaseName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2869013858268574579L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<Void> handleCopyPaste_id33MO5h9wdZT = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("handleCopyPaste").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3527110518613532665L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Void> refreshSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("refreshSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getTarget_idxzFcpSkc7q = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getTarget").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743419838938L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(checkIfDestructiveMacroCalled_id2OeDS_5iwt8, checkIfCalledMacroUpdatesState_id4AbiQzVgluo, getUpdatedStateField_id4AbiQzVhgdw, getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(checkIfDestructiveMacroCalled_id2OeDS_5iwt8, checkIfCalledMacroUpdatesState_id4AbiQzVgluo, getUpdatedStateField_id4AbiQzVhgdw, getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT, refreshSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
     // postpone the creation of the variable
@@ -128,6 +132,13 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
   }
   /*package*/ static void handleCopyPaste_id33MO5h9wdZT(@NotNull SNode __thisNode__) {
   }
+  /*package*/ static void refreshSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
+    SPropertyOperations.assign(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL, "");
+    SLinkOperations.setTarget(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), LINKS.type$sXU3, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type")));
+  }
+  /*package*/ static SNode getTarget_idxzFcpSkc7q(@NotNull SNode __thisNode__) {
+    return null;
+  }
 
   /*package*/ ReversibleMacroCall__BehaviorDescriptor() {
   }
@@ -155,6 +166,11 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
       case 4:
         handleCopyPaste_id33MO5h9wdZT(node);
         return null;
+      case 5:
+        refreshSupportVariable_id6gZ9NSlMmjy(node);
+        return null;
+      case 6:
+        return (T) ((SNode) getTarget_idxzFcpSkc7q(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -198,6 +214,7 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
     /*package*/ static final SReferenceLink member$wUNL = MetaAdapterFactory.getReferenceLink(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x619e8ce80b8d18e4L, 0x619e8ce80b8d18e6L, "member");
     /*package*/ static final SContainmentLink target$xbCZ = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x401df715da462c0cL, 0x619e8ce80b7ff48bL, "target");
     /*package*/ static final SReferenceLink member$gCRV = MetaAdapterFactory.getReferenceLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4f5d78b09e1b9a5fL, 0x4f5d78b09f1589e9L, "member");
+    /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
   }
 
   private static final class CONCEPTS {
@@ -212,5 +229,9 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
     /*package*/ static final SConcept BinaryExpression$b = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, "ReversibleExpressions.structure.BinaryExpression");
     /*package*/ static final SConcept GenericDotExpression$ia = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x401df715da462c0cL, "ReversibleExpressions.structure.GenericDotExpression");
     /*package*/ static final SConcept GenericMemberRef$Ue = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4f5d78b09e1b9a5fL, "ReversibleExpressions.structure.GenericMemberRef");
+  }
+
+  private static final class PROPS {
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
   }
 }

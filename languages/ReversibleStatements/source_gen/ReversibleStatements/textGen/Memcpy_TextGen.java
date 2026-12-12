@@ -36,12 +36,14 @@ public class Memcpy_TextGen extends TextGenDescriptorBase {
     }
 
     if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5)) {
-      tgs.append("SAVE_MEM(content->uIntStack, ");
-      tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.destination$VGYr));
-      tgs.append(", ");
-      tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.size$38wb));
-      tgs.append(");");
-      tgs.newLine();
+      if (!(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.skipStateSaving$3wRV))) {
+        tgs.append("SAVE_MEM(content->uIntStack, ");
+        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.destination$VGYr));
+        tgs.append(", ");
+        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.size$38wb));
+        tgs.append(");");
+        tgs.newLine();
+      }
       tgs.indent();
       tgs.append("memcpy(");
       tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.destination$VGYr));
@@ -52,12 +54,14 @@ public class Memcpy_TextGen extends TextGenDescriptorBase {
       tgs.append(");");
       tgs.newLine();
     } else {
-      tgs.append("RESTORE_MEM(content->uIntStack, ");
-      tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.destination$VGYr));
-      tgs.append(", ");
-      tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.size$38wb));
-      tgs.append(");");
-      tgs.newLine();
+      if (!(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.skipStateSaving$3wRV))) {
+        tgs.append("RESTORE_MEM(content->uIntStack, ");
+        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.destination$VGYr));
+        tgs.append(", ");
+        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.size$38wb));
+        tgs.append(");");
+        tgs.newLine();
+      }
     }
 
     if (tgs.needPositions()) {
@@ -72,6 +76,7 @@ public class Memcpy_TextGen extends TextGenDescriptorBase {
 
   private static final class PROPS {
     /*package*/ static final SProperty reversibilityRequired$Zgdy = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, 0x56ee1731ff5a6482L, "reversibilityRequired");
+    /*package*/ static final SProperty skipStateSaving$3wRV = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x75236ed53cd866f2L, "skipStateSaving");
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
   }
 

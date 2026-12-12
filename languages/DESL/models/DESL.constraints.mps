@@ -187,6 +187,7 @@
       </concept>
       <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
       <concept id="1172008320231" name="jetbrains.mps.lang.smodel.structure.Node_IsNotNullOperation" flags="nn" index="3x8VRR" />
+      <concept id="1144100932627" name="jetbrains.mps.lang.smodel.structure.OperationParm_Inclusion" flags="ng" index="1xIGOp" />
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
         <child id="1207343664468" name="conceptArgument" index="ri$Ld" />
       </concept>
@@ -1165,11 +1166,27 @@
     <node concept="9S07l" id="4eDsSazJv$9" role="9Vyp8">
       <node concept="3clFbS" id="4eDsSazJv$a" role="2VODD2">
         <node concept="3clFbF" id="4eDsSazJJwT" role="3cqZAp">
-          <node concept="2OqwBi" id="4eDsSazJJKh" role="3clFbG">
-            <node concept="nLn13" id="4eDsSazJJwS" role="2Oq$k0" />
-            <node concept="1mIQ4w" id="4eDsSazJZUi" role="2OqNvi">
-              <node concept="chp4Y" id="4eDsSazKvF5" role="cj9EA">
-                <ref role="cht4Q" to="rdv6:6WQN7vgLyac" resolve="ExternalFunctionPrototype" />
+          <node concept="22lmx$" id="24qnzMXrqNM" role="3clFbG">
+            <node concept="2OqwBi" id="24qnzMXss56" role="3uHU7w">
+              <node concept="2OqwBi" id="24qnzMXrFc0" role="2Oq$k0">
+                <node concept="nLn13" id="24qnzMXrEVw" role="2Oq$k0" />
+                <node concept="2Xjw5R" id="24qnzMXrVJu" role="2OqNvi">
+                  <node concept="1xMEDy" id="24qnzMXrVJw" role="1xVPHs">
+                    <node concept="chp4Y" id="24qnzMXsbN2" role="ri$Ld">
+                      <ref role="cht4Q" to="rdv6:6WQN7vgLyac" resolve="ExternalFunctionPrototype" />
+                    </node>
+                  </node>
+                  <node concept="1xIGOp" id="24qnzMXsrPH" role="1xVPHs" />
+                </node>
+              </node>
+              <node concept="3x8VRR" id="24qnzMXsGRk" role="2OqNvi" />
+            </node>
+            <node concept="2OqwBi" id="4eDsSazJJKh" role="3uHU7B">
+              <node concept="nLn13" id="4eDsSazJJwS" role="2Oq$k0" />
+              <node concept="1mIQ4w" id="4eDsSazJZUi" role="2OqNvi">
+                <node concept="chp4Y" id="4eDsSazKvF5" role="cj9EA">
+                  <ref role="cht4Q" to="rdv6:6WQN7vgLyac" resolve="ExternalFunctionPrototype" />
+                </node>
               </node>
             </node>
           </node>

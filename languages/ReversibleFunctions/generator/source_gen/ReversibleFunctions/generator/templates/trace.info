@@ -12,13 +12,13 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <root>
     <file name="QueriesGenerated.java">
-      <unit at="266,0,274,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$PROPS" />
-      <unit at="291,0,304,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$CONCEPTS" />
-      <unit at="275,0,290,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$LINKS" />
-      <unit at="187,0,203,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$SCB" />
-      <unit at="249,0,265,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$PVQ" />
-      <unit at="217,0,238,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$SNsQ" />
-      <unit at="44,0,305,0" name="ReversibleFunctions.generator.templates.QueriesGenerated" />
+      <unit at="256,0,264,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$PROPS" />
+      <unit at="280,0,293,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$CONCEPTS" />
+      <unit at="265,0,279,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$LINKS" />
+      <unit at="177,0,193,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$SCB" />
+      <unit at="239,0,255,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$PVQ" />
+      <unit at="207,0,228,0" name="ReversibleFunctions.generator.templates.QueriesGenerated$SNsQ" />
+      <unit at="44,0,294,0" name="ReversibleFunctions.generator.templates.QueriesGenerated" />
     </file>
   </root>
   <root nodeRef="r:f07c4371-ca3e-498f-a5f3-a66123339db0(ReversibleFunctions.generator.templates@generator)/6263969635227332924">
@@ -28,16 +28,16 @@
       <node id="1964272224263988074" at="56,104,57,79" concept="6" />
       <node id="5413024092855471896" at="59,104,60,81" concept="6" />
       <node id="8875523996822560566" at="62,104,63,78" concept="6" />
-      <node id="2754554544856377861" at="205,14,206,58" concept="2" />
-      <node id="1964272224263988067" at="206,58,207,58" concept="2" />
-      <node id="5413024092855471889" at="207,58,208,58" concept="2" />
-      <node id="8875523996822560559" at="208,58,209,58" concept="2" />
-      <node id="2754554544856377861" at="225,15,226,87" concept="6" />
-      <node id="1964272224263988067" at="227,15,228,87" concept="6" />
-      <node id="5413024092855471889" at="229,15,230,87" concept="6" />
-      <node id="8875523996822560559" at="231,15,232,87" concept="6" />
-      <node id="1964272224266016013" at="240,14,241,190" concept="2" />
-      <node id="1964272224266016013" at="258,15,259,66" concept="6" />
+      <node id="2754554544856377861" at="195,14,196,58" concept="2" />
+      <node id="1964272224263988067" at="196,58,197,58" concept="2" />
+      <node id="5413024092855471889" at="197,58,198,58" concept="2" />
+      <node id="8875523996822560559" at="198,58,199,58" concept="2" />
+      <node id="2754554544856377861" at="215,15,216,87" concept="6" />
+      <node id="1964272224263988067" at="217,15,218,87" concept="6" />
+      <node id="5413024092855471889" at="219,15,220,87" concept="6" />
+      <node id="8875523996822560559" at="221,15,222,87" concept="6" />
+      <node id="1964272224266016013" at="230,14,231,190" concept="2" />
+      <node id="1964272224266016013" at="248,15,249,66" concept="6" />
       <node id="1964272224266016014" at="50,0,53,0" concept="9" trace="propertyMacro_GetValue_1_0#(Ljetbrains/mps/generator/template/PropertyMacroContext;)Ljava/lang/Object;" />
       <node id="2754554544856377861" at="53,0,56,0" concept="9" trace="sourceNodesQuery_1_0#(Ljetbrains/mps/generator/template/SourceSubstituteMacroNodesContext;)Ljava/lang/Iterable;" />
       <node id="1964272224263988067" at="56,0,59,0" concept="9" trace="sourceNodesQuery_1_1#(Ljetbrains/mps/generator/template/SourceSubstituteMacroNodesContext;)Ljava/lang/Iterable;" />
@@ -48,11 +48,11 @@
       <scope id="1964272224263988068" at="56,104,57,79" />
       <scope id="5413024092855471890" at="59,104,60,81" />
       <scope id="8875523996822560560" at="62,104,63,78" />
-      <scope id="2754554544856377861" at="225,15,226,87" />
-      <scope id="1964272224263988067" at="227,15,228,87" />
-      <scope id="5413024092855471889" at="229,15,230,87" />
-      <scope id="8875523996822560559" at="231,15,232,87" />
-      <scope id="1964272224266016013" at="258,15,259,66" />
+      <scope id="2754554544856377861" at="215,15,216,87" />
+      <scope id="1964272224263988067" at="217,15,218,87" />
+      <scope id="5413024092855471889" at="219,15,220,87" />
+      <scope id="8875523996822560559" at="221,15,222,87" />
+      <scope id="1964272224266016013" at="248,15,249,66" />
       <scope id="1964272224266016014" at="50,0,53,0">
         <var name="_context" id="1964272224266016014" />
       </scope>
@@ -120,42 +120,34 @@
       <node id="6277637377143444359" at="139,0,140,207" concept="5" />
       <node id="6277637377143444523" at="140,207,141,139" concept="2" />
       <node id="6277637377143463555" at="141,139,142,124" concept="2" />
-      <node id="3587751253190938087" at="144,9,145,0" concept="8" />
-      <node id="6117503262238971126" at="147,118,148,0" concept="8" />
-      <node id="6117503262238971153" at="148,0,149,0" concept="8" />
-      <node id="6277637377143507319" at="149,0,150,207" concept="5" />
-      <node id="6277637377143507325" at="150,207,151,64" concept="2" />
-      <node id="6277637377143507333" at="151,64,152,124" concept="2" />
-      <node id="6277637377143419272" at="154,9,155,0" concept="8" />
-      <node id="6263969635227335949" at="155,0,156,85" concept="2" />
-      <node id="6263969635227356463" at="156,85,157,73" concept="2" />
-      <node id="6263969635227456619" at="157,73,158,101" concept="2" />
-      <node id="6263969635227356397" at="158,101,159,63" concept="5" />
-      <node id="6263969635227416837" at="159,63,160,139" concept="2" />
-      <node id="6263969635227387564" at="160,139,161,77" concept="2" />
-      <node id="6263969635227440755" at="161,77,162,104" concept="2" />
-      <node id="6263969635238444821" at="162,104,163,73" concept="2" />
-      <node id="8701563240832108851" at="163,73,164,0" concept="8" />
-      <node id="8701563240832119916" at="165,161,166,84" concept="2" />
-      <node id="6117503262220252188" at="167,9,168,0" concept="8" />
-      <node id="6117503262248211911" at="169,7,170,0" concept="8" />
-      <node id="6117503262248211983" at="170,0,171,145" concept="2" />
-      <node id="6117503262229638767" at="172,5,173,0" concept="8" />
-      <node id="6117503262229638768" at="173,0,174,0" concept="8" />
-      <node id="6263969635227333522" at="178,14,179,57" concept="2" />
-      <node id="6263969635227333522" at="195,15,196,58" concept="2" />
-      <node id="6263969635227333522" at="196,58,197,17" concept="6" />
+      <node id="6277637377143419272" at="144,9,145,0" concept="8" />
+      <node id="6263969635227335949" at="145,0,146,85" concept="2" />
+      <node id="6263969635227356463" at="146,85,147,73" concept="2" />
+      <node id="6263969635227456619" at="147,73,148,101" concept="2" />
+      <node id="6263969635227356397" at="148,101,149,63" concept="5" />
+      <node id="6263969635227416837" at="149,63,150,139" concept="2" />
+      <node id="6263969635227387564" at="150,139,151,77" concept="2" />
+      <node id="6263969635227440755" at="151,77,152,104" concept="2" />
+      <node id="6263969635238444821" at="152,104,153,73" concept="2" />
+      <node id="8701563240832108851" at="153,73,154,0" concept="8" />
+      <node id="8701563240832119916" at="155,161,156,84" concept="2" />
+      <node id="6117503262220252188" at="157,9,158,0" concept="8" />
+      <node id="6117503262248211911" at="159,7,160,0" concept="8" />
+      <node id="6117503262248211983" at="160,0,161,145" concept="2" />
+      <node id="6117503262229638767" at="162,5,163,0" concept="8" />
+      <node id="6117503262229638768" at="163,0,164,0" concept="8" />
+      <node id="6263969635227333522" at="168,14,169,57" concept="2" />
+      <node id="6263969635227333522" at="185,15,186,58" concept="2" />
+      <node id="6263969635227333522" at="186,58,187,17" concept="6" />
       <node id="8913940682349144894" at="123,24,125,19" concept="0" />
       <node id="5718859801790382397" at="78,0,81,9" concept="4" />
       <node id="5718859801790372770" at="87,85,90,15" concept="4" />
-      <node id="8701563240832112023" at="164,0,167,9" concept="3" />
+      <node id="8701563240832112023" at="154,0,157,9" concept="3" />
       <node id="5718859801790359143" at="86,83,91,13" concept="4" />
       <node id="8913940682349137456" at="120,262,125,19" concept="4" />
       <node id="3587751253190920541" at="136,53,143,11" concept="4" />
-      <node id="6277637377143509441" at="146,158,153,11" concept="3" />
       <node id="5718859801790359143" at="84,0,92,11" concept="0" />
       <node id="8913940682348746944" at="118,47,126,17" concept="4" />
-      <node id="6277637377143507311" at="145,0,154,9" concept="3" />
       <node id="8913940682348746944" at="116,181,127,15" concept="0" />
       <node id="6277637377143419317" at="132,0,144,9" concept="3" />
       <node id="8913940682348679473" at="113,169,128,13" concept="4" />
@@ -163,38 +155,28 @@
       <node id="8913940682348560737" at="111,0,129,11" concept="4" />
       <node id="8913940682348538038" at="108,0,130,9" concept="3" />
       <node id="3246716589384060678" at="74,0,100,7" concept="3" />
-      <node id="6263969635227333680" at="103,0,169,7" concept="3" />
-      <node id="6263969635238423128" at="69,0,172,5" concept="3" />
-      <node id="6263969635227333523" at="65,0,176,0" concept="9" trace="mappingScript_CodeBlock_2#(Ljetbrains/mps/generator/template/MappingScriptContext;)V" />
+      <node id="6263969635227333680" at="103,0,159,7" concept="3" />
+      <node id="6263969635238423128" at="69,0,162,5" concept="3" />
+      <node id="6263969635227333523" at="65,0,166,0" concept="9" trace="mappingScript_CodeBlock_2#(Ljetbrains/mps/generator/template/MappingScriptContext;)V" />
       <scope id="5718859801790382397" at="79,32,80,81" />
       <scope id="5718859801790372772" at="88,126,89,25" />
       <scope id="8913940682349137458" at="121,86,122,204" />
       <scope id="8913940682349144895" at="123,26,124,204" />
-      <scope id="8701563240832112029" at="165,161,166,84" />
-      <scope id="6263969635227333522" at="195,15,197,17" />
+      <scope id="8701563240832112029" at="155,161,156,84" />
+      <scope id="6263969635227333522" at="185,15,187,17" />
       <scope id="5718859801790359147" at="87,85,90,15" />
-      <scope id="8701563240832112023" at="164,0,167,9">
+      <scope id="8701563240832112023" at="154,0,157,9">
         <var name="forStmt" id="8701563240832112025" />
       </scope>
       <scope id="3587751253190920543" at="137,156,142,124">
         <var name="lvr" id="6277637377143444362" />
       </scope>
-      <scope id="6277637377143509447" at="147,118,152,124">
-        <var name="lvr" id="6277637377143507320" />
-      </scope>
       <scope id="5718859801790359143" at="85,11,91,13">
         <var name="rmc" id="5718859801790359143" />
       </scope>
       <scope id="8913940682348746948" at="119,91,125,19" />
-      <scope id="6277637377143507318" at="146,158,153,11" />
-      <scope id="6277637377143509441" at="146,158,153,11">
-        <var name="var" id="6277637377143509443" />
-      </scope>
       <scope id="8913940682348746944" at="117,15,126,17">
         <var name="varRef" id="8913940682348746944" />
-      </scope>
-      <scope id="6277637377143507311" at="145,0,154,9">
-        <var name="loop" id="6277637377143507312" />
       </scope>
       <scope id="6277637377143419323" at="133,182,143,11" />
       <scope id="6277637377143419317" at="132,0,144,9">
@@ -217,22 +199,22 @@
       <scope id="3246716589384060678" at="74,0,100,7">
         <var name="macro" id="3246716589384060680" />
       </scope>
-      <scope id="6263969635227333683" at="104,174,168,0">
+      <scope id="6263969635227333683" at="104,174,158,0">
         <var name="newFunction" id="6263969635227356400" />
       </scope>
-      <scope id="6263969635227333680" at="103,0,169,7">
+      <scope id="6263969635227333680" at="103,0,159,7">
         <var name="function" id="6263969635227333681" />
       </scope>
-      <scope id="6263969635238423134" at="70,121,171,145">
+      <scope id="6263969635238423134" at="70,121,161,145">
         <var name="newMacros" id="5718859801791391984" />
       </scope>
-      <scope id="6263969635238423128" at="69,0,172,5">
+      <scope id="6263969635238423128" at="69,0,162,5">
         <var name="root" id="6263969635238423130" />
       </scope>
-      <scope id="6263969635227333524" at="65,85,174,0">
+      <scope id="6263969635227333524" at="65,85,164,0">
         <var name="reversedFunctions" id="6117503262248208632" />
       </scope>
-      <scope id="6263969635227333523" at="65,0,176,0">
+      <scope id="6263969635227333523" at="65,0,166,0">
         <var name="_context" id="6263969635227333523" />
       </scope>
     </file>

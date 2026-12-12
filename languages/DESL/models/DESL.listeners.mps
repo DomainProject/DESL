@@ -14,8 +14,7 @@
     <import index="mj1l" ref="r:c371cf98-dcc8-4a43-8eb8-8a8096de18b2(com.mbeddr.core.expressions.structure)" implicit="true" />
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" implicit="true" />
     <import index="qd6m" ref="r:c4c3f7d3-0acf-4671-a134-5fab66c4e637(com.mbeddr.core.modules.behavior)" implicit="true" />
-    <import index="ib4b" ref="r:539823a2-87c6-4a7e-abc8-d6fc586848eb(ReversibleExpressions.structure)" implicit="true" />
-    <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" implicit="true" />
+    <import index="e32u" ref="r:457bcadc-5da5-4b82-8524-230e48ca7946(ReversibleExpressions.behavior)" implicit="true" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -84,7 +83,6 @@
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
       </concept>
-      <concept id="1144146199828" name="jetbrains.mps.lang.smodel.structure.Node_CopyOperation" flags="nn" index="1$rogu" />
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
@@ -245,51 +243,13 @@
     <node concept="j_Nyg" id="7FTvvGQcx85" role="j$A37">
       <ref role="j_u2Y" to="rdv6:7FTvvGQckmD" resolve="allocationVariable" />
       <node concept="3clFbS" id="7FTvvGQcx86" role="2VODD2">
-        <node concept="Jncv_" id="7FTvvGQcx8B" role="3cqZAp">
-          <ref role="JncvD" to="ib4b:1LDGRqyQFAa" resolve="IVariableReference" />
-          <node concept="3clFbS" id="7FTvvGQcx8D" role="Jncv$">
-            <node concept="3clFbF" id="7FTvvGQcy2b" role="3cqZAp">
-              <node concept="37vLTI" id="7FTvvGQc_Ct" role="3clFbG">
-                <node concept="2OqwBi" id="7FTvvGQcB0W" role="37vLTx">
-                  <node concept="1PxgMI" id="7FTvvGQcAXM" role="2Oq$k0">
-                    <node concept="chp4Y" id="7FTvvGQcAZp" role="3oSUPX">
-                      <ref role="cht4Q" to="mj1l:7FQByU3CrCQ" resolve="Type" />
-                    </node>
-                    <node concept="2OqwBi" id="7FTvvGQcAwU" role="1m5AlR">
-                      <node concept="2OqwBi" id="7FTvvGQc_Y5" role="2Oq$k0">
-                        <node concept="Jnkvi" id="7FTvvGQc_KI" role="2Oq$k0">
-                          <ref role="1M0zk5" node="7FTvvGQcx8E" resolve="varRef" />
-                        </node>
-                        <node concept="2qgKlT" id="7FTvvGQcAeu" role="2OqNvi">
-                          <ref role="37wK5l" to="ywuz:1LDGRqyQFAf" resolve="getVariable" />
-                        </node>
-                      </node>
-                      <node concept="2qgKlT" id="7FTvvGQcAHy" role="2OqNvi">
-                        <ref role="37wK5l" to="ywuz:1LDGRqyYkTX" resolve="getDeclaredType" />
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="1$rogu" id="7FTvvGQcBuF" role="2OqNvi" />
-                </node>
-                <node concept="2OqwBi" id="7FTvvGQcziX" role="37vLTJ">
-                  <node concept="2OqwBi" id="7FTvvGQcye8" role="2Oq$k0">
-                    <node concept="j_vvf" id="7FTvvGQcy2a" role="2Oq$k0" />
-                    <node concept="3TrEf2" id="7FTvvGQcyLA" role="2OqNvi">
-                      <ref role="3Tt5mk" to="ib4b:5xEIMPngWHD" resolve="supportVariable" />
-                    </node>
-                  </node>
-                  <node concept="3TrEf2" id="7FTvvGQc_8j" role="2OqNvi">
-                    <ref role="3Tt5mk" to="mj1l:hEaDaGor64" resolve="type" />
-                  </node>
-                </node>
-              </node>
+        <node concept="3clFbF" id="6gZ9NSm9mOv" role="3cqZAp">
+          <node concept="2OqwBi" id="6gZ9NSm9n25" role="3clFbG">
+            <node concept="j_vvf" id="6gZ9NSm9mOu" role="2Oq$k0" />
+            <node concept="2qgKlT" id="6gZ9NSm9BtS" role="2OqNvi">
+              <ref role="37wK5l" to="e32u:6gZ9NSlMmjy" resolve="refreshSupportVariable" />
             </node>
           </node>
-          <node concept="JncvC" id="7FTvvGQcx8E" role="JncvA">
-            <property role="TrG5h" value="varRef" />
-            <node concept="2jxLKc" id="7FTvvGQcx8F" role="1tU5fm" />
-          </node>
-          <node concept="j_sak" id="7FTvvGQcy04" role="JncvB" />
         </node>
       </node>
     </node>

@@ -13,16 +13,13 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
-import ReversibleExpressions.behavior.IAssignmentLeftValue__BehaviorDescriptor;
-import ReversibleStatements.behavior.IReversibleLoop__BehaviorDescriptor;
+import ReversibleExpressions.behavior.BinaryExpression__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableReference__BehaviorDescriptor;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
-import org.jetbrains.mps.openapi.language.SProperty;
 
 public class ModelListenersDescriptor implements IModelListenersDescriptor {
   public ModelListenersDescriptor() {
@@ -56,26 +53,8 @@ public class ModelListenersDescriptor implements IModelListenersDescriptor {
       @Override
       public void childAdded(final SNode instance, final SNode child) {
 
-        SNode loopAncestor = SNodeOperations.getNodeAncestor(instance, CONCEPTS.IReversibleLoop$k1, false, false);
-        boolean isContainedInLoop = (loopAncestor != null);
+        BinaryExpression__BehaviorDescriptor.refreshSupportVariable_id6gZ9NSlloh3.invoke(instance);
 
-        {
-          final SNode destructiveOperation = instance;
-          if (SNodeOperations.isInstanceOf(destructiveOperation, CONCEPTS.IDestructiveOperation$SP)) {
-
-            if (SNodeOperations.isInstanceOf(child, CONCEPTS.LocalVarRef$O3)) {
-              SPropertyOperations.assign(instance, PROPS.skipStateSaving$3wRV, true);
-            }
-
-            SLinkOperations.setTarget(SLinkOperations.getTarget(destructiveOperation, LINKS.supportVariable$WrxR), LINKS.type$sXU3, IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(child, CONCEPTS.IAssignmentLeftValue$l1)));
-            SPropertyOperations.assign(destructiveOperation, PROPS.variableToSaveName$udlR, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(SNodeOperations.cast(child, CONCEPTS.IAssignmentLeftValue$l1)));
-            if (isContainedInLoop) {
-              IReversibleLoop__BehaviorDescriptor.updateAdditionalVariableType_id5wlskT_l0e7.invoke(loopAncestor, IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(child, CONCEPTS.IAssignmentLeftValue$l1)), SPropertyOperations.getString(destructiveOperation, PROPS.loopArrayName$wAd5));
-            }
-
-            SLinkOperations.setTarget(SLinkOperations.getTarget(destructiveOperation, LINKS.supportVariable$WrxR), LINKS.init$$i$n, SNodeOperations.copyNode(child));
-          }
-        }
       }
     });
     ListSequence.fromList(listeners).addElement(new ChildListener(CONCEPTS.ReversibleMacroArg$Ip, LINKS.actual$n_Ao) {
@@ -109,9 +88,6 @@ public class ModelListenersDescriptor implements IModelListenersDescriptor {
     /*package*/ static final SConcept LocalVarRef$O3 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1d0c3765e2e1d67aL, "ReversibleStatements.structure.LocalVarRef");
     /*package*/ static final SConcept ArgumentRef$Ar = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x586abb2d564e82ffL, "ReversibleStatements.structure.ArgumentRef");
     /*package*/ static final SConcept BinaryExpression$b = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, "ReversibleExpressions.structure.BinaryExpression");
-    /*package*/ static final SInterfaceConcept IReversibleLoop$k1 = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, "ReversibleStatements.structure.IReversibleLoop");
-    /*package*/ static final SInterfaceConcept IDestructiveOperation$SP = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
-    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
     /*package*/ static final SConcept ReversibleMacroArg$Ip = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x68ce0d48c3998717L, "ReversibleExpressions.structure.ReversibleMacroArg");
     /*package*/ static final SInterfaceConcept IVariableReference$WR = MetaAdapterFactory.getInterfaceConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x1c69b376a2dab98aL, "com.mbeddr.core.expressions.structure.IVariableReference");
     /*package*/ static final SConcept Type$dP = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type");
@@ -130,11 +106,5 @@ public class ModelListenersDescriptor implements IModelListenersDescriptor {
     /*package*/ static final SContainmentLink actual$n_Ao = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x68ce0d48c3998717L, 0x68ce0d48c3998719L, "actual");
     /*package*/ static final SContainmentLink target$xbCZ = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x401df715da462c0cL, 0x619e8ce80b7ff48bL, "target");
     /*package*/ static final SReferenceLink member$gCRV = MetaAdapterFactory.getReferenceLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4f5d78b09e1b9a5fL, 0x4f5d78b09f1589e9L, "member");
-  }
-
-  private static final class PROPS {
-    /*package*/ static final SProperty skipStateSaving$3wRV = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x75236ed53cd866f2L, "skipStateSaving");
-    /*package*/ static final SProperty variableToSaveName$udlR = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, 0x1b427f2e4b08b057L, "variableToSaveName");
-    /*package*/ static final SProperty loopArrayName$wAd5 = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x6337a44ca4f72dbfL, "loopArrayName");
   }
 }

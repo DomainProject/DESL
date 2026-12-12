@@ -14,9 +14,11 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
+import org.jetbrains.mps.openapi.language.SContainmentLink;
 
 public final class DirectModuloAssignmentExpression__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x63d2f6d2334415d3L, "ReversibleExpressions.structure.DirectModuloAssignmentExpression");
@@ -24,8 +26,10 @@ public final class DirectModuloAssignmentExpression__BehaviorDescriptor extends 
   public static final SMethod<SNode> correspondingNonDirectExpression_id7FQUQ5yTHlG = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("correspondingNonDirectExpression").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8860528120401679724L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<String> getBaseName_id2vgMet5LndN = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getBaseName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2869013858268574579L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<Void> handleCopyPaste_id33MO5h9wdZT = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("handleCopyPaste").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3527110518613532665L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Void> refreshSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("refreshSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getTarget_idxzFcpSkc7q = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getTarget").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743419838938L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(correspondingNonDirectExpression_id7FQUQ5yTHlG, getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(correspondingNonDirectExpression_id7FQUQ5yTHlG, getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT, refreshSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -37,6 +41,12 @@ public final class DirectModuloAssignmentExpression__BehaviorDescriptor extends 
     return "modulo_assignment_var";
   }
   /*package*/ static void handleCopyPaste_id33MO5h9wdZT(@NotNull SNode __thisNode__) {
+  }
+  /*package*/ static void refreshSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
+    BinaryExpression__BehaviorDescriptor.refreshSupportVariable_id6gZ9NSlloh3.invoke(__thisNode__);
+  }
+  /*package*/ static SNode getTarget_idxzFcpSkc7q(@NotNull SNode __thisNode__) {
+    return SLinkOperations.getTarget(__thisNode__, LINKS.left$KPKR);
   }
 
   /*package*/ DirectModuloAssignmentExpression__BehaviorDescriptor() {
@@ -61,6 +71,11 @@ public final class DirectModuloAssignmentExpression__BehaviorDescriptor extends 
       case 2:
         handleCopyPaste_id33MO5h9wdZT(node);
         return null;
+      case 3:
+        refreshSupportVariable_id6gZ9NSlMmjy(node);
+        return null;
+      case 4:
+        return (T) ((SNode) getTarget_idxzFcpSkc7q(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -88,5 +103,9 @@ public final class DirectModuloAssignmentExpression__BehaviorDescriptor extends 
   @Override
   public SAbstractConcept getConcept() {
     return CONCEPT;
+  }
+
+  private static final class LINKS {
+    /*package*/ static final SContainmentLink left$KPKR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba40L, "left");
   }
 }

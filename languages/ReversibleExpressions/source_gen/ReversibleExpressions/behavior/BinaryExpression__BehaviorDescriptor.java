@@ -19,11 +19,14 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SEnumOperations;
 import jetbrains.mps.internal.collections.runtime.Sequence;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SConcept;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SProperty;
 
 public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, "ReversibleExpressions.structure.BinaryExpression");
@@ -41,8 +44,9 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
   public static final SMethod<Integer> getFontStyle_id6P3AdoeYlwX = new SMethodBuilder<Integer>(new SJavaCompoundTypeImpl(Integer.TYPE)).name("getFontStyle").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7873304618715404349L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<String> getReversedOperator_id4e6KBjCJeOF = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getReversedOperator").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4865790254797090091L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<Boolean> isLoopCondition_id7FTvvGQ_l_a = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("isLoopCondition").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8861252259734182218L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Void> refreshSupportVariable_id6gZ9NSlloh3 = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("refreshSupportVariable").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474924946499L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isLValue_id6iIoqg1yDKH, isStaticallyEvaluatable_id3ilck8Kr3zN, renderReadable_id1VQvajLb13M, isSideeffectFree_id6SENleF$SRD, requiresParensAroundArgument_id3_qrK00j4rM, getSyntacticallyLeftSideExpression_id4e6KBjFhyzo, getSyntacticallyRightSideExpression_id4e6KBjFh$LK, setSyntacticallyLeftSideExpression_id4e6KBjFhBuf, setSyntacticallyRightSideExpression_id4e6KBjFhDIu, getPresentation_idhEwIMiw, getFontStyle_id6P3AdoeYlwX, getReversedOperator_id4e6KBjCJeOF, isLoopCondition_id7FTvvGQ_l_a);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(isLValue_id6iIoqg1yDKH, isStaticallyEvaluatable_id3ilck8Kr3zN, renderReadable_id1VQvajLb13M, isSideeffectFree_id6SENleF$SRD, requiresParensAroundArgument_id3_qrK00j4rM, getSyntacticallyLeftSideExpression_id4e6KBjFhyzo, getSyntacticallyRightSideExpression_id4e6KBjFh$LK, setSyntacticallyLeftSideExpression_id4e6KBjFhBuf, setSyntacticallyRightSideExpression_id4e6KBjFhDIu, getPresentation_idhEwIMiw, getFontStyle_id6P3AdoeYlwX, getReversedOperator_id4e6KBjCJeOF, isLoopCondition_id7FTvvGQ_l_a, refreshSupportVariable_id6gZ9NSlloh3);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -86,6 +90,18 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
   /*package*/ static boolean isLoopCondition_id7FTvvGQ_l_a(@NotNull SNode __thisNode__) {
     return SNodeOperations.hasRole(__thisNode__, LINKS.condition$3gCl) || SNodeOperations.hasRole(SNodeOperations.getParent(__thisNode__), LINKS.condition$3gCl) || Sequence.fromIterable(SNodeOperations.ofConcept(SNodeOperations.getNodeAncestors(__thisNode__, null, false), CONCEPTS.ReversibleExpression$Zd)).where((it) -> SNodeOperations.hasRole(it, LINKS.condition$3gCl)).isNotEmpty();
 
+  }
+  /*package*/ static void refreshSupportVariable_id6gZ9NSlloh3(@NotNull SNode __thisNode__) {
+    {
+      final SNode d = __thisNode__;
+      if (SNodeOperations.isInstanceOf(d, CONCEPTS.IDestructiveOperation$SP)) {
+        SNode lv = SLinkOperations.getTarget(__thisNode__, LINKS.left$KPKR);
+        SLinkOperations.setTarget(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), LINKS.type$sXU3, SNodeOperations.copyNode(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(lv, CONCEPTS.IAssignmentLeftValue$l1))));
+        SPropertyOperations.assign(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), PROPS.name$MnvL, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(SNodeOperations.cast(lv, CONCEPTS.IAssignmentLeftValue$l1)));
+        SPropertyOperations.assign(d, PROPS.variableToSaveName$udlR, SPropertyOperations.getString(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), PROPS.name$MnvL));
+        SLinkOperations.setTarget(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), LINKS.init$$i$n, SNodeOperations.copyNode(lv));
+      }
+    }
   }
 
   /*package*/ BinaryExpression__BehaviorDescriptor() {
@@ -131,6 +147,9 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
         return (T) ((String) getReversedOperator_id4e6KBjCJeOF(node));
       case 12:
         return (T) ((Boolean) isLoopCondition_id7FTvvGQ_l_a(node));
+      case 13:
+        refreshSupportVariable_id6gZ9NSlloh3(node);
+        return null;
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -164,9 +183,19 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
     /*package*/ static final SContainmentLink right$KPZS = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba41L, "right");
     /*package*/ static final SContainmentLink left$KPKR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba40L, "left");
     /*package*/ static final SContainmentLink condition$3gCl = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x64ae61a401870e43L, "condition");
+    /*package*/ static final SContainmentLink supportVariable$WrxR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x586abb2d5743cb69L, "supportVariable");
+    /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
+    /*package*/ static final SContainmentLink init$$i$n = MetaAdapterFactory.getContainmentLink(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad96e6L, 0x3a16e3a9c7ae01f7L, "init");
   }
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept ReversibleExpression$Zd = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L, "ReversibleExpressions.structure.ReversibleExpression");
+    /*package*/ static final SInterfaceConcept IDestructiveOperation$SP = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
+    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
+  }
+
+  private static final class PROPS {
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
+    /*package*/ static final SProperty variableToSaveName$udlR = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, 0x1b427f2e4b08b057L, "variableToSaveName");
   }
 }

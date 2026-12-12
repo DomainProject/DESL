@@ -35,7 +35,7 @@ public class Argument_Constraints extends BaseConstraintsDescriptor {
   }
 
   private static boolean staticCanBeAChild(SNode node, SNode parentNode, SAbstractConcept childConcept, SContainmentLink link) {
-    return SNodeOperations.isInstanceOf(parentNode, CONCEPTS.ExternalFunctionPrototype$V4);
+    return SNodeOperations.isInstanceOf(parentNode, CONCEPTS.ExternalFunctionPrototype$V4) || (SNodeOperations.getNodeAncestor(parentNode, CONCEPTS.ExternalFunctionPrototype$V4, true, false) != null);
   }
   private static final SNodePointer canBeChildBreakingPoint = new SNodePointer("r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)", "4875555076535351561");
 

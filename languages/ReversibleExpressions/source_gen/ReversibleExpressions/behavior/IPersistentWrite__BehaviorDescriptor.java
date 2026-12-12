@@ -17,6 +17,7 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import ReversibleFunctions.behavior.ReversibleFunction__BehaviorDescriptor;
+import jetbrains.mps.baseLanguage.logging.rt.LogContext;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
@@ -94,6 +95,15 @@ public final class IPersistentWrite__BehaviorDescriptor extends BaseBHDescriptor
 
     }
     if (SNodeOperations.isInstanceOf(root, CONCEPTS.LocalVarRef$O3)) {
+
+      SNode fn = SNodeOperations.getNodeAncestor(__thisNode__, CONCEPTS.ReversibleFunction$IL, false, false);
+      if (fn != null && SPropertyOperations.getString(fn, PROPS.name$MnvL).equals("allocation") && SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(root, CONCEPTS.LocalVarRef$O3), LINKS.var$uDqP), PROPS.name$MnvL).equals("c")) {
+        LogContext.with(IPersistentWrite__BehaviorDescriptor.class, null, null, null).info("[FRESH-DEBUG] lv=" + SNodeOperations.getConcept(IPersistentWrite__BehaviorDescriptor.lValueOf_id4o53lRl4DgN.invoke(__thisNode__)).getName() + " fresh=" + StateSavingUtil.isFreshAllocated(IPersistentWrite__BehaviorDescriptor.lValueOf_id4o53lRl4DgN.invoke(__thisNode__)));
+      }
+
+      if (StateSavingUtil.isFreshAllocated(IPersistentWrite__BehaviorDescriptor.lValueOf_id4o53lRl4DgN.invoke(__thisNode__))) {
+        return false;
+      }
       return ((boolean) IPersistentWrite__BehaviorDescriptor.checkStateAnnotationInType_id4o53lRmeuAL.invokeSpecial(__thisNode__, SLinkOperations.getTarget(SLinkOperations.getTarget(SNodeOperations.cast(root, CONCEPTS.LocalVarRef$O3), LINKS.var$uDqP), LINKS.type$sXU3)));
     }
 

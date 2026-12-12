@@ -24,8 +24,9 @@ public final class IDestructiveOperation__BehaviorDescriptor extends BaseBHDescr
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
 
   public static final SMethod<String> getBaseName_id2vgMet5LndN = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getBaseName").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2869013858268574579L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Void> refreshSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("refreshSupportVariable").modifiers(12, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getBaseName_id2vgMet5LndN);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getBaseName_id2vgMet5LndN, refreshSupportVariable_id6gZ9NSlMmjy);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
     if (!(SNodeOperations.isInstanceOf(__thisNode__, CONCEPTS.ForVarDecl$3i))) {

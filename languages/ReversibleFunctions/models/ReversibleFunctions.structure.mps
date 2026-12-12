@@ -244,6 +244,9 @@
     <node concept="PrWs8" id="2XBKnohvpQH" role="PzmwI">
       <ref role="PrY4T" to="vs0r:70kXLV4LLzw" resolve="IReference" />
     </node>
+    <node concept="PrWs8" id="6gZ9NSnqUs8" role="PzmwI">
+      <ref role="PrY4T" to="ib4b:1LDGRqyQFAa" resolve="IVariableReference" />
+    </node>
   </node>
 </model>
 

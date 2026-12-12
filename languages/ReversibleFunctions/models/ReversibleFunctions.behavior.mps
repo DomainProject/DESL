@@ -2267,6 +2267,110 @@
       </node>
       <node concept="3Tqbb2" id="2XBKnohwBIw" role="3clF45" />
     </node>
+    <node concept="13i0hz" id="6gZ9NSnrUqA" role="13h7CS">
+      <property role="TrG5h" value="getVariableName" />
+      <ref role="13i0hy" to="e32u:79Sp4cYA0X2" resolve="getVariableName" />
+      <node concept="3Tm1VV" id="6gZ9NSnrUqB" role="1B3o_S" />
+      <node concept="3clFbS" id="6gZ9NSnrUqE" role="3clF47">
+        <node concept="3clFbF" id="6gZ9NSnsUBp" role="3cqZAp">
+          <node concept="2OqwBi" id="6gZ9NSnsXxS" role="3clFbG">
+            <node concept="2OqwBi" id="6gZ9NSnsV4a" role="2Oq$k0">
+              <node concept="13iPFW" id="6gZ9NSnsUBo" role="2Oq$k0" />
+              <node concept="3TrEf2" id="6gZ9NSnsWwp" role="2OqNvi">
+                <ref role="3Tt5mk" to="w8o:2XBKnohvpQG" resolve="arg" />
+              </node>
+            </node>
+            <node concept="3TrcHB" id="6gZ9NSntekP" role="2OqNvi">
+              <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="17QB3L" id="6gZ9NSnrUqF" role="3clF45" />
+    </node>
+    <node concept="13i0hz" id="6gZ9NSnrUqI" role="13h7CS">
+      <property role="TrG5h" value="getAssignedType" />
+      <ref role="13i0hy" to="e32u:OvxlvDWo68" resolve="getAssignedType" />
+      <node concept="3Tm1VV" id="6gZ9NSnrUqJ" role="1B3o_S" />
+      <node concept="3clFbS" id="6gZ9NSnrUqM" role="3clF47">
+        <node concept="3clFbF" id="6gZ9NSntumu" role="3cqZAp">
+          <node concept="2OqwBi" id="6gZ9NSntKAp" role="3clFbG">
+            <node concept="2OqwBi" id="6gZ9NSntuLn" role="2Oq$k0">
+              <node concept="13iPFW" id="6gZ9NSntumt" role="2Oq$k0" />
+              <node concept="3TrEf2" id="6gZ9NSntKkZ" role="2OqNvi">
+                <ref role="3Tt5mk" to="w8o:2XBKnohvpQG" resolve="arg" />
+              </node>
+            </node>
+            <node concept="3TrEf2" id="6gZ9NSnu1pm" role="2OqNvi">
+              <ref role="3Tt5mk" to="mj1l:hEaDaGor64" resolve="type" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tqbb2" id="6gZ9NSnrUqN" role="3clF45">
+        <ref role="ehGHo" to="mj1l:7FQByU3CrCQ" resolve="Type" />
+      </node>
+    </node>
+    <node concept="13i0hz" id="6gZ9NSnrUqO" role="13h7CS">
+      <property role="TrG5h" value="getAssignedVariableName" />
+      <ref role="13i0hy" to="e32u:OvxlvEK$cD" resolve="getAssignedVariableName" />
+      <node concept="3Tm1VV" id="6gZ9NSnrUqP" role="1B3o_S" />
+      <node concept="3clFbS" id="6gZ9NSnrUqS" role="3clF47">
+        <node concept="3clFbF" id="6gZ9NSnuhrf" role="3cqZAp">
+          <node concept="2OqwBi" id="6gZ9NSnuiQb" role="3clFbG">
+            <node concept="2OqwBi" id="6gZ9NSnuhS0" role="2Oq$k0">
+              <node concept="13iPFW" id="6gZ9NSnuhre" role="2Oq$k0" />
+              <node concept="3TrEf2" id="6gZ9NSnui$L" role="2OqNvi">
+                <ref role="3Tt5mk" to="w8o:2XBKnohvpQG" resolve="arg" />
+              </node>
+            </node>
+            <node concept="3TrcHB" id="6gZ9NSnuzi9" role="2OqNvi">
+              <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="17QB3L" id="6gZ9NSnrUqT" role="3clF45" />
+    </node>
+    <node concept="13i0hz" id="6gZ9NSnrUqW" role="13h7CS">
+      <property role="TrG5h" value="getRootObjectType" />
+      <ref role="13i0hy" to="e32u:719JFn7vGWM" resolve="getRootObjectType" />
+      <node concept="3Tm1VV" id="6gZ9NSnrUqX" role="1B3o_S" />
+      <node concept="3clFbS" id="6gZ9NSnrUr0" role="3clF47">
+        <node concept="3clFbF" id="6gZ9NSnuzlF" role="3cqZAp">
+          <node concept="2OqwBi" id="6gZ9NSnuONs" role="3clFbG">
+            <node concept="2OqwBi" id="6gZ9NSnuzMs" role="2Oq$k0">
+              <node concept="13iPFW" id="6gZ9NSnuzlE" role="2Oq$k0" />
+              <node concept="3TrEf2" id="6gZ9NSnuOt4" role="2OqNvi">
+                <ref role="3Tt5mk" to="w8o:2XBKnohvpQG" resolve="arg" />
+              </node>
+            </node>
+            <node concept="3TrEf2" id="6gZ9NSnuPbA" role="2OqNvi">
+              <ref role="3Tt5mk" to="mj1l:hEaDaGor64" resolve="type" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tqbb2" id="6gZ9NSnrUr1" role="3clF45">
+        <ref role="ehGHo" to="mj1l:7FQByU3CrCQ" resolve="Type" />
+      </node>
+    </node>
+    <node concept="13i0hz" id="6gZ9NSnrUr2" role="13h7CS">
+      <property role="TrG5h" value="getRootObject" />
+      <ref role="13i0hy" to="e32u:7FsYjuMWDYZ" resolve="getRootObject" />
+      <node concept="3Tm1VV" id="6gZ9NSnrUr3" role="1B3o_S" />
+      <node concept="3clFbS" id="6gZ9NSnrUr6" role="3clF47">
+        <node concept="3clFbF" id="6gZ9NSnv5df" role="3cqZAp">
+          <node concept="2OqwBi" id="6gZ9NSnv5AJ" role="3clFbG">
+            <node concept="13iPFW" id="6gZ9NSnv5de" role="2Oq$k0" />
+            <node concept="3TrEf2" id="6gZ9NSnv6jg" role="2OqNvi">
+              <ref role="3Tt5mk" to="w8o:2XBKnohvpQG" resolve="arg" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tqbb2" id="6gZ9NSnrUr7" role="3clF45" />
+    </node>
   </node>
   <node concept="13h7C7" id="1H2vMT9svfX">
     <ref role="13h7C2" to="w8o:5rI5N7YWeF_" resolve="ReversibleScript" />

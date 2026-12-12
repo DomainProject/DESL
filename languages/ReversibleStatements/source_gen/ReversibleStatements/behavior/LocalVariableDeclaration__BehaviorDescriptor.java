@@ -68,7 +68,7 @@ public final class LocalVariableDeclaration__BehaviorDescriptor extends BaseBHDe
     return true;
   }
   /*package*/ static SNode getDeclaredType_id1LDGRqyYkTX(@NotNull SNode __thisNode__) {
-    return SLinkOperations.getTarget(__thisNode__, LINKS.type$sXU3);
+    return SNodeOperations.copyNode(SLinkOperations.getTarget(__thisNode__, LINKS.type$sXU3));
   }
   /*package*/ static SNode getInitExpression_id5O5ERJtHyWT(@NotNull SNode __thisNode__) {
     return SLinkOperations.getTarget(__thisNode__, LINKS.init$41s$);

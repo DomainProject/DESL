@@ -28,17 +28,15 @@ import jetbrains.mps.generator.template.MappingScriptContext;
 import jetbrains.mps.baseLanguage.logging.rt.LogContext;
 import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SEnumOperations;
+import ReversibleExpressions.behavior.IDestructiveOperation__BehaviorDescriptor;
 import ReversibleExpressions.behavior.IPersistentWrite__BehaviorDescriptor;
 import ReversibleFunctions.behavior.ReversibleFunction__BehaviorDescriptor;
 import DESL.behavior.IStructDefinition__BehaviorDescriptor;
-import ReversibleExpressions.behavior.GenericDotExpression__BehaviorDescriptor;
-import java.util.Objects;
-import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
-import jetbrains.mps.baseLanguage.closures.runtime.Wrappers;
-import Collections.behavior.ForEachItemInCollection__BehaviorDescriptor;
+import ReversibleStatements.behavior.ReversibleStatement__BehaviorDescriptor;
 import ReversibleExpressions.behavior.IAssignmentLeftValue__BehaviorDescriptor;
 import ReversibleFunctions.behavior.ReversibleMacro__BehaviorDescriptor;
 import jetbrains.mps.typechecking.TypecheckingFacade;
+import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import ReversibleStatements.behavior.ForStatement__BehaviorDescriptor;
 import DESL.behavior.ClassDefinition__BehaviorDescriptor;
 import jetbrains.mps.generator.template.TemplateQueryContext;
@@ -479,13 +477,12 @@ public class QueriesGenerated extends QueryProviderBase {
   public static void mappingScript_CodeBlock_1(final MappingScriptContext _context) {
     for (SNode root : ListSequence.fromList(SModelOperations.roots(_context.getModel(), CONCEPTS.DESLModel$DK))) {
 
-      LogContext.with(QueriesGenerated.class, null, null, null).info("Executing preprocessing");
+      LogContext.with(QueriesGenerated.class, null, null, null).info("Executing preprocessing for model " + SPropertyOperations.getString(root, PROPS.name$MnvL));
 
       // toggle preventNameMangling flag
       for (SNode mangled : ListSequence.fromList(SNodeOperations.getNodeDescendants(root, CONCEPTS.IModuleContent$H1, false, new SAbstractConcept[]{}))) {
         SPropertyOperations.assign(mangled, PROPS.preventNameMangling$DOH5, true);
       }
-
 
       // get state types
       List<SNode> stateTypes = new ArrayList<SNode>();
@@ -536,24 +533,46 @@ public class QueriesGenerated extends QueryProviderBase {
         }
       }
 
-      for (SNode rmc : ListSequence.fromList(SNodeOperations.getNodeDescendants(root, CONCEPTS.ReversibleMacroCall$40, false, new SAbstractConcept[]{}))) {
 
-        boolean isMacro = true;
 
-        while (isMacro) {
-          SNode body = SNodeOperations.copyNode(SLinkOperations.getTarget(SLinkOperations.getTarget(rmc, LINKS.macro$QKaR), LINKS.content$L7Vn));
-          for (SNode argRef : ListSequence.fromList(SNodeOperations.getNodeDescendants(body, CONCEPTS.ReversibleMacroArgumentRef$S2, false, new SAbstractConcept[]{}))) {
-            int idx = ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(rmc, LINKS.macro$QKaR), LINKS.arguments$5$Ru)).indexOf(SLinkOperations.getTarget(argRef, LINKS.arg$vQxE));
-            SNodeOperations.replaceWithAnother(argRef, SNodeOperations.copyNode(ListSequence.fromList(SLinkOperations.getChildren(rmc, LINKS.actuals$QKpS)).getElement(idx)));
-          }
-          SNodeOperations.replaceWithAnother(rmc, body);
-          if (!(SNodeOperations.isInstanceOf(body, CONCEPTS.ReversibleMacroCall$40))) {
-            isMacro = false;
-          }
+      LogContext.with(QueriesGenerated.class, null, null, null).info("EXPAND root=" + SPropertyOperations.getString(root, PROPS.name$MnvL));
+      int total = 0;
+      for (SNode c : ListSequence.fromList(SNodeOperations.getNodeDescendants(root, CONCEPTS.ReversibleMacroCall$40, false, new SAbstractConcept[]{}))) {
+        total++;
+        SNode fn = SNodeOperations.getNodeAncestor(c, CONCEPTS.ReversibleFunction$IL, false, false);
+        LogContext.with(QueriesGenerated.class, null, null, null).info("call=" + SPropertyOperations.getString(SLinkOperations.getTarget(c, LINKS.macro$QKaR), PROPS.name$MnvL) + " parent=" + SNodeOperations.getConcept(SNodeOperations.getParent(c)).getName() + " outermost=" + (SNodeOperations.getNodeAncestor(c, CONCEPTS.ReversibleMacroCall$40, false, false) == null) + " fn=" + (((fn == null) ? "null" : "rev=" + SPropertyOperations.getBoolean(fn, PROPS.reversibilityRequired$Zgdy))));
+      }
+      LogContext.with(QueriesGenerated.class, null, null, null).info(" total macro calls under root = " + total);
+
+      // expand macros (recursively)
+      int max_expansions = 10000;
+      int guard = 0;
+      while (true) {
+        SNode rmc = ListSequence.fromList(SNodeOperations.getNodeDescendants(root, CONCEPTS.ReversibleMacroCall$40, false, new SAbstractConcept[]{})).where((it) -> (SNodeOperations.getNodeAncestor(it, CONCEPTS.ReversibleMacroCall$40, false, false) == null)).first();
+
+        if ((rmc == null)) {
+          break;
+        }
+        if (++guard > max_expansions) {
+          _context.showErrorMessage(root, "Possible deadlock in macro expansion");
+          break;
         }
 
+        SNode body = SNodeOperations.copyNode(SLinkOperations.getTarget(SLinkOperations.getTarget(rmc, LINKS.macro$QKaR), LINKS.content$L7Vn));
+        for (SNode argRef : ListSequence.fromList(SNodeOperations.getNodeDescendants(body, CONCEPTS.ReversibleMacroArgumentRef$S2, false, new SAbstractConcept[]{}))) {
+          int idx = ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(rmc, LINKS.macro$QKaR), LINKS.arguments$5$Ru)).indexOf(SLinkOperations.getTarget(argRef, LINKS.arg$vQxE));
+          if (idx < 0) {
+            continue;
+          }
+          SNodeOperations.replaceWithAnother(argRef, SNodeOperations.copyNode(SLinkOperations.getTarget(ListSequence.fromList(SLinkOperations.getChildren(rmc, LINKS.actuals$QKpS)).getElement(idx), LINKS.actual$n_Ao)));
+        }
+        SNodeOperations.replaceWithAnother(rmc, body);
       }
 
+      // refresh all destructive operations' support variables
+      for (SNode op : ListSequence.fromList(SNodeOperations.getNodeDescendants(root, CONCEPTS.IDestructiveOperation$SP, false, new SAbstractConcept[]{}))) {
+        IDestructiveOperation__BehaviorDescriptor.refreshSupportVariable_id6gZ9NSlMmjy.invoke(op);
+      }
 
       // create reversed macros
       List<SNode> newMacros = new ArrayList<SNode>();
@@ -649,114 +668,11 @@ public class QueriesGenerated extends QueryProviderBase {
           }
         }
 
+        for (SNode st : ListSequence.fromList(SNodeOperations.getNodeDescendants(function, CONCEPTS.ReversibleStatement$s8, false, new SAbstractConcept[]{}))) {
+          ReversibleStatement__BehaviorDescriptor.checkStateSavingForStatement_idxzFcpRdXDa.invoke(st, protectedTypes);
+        }
 
         // disable state saving for binary expressions and statements that update collections or local variables
-        for (SNode lvd : ListSequence.fromList(SNodeOperations.getNodeDescendants(function, CONCEPTS.LocalVariableDeclaration$7E, false, new SAbstractConcept[]{}))) {
-
-
-          for (SNode updateCollection : ListSequence.fromList(SNodeOperations.getNodeDescendants(function, CONCEPTS.IUpdateCollection$Uo, false, new SAbstractConcept[]{}))) {
-            SNode varRef = SConceptOperations.createNewNode(SNodeOperations.asInstanceConcept(MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1c69b376a2dab98aL, "ReversibleExpressions.structure.IVariableReference")));
-            {
-              final SNode ref = SLinkOperations.getTarget(updateCollection, LINKS.collection$icQi);
-              if (SNodeOperations.isInstanceOf(ref, CONCEPTS.IVariableReference$Kb)) {
-                varRef = ref;
-              }
-            }
-            {
-              final SNode gde = SLinkOperations.getTarget(updateCollection, LINKS.collection$icQi);
-              if (SNodeOperations.isInstanceOf(gde, CONCEPTS.GenericDotExpression$ia)) {
-                {
-                  final SNode ref = GenericDotExpression__BehaviorDescriptor.getLeftmostExpression_id7kzrHkX2a1_.invoke(gde);
-                  if (SNodeOperations.isInstanceOf(ref, CONCEPTS.IVariableReference$Kb)) {
-                    varRef = ref;
-                  }
-                }
-              }
-            }
-            if (IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef) == lvd) {
-
-              // if the updated collection is contained in the state, save the state
-              boolean updateStateStruct = false;
-
-
-              for (SNode stateType : ListSequence.fromList(protectedTypes)) {
-                if (Objects.equals(SNodeOperations.getConcept(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef))), SNodeOperations.getConcept(stateType)) || (SNodeOperations.isInstanceOf(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef)), CONCEPTS.PointerType$HX) && Objects.equals(SNodeOperations.getConcept(SLinkOperations.getTarget(SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef)), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV)), SNodeOperations.getConcept(stateType)))) {
-                  updateStateStruct = true;
-                  break;
-                }
-              }
-
-              if (!(updateStateStruct)) {
-                SPropertyOperations.assign(SNodeOperations.cast(updateCollection, CONCEPTS.ReversibleStatement$s8), PROPS.skipStateSaving$3wRV, true);
-              }
-            }
-
-          }
-
-          for (SNode binaryExpr : ListSequence.fromList(SNodeOperations.getNodeDescendants(function, CONCEPTS.BinaryExpression$b, false, new SAbstractConcept[]{})).where((it) -> SNodeOperations.isInstanceOf(it, CONCEPTS.IDestructiveOperation$SP) && !(SNodeOperations.hasRole(it, LINKS.condition$Jk6C)))) {
-            final Wrappers._T<SNode> varRef = new Wrappers._T<SNode>(SConceptOperations.createNewNode(SNodeOperations.asInstanceConcept(MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1c69b376a2dab98aL, "ReversibleExpressions.structure.IVariableReference"))));
-            SNode expr = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L, "ReversibleExpressions.structure.ReversibleExpression"));
-
-            if (SNodeOperations.isInstanceOf(SLinkOperations.getTarget(binaryExpr, LINKS.left$KPKR), CONCEPTS.ArrayAccessExpression$xX)) {
-              expr = SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(binaryExpr, LINKS.left$KPKR), CONCEPTS.ArrayAccessExpression$xX), LINKS.expression$HKAI);
-            } else {
-              expr = SLinkOperations.getTarget(binaryExpr, LINKS.left$KPKR);
-            }
-
-            {
-              final SNode ref = expr;
-              if (SNodeOperations.isInstanceOf(ref, CONCEPTS.IVariableReference$Kb)) {
-                varRef.value = ref;
-              }
-            }
-
-            {
-              final SNode gde = expr;
-              if (SNodeOperations.isInstanceOf(gde, CONCEPTS.GenericDotExpression$ia)) {
-                {
-                  final SNode ref = GenericDotExpression__BehaviorDescriptor.getLeftmostExpression_id7kzrHkX2a1_.invoke(gde);
-                  if (SNodeOperations.isInstanceOf(ref, CONCEPTS.IVariableReference$Kb)) {
-                    varRef.value = ref;
-                  }
-                }
-              }
-            }
-
-            if (IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef.value) == lvd) {
-
-              // if the destructive operation is performed on a local variable that contains a state variable (i.e., a local variable used to iterate on a collection contained in the state struct), the state must be saved anyways
-
-              if ((SNodeOperations.getNodeAncestor(binaryExpr, CONCEPTS.ForEachItemInCollection$TU, false, false) != null) && (boolean) ForEachItemInCollection__BehaviorDescriptor.checkIfVariableContainsStateVariable_id6Cd1i299XON.invoke(SNodeOperations.getNodeAncestor(binaryExpr, CONCEPTS.ForEachItemInCollection$TU, false, false), IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef.value))) {
-                continue;
-              }
-
-              if (ListSequence.fromList(protectedTypes).any((it) -> {
-
-                SNode toCheck = SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef.value)), CONCEPTS.Type$dP);
-                if (SNodeOperations.isInstanceOf(toCheck, CONCEPTS.PointerType$HX)) {
-                  toCheck = SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(toCheck, CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.Type$dP);
-                }
-
-                LogContext.with(QueriesGenerated.class, null, null, null).info("Checking type " + SNodeOperations.getConcept(toCheck).getName() + " against protected type " + SNodeOperations.getConcept(it).getName());
-
-                if (SNodeOperations.isInstanceOf(toCheck, CONCEPTS.StructType$B3) && SNodeOperations.isInstanceOf(it, CONCEPTS.StructType$B3)) {
-
-                  LogContext.with(QueriesGenerated.class, null, null, null).info("checking struct type " + SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(toCheck, CONCEPTS.StructType$B3), LINKS.struct$WCsg), PROPS.name$MnvL) + " against protected struct type " + SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(it, CONCEPTS.StructType$B3), LINKS.struct$WCsg), PROPS.name$MnvL));
-
-                  return SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(toCheck, CONCEPTS.StructType$B3), LINKS.struct$WCsg), PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(it, CONCEPTS.StructType$B3), LINKS.struct$WCsg), PROPS.name$MnvL));
-                } else {
-                  return Objects.equals(SNodeOperations.getConcept(toCheck), SNodeOperations.getConcept(it));
-                }
-
-              })) {
-                continue;
-              }
-
-              LogContext.with(QueriesGenerated.class, null, null, null).info("[" + SPropertyOperations.getString(function, PROPS.name$MnvL) + "] Setting skipStateSaving flag for variable " + BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(SLinkOperations.getTarget(binaryExpr, LINKS.left$KPKR)) + "(found type is " + IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef.value)));
-              SPropertyOperations.assign(SNodeOperations.cast(SNodeOperations.getParent(binaryExpr), CONCEPTS.ReversibleStatement$s8), PROPS.skipStateSaving$3wRV, true);
-            }
-          }
-        }
 
         // disable inversion for return statements and for assignments having as LHS a LocalVarRef pointing to a non-pointer variable
         for (SNode returnStatement : ListSequence.fromList(SNodeOperations.getNodeDescendants(function, CONCEPTS.ReturnStatement$ow, false, new SAbstractConcept[]{}))) {
@@ -917,14 +833,6 @@ public class QueriesGenerated extends QueryProviderBase {
           if (!(SNodeOperations.isInstanceOf(SNodeOperations.getParent(SNodeOperations.getParent(stmtWithSupportVariable)), CONCEPTS.IReversibleLoop$k1))) {
             SNode lvr = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x571ea5ef247e3b6dL, "ReversibleStatements.structure.CheckpointLocalVarRef"));
             SLinkOperations.setTarget(lvr, LINKS.var$iAI8, SLinkOperations.getTarget(stmtWithSupportVariable, LINKS.supportVariable$WrxR));
-            ListSequence.fromList(SLinkOperations.getChildren(root, LINKS.checkpointingVariables$cw2o)).addElement(lvr);
-          }
-        }
-
-        for (SNode loop : ListSequence.fromList(SNodeOperations.getNodeDescendants(function, CONCEPTS.IReversibleLoop$k1, false, new SAbstractConcept[]{}))) {
-          for (SNode var : ListSequence.fromList(SLinkOperations.getChildren(loop, LINKS.additionalVariables$en7t))) {
-            SNode lvr = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x571ea5ef247e3b6dL, "ReversibleStatements.structure.CheckpointLocalVarRef"));
-            SLinkOperations.setTarget(lvr, LINKS.var$iAI8, var);
             ListSequence.fromList(SLinkOperations.getChildren(root, LINKS.checkpointingVariables$cw2o)).addElement(lvr);
           }
         }
@@ -1635,8 +1543,8 @@ public class QueriesGenerated extends QueryProviderBase {
     /*package*/ static final SConcept PostIncrementExpression$Qj = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3cba500cc5723aaeL, "ReversibleExpressions.structure.PostIncrementExpression");
     /*package*/ static final SConcept FunctionProt$qt = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L, "DESL.structure.FunctionProt");
     /*package*/ static final SConcept ReversibleFunctionCall$TO = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x2e6ecb766f1587b4L, "ReversibleExpressions.structure.ReversibleFunctionCall");
-    /*package*/ static final SConcept ReversibleMacroArgumentRef$S2 = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c176117d6e39L, "ReversibleFunctions.structure.ReversibleMacroArgumentRef");
     /*package*/ static final SConcept ReversibleMacroCall$40 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1b427f2e49d1fe84L, "ReversibleExpressions.structure.ReversibleMacroCall");
+    /*package*/ static final SConcept ReversibleMacroArgumentRef$S2 = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c176117d6e39L, "ReversibleFunctions.structure.ReversibleMacroArgumentRef");
     /*package*/ static final SConcept ReversibleMacro$EH = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145008fL, "ReversibleFunctions.structure.ReversibleMacro");
     /*package*/ static final SConcept Prologue$Vw = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L, "DESL.structure.Prologue");
     /*package*/ static final SInterfaceConcept IPersistentWrite$Ac = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, "ReversibleExpressions.structure.IPersistentWrite");
@@ -1644,24 +1552,21 @@ public class QueriesGenerated extends QueryProviderBase {
     /*package*/ static final SInterfaceConcept IReversibleLoop$k1 = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, "ReversibleStatements.structure.IReversibleLoop");
     /*package*/ static final SInterfaceConcept IReversibleStatement$hm = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, "ReversibleStatements.structure.IReversibleStatement");
     /*package*/ static final SConcept StateStructAnnotation$Yj = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5fa49713b30610fbL, "DESL.structure.StateStructAnnotation");
-    /*package*/ static final SInterfaceConcept IVariableReference$Kb = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1c69b376a2dab98aL, "ReversibleExpressions.structure.IVariableReference");
-    /*package*/ static final SConcept GenericDotExpression$ia = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x401df715da462c0cL, "ReversibleExpressions.structure.GenericDotExpression");
-    /*package*/ static final SConcept PointerType$HX = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType");
-    /*package*/ static final SInterfaceConcept IUpdateCollection$Uo = MetaAdapterFactory.getInterfaceConcept(0x99e1808be2d74c11L, 0xa40f23376c03dda3L, 0x1b427f2e49f084f2L, "Collections.structure.IUpdateCollection");
-    /*package*/ static final SConcept ForEachItemInCollection$TU = MetaAdapterFactory.getConcept(0x99e1808be2d74c11L, 0xa40f23376c03dda3L, 0x259b4ab97565ea5eL, "Collections.structure.ForEachItemInCollection");
-    /*package*/ static final SConcept Type$dP = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type");
-    /*package*/ static final SConcept StructType$B3 = MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x58bef62304fc0a38L, "com.mbeddr.core.udt.structure.StructType");
-    /*package*/ static final SConcept BinaryExpression$b = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, "ReversibleExpressions.structure.BinaryExpression");
-    /*package*/ static final SConcept LocalVariableDeclaration$7E = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, "ReversibleStatements.structure.LocalVariableDeclaration");
     /*package*/ static final SInterfaceConcept IAssignmentLike$Qo = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4945cc205934d00L, "ReversibleExpressions.structure.IAssignmentLike");
+    /*package*/ static final SConcept BinaryExpression$b = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, "ReversibleExpressions.structure.BinaryExpression");
     /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
     /*package*/ static final SConcept LocalVarRef$O3 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1d0c3765e2e1d67aL, "ReversibleStatements.structure.LocalVarRef");
+    /*package*/ static final SConcept PointerType$HX = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType");
     /*package*/ static final SConcept ExpressionStatement$L7 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a4018a8592L, "ReversibleStatements.structure.ExpressionStatement");
+    /*package*/ static final SInterfaceConcept IVariableReference$Kb = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1c69b376a2dab98aL, "ReversibleExpressions.structure.IVariableReference");
     /*package*/ static final SConcept ArgumentRef$Ar = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x586abb2d564e82ffL, "ReversibleStatements.structure.ArgumentRef");
+    /*package*/ static final SConcept StructType$B3 = MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x58bef62304fc0a38L, "com.mbeddr.core.udt.structure.StructType");
     /*package*/ static final SConcept FunctionCall$hz = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x61cf1b3b767a7449L, "ReversibleExpressions.structure.FunctionCall");
     /*package*/ static final SConcept CastExpression$fT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5bbe8a6d239d0b54L, "ReversibleExpressions.structure.CastExpression");
     /*package*/ static final SConcept ReferenceExpr$u5 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5645fe3fa5e373fdL, "ReversibleExpressions.structure.ReferenceExpr");
+    /*package*/ static final SConcept GenericDotExpression$ia = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x401df715da462c0cL, "ReversibleExpressions.structure.GenericDotExpression");
     /*package*/ static final SConcept GenericMemberRef$Ue = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4f5d78b09e1b9a5fL, "ReversibleExpressions.structure.GenericMemberRef");
+    /*package*/ static final SConcept Type$dP = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type");
     /*package*/ static final SConcept DerefExpr$wT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x226c7bb9b43bcba7L, "ReversibleExpressions.structure.DerefExpr");
     /*package*/ static final SConcept AssignmentExpr$aj = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4e85add925440dL, "ReversibleExpressions.structure.AssignmentExpr");
     /*package*/ static final SConcept ArrayType$WW = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, "com.mbeddr.core.pointers.structure.ArrayType");
@@ -1733,18 +1638,16 @@ public class QueriesGenerated extends QueryProviderBase {
     /*package*/ static final SContainmentLink arguments$5$Ru = MetaAdapterFactory.getContainmentLink(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145008fL, 0x539093cd74777237L, "arguments");
     /*package*/ static final SReferenceLink arg$vQxE = MetaAdapterFactory.getReferenceLink(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c176117d6e39L, 0x2f67c176117d9dacL, "arg");
     /*package*/ static final SContainmentLink actuals$QKpS = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1b427f2e49d1fe84L, 0x1b427f2e49d1fe86L, "actuals");
+    /*package*/ static final SContainmentLink actual$n_Ao = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x68ce0d48c3998717L, 0x68ce0d48c3998719L, "actual");
     /*package*/ static final SContainmentLink function$HmYZ = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L, 0x4c1993709f1b908dL, "function");
     /*package*/ static final SContainmentLink init$41s$ = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x3a16e3a9c7ae01f7L, "init");
     /*package*/ static final SContainmentLink expression$$dpa = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4b1eecbba5015fabL, 0x4b1eecbba5015faeL, "expression");
     /*package*/ static final SReferenceLink var$uDqP = MetaAdapterFactory.getReferenceLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1d0c3765e2e1d67aL, 0x1d0c3765e2e1fe27L, "var");
     /*package*/ static final SContainmentLink annotation$uKc0 = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c578L, 0x323baccc1c710194L, "annotation");
     /*package*/ static final SContainmentLink annotation$Yk6d = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1c476c4eL, 0x5fa49713b38e45e8L, "annotation");
-    /*package*/ static final SContainmentLink collection$icQi = MetaAdapterFactory.getContainmentLink(0x99e1808be2d74c11L, 0xa40f23376c03dda3L, 0x1b427f2e49f084f2L, 0x1b427f2e4a217c88L, "collection");
     /*package*/ static final SContainmentLink left$KPKR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba40L, "left");
-    /*package*/ static final SReferenceLink struct$WCsg = MetaAdapterFactory.getReferenceLink(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x58bef62304fc0a38L, 0x58bef62304fc0a39L, "struct");
-    /*package*/ static final SContainmentLink condition$Jk6C = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5718179e5b1bb7d7L, 0x5718179e5b1bb7d8L, "condition");
     /*package*/ static final SContainmentLink supportVariable$WrxR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x586abb2d5743cb69L, "supportVariable");
-    /*package*/ static final SContainmentLink actual$n_Ao = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x68ce0d48c3998717L, 0x68ce0d48c3998719L, "actual");
+    /*package*/ static final SReferenceLink struct$WCsg = MetaAdapterFactory.getReferenceLink(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x58bef62304fc0a38L, 0x58bef62304fc0a39L, "struct");
     /*package*/ static final SContainmentLink iterator$fwes = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e40L, "iterator");
     /*package*/ static final SContainmentLink actuals$UuDM = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x61cf1b3b767a7449L, 0x61cf1b3b76ad45f6L, "actuals");
     /*package*/ static final SContainmentLink expr$VQmo = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5bbe8a6d239d0b54L, 0x5bbe8a6d239d0b56L, "expr");
@@ -1752,7 +1655,6 @@ public class QueriesGenerated extends QueryProviderBase {
     /*package*/ static final SReferenceLink member$gCRV = MetaAdapterFactory.getReferenceLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4f5d78b09e1b9a5fL, 0x4f5d78b09f1589e9L, "member");
     /*package*/ static final SReferenceLink var$iAI8 = MetaAdapterFactory.getReferenceLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x571ea5ef247e3b6dL, 0x571ea5ef247e3b6eL, "var");
     /*package*/ static final SContainmentLink checkpointingVariables$cw2o = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x5660c118504c6b78L, "checkpointingVariables");
-    /*package*/ static final SContainmentLink additionalVariables$en7t = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x6337a44ca461be00L, "additionalVariables");
     /*package*/ static final SContainmentLink reverseFunction$yyGT = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2dc3a690836fd0d0L, 0x5e81f50da138219aL, "reverseFunction");
     /*package*/ static final SContainmentLink reversedFunction$Ewgd = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L, 0xe267c28f1bcb44bL, "reversedFunction");
     /*package*/ static final SReferenceLink typeDef$LmRK = MetaAdapterFactory.getReferenceLink(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x54e261614fd09a17L, 0x54e261614fd09a18L, "typeDef");
@@ -1769,6 +1671,7 @@ public class QueriesGenerated extends QueryProviderBase {
     /*package*/ static final SProperty variableToSaveName$udlR = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, 0x1b427f2e4b08b057L, "variableToSaveName");
     /*package*/ static final SProperty type$BpIX = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d584d8bL, 0x323baccc1d6c162fL, "type");
     /*package*/ static final SProperty isReversible$Q46w = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228cL, 0x118621707fbc295cL, "isReversible");
+    /*package*/ static final SProperty reversibilityRequired$Zgdy = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, 0x56ee1731ff5a6482L, "reversibilityRequired");
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty expand$b0u = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, 0x2f67c1761149413aL, "expand");
     /*package*/ static final SProperty needsSavedAddress$xOqV = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, 0x46050d5dd50c9cb3L, "needsSavedAddress");
@@ -1777,9 +1680,7 @@ public class QueriesGenerated extends QueryProviderBase {
     /*package*/ static final SProperty hasReturnInside$fvSC = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x28640ed1578ffc81L, "hasReturnInside");
     /*package*/ static final SProperty id$$LDm = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4b1eecbba5015fabL, 0x28640ed1566fb192L, "id");
     /*package*/ static final SProperty returnsBefore$yaOO = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, 0x28640ed157b22025L, "returnsBefore");
-    /*package*/ static final SProperty reversibilityRequired$Zgdy = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, 0x56ee1731ff5a6482L, "reversibilityRequired");
     /*package*/ static final SProperty eventName$rI8o = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x549487e5d88a4291L, 0x113f0963d355264aL, "eventName");
-    /*package*/ static final SProperty skipStateSaving$3wRV = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x75236ed53cd866f2L, "skipStateSaving");
     /*package*/ static final SProperty disableInversion$hOO$ = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L, 0x7adcf937b1f99471L, "disableInversion");
     /*package*/ static final SProperty callsDestructiveMacro$eoF = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1b427f2e49d1fe84L, 0x2d0ea789450dadafL, "callsDestructiveMacro");
     /*package*/ static final SProperty disableStateSaving$rNjh = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L, 0x3bc958288c005be7L, "disableStateSaving");

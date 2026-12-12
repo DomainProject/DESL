@@ -4946,87 +4946,61 @@
   </root>
   <root nodeRef="r:ad0a2569-6d3a-499c-b8a8-ddd62346572e(ReversibleStatements.editor)/3587751253146363861">
     <file name="DeleteAdditionalVariablesForReversibleLoop.java">
-      <node id="3587751253146363881" at="23,56,24,51" concept="4" />
-      <node id="3587751253146474894" at="26,77,27,146" concept="4" />
-      <node id="3587751253146363861" at="33,95,34,76" concept="10" />
-      <node id="3587751253146363861" at="34,76,35,82" concept="10" />
-      <node id="3587751253146363861" at="35,82,36,0" concept="13" />
-      <node id="3587751253146363861" at="36,0,37,45" concept="12" />
-      <node id="3587751253146363861" at="37,45,38,53" concept="4" />
-      <node id="3587751253146363861" at="38,53,39,0" concept="13" />
-      <node id="3587751253146363861" at="39,0,40,57" concept="12" />
-      <node id="3587751253146363861" at="40,57,41,51" concept="12" />
-      <node id="3587751253146363861" at="41,51,42,68" concept="10" />
-      <node id="3587751253146363861" at="42,68,43,74" concept="10" />
-      <node id="3587751253146363861" at="44,69,45,61" concept="4" />
-      <node id="3587751253146363861" at="47,35,48,84" concept="4" />
-      <node id="3587751253146363861" at="50,41,51,87" concept="4" />
-      <node id="3587751253146363861" at="55,0,56,0" concept="14" trace="OB" />
-      <node id="3587751253146363861" at="57,102,58,53" concept="12" />
-      <node id="3587751253146363861" at="58,53,59,0" concept="13" />
-      <node id="3587751253146363861" at="59,0,60,59" concept="12" />
-      <node id="3587751253146363881" at="60,59,61,75" concept="4" />
-      <node id="3587751253146363861" at="64,135,65,0" concept="13" />
-      <node id="3587751253146363861" at="65,0,66,69" concept="12" />
-      <node id="3587751253146363861" at="66,69,67,0" concept="13" />
-      <node id="3587751253146363861" at="67,0,68,76" concept="12" />
-      <node id="3587751253146363881" at="69,60,70,66" concept="4" />
-      <node id="3587751253146363861" at="75,0,76,0" concept="14" trace="additionalVariables$en7t" />
-      <node id="3587751253146363881" at="23,0,26,0" concept="9" trace="execute#(Ljetbrains/mps/openapi/editor/EditorContext;)V" />
-      <node id="3587751253146363881" at="26,0,29,0" concept="9" trace="execute_internal#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="3587751253146363861" at="43,74,46,5" concept="8" />
-      <node id="3587751253146363861" at="46,5,49,5" concept="8" />
-      <node id="3587751253146363861" at="49,5,52,5" concept="8" />
-      <node id="3587751253146363881" at="68,76,71,5" concept="8" />
-      <node id="3587751253146363861" at="57,0,63,0" concept="15" trace="setDefinedCellActions#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
-      <node id="3587751253146363881" at="21,79,30,6" concept="11" />
-      <node id="3587751253146363861" at="64,0,73,0" concept="15" trace="setDefinedCellActionsOfType#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;Ljetbrains/mps/openapi/editor/cells/CellActionType;)V" />
-      <node id="3587751253146363881" at="21,0,32,0" concept="15" trace="createAction_DELETE#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/editor/runtime/cells/AbstractCellAction;" />
-      <node id="3587751253146363861" at="33,0,54,0" concept="15" trace="setCellActions#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
-      <scope id="3587751253146363881" at="23,56,24,51" />
-      <scope id="3587751253146363883" at="26,77,27,146" />
-      <scope id="3587751253146363861" at="44,69,45,61" />
-      <scope id="3587751253146363861" at="47,35,48,84" />
-      <scope id="3587751253146363861" at="50,41,51,87" />
-      <scope id="3587751253146363881" at="69,60,70,66" />
-      <scope id="3587751253146363881" at="23,0,26,0">
-        <var name="editorContext" id="3587751253146363881" />
-      </scope>
-      <scope id="3587751253146363881" at="26,0,29,0">
-        <var name="editorContext" id="3587751253146363881" />
-        <var name="node" id="3587751253146363881" />
-      </scope>
-      <scope id="3587751253146363861" at="57,102,61,75" />
-      <scope id="3587751253146363861" at="57,0,63,0">
+      <node id="3587751253146363861" at="15,95,16,76" concept="10" />
+      <node id="3587751253146363861" at="16,76,17,82" concept="10" />
+      <node id="3587751253146363861" at="17,82,18,0" concept="13" />
+      <node id="3587751253146363861" at="18,0,19,45" concept="12" />
+      <node id="3587751253146363861" at="19,45,20,53" concept="4" />
+      <node id="3587751253146363861" at="20,53,21,0" concept="13" />
+      <node id="3587751253146363861" at="21,0,22,57" concept="12" />
+      <node id="3587751253146363861" at="22,57,23,51" concept="12" />
+      <node id="3587751253146363861" at="23,51,24,68" concept="10" />
+      <node id="3587751253146363861" at="24,68,25,74" concept="10" />
+      <node id="3587751253146363861" at="26,69,27,61" concept="4" />
+      <node id="3587751253146363861" at="29,35,30,84" concept="4" />
+      <node id="3587751253146363861" at="32,41,33,87" concept="4" />
+      <node id="3587751253146363861" at="37,0,38,0" concept="14" trace="OB" />
+      <node id="3587751253146363861" at="39,102,40,53" concept="12" />
+      <node id="3587751253146363861" at="40,53,41,0" concept="13" />
+      <node id="3587751253146363861" at="41,0,42,59" concept="12" />
+      <node id="3587751253146363861" at="45,135,46,0" concept="13" />
+      <node id="3587751253146363861" at="46,0,47,69" concept="12" />
+      <node id="3587751253146363861" at="47,69,48,0" concept="13" />
+      <node id="3587751253146363861" at="48,0,49,76" concept="12" />
+      <node id="3587751253146363861" at="25,74,28,5" concept="8" />
+      <node id="3587751253146363861" at="28,5,31,5" concept="8" />
+      <node id="3587751253146363861" at="31,5,34,5" concept="8" />
+      <node id="3587751253146363861" at="39,0,44,0" concept="15" trace="setDefinedCellActions#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="3587751253146363861" at="45,0,51,0" concept="15" trace="setDefinedCellActionsOfType#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;Ljetbrains/mps/openapi/editor/cells/CellActionType;)V" />
+      <node id="3587751253146363861" at="15,0,36,0" concept="15" trace="setCellActions#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <scope id="3587751253146363861" at="26,69,27,61" />
+      <scope id="3587751253146363861" at="29,35,30,84" />
+      <scope id="3587751253146363861" at="32,41,33,87" />
+      <scope id="3587751253146363861" at="39,102,42,59" />
+      <scope id="3587751253146363861" at="45,135,49,76" />
+      <scope id="3587751253146363861" at="39,0,44,0">
         <var name="context" id="3587751253146363861" />
         <var name="editorCell" id="3587751253146363861" />
         <var name="node" id="3587751253146363861" />
       </scope>
-      <scope id="3587751253146363861" at="64,135,71,5" />
-      <scope id="3587751253146363881" at="21,79,30,6" />
-      <scope id="3587751253146363861" at="64,0,73,0">
+      <scope id="3587751253146363861" at="45,0,51,0">
         <var name="actionType" id="3587751253146363861" />
         <var name="context" id="3587751253146363861" />
         <var name="editorCell" id="3587751253146363861" />
         <var name="node" id="3587751253146363861" />
       </scope>
-      <scope id="3587751253146363881" at="21,0,32,0">
-        <var name="node" id="3587751253146363881" />
-      </scope>
-      <scope id="3587751253146363861" at="33,95,52,5">
+      <scope id="3587751253146363861" at="15,95,34,5">
         <var name="backspace" id="3587751253146363861" />
         <var name="delete" id="3587751253146363861" />
         <var name="originalBackspace" id="3587751253146363861" />
         <var name="originalDelete" id="3587751253146363861" />
       </scope>
-      <scope id="3587751253146363861" at="33,0,54,0">
+      <scope id="3587751253146363861" at="15,0,36,0">
         <var name="context" id="3587751253146363861" />
         <var name="editorCell" id="3587751253146363861" />
         <var name="node" id="3587751253146363861" />
       </scope>
-      <unit id="3587751253146363861" at="74,0,77,0" name="ReversibleStatements.editor.DeleteAdditionalVariablesForReversibleLoop$LINKS" />
-      <unit id="3587751253146363881" at="22,15,30,5" name="ReversibleStatements.editor.DeleteAdditionalVariablesForReversibleLoop$1" />
-      <unit id="3587751253146363861" at="19,0,78,0" name="ReversibleStatements.editor.DeleteAdditionalVariablesForReversibleLoop" />
+      <unit id="3587751253146363861" at="12,0,52,0" name="ReversibleStatements.editor.DeleteAdditionalVariablesForReversibleLoop" />
     </file>
   </root>
   <root nodeRef="r:ad0a2569-6d3a-499c-b8a8-ddd62346572e(ReversibleStatements.editor)/3691316882319682071">

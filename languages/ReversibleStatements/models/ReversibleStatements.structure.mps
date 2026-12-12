@@ -1044,13 +1044,6 @@
       <property role="TrG5h" value="iterationCounterVarName" />
       <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
-    <node concept="1TJgyj" id="6cRD4M$orS0" role="1TKVEi">
-      <property role="IQ2ns" value="7149363582556290560" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20kJfa" value="additionalVariables" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" to="c4fa:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
-    </node>
     <node concept="1TJgyj" id="6iIoqg1xKT3" role="1TKVEi">
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="condition" />
@@ -1194,6 +1187,7 @@
     <property role="EcuMT" value="1761118089404160185" />
     <property role="TrG5h" value="Memcpy" />
     <property role="34LRSv" value="memcpy" />
+    <property role="3GE5qa" value="memManagement" />
     <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
     <node concept="1TJgyj" id="1xKJT9eufR6" role="1TKVEi">
       <property role="IQ2ns" value="1761118089404546502" />
@@ -1218,6 +1212,9 @@
     </node>
     <node concept="PrWs8" id="31j7fEOriAs" role="PzmwI">
       <ref role="PrY4T" to="ib4b:iknc85$OO0" resolve="IAssignmentLike" />
+    </node>
+    <node concept="PrWs8" id="xzFcpSr1CT" role="PzmwI">
+      <ref role="PrY4T" to="ib4b:xzFcpSd8h7" resolve="IStateSavingOperation" />
     </node>
   </node>
   <node concept="1TIwiD" id="1668n1ZmIlY">

@@ -35,7 +35,6 @@
     <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
     <import index="vrqd" ref="r:53e59391-150a-45ff-930e-2b4fdafb0904(com.mbeddr.core.expressions.editor)" implicit="true" />
-    <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" implicit="true" />
     <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" implicit="true" />
   </imports>
   <registry>
@@ -538,16 +537,12 @@
       <concept id="1138056143562" name="jetbrains.mps.lang.smodel.structure.SLinkAccess" flags="nn" index="3TrEf2">
         <reference id="1138056516764" name="link" index="3Tt5mk" />
       </concept>
-      <concept id="1138056282393" name="jetbrains.mps.lang.smodel.structure.SLinkListAccess" flags="nn" index="3Tsc0h">
-        <reference id="1138056546658" name="link" index="3TtcxE" />
-      </concept>
       <concept id="1172420572800" name="jetbrains.mps.lang.smodel.structure.ConceptNodeType" flags="in" index="3THzug">
         <reference id="1180481110358" name="conceptDeclaraton" index="3qa414" />
       </concept>
       <concept id="1172424058054" name="jetbrains.mps.lang.smodel.structure.ConceptRefExpression" flags="nn" index="3TUQnm">
         <reference id="1172424100906" name="conceptDeclaration" index="3TV0OU" />
       </concept>
-      <concept id="1228341669568" name="jetbrains.mps.lang.smodel.structure.Node_DetachOperation" flags="nn" index="3YRAZt" />
       <concept id="1215467301810" name="jetbrains.mps.lang.smodel.structure.Property_RemoveOperation" flags="nn" index="3ZvMEC" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -569,7 +564,6 @@
         <child id="1237721435808" name="initValue" index="HW$Y0" />
         <child id="1237721435807" name="elementType" index="HW$YZ" />
       </concept>
-      <concept id="1227022210526" name="jetbrains.mps.baseLanguage.collections.structure.ClearAllElementsOperation" flags="nn" index="2Kehj3" />
       <concept id="1160600644654" name="jetbrains.mps.baseLanguage.collections.structure.ListCreatorWithInit" flags="nn" index="Tc6Ow" />
       <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
     </language>
@@ -2814,62 +2808,6 @@
   <node concept="1h_SRR" id="37agc69GSk3">
     <property role="TrG5h" value="DeleteStatementWithSupportVariable" />
     <ref role="1h_SK9" to="ib4b:5xEIMPngWHC" resolve="INeedSupportVariable" />
-    <node concept="1hA7zw" id="37agc69GSk4" role="1h_SK8">
-      <property role="1hAc7j" value="g_hAxAO/delete_action_id" />
-      <node concept="1hAIg9" id="37agc69GSk5" role="1hA7z_">
-        <node concept="3clFbS" id="37agc69GSk6" role="2VODD2">
-          <node concept="3clFbF" id="37agc69GSmE" role="3cqZAp">
-            <node concept="2OqwBi" id="37agc69GUQs" role="3clFbG">
-              <node concept="2OqwBi" id="37agc69GSwH" role="2Oq$k0">
-                <node concept="0IXxy" id="37agc69GSmD" role="2Oq$k0" />
-                <node concept="3TrEf2" id="37agc69GSNI" role="2OqNvi">
-                  <ref role="3Tt5mk" to="ib4b:5xEIMPngWHD" resolve="supportVariable" />
-                </node>
-              </node>
-              <node concept="3YRAZt" id="37agc69GXj9" role="2OqNvi" />
-            </node>
-          </node>
-          <node concept="3clFbH" id="37agc6cVoMO" role="3cqZAp" />
-          <node concept="3clFbJ" id="37agc6d8Ao4" role="3cqZAp">
-            <node concept="3clFbS" id="37agc6d8Ao6" role="3clFbx">
-              <node concept="3clFbF" id="37agc6d8BS5" role="3cqZAp">
-                <node concept="2OqwBi" id="37agc6daaw$" role="3clFbG">
-                  <node concept="2OqwBi" id="37agc6d8Dp7" role="2Oq$k0">
-                    <node concept="2OqwBi" id="37agc6d8C28" role="2Oq$k0">
-                      <node concept="0IXxy" id="37agc6d8BS4" role="2Oq$k0" />
-                      <node concept="2Xjw5R" id="37agc6d8DlR" role="2OqNvi">
-                        <node concept="1xMEDy" id="37agc6d8DlT" role="1xVPHs">
-                          <node concept="chp4Y" id="37agc6d8Dms" role="ri$Ld">
-                            <ref role="cht4Q" to="kmi:6cRD4M$orRO" resolve="IReversibleLoop" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                    <node concept="3Tsc0h" id="37agc6d8DGx" role="2OqNvi">
-                      <ref role="3TtcxE" to="kmi:6cRD4M$orS0" resolve="additionalVariables" />
-                    </node>
-                  </node>
-                  <node concept="2Kehj3" id="37agc6daexN" role="2OqNvi" />
-                </node>
-              </node>
-            </node>
-            <node concept="2OqwBi" id="37agc6d8BrI" role="3clFbw">
-              <node concept="2OqwBi" id="37agc6d8AEs" role="2Oq$k0">
-                <node concept="0IXxy" id="37agc6d8Ao9" role="2Oq$k0" />
-                <node concept="2Xjw5R" id="37agc6d8Be6" role="2OqNvi">
-                  <node concept="1xMEDy" id="37agc6d8Be8" role="1xVPHs">
-                    <node concept="chp4Y" id="37agc6d8Bgq" role="ri$Ld">
-                      <ref role="cht4Q" to="kmi:6cRD4M$orRO" resolve="IReversibleLoop" />
-                    </node>
-                  </node>
-                </node>
-              </node>
-              <node concept="3x8VRR" id="37agc6d8BLH" role="2OqNvi" />
-            </node>
-          </node>
-        </node>
-      </node>
-    </node>
   </node>
   <node concept="24kQdi" id="2TIMRpJ5sQc">
     <ref role="1XX52x" to="ib4b:2TIMRpJ5ouO" resolve="ReversibleFunctionCall" />

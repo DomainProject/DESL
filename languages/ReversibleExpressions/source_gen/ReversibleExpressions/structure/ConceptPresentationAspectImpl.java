@@ -80,6 +80,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_IRequiresTypeToBeInferred;
   private ConceptPresentation props_IRestrictConstAndVolatile;
   private ConceptPresentation props_ISelfTypingInBinaryExpression;
+  private ConceptPresentation props_IStateSavingOperation;
   private ConceptPresentation props_IStopReshuffling;
   private ConceptPresentation props_ITypeDecorator;
   private ConceptPresentation props_ITyped;
@@ -632,6 +633,12 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_ISelfTypingInBinaryExpression = cpb.create();
         }
         return props_ISelfTypingInBinaryExpression;
+      case LanguageConceptSwitch.IStateSavingOperation:
+        if (props_IStateSavingOperation == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          props_IStateSavingOperation = cpb.create();
+        }
+        return props_IStateSavingOperation;
       case LanguageConceptSwitch.IStopReshuffling:
         if (props_IStopReshuffling == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

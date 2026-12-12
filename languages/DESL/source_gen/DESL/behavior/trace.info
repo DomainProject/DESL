@@ -16,7 +16,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1164991038168:jetbrains.mps.baseLanguage.structure.ThrowStatement" />
   <root>
     <file name="BehaviorAspectDescriptor.java">
-      <unit at="14,0,68,0" name="DESL.behavior.BehaviorAspectDescriptor" />
+      <unit at="14,0,71,0" name="DESL.behavior.BehaviorAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/1242722346529559290">
@@ -1292,6 +1292,107 @@
       </scope>
       <unit id="5764931218107061776" at="83,0,86,0" name="DESL.behavior.ExternalStructDefinition__BehaviorDescriptor$LINKS" />
       <unit id="5764931218107061776" at="23,0,87,0" name="DESL.behavior.ExternalStructDefinition__BehaviorDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/7223535474937315889">
+    <file name="IAllocateMemory__BehaviorDescriptor.java">
+      <node id="7223535474937315889" at="31,0,32,0" concept="10" trace="CONCEPT" />
+      <node id="7223535474937315889" at="33,0,34,0" concept="10" trace="refreshSupportVariable_id6gZ9NSlMmjy" />
+      <node id="7223535474937315889" at="34,0,35,0" concept="10" trace="getTarget_idxzFcpSkc7q" />
+      <node id="7223535474937315889" at="36,0,37,0" concept="10" trace="BH_METHODS" />
+      <node id="8861252259727675943" at="42,5,43,98" concept="6" />
+      <node id="7223535474964905722" at="44,81,45,215" concept="2" />
+      <node id="7223535474965447891" at="45,215,46,197" concept="2" />
+      <node id="8861252259727679627" at="46,197,47,346" concept="2" />
+      <node id="604516743397333284" at="51,80,52,82" concept="7" />
+      <node id="7223535474937315889" at="59,114,60,21" concept="2" />
+      <node id="7223535474937315889" at="64,114,65,49" concept="6" />
+      <node id="7223535474937315889" at="66,26,67,56" concept="13" />
+      <node id="7223535474937315889" at="70,13,71,51" concept="2" />
+      <node id="7223535474937315889" at="71,51,72,20" concept="7" />
+      <node id="7223535474937315889" at="73,13,74,58" concept="7" />
+      <node id="7223535474937315889" at="75,14,76,58" concept="13" />
+      <node id="7223535474937315889" at="81,128,82,49" concept="6" />
+      <node id="7223535474937315889" at="83,26,84,56" concept="13" />
+      <node id="7223535474937315889" at="87,14,88,58" concept="13" />
+      <node id="7223535474937315889" at="94,48,95,22" concept="7" />
+      <node id="7223535474937315889" at="100,40,101,19" concept="7" />
+      <node id="7223535474937315889" at="105,0,106,0" concept="10" trace="allocationVariable$GPxN" />
+      <node id="7223535474937315889" at="106,0,107,0" concept="10" trace="supportVariable$WrxR" />
+      <node id="7223535474937315889" at="107,0,108,0" concept="10" trace="type$sXU3" />
+      <node id="7223535474937315889" at="111,0,112,0" concept="10" trace="IVariableReference$Kb" />
+      <node id="7223535474937315889" at="112,0,113,0" concept="10" trace="Type$dP" />
+      <node id="7223535474937315889" at="116,0,117,0" concept="10" trace="name$MnvL" />
+      <node id="7223535474937315889" at="117,0,118,0" concept="10" trace="variableToSaveName$udlR" />
+      <node id="7223535474937315889" at="38,0,40,0" concept="11" trace="___init___#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7223535474937315889" at="55,0,57,0" concept="1" trace="IAllocateMemory__BehaviorDescriptor#()V" />
+      <node id="7223535474937315889" at="51,0,54,0" concept="11" trace="getTarget_idxzFcpSkc7q#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="7223535474937315889" at="65,49,68,5" concept="4" />
+      <node id="7223535474937315889" at="82,49,85,5" concept="4" />
+      <node id="7223535474937315889" at="58,0,62,0" concept="5" trace="initNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SConstructor;[Ljava/lang/Object;)V" />
+      <node id="7223535474937315889" at="85,5,89,5" concept="12" />
+      <node id="8861252259727675943" at="43,98,48,7" concept="4" />
+      <node id="7223535474937315889" at="92,0,97,0" concept="5" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="7223535474937315889" at="98,0,103,0" concept="5" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8861252259727675943" at="41,93,49,5" concept="0" />
+      <node id="7223535474937315889" at="68,5,77,5" concept="12" />
+      <node id="7223535474937315889" at="41,0,51,0" concept="11" trace="refreshSupportVariable_id6gZ9NSlMmjy#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7223535474937315889" at="80,0,91,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="7223535474937315889" at="63,0,79,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="7223535474937315889" at="38,63,38,63" />
+      <scope id="7223535474937315889" at="55,53,55,53" />
+      <scope id="604516743397266327" at="51,80,52,82" />
+      <scope id="7223535474937315889" at="59,114,60,21" />
+      <scope id="7223535474937315889" at="66,26,67,56" />
+      <scope id="7223535474937315889" at="73,13,74,58" />
+      <scope id="7223535474937315889" at="75,14,76,58" />
+      <scope id="7223535474937315889" at="83,26,84,56" />
+      <scope id="7223535474937315889" at="87,14,88,58" />
+      <scope id="7223535474937315889" at="94,48,95,22" />
+      <scope id="7223535474937315889" at="100,40,101,19" />
+      <scope id="7223535474937315889" at="38,0,40,0">
+        <var name="__thisNode__" id="7223535474937315889" />
+      </scope>
+      <scope id="7223535474937315889" at="55,0,57,0" />
+      <scope id="7223535474937315889" at="70,13,72,20" />
+      <scope id="8861252259727675945" at="44,81,47,346" />
+      <scope id="7223535474937315889" at="51,0,54,0">
+        <var name="__thisNode__" id="7223535474937315889" />
+      </scope>
+      <scope id="7223535474937315889" at="58,0,62,0">
+        <var name="constructor" id="7223535474937315889" />
+        <var name="node" id="7223535474937315889" />
+        <var name="parameters" id="7223535474937315889" />
+      </scope>
+      <scope id="7223535474937315889" at="92,0,97,0" />
+      <scope id="7223535474937315889" at="98,0,103,0" />
+      <scope id="8861252259727675943" at="42,5,48,7">
+        <var name="varRef" id="8861252259727675943" />
+      </scope>
+      <scope id="7223535474937512157" at="41,93,49,5" />
+      <scope id="7223535474937315889" at="81,128,89,5">
+        <var name="methodIndex" id="7223535474937315889" />
+      </scope>
+      <scope id="7223535474937315889" at="41,0,51,0">
+        <var name="__thisNode__" id="7223535474937315889" />
+      </scope>
+      <scope id="7223535474937315889" at="80,0,91,0">
+        <var name="concept" id="7223535474937315889" />
+        <var name="method" id="7223535474937315889" />
+        <var name="parameters" id="7223535474937315889" />
+      </scope>
+      <scope id="7223535474937315889" at="64,114,77,5">
+        <var name="methodIndex" id="7223535474937315889" />
+      </scope>
+      <scope id="7223535474937315889" at="63,0,79,0">
+        <var name="method" id="7223535474937315889" />
+        <var name="node" id="7223535474937315889" />
+        <var name="parameters" id="7223535474937315889" />
+      </scope>
+      <unit id="7223535474937315889" at="110,0,114,0" name="DESL.behavior.IAllocateMemory__BehaviorDescriptor$CONCEPTS" />
+      <unit id="7223535474937315889" at="115,0,119,0" name="DESL.behavior.IAllocateMemory__BehaviorDescriptor$PROPS" />
+      <unit id="7223535474937315889" at="104,0,109,0" name="DESL.behavior.IAllocateMemory__BehaviorDescriptor$LINKS" />
+      <unit id="7223535474937315889" at="30,0,120,0" name="DESL.behavior.IAllocateMemory__BehaviorDescriptor" />
     </file>
   </root>
   <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/7585097954833394629">

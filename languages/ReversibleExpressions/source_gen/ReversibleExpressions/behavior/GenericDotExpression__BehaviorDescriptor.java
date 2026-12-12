@@ -19,9 +19,9 @@ import jetbrains.mps.typechecking.TypecheckingFacade;
 import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableReference__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.Type__BehaviorDescriptor;
+import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.Expression__BehaviorDescriptor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
-import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
@@ -76,7 +76,8 @@ public final class GenericDotExpression__BehaviorDescriptor extends BaseBHDescri
     }
   }
   /*package*/ static String getPresentation_idhEwIMiw(@NotNull SNode __thisNode__) {
-    return Expression__BehaviorDescriptor.renderReadable_id1VQvajLb13M.invoke(__thisNode__);
+
+    return BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI)) + GenericDotExpression__BehaviorDescriptor.getRepresentation_id66uzewbvZAY.invoke(__thisNode__) + BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.target$xbCZ));
   }
   /*package*/ static String renderReadable_id1VQvajLb13M(@NotNull SNode __thisNode__) {
     String renderedTarget = IGenericDotTarget__BehaviorDescriptor.renderReadable_id4Xtub2u6yiL.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.target$xbCZ));

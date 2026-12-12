@@ -18,12 +18,16 @@ import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
+import ReversibleExpressions.behavior.StateSavingUtil;
+import ReversibleExpressions.behavior.IPersistentWrite__BehaviorDescriptor;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SProperty;
 
 public final class ReversibleStatement__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L, "ReversibleStatements.structure.ReversibleStatement");
@@ -34,8 +38,10 @@ public final class ReversibleStatement__BehaviorDescriptor extends BaseBHDescrip
   public static final SMethod<Boolean> isCommentable_id3RtPbXKOu_B = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("isCommentable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4457953124863306087L).languageId(0xaa41d1b2bffa7eb1L, 0xd4280a54f6df4383L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
   public static final SMethod<SNode> wrapInStatementList_id66UaKxBBAli = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("wrapInStatementList").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7041988282445358418L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
   public static final SMethod<SNode> getReversibleItem_id5KYvcY4rva$ = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getReversibleItem").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(6646887330767303332L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<Boolean> hasBody_idxzFcpRaAge = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("hasBody").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743400547342L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<Void> checkStateSavingForStatement_idxzFcpRdXDa = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("checkStateSavingForStatement").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743401429578L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<List<SNode>>) ((Class) Object.class), ""));
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(simpleOneLiner_id1z9MsBsVy8o, getConceptToBeCounted_id6brBMefSzRs, getCommentConcept_id5HxjapwgqLb, isCommentable_id3RtPbXKOu_B, wrapInStatementList_id66UaKxBBAli, getReversibleItem_id5KYvcY4rva$);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(simpleOneLiner_id1z9MsBsVy8o, getConceptToBeCounted_id6brBMefSzRs, getCommentConcept_id5HxjapwgqLb, isCommentable_id3RtPbXKOu_B, wrapInStatementList_id66UaKxBBAli, getReversibleItem_id5KYvcY4rva$, hasBody_idxzFcpRaAge, checkStateSavingForStatement_idxzFcpRdXDa);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -65,6 +71,50 @@ public final class ReversibleStatement__BehaviorDescriptor extends BaseBHDescrip
     }
     return __thisNode__;
   }
+  /*package*/ static boolean hasBody_idxzFcpRaAge(@NotNull SNode __thisNode__) {
+    return ListSequence.fromList(SNodeOperations.getNodeDescendants(__thisNode__, CONCEPTS.ReversibleStatementList$qe, false, new SAbstractConcept[]{})).isNotEmpty();
+  }
+  /*package*/ static void checkStateSavingForStatement_idxzFcpRdXDa(@NotNull SNode __thisNode__, List<SNode> protectedTypes) {
+
+    SNode item = IReversibleStatement__BehaviorDescriptor.getReversibleItem_id5KYvcY4rva$.invoke(__thisNode__);
+
+    {
+      final SNode w = item;
+      if (SNodeOperations.isInstanceOf(w, CONCEPTS.IPersistentWrite$Ac)) {
+
+        {
+          final SNode m = w;
+          if (SNodeOperations.isInstanceOf(m, CONCEPTS.Memcpy$e8)) {
+
+            SNode strippedDest = SLinkOperations.getTarget(m, LINKS.destination$VGYr);
+            boolean stripping = true;
+            while (stripping) {
+              if (SNodeOperations.isInstanceOf(strippedDest, CONCEPTS.ParensExpression$A$)) {
+                strippedDest = SLinkOperations.getTarget(SNodeOperations.cast(strippedDest, CONCEPTS.ParensExpression$A$), LINKS.expression$HKAI);
+              } else if (SNodeOperations.isInstanceOf(strippedDest, CONCEPTS.CastExpression$fT)) {
+                strippedDest = SLinkOperations.getTarget(SNodeOperations.cast(strippedDest, CONCEPTS.CastExpression$fT), LINKS.expr$VQmo);
+              } else {
+                stripping = false;
+              }
+            }
+
+            SPropertyOperations.assign(__thisNode__, PROPS.skipStateSaving$3wRV, StateSavingUtil.isFreshAllocated(strippedDest) || (boolean) Memcpy__BehaviorDescriptor.destinationIsLocalOnly_id1upeZPzzoCr.invoke(m, protectedTypes));
+
+            return;
+          }
+        }
+
+        boolean saves = SNodeOperations.isInstanceOf(item, CONCEPTS.IDestructiveOperation$SP) || SPropertyOperations.getBoolean(w, PROPS.saveOldValue$BelL);
+        if (saves) {
+          SPropertyOperations.assign(__thisNode__, PROPS.skipStateSaving$3wRV, StateSavingUtil.isFreshAllocated(IPersistentWrite__BehaviorDescriptor.lValueOf_id4o53lRl4DgN.invoke(w)) || StateSavingUtil.isLocalOnlyTarget(IPersistentWrite__BehaviorDescriptor.lValueOf_id4o53lRl4DgN.invoke(w), w, protectedTypes));
+        }
+        return;
+      }
+    }
+
+
+
+  }
 
   /*package*/ ReversibleStatement__BehaviorDescriptor() {
   }
@@ -91,6 +141,11 @@ public final class ReversibleStatement__BehaviorDescriptor extends BaseBHDescrip
         return (T) ((SNode) wrapInStatementList_id66UaKxBBAli(node));
       case 5:
         return (T) ((SNode) getReversibleItem_id5KYvcY4rva$(node));
+      case 6:
+        return (T) ((Boolean) hasBody_idxzFcpRaAge(node));
+      case 7:
+        checkStateSavingForStatement_idxzFcpRdXDa(node, (List<SNode>) parameters[0]);
+        return null;
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -127,10 +182,24 @@ public final class ReversibleStatement__BehaviorDescriptor extends BaseBHDescrip
     /*package*/ static final SInterfaceConcept ICommentable$DE = MetaAdapterFactory.getInterfaceConcept(0xd4280a54f6df4383L, 0xaa41d1b2bffa7eb1L, 0x617d88a37ecb2fa8L, "com.mbeddr.core.base.structure.ICommentable");
     /*package*/ static final SConcept CommentedStatement$Wa = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x617d88a37ecb3342L, "ReversibleStatements.structure.CommentedStatement");
     /*package*/ static final SConcept ExpressionStatement$L7 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a4018a8592L, "ReversibleStatements.structure.ExpressionStatement");
+    /*package*/ static final SConcept ReversibleStatementList$qe = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, "ReversibleStatements.structure.ReversibleStatementList");
+    /*package*/ static final SInterfaceConcept IPersistentWrite$Ac = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, "ReversibleExpressions.structure.IPersistentWrite");
+    /*package*/ static final SConcept Memcpy$e8 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1870bf924e7318b9L, "ReversibleStatements.structure.Memcpy");
+    /*package*/ static final SConcept ParensExpression$A$ = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4ffba68fe82dd4c7L, "ReversibleExpressions.structure.ParensExpression");
+    /*package*/ static final SConcept CastExpression$fT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5bbe8a6d239d0b54L, "ReversibleExpressions.structure.CastExpression");
+    /*package*/ static final SInterfaceConcept IDestructiveOperation$SP = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
   }
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink revStatements$IdM8 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, 0x3a16e3a9c7ad9956L, "revStatements");
     /*package*/ static final SContainmentLink expr$YTeC = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a4018a8592L, 0x64ae61a4018a8593L, "expr");
+    /*package*/ static final SContainmentLink destination$VGYr = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1870bf924e7318b9L, 0x1870bf924e7cebcfL, "destination");
+    /*package*/ static final SContainmentLink expression$HKAI = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x29b5b7c4a3763232L, 0x64ae61a4018a9c50L, "expression");
+    /*package*/ static final SContainmentLink expr$VQmo = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5bbe8a6d239d0b54L, 0x5bbe8a6d239d0b56L, "expr");
+  }
+
+  private static final class PROPS {
+    /*package*/ static final SProperty skipStateSaving$3wRV = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x75236ed53cd866f2L, "skipStateSaving");
+    /*package*/ static final SProperty saveOldValue$BelL = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, 0x4a00ae0741679a31L, "saveOldValue");
   }
 }

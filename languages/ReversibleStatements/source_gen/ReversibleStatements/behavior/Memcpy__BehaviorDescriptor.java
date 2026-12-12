@@ -14,23 +14,70 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import ReversibleExpressions.behavior.StateSavingUtil;
+import ReversibleExpressions.behavior.IAssignmentLeftValue__BehaviorDescriptor;
+import jetbrains.mps.baseLanguage.logging.rt.LogContext;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import org.jetbrains.mps.openapi.language.SConcept;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 
 public final class Memcpy__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1870bf924e7318b9L, "ReversibleStatements.structure.Memcpy");
 
   public static final SMethod<SNode> lValueOf_id4o53lRl4DgN = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("lValueOf").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5045453654196393011L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<SNode> getTarget_idxzFcpSkc7q = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getTarget").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743419838938L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Boolean> destinationIsLocalOnly_id1upeZPzzoCr = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("destinationIsLocalOnly").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(1700456293792057883L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<List<SNode>>) ((Class) Object.class), ""));
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(lValueOf_id4o53lRl4DgN);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(lValueOf_id4o53lRl4DgN, getTarget_idxzFcpSkc7q, destinationIsLocalOnly_id1upeZPzzoCr);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
 
   /*package*/ static SNode lValueOf_id4o53lRl4DgN(@NotNull SNode __thisNode__) {
     return SLinkOperations.getTarget(__thisNode__, LINKS.destination$VGYr);
+  }
+  /*package*/ static SNode getTarget_idxzFcpSkc7q(@NotNull SNode __thisNode__) {
+    return SLinkOperations.getTarget(__thisNode__, LINKS.destination$VGYr);
+  }
+  /*package*/ static boolean destinationIsLocalOnly_id1upeZPzzoCr(@NotNull SNode __thisNode__, List<SNode> protectedTypes) {
+
+    SNode d = SLinkOperations.getTarget(__thisNode__, LINKS.destination$VGYr);
+
+    boolean stripping = true;
+    while (stripping) {
+      if (SNodeOperations.isInstanceOf(d, CONCEPTS.ParensExpression$A$)) {
+        d = SLinkOperations.getTarget(SNodeOperations.cast(d, CONCEPTS.ParensExpression$A$), LINKS.expression$HKAI);
+      } else if (SNodeOperations.isInstanceOf(d, CONCEPTS.CastExpression$fT)) {
+        d = SLinkOperations.getTarget(SNodeOperations.cast(d, CONCEPTS.CastExpression$fT), LINKS.expr$VQmo);
+      } else {
+        stripping = false;
+      }
+    }
+
+    if (SNodeOperations.isInstanceOf(d, CONCEPTS.ReferenceExpr$u5)) {
+      SNode target = SLinkOperations.getTarget(SNodeOperations.cast(d, CONCEPTS.ReferenceExpr$u5), LINKS.expression$HKAI);
+      if (!(SNodeOperations.isInstanceOf(target, CONCEPTS.IAssignmentLeftValue$l1))) {
+        return false;
+      }
+      return StateSavingUtil.isLocalOnlyTarget(target, __thisNode__, protectedTypes);
+    }
+
+    if (SNodeOperations.isInstanceOf(d, CONCEPTS.IAssignmentLeftValue$l1)) {
+      SNode t = IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(d, CONCEPTS.IAssignmentLeftValue$l1));
+
+      LogContext.with(Memcpy__BehaviorDescriptor.class, null, null, null).info("dest=" + SNodeOperations.getConcept(d).getName() + " type=" + (((t == null) ? "null" : SNodeOperations.getConcept(t).getName())) + " local=" + StateSavingUtil.isLocalOnlyTarget(d, __thisNode__, protectedTypes));
+
+      if ((t == null) || SNodeOperations.isInstanceOf(t, CONCEPTS.PointerType$HX)) {
+        return false;
+      }
+      return StateSavingUtil.isLocalOnlyTarget(d, __thisNode__, protectedTypes);
+    }
+
+    return false;
   }
 
   /*package*/ Memcpy__BehaviorDescriptor() {
@@ -50,6 +97,10 @@ public final class Memcpy__BehaviorDescriptor extends BaseBHDescriptor {
     switch (methodIndex) {
       case 0:
         return (T) ((SNode) lValueOf_id4o53lRl4DgN(node));
+      case 1:
+        return (T) ((SNode) getTarget_idxzFcpSkc7q(node));
+      case 2:
+        return (T) ((Boolean) destinationIsLocalOnly_id1upeZPzzoCr(node, (List<SNode>) parameters[0]));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -81,5 +132,15 @@ public final class Memcpy__BehaviorDescriptor extends BaseBHDescriptor {
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink destination$VGYr = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x1870bf924e7318b9L, 0x1870bf924e7cebcfL, "destination");
+    /*package*/ static final SContainmentLink expression$HKAI = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x29b5b7c4a3763232L, 0x64ae61a4018a9c50L, "expression");
+    /*package*/ static final SContainmentLink expr$VQmo = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5bbe8a6d239d0b54L, 0x5bbe8a6d239d0b56L, "expr");
+  }
+
+  private static final class CONCEPTS {
+    /*package*/ static final SConcept ParensExpression$A$ = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4ffba68fe82dd4c7L, "ReversibleExpressions.structure.ParensExpression");
+    /*package*/ static final SConcept CastExpression$fT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5bbe8a6d239d0b54L, "ReversibleExpressions.structure.CastExpression");
+    /*package*/ static final SConcept ReferenceExpr$u5 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5645fe3fa5e373fdL, "ReversibleExpressions.structure.ReferenceExpr");
+    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
+    /*package*/ static final SConcept PointerType$HX = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType");
   }
 }

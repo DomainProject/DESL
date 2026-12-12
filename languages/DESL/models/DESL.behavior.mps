@@ -5,6 +5,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="309e0004-4976-4416-b947-ec02ae4ecef2" name="com.mbeddr.mpsutil.modellisteners" version="0" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -17,16 +18,16 @@
     <import index="w8o" ref="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)" />
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" />
     <import index="rj8d" ref="r:da9fd96f-5c71-45ab-b2da-1aa6232ec67f(com.mbeddr.core.statements.behavior)" />
+    <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" />
+    <import index="ib4b" ref="r:539823a2-87c6-4a7e-abc8-d6fc586848eb(ReversibleExpressions.structure)" />
+    <import index="e32u" ref="r:457bcadc-5da5-4b82-8524-230e48ca7946(ReversibleExpressions.behavior)" />
+    <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" />
     <import index="yq40" ref="r:152b3fc0-83a1-4bab-a8cd-565eb8483785(com.mbeddr.core.pointers.structure)" implicit="true" />
     <import index="mj1t" ref="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)" implicit="true" />
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" implicit="true" />
-    <import index="ib4b" ref="r:539823a2-87c6-4a7e-abc8-d6fc586848eb(ReversibleExpressions.structure)" implicit="true" />
     <import index="clbe" ref="r:61d840b4-12c1-49ea-b142-b2a1550a9b15(com.mbeddr.core.udt.structure)" implicit="true" />
-    <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" implicit="true" />
     <import index="qyxp" ref="r:173369a3-8060-4aa4-8d21-7c6337526a39(ReversibleStatements.behavior)" implicit="true" />
-    <import index="e32u" ref="r:457bcadc-5da5-4b82-8524-230e48ca7946(ReversibleExpressions.behavior)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
-    <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" implicit="true" />
   </imports>
   <registry>
     <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
@@ -244,6 +245,7 @@
       <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
         <child id="1180636770616" name="createdType" index="3zrR0E" />
       </concept>
+      <concept id="1144146199828" name="jetbrains.mps.lang.smodel.structure.Node_CopyOperation" flags="nn" index="1$rogu" />
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
@@ -3576,6 +3578,131 @@
     </node>
     <node concept="13hLZK" id="4gzBeu7myHN" role="13h7CW">
       <node concept="3clFbS" id="4gzBeu7myHO" role="2VODD2" />
+    </node>
+  </node>
+  <node concept="13h7C7" id="6gZ9NSm4$8L">
+    <ref role="13h7C2" to="rdv6:7FTvvGPSfVC" resolve="IAllocateMemory" />
+    <node concept="13hLZK" id="6gZ9NSm4$8M" role="13h7CW">
+      <node concept="3clFbS" id="6gZ9NSm4$8N" role="2VODD2" />
+    </node>
+    <node concept="13i0hz" id="6gZ9NSm5k3p" role="13h7CS">
+      <property role="TrG5h" value="refreshSupportVariable" />
+      <ref role="13i0hy" to="e32u:6gZ9NSlMmjy" resolve="refreshSupportVariable" />
+      <node concept="3Tm1VV" id="6gZ9NSm5k3q" role="1B3o_S" />
+      <node concept="3clFbS" id="6gZ9NSm5k3t" role="3clF47">
+        <node concept="Jncv_" id="7FTvvGQcx8B" role="3cqZAp">
+          <ref role="JncvD" to="ib4b:1LDGRqyQFAa" resolve="IVariableReference" />
+          <node concept="3clFbS" id="7FTvvGQcx8D" role="Jncv$">
+            <node concept="3clFbF" id="6gZ9NSnHNVU" role="3cqZAp">
+              <node concept="37vLTI" id="6gZ9NSnIn5_" role="3clFbG">
+                <node concept="2OqwBi" id="6gZ9NSnIBsI" role="37vLTx">
+                  <node concept="Jnkvi" id="6gZ9NSnIB6m" role="2Oq$k0">
+                    <ref role="1M0zk5" node="7FTvvGQcx8E" resolve="varRef" />
+                  </node>
+                  <node concept="2qgKlT" id="6gZ9NSnJ7Gv" role="2OqNvi">
+                    <ref role="37wK5l" to="e32u:OvxlvEK$cD" resolve="getAssignedVariableName" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="6gZ9NSnIlEJ" role="37vLTJ">
+                  <node concept="2OqwBi" id="6gZ9NSnHO9z" role="2Oq$k0">
+                    <node concept="13iPFW" id="6gZ9NSnHNVS" role="2Oq$k0" />
+                    <node concept="3TrEf2" id="6gZ9NSnI4Fe" role="2OqNvi">
+                      <ref role="3Tt5mk" to="ib4b:5xEIMPngWHD" resolve="supportVariable" />
+                    </node>
+                  </node>
+                  <node concept="3TrcHB" id="6gZ9NSnIm$N" role="2OqNvi">
+                    <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="6gZ9NSnJSjj" role="3cqZAp">
+              <node concept="37vLTI" id="6gZ9NSnKa19" role="3clFbG">
+                <node concept="2OqwBi" id="6gZ9NSnKESZ" role="37vLTx">
+                  <node concept="2OqwBi" id="6gZ9NSnKqeZ" role="2Oq$k0">
+                    <node concept="13iPFW" id="6gZ9NSnKq1G" role="2Oq$k0" />
+                    <node concept="3TrEf2" id="6gZ9NSnKEol" role="2OqNvi">
+                      <ref role="3Tt5mk" to="ib4b:5xEIMPngWHD" resolve="supportVariable" />
+                    </node>
+                  </node>
+                  <node concept="3TrcHB" id="6gZ9NSnKFND" role="2OqNvi">
+                    <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="6gZ9NSnJSxn" role="37vLTJ">
+                  <node concept="13iPFW" id="6gZ9NSnJSjh" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="6gZ9NSnK9cK" role="2OqNvi">
+                    <ref role="3TsBF5" to="ib4b:1H2vMTb2b1n" resolve="variableToSaveName" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="7FTvvGQcy2b" role="3cqZAp">
+              <node concept="37vLTI" id="7FTvvGQc_Ct" role="3clFbG">
+                <node concept="2OqwBi" id="7FTvvGQcB0W" role="37vLTx">
+                  <node concept="1PxgMI" id="7FTvvGQcAXM" role="2Oq$k0">
+                    <node concept="chp4Y" id="7FTvvGQcAZp" role="3oSUPX">
+                      <ref role="cht4Q" to="mj1l:7FQByU3CrCQ" resolve="Type" />
+                    </node>
+                    <node concept="2OqwBi" id="7FTvvGQcAwU" role="1m5AlR">
+                      <node concept="2OqwBi" id="7FTvvGQc_Y5" role="2Oq$k0">
+                        <node concept="Jnkvi" id="7FTvvGQc_KI" role="2Oq$k0">
+                          <ref role="1M0zk5" node="7FTvvGQcx8E" resolve="varRef" />
+                        </node>
+                        <node concept="2qgKlT" id="7FTvvGQcAeu" role="2OqNvi">
+                          <ref role="37wK5l" to="ywuz:1LDGRqyQFAf" resolve="getVariable" />
+                        </node>
+                      </node>
+                      <node concept="2qgKlT" id="7FTvvGQcAHy" role="2OqNvi">
+                        <ref role="37wK5l" to="ywuz:1LDGRqyYkTX" resolve="getDeclaredType" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="1$rogu" id="7FTvvGQcBuF" role="2OqNvi" />
+                </node>
+                <node concept="2OqwBi" id="7FTvvGQcziX" role="37vLTJ">
+                  <node concept="2OqwBi" id="7FTvvGQcye8" role="2Oq$k0">
+                    <node concept="13iPFW" id="6gZ9NSmboLh" role="2Oq$k0" />
+                    <node concept="3TrEf2" id="7FTvvGQcyLA" role="2OqNvi">
+                      <ref role="3Tt5mk" to="ib4b:5xEIMPngWHD" resolve="supportVariable" />
+                    </node>
+                  </node>
+                  <node concept="3TrEf2" id="7FTvvGQc_8j" role="2OqNvi">
+                    <ref role="3Tt5mk" to="mj1l:hEaDaGor64" resolve="type" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="JncvC" id="7FTvvGQcx8E" role="JncvA">
+            <property role="TrG5h" value="varRef" />
+            <node concept="2jxLKc" id="7FTvvGQcx8F" role="1tU5fm" />
+          </node>
+          <node concept="2OqwBi" id="6gZ9NSm75mG" role="JncvB">
+            <node concept="13iPFW" id="6gZ9NSm75be" role="2Oq$k0" />
+            <node concept="3TrEf2" id="6gZ9NSm7lVI" role="2OqNvi">
+              <ref role="3Tt5mk" to="rdv6:7FTvvGQckmD" resolve="allocationVariable" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3cqZAl" id="6gZ9NSm5k3u" role="3clF45" />
+    </node>
+    <node concept="13i0hz" id="xzFcpQY5eg" role="13h7CS">
+      <property role="TrG5h" value="getTarget" />
+      <ref role="13i0hy" to="e32u:xzFcpSkc7q" resolve="getTarget" />
+      <node concept="3Tm1VV" id="xzFcpQY5eh" role="1B3o_S" />
+      <node concept="3clFbS" id="xzFcpQY5en" role="3clF47">
+        <node concept="3clFbF" id="xzFcpQYl$$" role="3cqZAp">
+          <node concept="2OqwBi" id="xzFcpQYlKS" role="3clFbG">
+            <node concept="13iPFW" id="xzFcpQYl$z" role="2Oq$k0" />
+            <node concept="3TrEf2" id="xzFcpQYAdS" role="2OqNvi">
+              <ref role="3Tt5mk" to="rdv6:7FTvvGQckmD" resolve="allocationVariable" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tqbb2" id="xzFcpQY5eo" role="3clF45" />
     </node>
   </node>
 </model>

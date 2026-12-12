@@ -685,10 +685,8 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
       tgs.newLine();
       tgs.indent();
       tgs.append("(final_f) ");
-      tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.name$MnvL));
-      tgs.append("_");
-      tgs.append(SPropertyOperations.getString(c, PROPS.name$MnvL));
-      tgs.append("_final,");
+      tgs.append((hasFini ? SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.name$MnvL) + "_" + SPropertyOperations.getString(c, PROPS.name$MnvL) + "_final" : "NULL"));
+      tgs.append(",");
       tgs.newLine();
       tgs.indent();
       tgs.append("(map_f) custom_mapping_lp_to_pe,");
