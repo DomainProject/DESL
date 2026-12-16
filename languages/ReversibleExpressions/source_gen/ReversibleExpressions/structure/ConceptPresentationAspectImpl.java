@@ -44,10 +44,10 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_DirectMultiAssignmentExpression;
   private ConceptPresentation props_DirectPlusAssignmentExpression;
   private ConceptPresentation props_DivExpression;
+  private ConceptPresentation props_EnumLiteralRef;
   private ConceptPresentation props_EqualsExpression;
   private ConceptPresentation props_ExpressionList;
   private ConceptPresentation props_FalseLiteral;
-  private ConceptPresentation props_FunctionCall;
   private ConceptPresentation props_GenericDotExpression;
   private ConceptPresentation props_GenericMemberRef;
   private ConceptPresentation props_GlobalConstantRef;
@@ -399,6 +399,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_DivExpression = cpb.create();
         }
         return props_DivExpression;
+      case LanguageConceptSwitch.EnumLiteralRef:
+        if (props_EnumLiteralRef == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.presentationByReference(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xa776098b9bd5052L, 0x7a4924c71c1b40b8L, "literal", "", "");
+          props_EnumLiteralRef = cpb.create();
+        }
+        return props_EnumLiteralRef;
       case LanguageConceptSwitch.EqualsExpression:
         if (props_EqualsExpression == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -422,13 +429,6 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_FalseLiteral = cpb.create();
         }
         return props_FalseLiteral;
-      case LanguageConceptSwitch.FunctionCall:
-        if (props_FunctionCall == null) {
-          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
-          cpb.presentationByReference(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x61cf1b3b767a7449L, 0x61cf1b3b76ad45f8L, "function", "", "");
-          props_FunctionCall = cpb.create();
-        }
-        return props_FunctionCall;
       case LanguageConceptSwitch.GenericDotExpression:
         if (props_GenericDotExpression == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -955,7 +955,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
         if (props_UnsignedInt128tType == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
           cpb.shortDesc("128 bit unsigned int");
-          cpb.rawPresentation("__uint128_t");
+          cpb.rawPresentation("uint128");
           props_UnsignedInt128tType = cpb.create();
         }
         return props_UnsignedInt128tType;

@@ -43,7 +43,7 @@ public class ForEachItemInCollection_TextGen extends TextGenDescriptorBase {
       tgs.append(" != NULL) {");
       tgs.newLine();
       ctx.getBuffer().area().increaseIndent();
-      for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$6qqU), LINKS.revStatements$IdM8))) {
+      for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$c0eI), LINKS.revStatements$IdM8))) {
         tgs.indent();
         tgs.appendNode(stmt);
         tgs.newLine();
@@ -75,7 +75,7 @@ public class ForEachItemInCollection_TextGen extends TextGenDescriptorBase {
         tgs.append(" != NULL) {");
         tgs.newLine();
         ctx.getBuffer().area().increaseIndent();
-        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$6qqU), ctx);
+        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$c0eI), ctx);
         tgs.indent();
         tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableName$xecS));
         tgs.append(" = list_next(");
@@ -108,7 +108,7 @@ public class ForEachItemInCollection_TextGen extends TextGenDescriptorBase {
         tgs.append(" != NULL) {");
         tgs.newLine();
         ctx.getBuffer().area().increaseIndent();
-        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$6qqU), ctx);
+        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$c0eI), ctx);
         tgs.indent();
         tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableName$xecS));
         tgs.append(" = list_prev(");
@@ -142,7 +142,7 @@ public class ForEachItemInCollection_TextGen extends TextGenDescriptorBase {
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink collection$nEF = MetaAdapterFactory.getContainmentLink(0x99e1808be2d74c11L, 0xa40f23376c03dda3L, 0x259b4ab97565ea5eL, 0x2d57d1c347abef9fL, "collection");
-    /*package*/ static final SContainmentLink body$6qqU = MetaAdapterFactory.getContainmentLink(0x99e1808be2d74c11L, 0xa40f23376c03dda3L, 0x259b4ab97565ea5eL, 0x259b4ab975661d54L, "body");
+    /*package*/ static final SContainmentLink body$c0eI = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x7525a1fdf25de2ceL, "body");
     /*package*/ static final SContainmentLink revStatements$IdM8 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, 0x3a16e3a9c7ad9956L, "revStatements");
   }
 }

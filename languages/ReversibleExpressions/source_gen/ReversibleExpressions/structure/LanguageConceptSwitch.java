@@ -44,10 +44,10 @@ public final class LanguageConceptSwitch {
   public static final int DirectMultiAssignmentExpression = 32;
   public static final int DirectPlusAssignmentExpression = 33;
   public static final int DivExpression = 34;
-  public static final int EqualsExpression = 35;
-  public static final int ExpressionList = 36;
-  public static final int FalseLiteral = 37;
-  public static final int FunctionCall = 38;
+  public static final int EnumLiteralRef = 35;
+  public static final int EqualsExpression = 36;
+  public static final int ExpressionList = 37;
+  public static final int FalseLiteral = 38;
   public static final int GenericDotExpression = 39;
   public static final int GenericMemberRef = 40;
   public static final int GlobalConstantRef = 41;
@@ -166,10 +166,10 @@ public final class LanguageConceptSwitch {
     builder.put(0x3b4cdae3e316735cL, DirectMultiAssignmentExpression);
     builder.put(0x350656a10cd18bccL, DirectPlusAssignmentExpression);
     builder.put(0x4ffba68fe82b621eL, DivExpression);
+    builder.put(0xa776098b9bd5052L, EnumLiteralRef);
     builder.put(0x7af69e2e83a1bf2aL, EqualsExpression);
     builder.put(0x5239321dec48403fL, ExpressionList);
     builder.put(0x7af69e2e83a1ba63L, FalseLiteral);
-    builder.put(0x61cf1b3b767a7449L, FunctionCall);
     builder.put(0x401df715da462c0cL, GenericDotExpression);
     builder.put(0x4f5d78b09e1b9a5fL, GenericMemberRef);
     builder.put(0x4ea2fd39ef8cd6f8L, GlobalConstantRef);

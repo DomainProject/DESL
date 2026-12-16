@@ -66,7 +66,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     return editorCell;
   }
   private EditorCell createRefCell_0() {
-    CellProviderWithRole provider = new RefCellCellProvider(myNode, LINKS.function$Ah6u, CONCEPTS.Function$K8, "function", getEditorContext()) {
+    CellProviderWithRole provider = new RefCellCellProvider(myNode, LINKS.function$Ah6u, CONCEPTS.ReversibleFunction$IL, "function", getEditorContext()) {
 
       @Override
       protected EditorCell createRefCell(EditorContext context, SNode effectiveNode, SNode node) {
@@ -118,14 +118,14 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return editorCell;
     }
     private EditorCell createRefNode_0() {
-      SingleRoleCellProvider provider = new bodySingleRoleHandler_94slwb_a0a1a(myNode, LINKS.body$1GE0, getEditorContext());
+      SingleRoleCellProvider provider = new revBodySingleRoleHandler_94slwb_a0a1a(myNode, LINKS.revBody$QkEt, getEditorContext());
       return provider.createCell();
     }
-    private static class bodySingleRoleHandler_94slwb_a0a1a extends SingleRoleCellProvider {
+    private static class revBodySingleRoleHandler_94slwb_a0a1a extends SingleRoleCellProvider {
       @NotNull
       private SNode myNode;
 
-      public bodySingleRoleHandler_94slwb_a0a1a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+      public revBodySingleRoleHandler_94slwb_a0a1a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
         super(containmentLink, context);
         myNode = ownerNode;
       }
@@ -138,8 +138,8 @@ import org.jetbrains.mps.openapi.language.SConcept;
 
       protected EditorCell createChildCell(SNode child) {
         EditorCell editorCell = getUpdateSession().updateChildNodeCell(child);
-        editorCell.setAction(CellActionType.DELETE, new CellAction_DeleteSmart(getNode(), LINKS.body$1GE0, child));
-        editorCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteSmart(getNode(), LINKS.body$1GE0, child));
+        editorCell.setAction(CellActionType.DELETE, new CellAction_DeleteSmart(getNode(), LINKS.revBody$QkEt, child));
+        editorCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteSmart(getNode(), LINKS.revBody$QkEt, child));
         installCellInfo(child, editorCell, false);
         return editorCell;
       }
@@ -151,16 +151,16 @@ import org.jetbrains.mps.openapi.language.SConcept;
           editorCell.setSubstituteInfo((isEmpty ? new SEmptyContainmentSubstituteInfo(editorCell) : new SChildSubstituteInfo(editorCell)));
         }
         if (editorCell.getSRole() == null) {
-          editorCell.setSRole(LINKS.body$1GE0);
+          editorCell.setSRole(LINKS.revBody$QkEt);
         }
       }
       @Override
       protected EditorCell createEmptyCell() {
         getCellFactory().pushCellContext();
-        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(getNode(), LINKS.body$1GE0));
+        getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(getNode(), LINKS.revBody$QkEt));
         try {
           EditorCell editorCell = super.createEmptyCell();
-          editorCell.setCellId("empty_body");
+          editorCell.setCellId("empty_revBody");
           installCellInfo(null, editorCell, true);
           setCellContext(editorCell);
           return editorCell;
@@ -169,17 +169,17 @@ import org.jetbrains.mps.openapi.language.SConcept;
         }
       }
       protected String getNoTargetText() {
-        return "<no body>";
+        return "<no revBody>";
       }
     }
   }
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink function$Ah6u = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0a48d39L, 0x6f36cc77d0a48d3aL, "function");
-    /*package*/ static final SContainmentLink body$1GE0 = MetaAdapterFactory.getContainmentLink(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x595522006a5b97e1L, 0x3a16e3a9c7ad9954L, "body");
+    /*package*/ static final SContainmentLink revBody$QkEt = MetaAdapterFactory.getContainmentLink(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, 0x5e81f50da12f79a6L, "revBody");
   }
 
   private static final class CONCEPTS {
-    /*package*/ static final SConcept Function$K8 = MetaAdapterFactory.getConcept(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x595522006a5b97e1L, "com.mbeddr.core.modules.structure.Function");
+    /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");
   }
 }

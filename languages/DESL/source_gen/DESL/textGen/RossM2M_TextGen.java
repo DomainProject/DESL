@@ -40,23 +40,23 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     List<String> headers = ListSequence.fromList(new ArrayList<String>());
     tgs.append("#include <ross.h>");
     tgs.newLine();
-    ListSequence.fromList(headers).addElement("ross");
+    ListSequence.fromList(headers).addElement("ross.h");
     tgs.append("#include <desl-stack.h>");
     tgs.newLine();
-    ListSequence.fromList(headers).addElement("desl-stack");
+    ListSequence.fromList(headers).addElement("desl-stack.h");
     tgs.append("#include <malloc.h>");
     tgs.newLine();
-    ListSequence.fromList(headers).addElement("malloc");
+    ListSequence.fromList(headers).addElement("malloc.h");
     tgs.append("#include <stdint.h>");
     tgs.newLine();
-    ListSequence.fromList(headers).addElement("stdint");
+    ListSequence.fromList(headers).addElement("stdint.h");
     tgs.append("#include <string.h>");
     tgs.newLine();
-    ListSequence.fromList(headers).addElement("string");
+    ListSequence.fromList(headers).addElement("string.h");
     Headers.headers(ctx.getPrimaryInput(), headers, ctx);
 
     boolean abm = false;
-    if (ListSequence.fromList(headers).contains("abm")) {
+    if (ListSequence.fromList(headers).contains("abm.h")) {
       abm = true;
     }
 
@@ -489,9 +489,23 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
       tgs.append("{");
       tgs.newLine();
       ctx.getBuffer().area().increaseIndent();
-      tgs.indent();
-      tgs.append("memset(state, 0, sizeof(*state));");
-      tgs.newLine();
+
+      if (abm) {
+        tgs.indent();
+        tgs.append("struct abm_lp_context *abm = state->abm;");
+        tgs.newLine();
+        tgs.indent();
+        tgs.append("memset(state, 0, sizeof(*state));");
+        tgs.newLine();
+        tgs.indent();
+        tgs.append("state->abm = abm;");
+        tgs.newLine();
+      } else {
+        tgs.indent();
+        tgs.append("memset(state, 0, sizeof(*state));");
+        tgs.newLine();
+      }
+
       tgs.indent();
       tgs.append("tw_lpid me = lp->gid;");
       tgs.newLine();
@@ -510,7 +524,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
       tgs.newLine();
       tgs.newLine();
 
-      ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(SLinkOperations.getTarget(initHandler, LINKS.forwardFunction$5bPH), LINKS.revBody$QkEt), ctx);
+      ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.initHandler$rdPb), LINKS.function$vQdg), LINKS.revBody$QkEt), ctx);
       ctx.getBuffer().area().decreaseIndent();
       tgs.append("}");
       tgs.newLine();
@@ -585,7 +599,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
       */
 
-      if ((ListSequence.fromList(SLinkOperations.getChildren(c, LINKS.handlers$Nr2P)).findFirst((it) -> SPropertyOperations.getString(it, PROPS.eventName$rI8o).equals("LP_FINI")) != null)) {
+      if ((SLinkOperations.getTarget(c, LINKS.finiHandler$xcpM) != null)) {
         hasFini = true;
         tgs.append("void ");
         tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.name$MnvL));
@@ -600,8 +614,11 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
         tgs.indent();
         tgs.append("tw_lpid me = lp->gid;");
         tgs.newLine();
+        tgs.indent();
+        tgs.append("double now = tw_now(lp);");
+        tgs.newLine();
         ctx.getBuffer().area().increaseIndent();
-        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(SLinkOperations.getTarget(Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(c, LINKS.handlers$Nr2P), CONCEPTS.ReversibleEventHandler$Ov)).findFirst((it) -> SPropertyOperations.getString(it, PROPS.eventName$rI8o).equals("LP_FINI")), LINKS.forwardFunction$5bPH), LINKS.revBody$QkEt), ctx);
+        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.finiHandler$xcpM), LINKS.function$vQdg), LINKS.revBody$QkEt), ctx);
         ctx.getBuffer().area().decreaseIndent();
         tgs.append("}");
         tgs.newLine();
@@ -797,23 +814,12 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.newLine();
 
     // simulation end time
-    // todo generalize
-    if (SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.name$MnvL).contains("pcs")) {
-      tgs.indent();
-      tgs.append("g_tw_ts_end = 600.0;");
-      tgs.newLine();
-      tgs.newLine();
-    } else if (SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.name$MnvL).contains("phold")) {
-      tgs.indent();
-      tgs.append("g_tw_ts_end = 5750.0;");
-      tgs.newLine();
-      tgs.newLine();
-    } else {
-      tgs.indent();
-      tgs.append("g_tw_ts_end = 50000.0;");
-      tgs.newLine();
-      tgs.newLine();
-    }
+    tgs.indent();
+    tgs.append("g_tw_ts_end = ");
+    tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.config$tQxF), PROPS.terminationTime$$v8W));
+    tgs.append(";");
+    tgs.newLine();
+    tgs.newLine();
 
     // LP-to-PE mapping
     tgs.indent();
@@ -864,7 +870,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.newLine();
 
     for (SNode c : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.classes$SNAM), CONCEPTS.ClassDefinition$NR)).where((it) -> (SLinkOperations.getTarget(it, LINKS.startup$MRUv) != null))) {
-      for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.startup$MRUv), LINKS.function$Ah6u), LINKS.body$1GE0), LINKS.statements$euTV))) {
+      for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.startup$MRUv), LINKS.function$Ah6u), LINKS.revBody$QkEt), LINKS.revStatements$IdM8))) {
         tgs.indent();
         tgs.appendNode(stmt);
         tgs.newLine();
@@ -923,16 +929,18 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SContainmentLink revBody$QkEt = MetaAdapterFactory.getContainmentLink(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, 0x5e81f50da12f79a6L, "revBody");
     /*package*/ static final SContainmentLink handlers$Nr2P = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x4117a694e5b8c1a3L, "handlers");
     /*package*/ static final SContainmentLink stateStruct$NqNO = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x4117a694e5b8c1a2L, "stateStruct");
+    /*package*/ static final SContainmentLink initHandler$rdPb = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0xa776098abb21a58L, "initHandler");
+    /*package*/ static final SContainmentLink function$vQdg = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L, 0xa776098ac2bbe34L, "function");
     /*package*/ static final SContainmentLink forwardFunction$5bPH = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2dc3a690836fd0d0L, 0x74d88000543a2a9fL, "forwardFunction");
     /*package*/ static final SContainmentLink revStatements$IdM8 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, 0x3a16e3a9c7ad9956L, "revStatements");
     /*package*/ static final SContainmentLink to$WtFs = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x68458b9b5da4ec77L, 0x6f2af7ea6983412cL, "to");
     /*package*/ static final SReferenceLink arg$bO7D = MetaAdapterFactory.getReferenceLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x586abb2d564e82ffL, 0x586abb2d564e8301L, "arg");
     /*package*/ static final SContainmentLink prologue$dFBc = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x4c1993709d99f006L, "prologue");
     /*package*/ static final SContainmentLink reversedFunction$Ewgd = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L, 0xe267c28f1bcb44bL, "reversedFunction");
+    /*package*/ static final SContainmentLink finiHandler$xcpM = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0xa776098abb8109fL, "finiHandler");
+    /*package*/ static final SContainmentLink config$tQxF = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x2a7ed99ccea1f233L, "config");
     /*package*/ static final SContainmentLink startup$MRUv = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x6ea143d20905c7edL, "startup");
     /*package*/ static final SContainmentLink function$Ah6u = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0a48d39L, 0x6f36cc77d0a48d3aL, "function");
-    /*package*/ static final SContainmentLink body$1GE0 = MetaAdapterFactory.getContainmentLink(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x595522006a5b97e1L, 0x3a16e3a9c7ad9954L, "body");
-    /*package*/ static final SContainmentLink statements$euTV = MetaAdapterFactory.getContainmentLink(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad9955L, 0x3a16e3a9c7ad9956L, "statements");
   }
 
   private static final class PROPS {
@@ -947,6 +955,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SProperty memberName$SL_3 = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x48f8a3420d5df47cL, 0x36feb104c72eed0bL, "memberName");
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty eventName$rI8o = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x549487e5d88a4291L, 0x113f0963d355264aL, "eventName");
+    /*package*/ static final SProperty terminationTime$$v8W = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cce6c498fL, 0x2a7ed99cce7c2fbaL, "terminationTime");
   }
 
   private static final class CONCEPTS {

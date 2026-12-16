@@ -78,12 +78,13 @@ public final class LanguageConceptSwitch {
   public static final int ReversibleStatement = 66;
   public static final int ReversibleStatementList = 67;
   public static final int SimpleAttributePrefix = 68;
-  public static final int SwitchCase = 69;
-  public static final int SwitchDefault = 70;
-  public static final int SwitchMember = 71;
-  public static final int SwitchStatement = 72;
-  public static final int WaitBusy = 73;
-  public static final int WhileStatement = 74;
+  public static final int StateSavingStatement = 69;
+  public static final int SwitchCase = 70;
+  public static final int SwitchDefault = 71;
+  public static final int SwitchMember = 72;
+  public static final int SwitchStatement = 73;
+  public static final int WaitBusy = 74;
+  public static final int WhileStatement = 75;
 
   public LanguageConceptSwitch() {
     LanguageConceptIndexBuilder builder = new LanguageConceptIndexBuilder(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L);
@@ -156,6 +157,7 @@ public final class LanguageConceptSwitch {
     builder.put(0x3a16e3a9c7ad6d03L, ReversibleStatement);
     builder.put(0x3a16e3a9c7ad9955L, ReversibleStatementList);
     builder.put(0x7853fc2bcf81183dL, SimpleAttributePrefix);
+    builder.put(0x27c0f8b5e7cff8aL, StateSavingStatement);
     builder.put(0x2b8026b23bc2da00L, SwitchCase);
     builder.put(0x2b8026b23bc2da02L, SwitchDefault);
     builder.put(0x2b8026b23bc2d9feL, SwitchMember);

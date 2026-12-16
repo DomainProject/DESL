@@ -78,6 +78,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_ReversibleStatement;
   private ConceptPresentation props_ReversibleStatementList;
   private ConceptPresentation props_SimpleAttributePrefix;
+  private ConceptPresentation props_StateSavingStatement;
   private ConceptPresentation props_SwitchCase;
   private ConceptPresentation props_SwitchDefault;
   private ConceptPresentation props_SwitchMember;
@@ -576,6 +577,14 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_SimpleAttributePrefix = cpb.create();
         }
         return props_SimpleAttributePrefix;
+      case LanguageConceptSwitch.StateSavingStatement:
+        if (props_StateSavingStatement == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("this should not be instantiated!");
+          cpb.rawPresentation("---");
+          props_StateSavingStatement = cpb.create();
+        }
+        return props_StateSavingStatement;
       case LanguageConceptSwitch.SwitchCase:
         if (props_SwitchCase == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

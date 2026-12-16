@@ -97,8 +97,8 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
       if (SNodeOperations.isInstanceOf(d, CONCEPTS.IDestructiveOperation$SP)) {
         SNode lv = SLinkOperations.getTarget(__thisNode__, LINKS.left$KPKR);
         SLinkOperations.setTarget(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), LINKS.type$sXU3, SNodeOperations.copyNode(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(lv, CONCEPTS.IAssignmentLeftValue$l1))));
-        SPropertyOperations.assign(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), PROPS.name$MnvL, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(SNodeOperations.cast(lv, CONCEPTS.IAssignmentLeftValue$l1)));
-        SPropertyOperations.assign(d, PROPS.variableToSaveName$udlR, SPropertyOperations.getString(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), PROPS.name$MnvL));
+        SPropertyOperations.assign(d, PROPS.variableToSaveName$udlR, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(SNodeOperations.cast(lv, CONCEPTS.IAssignmentLeftValue$l1)));
+        SPropertyOperations.assign(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), PROPS.name$MnvL, "binary_expr_" + __thisNode__.getNodeId().toString().substring(0, 4));
         SLinkOperations.setTarget(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), LINKS.init$$i$n, SNodeOperations.copyNode(lv));
       }
     }
@@ -195,7 +195,7 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
   }
 
   private static final class PROPS {
-    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
     /*package*/ static final SProperty variableToSaveName$udlR = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, 0x1b427f2e4b08b057L, "variableToSaveName");
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
   }
 }

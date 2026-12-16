@@ -22,8 +22,12 @@ public class ActionAspectDescriptorImpl extends BaseActionAspectDescriptor imple
           return Collections.<NodeFactory>singletonList(new EventHandlerFactory.NodeFactory_1242722346529616691());
         case "ExternalFunctionPrototype":
           return Collections.<NodeFactory>singletonList(new ExternalFunctionPrototypeFactory.NodeFactory_1262733512595723837());
+        case "ExternalMacro":
+          return Collections.<NodeFactory>singletonList(new ExternalMacroFactory.NodeFactory_754177671561921367());
         case "ExternalStructDefinition":
           return Collections.<NodeFactory>singletonList(new ExternalStructDefinitionFactory.NodeFactory_1262733512610224351());
+        case "IFixedHandler":
+          return Collections.<NodeFactory>singletonList(new fixedHandlerFactory.NodeFactory_754177671447162053());
         case "Prologue":
           return Collections.<NodeFactory>singletonList(new PrologueFactory.NodeFactory_5483576133217161623());
         case "ReversibleEventHandler":

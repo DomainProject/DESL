@@ -16,7 +16,7 @@
       <unit at="10,0,46,0" name="Collections.structure.LanguageConceptSwitch" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <unit at="15,0,205,0" name="Collections.structure.StructureAspectDescriptor" />
+      <unit at="15,0,204,0" name="Collections.structure.StructureAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)/1964272224272680178">
@@ -39,22 +39,22 @@
       <node id="1964272224272680178" at="22,0,23,0" concept="1" trace="myConceptIUpdateCollection" />
       <node id="1964272224272680178" at="64,51,65,42" concept="4" />
       <node id="1964272224272680178" at="86,76,87,76" concept="0" />
-      <node id="1964272224272680178" at="160,75,161,163" concept="3" />
-      <node id="1964272224272680178" at="161,163,162,19" concept="0" />
-      <node id="1964272224272680178" at="162,19,163,76" concept="0" />
-      <node id="1964272224272680178" at="163,76,164,98" concept="0" />
-      <node id="1964272224272680178" at="164,98,165,17" concept="0" />
-      <node id="1964272224275886139" at="165,17,166,118" concept="0" />
-      <node id="1964272224272680179" at="166,118,167,168" concept="0" />
-      <node id="1964272224275889288" at="167,168,168,204" concept="0" />
-      <node id="1964272224272680178" at="168,204,169,22" concept="4" />
-      <node id="1964272224272680178" at="185,76,186,76" concept="0" />
-      <node id="1964272224272680178" at="160,0,171,0" concept="7" trace="createDescriptorForIUpdateCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="1964272224272680178" at="159,75,160,163" concept="3" />
+      <node id="1964272224272680178" at="160,163,161,19" concept="0" />
+      <node id="1964272224272680178" at="161,19,162,76" concept="0" />
+      <node id="1964272224272680178" at="162,76,163,98" concept="0" />
+      <node id="1964272224272680178" at="163,98,164,17" concept="0" />
+      <node id="1964272224275886139" at="164,17,165,118" concept="0" />
+      <node id="1964272224272680179" at="165,118,166,168" concept="0" />
+      <node id="1964272224275889288" at="166,168,167,204" concept="0" />
+      <node id="1964272224272680178" at="167,204,168,22" concept="4" />
+      <node id="1964272224272680178" at="184,76,185,76" concept="0" />
+      <node id="1964272224272680178" at="159,0,170,0" concept="7" trace="createDescriptorForIUpdateCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="1964272224272680178" at="64,51,65,42" />
-      <scope id="1964272224272680178" at="160,75,169,22">
+      <scope id="1964272224272680178" at="159,75,168,22">
         <var name="b" id="1964272224272680178" />
       </scope>
-      <scope id="1964272224272680178" at="160,0,171,0" />
+      <scope id="1964272224272680178" at="159,0,170,0" />
     </file>
   </root>
   <root nodeRef="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)/2709841761192503902">
@@ -91,17 +91,16 @@
       <node id="2709841761192503902" at="138,98,139,17" concept="0" />
       <node id="3267310691328000003" at="139,17,140,118" concept="0" />
       <node id="8247522966986405175" at="140,118,141,118" concept="0" />
-      <node id="2709841761192516948" at="141,118,142,198" concept="0" />
-      <node id="3267310691328000004" at="142,198,143,202" concept="0" />
-      <node id="3267310691331862431" at="143,202,144,204" concept="0" />
-      <node id="2709841761192503902" at="144,204,145,23" concept="0" />
-      <node id="2709841761192503902" at="145,23,146,22" concept="4" />
-      <node id="2709841761192503902" at="128,0,148,0" concept="7" trace="createDescriptorForForEachItemInCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3267310691328000004" at="141,118,142,202" concept="0" />
+      <node id="3267310691331862431" at="142,202,143,204" concept="0" />
+      <node id="2709841761192503902" at="143,204,144,23" concept="0" />
+      <node id="2709841761192503902" at="144,23,145,22" concept="4" />
+      <node id="2709841761192503902" at="128,0,147,0" concept="7" trace="createDescriptorForForEachItemInCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="2709841761192503902" at="60,57,61,48" />
-      <scope id="2709841761192503902" at="128,81,146,22">
+      <scope id="2709841761192503902" at="128,81,145,22">
         <var name="b" id="2709841761192503902" />
       </scope>
-      <scope id="2709841761192503902" at="128,0,148,0" />
+      <scope id="2709841761192503902" at="128,0,147,0" />
     </file>
   </root>
   <root nodeRef="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)/4514606434772420738">
@@ -238,20 +237,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="8378102908618938356" at="25,0,26,0" concept="1" trace="myConceptRemoveWhere" />
       <node id="8378102908618938356" at="70,45,71,36" concept="4" />
-      <node id="8378102908618938356" at="193,69,194,157" concept="3" />
-      <node id="8378102908618938356" at="194,157,195,34" concept="0" />
-      <node id="8378102908618938356" at="195,34,196,66" concept="5" />
-      <node id="8378102908618938356" at="196,66,197,76" concept="0" />
-      <node id="8378102908618938356" at="198,76,199,98" concept="0" />
-      <node id="8378102908618938356" at="199,98,200,17" concept="0" />
-      <node id="8378102908618938356" at="200,17,201,27" concept="0" />
-      <node id="8378102908618938356" at="201,27,202,22" concept="4" />
-      <node id="8378102908618938356" at="193,0,204,0" concept="7" trace="createDescriptorForRemoveWhere#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="8378102908618938356" at="192,69,193,157" concept="3" />
+      <node id="8378102908618938356" at="193,157,194,34" concept="0" />
+      <node id="8378102908618938356" at="194,34,195,66" concept="5" />
+      <node id="8378102908618938356" at="195,66,196,76" concept="0" />
+      <node id="8378102908618938356" at="197,76,198,98" concept="0" />
+      <node id="8378102908618938356" at="198,98,199,17" concept="0" />
+      <node id="8378102908618938356" at="199,17,200,27" concept="0" />
+      <node id="8378102908618938356" at="200,27,201,22" concept="4" />
+      <node id="8378102908618938356" at="192,0,203,0" concept="7" trace="createDescriptorForRemoveWhere#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="8378102908618938356" at="70,45,71,36" />
-      <scope id="8378102908618938356" at="193,69,202,22">
+      <scope id="8378102908618938356" at="192,69,201,22">
         <var name="b" id="8378102908618938356" />
       </scope>
-      <scope id="8378102908618938356" at="193,0,204,0" />
+      <scope id="8378102908618938356" at="192,0,203,0" />
     </file>
   </root>
   <root nodeRef="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)/8378102908618941356">
@@ -274,23 +273,23 @@
       <node id="8378102908618941356" at="21,0,22,0" concept="1" trace="myConceptIGetFirstElementInCollection" />
       <node id="8378102908618941356" at="62,62,63,53" concept="4" />
       <node id="8378102908618941356" at="120,76,121,76" concept="0" />
-      <node id="8378102908618941356" at="148,86,149,174" concept="3" />
-      <node id="8378102908618941356" at="149,174,150,19" concept="0" />
-      <node id="8378102908618941356" at="150,19,151,76" concept="0" />
-      <node id="8378102908618941356" at="151,76,152,98" concept="0" />
-      <node id="8378102908618941356" at="152,98,153,17" concept="0" />
-      <node id="8378102908618941357" at="153,17,154,114" concept="0" />
-      <node id="8378102908618941358" at="154,114,155,203" concept="0" />
-      <node id="8378102908618941359" at="155,203,156,198" concept="0" />
-      <node id="3267310691332018773" at="156,198,157,204" concept="0" />
-      <node id="8378102908618941356" at="157,204,158,22" concept="4" />
-      <node id="8378102908618941356" at="197,76,198,76" concept="0" />
-      <node id="8378102908618941356" at="148,0,160,0" concept="7" trace="createDescriptorForIGetFirstElementInCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="8378102908618941356" at="147,86,148,174" concept="3" />
+      <node id="8378102908618941356" at="148,174,149,19" concept="0" />
+      <node id="8378102908618941356" at="149,19,150,76" concept="0" />
+      <node id="8378102908618941356" at="150,76,151,98" concept="0" />
+      <node id="8378102908618941356" at="151,98,152,17" concept="0" />
+      <node id="8378102908618941357" at="152,17,153,114" concept="0" />
+      <node id="8378102908618941358" at="153,114,154,203" concept="0" />
+      <node id="8378102908618941359" at="154,203,155,198" concept="0" />
+      <node id="3267310691332018773" at="155,198,156,204" concept="0" />
+      <node id="8378102908618941356" at="156,204,157,22" concept="4" />
+      <node id="8378102908618941356" at="196,76,197,76" concept="0" />
+      <node id="8378102908618941356" at="147,0,159,0" concept="7" trace="createDescriptorForIGetFirstElementInCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="8378102908618941356" at="62,62,63,53" />
-      <scope id="8378102908618941356" at="148,86,158,22">
+      <scope id="8378102908618941356" at="147,86,157,22">
         <var name="b" id="8378102908618941356" />
       </scope>
-      <scope id="8378102908618941356" at="148,0,160,0" />
+      <scope id="8378102908618941356" at="147,0,159,0" />
     </file>
   </root>
   <root nodeRef="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)/8378102908620936436">
@@ -314,21 +313,21 @@
     <file name="StructureAspectDescriptor.java">
       <node id="8378102908620936436" at="24,0,25,0" concept="1" trace="myConceptRemoveFromCollection" />
       <node id="8378102908620936436" at="68,54,69,45" concept="4" />
-      <node id="8378102908620936436" at="181,78,182,166" concept="3" />
-      <node id="8378102908620936436" at="182,166,183,34" concept="0" />
-      <node id="8378102908620936436" at="183,34,184,66" concept="5" />
-      <node id="8378102908620936436" at="184,66,185,76" concept="0" />
-      <node id="8378102908620936436" at="186,76,187,76" concept="0" />
-      <node id="8378102908620936436" at="187,76,188,98" concept="0" />
-      <node id="8378102908620936436" at="188,98,189,17" concept="0" />
-      <node id="8378102908620936436" at="189,17,190,22" concept="0" />
-      <node id="8378102908620936436" at="190,22,191,22" concept="4" />
-      <node id="8378102908620936436" at="181,0,193,0" concept="7" trace="createDescriptorForRemoveFromCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="8378102908620936436" at="180,78,181,166" concept="3" />
+      <node id="8378102908620936436" at="181,166,182,34" concept="0" />
+      <node id="8378102908620936436" at="182,34,183,66" concept="5" />
+      <node id="8378102908620936436" at="183,66,184,76" concept="0" />
+      <node id="8378102908620936436" at="185,76,186,76" concept="0" />
+      <node id="8378102908620936436" at="186,76,187,98" concept="0" />
+      <node id="8378102908620936436" at="187,98,188,17" concept="0" />
+      <node id="8378102908620936436" at="188,17,189,22" concept="0" />
+      <node id="8378102908620936436" at="189,22,190,22" concept="4" />
+      <node id="8378102908620936436" at="180,0,192,0" concept="7" trace="createDescriptorForRemoveFromCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="8378102908620936436" at="68,54,69,45" />
-      <scope id="8378102908620936436" at="181,78,191,22">
+      <scope id="8378102908620936436" at="180,78,190,22">
         <var name="b" id="8378102908620936436" />
       </scope>
-      <scope id="8378102908620936436" at="181,0,193,0" />
+      <scope id="8378102908620936436" at="180,0,192,0" />
     </file>
   </root>
   <root nodeRef="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)/919468708904480930">
@@ -351,20 +350,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="919468708904480930" at="23,0,24,0" concept="1" trace="myConceptNewCollection" />
       <node id="919468708904480930" at="66,47,67,38" concept="4" />
-      <node id="919468708904480930" at="171,71,172,158" concept="3" />
-      <node id="919468708904480930" at="172,158,173,34" concept="0" />
-      <node id="919468708904480930" at="173,34,174,68" concept="5" />
-      <node id="919468708904480930" at="174,68,175,76" concept="0" />
-      <node id="919468708904480930" at="175,76,176,97" concept="0" />
-      <node id="919468708904480930" at="176,97,177,17" concept="0" />
-      <node id="919468708904480930" at="177,17,178,30" concept="0" />
-      <node id="919468708904480930" at="178,30,179,22" concept="4" />
-      <node id="919468708904480930" at="171,0,181,0" concept="7" trace="createDescriptorForNewCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="919468708904480930" at="170,71,171,158" concept="3" />
+      <node id="919468708904480930" at="171,158,172,34" concept="0" />
+      <node id="919468708904480930" at="172,34,173,68" concept="5" />
+      <node id="919468708904480930" at="173,68,174,76" concept="0" />
+      <node id="919468708904480930" at="174,76,175,97" concept="0" />
+      <node id="919468708904480930" at="175,97,176,17" concept="0" />
+      <node id="919468708904480930" at="176,17,177,30" concept="0" />
+      <node id="919468708904480930" at="177,30,178,22" concept="4" />
+      <node id="919468708904480930" at="170,0,180,0" concept="7" trace="createDescriptorForNewCollection#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="919468708904480930" at="66,47,67,38" />
-      <scope id="919468708904480930" at="171,71,179,22">
+      <scope id="919468708904480930" at="170,71,178,22">
         <var name="b" id="919468708904480930" />
       </scope>
-      <scope id="919468708904480930" at="171,0,181,0" />
+      <scope id="919468708904480930" at="170,0,180,0" />
     </file>
   </root>
   <root nodeRef="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)/919468708905377089">

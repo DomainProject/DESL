@@ -11,13 +11,12 @@ import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import jetbrains.mps.internal.collections.runtime.Sequence;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
-import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import java.util.List;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
 import jetbrains.mps.lang.traceable.behavior.TraceableConcept__BehaviorDescriptor;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
+import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
@@ -30,14 +29,14 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
     tgs.createPositionInfo();
 
 
-    if (SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleFunction$IL, false, false), PROPS.reversibilityRequired$Zgdy)) {
+    if (SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleFunction$IL, false, false), PROPS.reversibilityRequired$Zgdy) && (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.IFixedHandler$l1, false, false) == null)) {
 
       SNode structType = SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx)), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.StructType$B3);
 
       if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5)) {
 
         // save non-ptr members' values on the stack
-        ReleaseStructUtils.releaseStruct(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx), PROPS.name$MnvL), structType, true, ctx);
+        ReleaseStructUtils.releaseStruct(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx), PROPS.name$MnvL), structType, true, ctx.getPrimaryInput(), ctx);
 
         // free pointer members
         for (SNode structField : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(SLinkOperations.getTarget(structType, LINKS.struct$WCsg), LINKS.members$C59R), CONCEPTS.Member$J1))) {
@@ -94,7 +93,7 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
                   if (!(SPropertyOperations.getString(SLinkOperations.getTarget(strType, LINKS.struct$WCsg), PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(structType, LINKS.struct$WCsg), PROPS.name$MnvL)))) {
                     String varToRestore = SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.variableToSaveName$udlR) + "->" + SPropertyOperations.getString(structField, PROPS.name$MnvL);
                     tgs.indent();
-                    ReversibleStatementListUtils.stackStateHandling(false, varToRestore, SLinkOperations.getTarget(structField, LINKS.type$sXU3), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), false, ctx);
+                    ReversibleStatementListUtils.stackStateHandling(false, varToRestore, SLinkOperations.getTarget(structField, LINKS.type$sXU3), ctx.getPrimaryInput(), false, ctx);
                     tgs.indent();
                     tgs.append("rev_remalloc_w(");
                     tgs.append(varToRestore);
@@ -108,7 +107,7 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
         }
 
         // restore non-ptr members' values
-        ReleaseStructUtils.releaseStruct(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx), PROPS.name$MnvL), SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx)), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.StructType$B3), false, ctx);
+        ReleaseStructUtils.releaseStruct(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx), PROPS.name$MnvL), SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.struct$srIx)), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.StructType$B3), false, ctx.getPrimaryInput(), ctx);
       }
 
 
@@ -157,6 +156,7 @@ public class ReleaseStruct_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SConcept Member$J1 = MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x51a277741cc50918L, "com.mbeddr.core.udt.structure.Member");
     /*package*/ static final SConcept Type$dP = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type");
     /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");
+    /*package*/ static final SInterfaceConcept IFixedHandler$l1 = MetaAdapterFactory.getInterfaceConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L, "DESL.structure.IFixedHandler");
     /*package*/ static final SInterfaceConcept TraceableConcept$L = MetaAdapterFactory.getInterfaceConcept(0x9ded098bad6a4657L, 0xbfd948636cfe8bc3L, 0x465516cf87c705a3L, "jetbrains.mps.lang.traceable.structure.TraceableConcept");
   }
 

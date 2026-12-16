@@ -12,6 +12,7 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
     <import index="r4b4" ref="r:1784e088-20fd-4fdb-96b8-bc57f0056d94(com.mbeddr.core.base.editor)" implicit="true" />
     <import index="mj1l" ref="r:c371cf98-dcc8-4a43-8eb8-8a8096de18b2(com.mbeddr.core.expressions.structure)" implicit="true" />
+    <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor">
@@ -166,7 +167,7 @@
         </node>
       </node>
       <node concept="3F1sOY" id="2mriF_PRKte" role="3EZMnx">
-        <ref role="1NtTu8" to="mj1t:2mriF_PpxPk" resolve="body" />
+        <ref role="1NtTu8" to="kmi:7k_CvRMnube" resolve="body" />
       </node>
       <node concept="l2Vlx" id="2mriF_PpxPu" role="2iSdaV" />
     </node>

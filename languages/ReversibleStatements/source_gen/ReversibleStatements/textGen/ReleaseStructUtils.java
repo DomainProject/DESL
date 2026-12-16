@@ -13,15 +13,14 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import java.util.UUID;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
-import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
+import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SProperty;
 
 public abstract class ReleaseStructUtils {
-  public static void releaseStruct(String structName, SNode structType, boolean isForward, final TextGenContext ctx) {
+  public static void releaseStruct(String structName, SNode structType, boolean isForward, SNode node, final TextGenContext ctx) {
     final TextGenSupport tgs = new TextGenSupport(ctx);
 
     List<SNode> members = new ArrayList<SNode>();
@@ -44,7 +43,7 @@ public abstract class ReleaseStructUtils {
           if (SNodeOperations.isInstanceOf(struct, CONCEPTS.StructType$B3)) {
             // pointers to structs of type equals to structType are ignored (prev/next pointers will be restored anyways
             if (!(SPropertyOperations.getString(SLinkOperations.getTarget(struct, LINKS.struct$WCsg), PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(structType, LINKS.struct$WCsg), PROPS.name$MnvL)))) {
-              ReleaseStructUtils.releaseStruct(structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL), SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(m, LINKS.type$sXU3), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.StructType$B3), isForward, ctx);
+              ReleaseStructUtils.releaseStruct(structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL), SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(m, LINKS.type$sXU3), CONCEPTS.PointerType$HX), LINKS.baseType$zMGV), CONCEPTS.StructType$B3), isForward, node, ctx);
             }
           }
         }
@@ -73,10 +72,10 @@ public abstract class ReleaseStructUtils {
           tgs.append(iteratorName);
           tgs.append("--) ");
         }
-        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(m, LINKS.type$sXU3), CONCEPTS.ArrayType$WW), LINKS.baseType$zMGV), CONCEPTS.Type$dP), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), false, ctx);
+        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL) + "[" + iteratorName + "]", SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(m, LINKS.type$sXU3), CONCEPTS.ArrayType$WW), LINKS.baseType$zMGV), CONCEPTS.Type$dP), node, false, ctx);
       } else {
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL), SLinkOperations.getTarget(m, LINKS.type$sXU3), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x9e7f826fe6178f6L, "ReversibleStatements.structure.ReleaseStruct")), false, ctx);
+        ReversibleStatementListUtils.stackStateHandling(isForward, structName + "->" + SPropertyOperations.getString(m, PROPS.name$MnvL), SLinkOperations.getTarget(m, LINKS.type$sXU3), node, false, ctx);
       }
     }
   }

@@ -41,19 +41,17 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
   public static final SMethod<Iterable<SNode>> getContributedLocalVariables_id3LB9aGm4C$b = new SMethodBuilder<Iterable<SNode>>(new SJavaCompoundTypeImpl((Class<Iterable<SNode>>) ((Class) Object.class))).name("getContributedLocalVariables").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4352487882105194763L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
   public static final SMethod<Boolean> isInclusionIndexDependent_id2tBHhziHcNe = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("isInclusionIndexDependent").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2839437208299293902L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
   public static final SMethod<String> getIterationVariableName_id6cRD4M$XPR9 = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getIterationVariableName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7149363582566096329L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
-  public static final SMethod<Void> reverseFor_id7z2aqCBZmFa = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("reverseFor").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(8701563240825318090L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
-  public static final SMethod<Integer> computeNumberOfIterations_id5jvm5d2Pqj_ = new SMethodBuilder<Integer>(new SJavaCompoundTypeImpl(Integer.TYPE)).name("computeNumberOfIterations").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(6115703933619250405L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
   /*package*/ static final SMethod<Double> getValue_id5jvm5d2Pzhq = new SMethodBuilder<Double>(new SJavaCompoundTypeImpl(Double.TYPE)).name("getValue").modifiers(0, AccessPrivileges.PRIVATE).concept(CONCEPT).baseMethodId(6115703933619287130L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
   public static final SMethod<Integer> getConstantIncrement_idOvxlvGbfbj = new SMethodBuilder<Integer>(new SJavaCompoundTypeImpl(Integer.TYPE)).name("getConstantIncrement").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(945621059442111187L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
   public static final SMethod<Void> handleCopyPaste_id33MO5h9wdZT = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("handleCopyPaste").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3527110518613532665L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getContributedLocalVariables_id3LB9aGm4C$b, isInclusionIndexDependent_id2tBHhziHcNe, getIterationVariableName_id6cRD4M$XPR9, reverseFor_id7z2aqCBZmFa, computeNumberOfIterations_id5jvm5d2Pqj_, getValue_id5jvm5d2Pzhq, getConstantIncrement_idOvxlvGbfbj, handleCopyPaste_id33MO5h9wdZT);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getContributedLocalVariables_id3LB9aGm4C$b, isInclusionIndexDependent_id2tBHhziHcNe, getIterationVariableName_id6cRD4M$XPR9, getValue_id5jvm5d2Pzhq, getConstantIncrement_idOvxlvGbfbj, handleCopyPaste_id33MO5h9wdZT);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
-    SLinkOperations.setNewChild(__thisNode__, LINKS.body$fofU, null);
+    SLinkOperations.setNewChild(__thisNode__, LINKS.body$c0eI, null);
     SNode init = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x620d2cb3076ed664L, "ReversibleExpressions.structure.UnsignedIntegerLiteral"));
     SPropertyOperations.assign(init, PROPS.value$jw9Y, "0");
-    INeedSupportVariable__BehaviorDescriptor.createVariable_id5xEIMPngWHX.invoke(__thisNode__, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39c4d7aL, "com.mbeddr.core.expressions.structure.UnsignedIntType")), "for_iterations_", init);
+    INeedSupportVariable__BehaviorDescriptor.createVariable_id5xEIMPngWHX.invoke(__thisNode__, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39e3892L, "com.mbeddr.core.expressions.structure.UnsignedInt32tType")), "for_iterations_", init);
   }
 
   /*package*/ static Iterable<SNode> getContributedLocalVariables_id3LB9aGm4C$b(@NotNull SNode __thisNode__, SNode node) {
@@ -83,27 +81,6 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
       }
     }
     return "no-iterator";
-  }
-  /*package*/ static void reverseFor_id7z2aqCBZmFa(@NotNull SNode __thisNode__) {
-
-    // compute new starting value (init_new = init_old + k * step, where k is the last value for which the condition is true)
-    // todo this only works for for statements having a >, >=, <, <= condition
-
-
-
-    // reverse condition and increment expressions (only works for "immediately" reversible expressions like >, >=, <, <=)
-
-  }
-  /*package*/ static int computeNumberOfIterations_id5jvm5d2Pqj_(@NotNull SNode __thisNode__) {
-
-    /*
-      ExpressionStatement <statement> <type> <var>; ExpressionStatement <type> <var>; ExpressionStatement <statement> if <statement> <type> <var>; ExpressionStatement
-      todo this function assumes step 1 (i++/i--), oth. it would have been max(0, ceil((end - start)/step))
-
-    */
-
-
-    return 0;
   }
   /*package*/ static double getValue_id5jvm5d2Pzhq(@NotNull SNode __thisNode__, SNode expr) {
 
@@ -207,15 +184,10 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
       case 2:
         return (T) ((String) getIterationVariableName_id6cRD4M$XPR9(node));
       case 3:
-        reverseFor_id7z2aqCBZmFa(node);
-        return null;
-      case 4:
-        return (T) ((Integer) computeNumberOfIterations_id5jvm5d2Pqj_(node));
-      case 5:
         return (T) ((Double) getValue_id5jvm5d2Pzhq(node, (SNode) parameters[0]));
-      case 6:
+      case 4:
         return (T) ((Integer) getConstantIncrement_idOvxlvGbfbj(node));
-      case 7:
+      case 5:
         handleCopyPaste_id33MO5h9wdZT(node);
         return null;
       default:
@@ -249,11 +221,10 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
   private static final ConceptSwitchIndex conceptIndex = new ConceptSwitchIndexBuilder().put(MetaIdFactory.conceptId(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3b4cdae3e316735aL), MetaIdFactory.conceptId(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x350656a10cd18bccL), MetaIdFactory.conceptId(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x373071ae5c64aef0L), MetaIdFactory.conceptId(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3cba500cc5723aaeL), MetaIdFactory.conceptId(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x373071ae5c64aef2L), MetaIdFactory.conceptId(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3cba500cc5723aafL)).seal();
 
   private static final class LINKS {
-    /*package*/ static final SContainmentLink body$fofU = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e33L, "body");
+    /*package*/ static final SContainmentLink body$c0eI = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x7525a1fdf25de2ceL, "body");
     /*package*/ static final SContainmentLink iterator$fwes = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e40L, "iterator");
     /*package*/ static final SContainmentLink additionalIterators$umBI = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x5239321dec4ec665L, "additionalIterators");
     /*package*/ static final SContainmentLink var$qtY4 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x347479252a95b28aL, 0x347479252a963603L, "var");
-    /*package*/ static final SContainmentLink condition$3gCl = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x64ae61a401870e43L, "condition");
     /*package*/ static final SContainmentLink right$KPZS = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba41L, "right");
     /*package*/ static final SContainmentLink incr$fAzR = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e46L, "incr");
     /*package*/ static final SContainmentLink left$KPKR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba40L, "left");
@@ -268,15 +239,14 @@ public final class ForStatement__BehaviorDescriptor extends BaseBHDescriptor {
   private static final class CONCEPTS {
     /*package*/ static final SConcept ForVarDecl$3i = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a401870e23L, "ReversibleStatements.structure.ForVarDecl");
     /*package*/ static final SConcept ForVarRef$v6 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x347479252a95b28aL, "ReversibleStatements.structure.ForVarRef");
-    /*package*/ static final SConcept BinaryExpression$b = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, "ReversibleExpressions.structure.BinaryExpression");
-    /*package*/ static final SConcept PostIncrementExpression$Qj = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3cba500cc5723aaeL, "ReversibleExpressions.structure.PostIncrementExpression");
-    /*package*/ static final SConcept PreIncrementExpression$QM = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3cba500cc5723aafL, "ReversibleExpressions.structure.PreIncrementExpression");
     /*package*/ static final SConcept DivExpression$K5 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4ffba68fe82b621eL, "ReversibleExpressions.structure.DivExpression");
     /*package*/ static final SConcept DirectMinusAssignmentExpression$JM = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3b4cdae3e316735aL, "ReversibleExpressions.structure.DirectMinusAssignmentExpression");
     /*package*/ static final SInterfaceConcept IVariableReference$Kb = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x1c69b376a2dab98aL, "ReversibleExpressions.structure.IVariableReference");
     /*package*/ static final SConcept NumberLiteral$74 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba67L, "ReversibleExpressions.structure.NumberLiteral");
     /*package*/ static final SConcept DirectPlusAssignmentExpression$O_ = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x350656a10cd18bccL, "ReversibleExpressions.structure.DirectPlusAssignmentExpression");
     /*package*/ static final SConcept PostDecrementExpression$un = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x373071ae5c64aef0L, "ReversibleExpressions.structure.PostDecrementExpression");
+    /*package*/ static final SConcept PostIncrementExpression$Qj = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3cba500cc5723aaeL, "ReversibleExpressions.structure.PostIncrementExpression");
     /*package*/ static final SConcept PreDecrementExpression$vl = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x373071ae5c64aef2L, "ReversibleExpressions.structure.PreDecrementExpression");
+    /*package*/ static final SConcept PreIncrementExpression$QM = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3cba500cc5723aafL, "ReversibleExpressions.structure.PreIncrementExpression");
   }
 }

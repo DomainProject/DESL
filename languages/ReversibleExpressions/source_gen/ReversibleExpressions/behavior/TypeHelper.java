@@ -23,6 +23,13 @@ public class TypeHelper {
     return n;
   }
 
+  public static SNode stripReference(SNode n) {
+    if (SNodeOperations.isInstanceOf(n, CONCEPTS.ReferenceExpr$u5)) {
+      return stripReference(SLinkOperations.getTarget(SNodeOperations.cast(n, CONCEPTS.ReferenceExpr$u5), LINKS.expression$HKAI));
+    }
+    return n;
+  }
+
   public static SNode typeofExpression(SNode e) {
     if (SNodeOperations.isInstanceOf(e, CONCEPTS.IAssignmentLeftValue$l1)) {
       return IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(e, CONCEPTS.IAssignmentLeftValue$l1));
@@ -45,9 +52,9 @@ public class TypeHelper {
   private static final class CONCEPTS {
     /*package*/ static final SConcept ParensExpression$A$ = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4ffba68fe82dd4c7L, "ReversibleExpressions.structure.ParensExpression");
     /*package*/ static final SConcept CastExpression$fT = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5bbe8a6d239d0b54L, "ReversibleExpressions.structure.CastExpression");
+    /*package*/ static final SConcept ReferenceExpr$u5 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5645fe3fa5e373fdL, "ReversibleExpressions.structure.ReferenceExpr");
     /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
     /*package*/ static final SConcept Type$dP = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type");
-    /*package*/ static final SConcept ReferenceExpr$u5 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x5645fe3fa5e373fdL, "ReversibleExpressions.structure.ReferenceExpr");
   }
 
   private static final class LINKS {

@@ -12,12 +12,12 @@
     <import index="vs0r" ref="r:f7764ca4-8c75-4049-922b-08516400a727(com.mbeddr.core.base.structure)" />
     <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" />
     <import index="rdv6" ref="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)" />
+    <import index="clbe" ref="r:61d840b4-12c1-49ea-b142-b2a1550a9b15(com.mbeddr.core.udt.structure)" />
     <import index="mj1l" ref="r:c371cf98-dcc8-4a43-8eb8-8a8096de18b2(com.mbeddr.core.expressions.structure)" implicit="true" />
     <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" implicit="true" />
     <import index="w8o" ref="r:e84d12fa-9ad2-42d4-95e8-d9ef0c30fdf9(ReversibleFunctions.structure)" implicit="true" />
-    <import index="clbe" ref="r:61d840b4-12c1-49ea-b142-b2a1550a9b15(com.mbeddr.core.udt.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
@@ -1345,34 +1345,13 @@
       <ref role="PrY4T" node="OvxlvDLtec" resolve="IAssignmentLeftValue" />
     </node>
   </node>
-  <node concept="1TIwiD" id="67f6NHQuBh9">
-    <property role="EcuMT" value="7047881884062872649" />
-    <property role="TrG5h" value="FunctionCall" />
-    <ref role="1TJDcQ" node="7FQByU3CrCM" resolve="ReversibleExpression" />
-    <node concept="PrWs8" id="67f6NHQuBha" role="PzmwI">
-      <ref role="PrY4T" node="2vgMet5CGud" resolve="IDestructiveOperation" />
-    </node>
-    <node concept="1TJgyj" id="67f6NHQFknQ" role="1TKVEi">
-      <property role="IQ2ns" value="7047881884066203126" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20kJfa" value="actuals" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="7FQByU3CrCM" resolve="ReversibleExpression" />
-    </node>
-    <node concept="1TJgyj" id="67f6NHQFknS" role="1TKVEi">
-      <property role="IQ2ns" value="7047881884066203128" />
-      <property role="20kJfa" value="function" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" to="x27k:5_l8w1EmTvt" resolve="FunctionSignature" />
-    </node>
-  </node>
   <node concept="1TIwiD" id="29GuVANWUwb">
     <property role="EcuMT" value="2480493532292556811" />
     <property role="TrG5h" value="UnsignedInt128tType" />
-    <property role="34LRSv" value="__uint128_t" />
+    <property role="34LRSv" value="uint128" />
     <property role="R4oN_" value="128 bit unsigned int" />
     <property role="3GE5qa" value="" />
-    <ref role="1TJDcQ" to="mj1l:7FQByU3CrCS" resolve="PrimitiveType" />
+    <ref role="1TJDcQ" to="mj1l:7lNBHBNB4oP" resolve="PrimitiveC99IntegralType" />
   </node>
   <node concept="PlHQZ" id="OvxlvDLtec">
     <property role="EcuMT" value="945621059401798540" />
@@ -1395,6 +1374,20 @@
   <node concept="PlHQZ" id="xzFcpSd8h7">
     <property role="EcuMT" value="604516743417988167" />
     <property role="TrG5h" value="IStateSavingOperation" />
+  </node>
+  <node concept="1TIwiD" id="DRo9yTJl1i">
+    <property role="EcuMT" value="754177671675334738" />
+    <property role="TrG5h" value="EnumLiteralRef" />
+    <ref role="1TJDcQ" node="7FQByU3CrCM" resolve="ReversibleExpression" />
+    <node concept="1TJgyj" id="7D99css6O2S" role="1TKVEi">
+      <property role="20kJfa" value="literal" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <property role="IQ2ns" value="8811614583515726008" />
+      <ref role="20lvS9" to="clbe:7D99css6O0t" resolve="EnumLiteral" />
+    </node>
+    <node concept="PrWs8" id="DRo9yWBfmQ" role="PzmwI">
+      <ref role="PrY4T" to="vs0r:7jSUHHvkAp9" resolve="IModuleContentRef" />
+    </node>
   </node>
 </model>
 

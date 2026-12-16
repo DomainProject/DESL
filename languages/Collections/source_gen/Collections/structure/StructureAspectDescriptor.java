@@ -139,7 +139,6 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     b.property("variableName", 0x2d57d1c347710003L).type(PrimitiveTypeId.STRING).origin("3267310691328000003").done();
     b.property("iteratorName", 0x72751670f419b537L).type(PrimitiveTypeId.STRING).origin("8247522966986405175").done();
-    b.aggregate("body", 0x259b4ab975661d54L).target(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L).optional(false).ordered(true).multiple(false).origin("2709841761192516948").done();
     b.aggregate("variable", 0x2d57d1c347710004L).target(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L).optional(false).ordered(true).multiple(false).origin("3267310691328000004").done();
     b.aggregate("collection", 0x2d57d1c347abef9fL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("3267310691331862431").done();
     b.alias("foreach");

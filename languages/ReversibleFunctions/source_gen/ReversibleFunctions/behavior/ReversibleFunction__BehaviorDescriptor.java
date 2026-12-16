@@ -60,7 +60,7 @@ public final class ReversibleFunction__BehaviorDescriptor extends BaseBHDescript
       if (!(SNodeOperations.isInstanceOf(SNodeOperations.getParent(rev), CONCEPTS.ForStatement$Bb))) {
         SPropertyOperations.assign(rev, PROPS.isForward$pAg5, SPropertyOperations.getBoolean(__thisNode__, PROPS.isForward$pAg5));
       } else {
-        if (SNodeOperations.hasRole(rev, LINKS.body$fofU)) {
+        if (SNodeOperations.hasRole(rev, LINKS.body$c0eI)) {
           SPropertyOperations.assign(rev, PROPS.isForward$pAg5, SPropertyOperations.getBoolean(__thisNode__, PROPS.isForward$pAg5));
         } else {
           SPropertyOperations.assign(rev, PROPS.isForward$pAg5, true);
@@ -291,7 +291,7 @@ public final class ReversibleFunction__BehaviorDescriptor extends BaseBHDescript
   }
 
   private static final class LINKS {
-    /*package*/ static final SContainmentLink body$fofU = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e33L, "body");
+    /*package*/ static final SContainmentLink body$c0eI = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x7525a1fdf25de2ceL, "body");
     /*package*/ static final SReferenceLink arg$bO7D = MetaAdapterFactory.getReferenceLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x586abb2d564e82ffL, 0x586abb2d564e8301L, "arg");
     /*package*/ static final SContainmentLink expression$HKAI = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x29b5b7c4a3763232L, 0x64ae61a4018a9c50L, "expression");
     /*package*/ static final SContainmentLink left$KPKR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba34L, 0x7af69e2e83a1ba40L, "left");

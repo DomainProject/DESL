@@ -16,6 +16,7 @@ import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
+import ReversibleExpressions.behavior.IDestructiveOperation__BehaviorDescriptor;
 import ReversibleExpressions.behavior.IAssignmentLeftValue__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableReference__BehaviorDescriptor;
@@ -42,8 +43,8 @@ public final class IAllocateMemory__BehaviorDescriptor extends BaseBHDescriptor 
     {
       final SNode varRef = SLinkOperations.getTarget(__thisNode__, LINKS.allocationVariable$GPxN);
       if (SNodeOperations.isInstanceOf(varRef, CONCEPTS.IVariableReference$Kb)) {
-        SPropertyOperations.assign(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(varRef));
-        SPropertyOperations.assign(__thisNode__, PROPS.variableToSaveName$udlR, SPropertyOperations.getString(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL));
+        SPropertyOperations.assign(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL, IDestructiveOperation__BehaviorDescriptor.getBaseName_id2vgMet5LndN.invoke(__thisNode__) + __thisNode__.getNodeId().toString().substring(0, 3));
+        SPropertyOperations.assign(__thisNode__, PROPS.variableToSaveName$udlR, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(varRef));
         SLinkOperations.setTarget(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), LINKS.type$sXU3, SNodeOperations.copyNode(SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(IVariableReference__BehaviorDescriptor.getVariable_id1LDGRqyQFAf.invoke(varRef)), CONCEPTS.Type$dP)));
       }
     }

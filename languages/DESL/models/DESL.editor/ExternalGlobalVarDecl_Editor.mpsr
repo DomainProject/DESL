@@ -14,16 +14,7 @@
       <concept id="1080736578640" name="jetbrains.mps.lang.editor.structure.BaseEditorComponent" flags="ig" index="2wURMF">
         <child id="1080736633877" name="cellModel" index="2wV5jI" />
       </concept>
-      <concept id="1186403694788" name="jetbrains.mps.lang.editor.structure.ColorStyleClassItem" flags="ln" index="VaVBg">
-        <property id="1186403713874" name="color" index="Vb096" />
-      </concept>
-      <concept id="1186403751766" name="jetbrains.mps.lang.editor.structure.FontStyleStyleClassItem" flags="ln" index="Vb9p2" />
-      <concept id="1186404549998" name="jetbrains.mps.lang.editor.structure.ForegroundColorStyleClassItem" flags="ln" index="VechU" />
-      <concept id="1186414536763" name="jetbrains.mps.lang.editor.structure.BooleanStyleSheetItem" flags="ln" index="VOi$J">
-        <property id="1186414551515" name="flag" index="VOm3f" />
-      </concept>
       <concept id="1186414928363" name="jetbrains.mps.lang.editor.structure.SelectableStyleSheetItem" flags="ln" index="VPM3Z" />
-      <concept id="1233758997495" name="jetbrains.mps.lang.editor.structure.PunctuationLeftStyleClassItem" flags="ln" index="11L4FC" />
       <concept id="1381004262292414836" name="jetbrains.mps.lang.editor.structure.ICellStyle" flags="ngI" index="1k5N5V">
         <reference id="1381004262292426837" name="parentStyleClass" index="1k5W1q" />
       </concept>
@@ -67,21 +58,8 @@
       <node concept="3F0A7n" id="3FrLjqnNsos" role="3EZMnx">
         <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
       </node>
-      <node concept="3F0ifn" id="3FrLjqnObyC" role="3EZMnx">
-        <property role="3F0ifm" value="defined in" />
-        <node concept="Vb9p2" id="85gM$JTox7" role="3F10Kt" />
-        <node concept="VechU" id="85gM$JTSaZ" role="3F10Kt">
-          <property role="Vb096" value="fLJRk5A/lightGray" />
-        </node>
-      </node>
-      <node concept="3F0A7n" id="3FrLjqnPryP" role="3EZMnx">
-        <ref role="1NtTu8" to="rdv6:3FrLjqnZxwg" resolve="header" />
-      </node>
-      <node concept="3F0ifn" id="3FrLjqnPFgU" role="3EZMnx">
-        <property role="3F0ifm" value=".h" />
-        <node concept="11L4FC" id="3FrLjqnQUVr" role="3F10Kt">
-          <property role="VOm3f" value="true" />
-        </node>
+      <node concept="3F1sOY" id="DRo9yLLIGZ" role="3EZMnx">
+        <ref role="1NtTu8" to="rdv6:DRo9yLJvBi" resolve="header" />
       </node>
       <node concept="3F0ifn" id="3FrLjqnPW3h" role="3EZMnx">
         <property role="3F0ifm" value=";" />

@@ -31,6 +31,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_ExternalGlobalVarDecl;
   private ConceptPresentation props_ExternalMacro;
   private ConceptPresentation props_ExternalStructDefinition;
+  private ConceptPresentation props_FiniHandler;
   private ConceptPresentation props_FunctionAnnotation;
   private ConceptPresentation props_FunctionDocs;
   private ConceptPresentation props_FunctionProt;
@@ -38,6 +39,8 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_GetReceiver;
   private ConceptPresentation props_GlobalVarDecl;
   private ConceptPresentation props_Header;
+  private ConceptPresentation props_HeaderDeclaration;
+  private ConceptPresentation props_HeaderReference;
   private ConceptPresentation props_IAllocateMemory;
   private ConceptPresentation props_IClassDefinition;
   private ConceptPresentation props_IDocs;
@@ -47,18 +50,21 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_IExternal;
   private ConceptPresentation props_IExternalFunction;
   private ConceptPresentation props_IFiller;
+  private ConceptPresentation props_IFixedHandler;
   private ConceptPresentation props_IGlobalVarDecl;
   private ConceptPresentation props_IHandler;
   private ConceptPresentation props_IMacro;
   private ConceptPresentation props_IProcessAllocation;
   private ConceptPresentation props_IProcessList;
   private ConceptPresentation props_IRNGCall;
+  private ConceptPresentation props_IReferencesHeader;
   private ConceptPresentation props_IStartupFunction;
   private ConceptPresentation props_IStructAnnotation;
   private ConceptPresentation props_IStructDefinition;
   private ConceptPresentation props_ITerminationFunction;
   private ConceptPresentation props_IText;
   private ConceptPresentation props_ITypeDefinition;
+  private ConceptPresentation props_InitHandler;
   private ConceptPresentation props_InitRandomContext;
   private ConceptPresentation props_InitTopology;
   private ConceptPresentation props_InitializeState;
@@ -80,6 +86,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_RootSimM2M;
   private ConceptPresentation props_RossM2M;
   private ConceptPresentation props_SendEvent;
+  private ConceptPresentation props_SimulationConfiguration;
   private ConceptPresentation props_StartupFunction;
   private ConceptPresentation props_StartupHandler;
   private ConceptPresentation props_StateSavingStack;
@@ -259,6 +266,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_ExternalStructDefinition = cpb.create();
         }
         return props_ExternalStructDefinition;
+      case LanguageConceptSwitch.FiniHandler:
+        if (props_FiniHandler == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("fini");
+          props_FiniHandler = cpb.create();
+        }
+        return props_FiniHandler;
       case LanguageConceptSwitch.FunctionAnnotation:
         if (props_FunctionAnnotation == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -308,6 +322,20 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_Header = cpb.create();
         }
         return props_Header;
+      case LanguageConceptSwitch.HeaderDeclaration:
+        if (props_HeaderDeclaration == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.presentationByName();
+          props_HeaderDeclaration = cpb.create();
+        }
+        return props_HeaderDeclaration;
+      case LanguageConceptSwitch.HeaderReference:
+        if (props_HeaderReference == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.presentationByReference(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc7997577L, 0x2a7ed99cc7a0661aL, "header", "", "");
+          props_HeaderReference = cpb.create();
+        }
+        return props_HeaderReference;
       case LanguageConceptSwitch.IAllocateMemory:
         if (props_IAllocateMemory == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -362,6 +390,12 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_IFiller = cpb.create();
         }
         return props_IFiller;
+      case LanguageConceptSwitch.IFixedHandler:
+        if (props_IFixedHandler == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          props_IFixedHandler = cpb.create();
+        }
+        return props_IFixedHandler;
       case LanguageConceptSwitch.IGlobalVarDecl:
         if (props_IGlobalVarDecl == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -398,6 +432,12 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_IRNGCall = cpb.create();
         }
         return props_IRNGCall;
+      case LanguageConceptSwitch.IReferencesHeader:
+        if (props_IReferencesHeader == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          props_IReferencesHeader = cpb.create();
+        }
+        return props_IReferencesHeader;
       case LanguageConceptSwitch.IStartupFunction:
         if (props_IStartupFunction == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -434,6 +474,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_ITypeDefinition = cpb.create();
         }
         return props_ITypeDefinition;
+      case LanguageConceptSwitch.InitHandler:
+        if (props_InitHandler == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("init");
+          props_InitHandler = cpb.create();
+        }
+        return props_InitHandler;
       case LanguageConceptSwitch.InitRandomContext:
         if (props_InitRandomContext == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -588,6 +635,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_SendEvent = cpb.create();
         }
         return props_SendEvent;
+      case LanguageConceptSwitch.SimulationConfiguration:
+        if (props_SimulationConfiguration == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("SimulationConfiguration");
+          props_SimulationConfiguration = cpb.create();
+        }
+        return props_SimulationConfiguration;
       case LanguageConceptSwitch.StartupFunction:
         if (props_StartupFunction == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

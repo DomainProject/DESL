@@ -75,7 +75,7 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
         tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR), PROPS.name$MnvL));
         tgs.append(";");
         tgs.newLine();
-        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$fofU), ctx);
+        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$c0eI), ctx);
         tgs.newLine();
         ctx.getBuffer().area().decreaseIndent();
         tgs.indent();
@@ -87,6 +87,12 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
 
       } else {
 
+        tgs.indent();
+        tgs.append("{");
+        tgs.newLine();
+
+        ctx.getBuffer().area().increaseIndent();
+        tgs.indent();
         tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.supportVariable$WrxR));
         tgs.newLine();
 
@@ -123,7 +129,7 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
         tgs.append("-- > 0) {");
         tgs.newLine();
         ctx.getBuffer().area().increaseIndent();
-        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$fofU), ctx);
+        ReversibleStatementListUtils.statementList(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$c0eI), ctx);
         tgs.indent();
         tgs.append(Iterator__BehaviorDescriptor.getName_id6ZlHxyrpxFs.invoke(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.iterator$fwes)));
         tgs.append(" = ");
@@ -135,6 +141,11 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
 
         ReversibleStatementListUtils.exitVarReset(ctx.getPrimaryInput(), ctx);
         ctx.getBuffer().area().decreaseIndent();
+        tgs.indent();
+        tgs.append("}");
+        tgs.newLine();
+        ctx.getBuffer().area().decreaseIndent();
+
         tgs.indent();
         tgs.append("}");
         tgs.newLine();
@@ -175,7 +186,7 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
     tgs.append(" )");
     tgs.newLine();
     tgs.indent();
-    tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$fofU));
+    tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.body$c0eI));
     if (tgs.needPositions()) {
       tgs.fillPositionInfo(TraceableConcept__BehaviorDescriptor.getTraceableProperty_id4pl5GY7LKmH.invoke(SNodeOperations.cast(ctx.getPrimaryInput(), CONCEPTS.TraceableConcept$L)));
     }
@@ -200,7 +211,7 @@ public class ForStatement_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SContainmentLink additionalIterators$umBI = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x5239321dec4ec665L, "additionalIterators");
     /*package*/ static final SContainmentLink condition$3gCl = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x64ae61a401870e43L, "condition");
     /*package*/ static final SContainmentLink incr$fAzR = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e46L, "incr");
-    /*package*/ static final SContainmentLink body$fofU = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, 0x64ae61a401870e33L, "body");
+    /*package*/ static final SContainmentLink body$c0eI = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x7525a1fdf25de2ceL, "body");
     /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
     /*package*/ static final SContainmentLink var$qtY4 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x347479252a95b28aL, 0x347479252a963603L, "var");
   }

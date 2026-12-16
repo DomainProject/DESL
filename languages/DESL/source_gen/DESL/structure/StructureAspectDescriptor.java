@@ -38,6 +38,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptExternalGlobalVarDecl = createDescriptorForExternalGlobalVarDecl();
   /*package*/ final ConceptDescriptor myConceptExternalMacro = createDescriptorForExternalMacro();
   /*package*/ final ConceptDescriptor myConceptExternalStructDefinition = createDescriptorForExternalStructDefinition();
+  /*package*/ final ConceptDescriptor myConceptFiniHandler = createDescriptorForFiniHandler();
   /*package*/ final ConceptDescriptor myConceptFunctionAnnotation = createDescriptorForFunctionAnnotation();
   /*package*/ final ConceptDescriptor myConceptFunctionDocs = createDescriptorForFunctionDocs();
   /*package*/ final ConceptDescriptor myConceptFunctionProt = createDescriptorForFunctionProt();
@@ -45,6 +46,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptGetReceiver = createDescriptorForGetReceiver();
   /*package*/ final ConceptDescriptor myConceptGlobalVarDecl = createDescriptorForGlobalVarDecl();
   /*package*/ final ConceptDescriptor myConceptHeader = createDescriptorForHeader();
+  /*package*/ final ConceptDescriptor myConceptHeaderDeclaration = createDescriptorForHeaderDeclaration();
+  /*package*/ final ConceptDescriptor myConceptHeaderReference = createDescriptorForHeaderReference();
   /*package*/ final ConceptDescriptor myConceptIAllocateMemory = createDescriptorForIAllocateMemory();
   /*package*/ final ConceptDescriptor myConceptIClassDefinition = createDescriptorForIClassDefinition();
   /*package*/ final ConceptDescriptor myConceptIDocs = createDescriptorForIDocs();
@@ -54,18 +57,21 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptIExternal = createDescriptorForIExternal();
   /*package*/ final ConceptDescriptor myConceptIExternalFunction = createDescriptorForIExternalFunction();
   /*package*/ final ConceptDescriptor myConceptIFiller = createDescriptorForIFiller();
+  /*package*/ final ConceptDescriptor myConceptIFixedHandler = createDescriptorForIFixedHandler();
   /*package*/ final ConceptDescriptor myConceptIGlobalVarDecl = createDescriptorForIGlobalVarDecl();
   /*package*/ final ConceptDescriptor myConceptIHandler = createDescriptorForIHandler();
   /*package*/ final ConceptDescriptor myConceptIMacro = createDescriptorForIMacro();
   /*package*/ final ConceptDescriptor myConceptIProcessAllocation = createDescriptorForIProcessAllocation();
   /*package*/ final ConceptDescriptor myConceptIProcessList = createDescriptorForIProcessList();
   /*package*/ final ConceptDescriptor myConceptIRNGCall = createDescriptorForIRNGCall();
+  /*package*/ final ConceptDescriptor myConceptIReferencesHeader = createDescriptorForIReferencesHeader();
   /*package*/ final ConceptDescriptor myConceptIStartupFunction = createDescriptorForIStartupFunction();
   /*package*/ final ConceptDescriptor myConceptIStructAnnotation = createDescriptorForIStructAnnotation();
   /*package*/ final ConceptDescriptor myConceptIStructDefinition = createDescriptorForIStructDefinition();
   /*package*/ final ConceptDescriptor myConceptITerminationFunction = createDescriptorForITerminationFunction();
   /*package*/ final ConceptDescriptor myConceptIText = createDescriptorForIText();
   /*package*/ final ConceptDescriptor myConceptITypeDefinition = createDescriptorForITypeDefinition();
+  /*package*/ final ConceptDescriptor myConceptInitHandler = createDescriptorForInitHandler();
   /*package*/ final ConceptDescriptor myConceptInitRandomContext = createDescriptorForInitRandomContext();
   /*package*/ final ConceptDescriptor myConceptInitTopology = createDescriptorForInitTopology();
   /*package*/ final ConceptDescriptor myConceptInitializeState = createDescriptorForInitializeState();
@@ -87,6 +93,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptRootSimM2M = createDescriptorForRootSimM2M();
   /*package*/ final ConceptDescriptor myConceptRossM2M = createDescriptorForRossM2M();
   /*package*/ final ConceptDescriptor myConceptSendEvent = createDescriptorForSendEvent();
+  /*package*/ final ConceptDescriptor myConceptSimulationConfiguration = createDescriptorForSimulationConfiguration();
   /*package*/ final ConceptDescriptor myConceptStartupFunction = createDescriptorForStartupFunction();
   /*package*/ final ConceptDescriptor myConceptStartupHandler = createDescriptorForStartupHandler();
   /*package*/ final ConceptDescriptor myConceptStateSavingStack = createDescriptorForStateSavingStack();
@@ -101,6 +108,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptUseM2M = createDescriptorForUseM2M();
   /*package*/ final EnumerationDescriptor myEnumerationAnnotationType = new EnumerationDescriptor_AnnotationType();
   /*package*/ final EnumerationDescriptor myEnumerationArgumentAnnotationType = new EnumerationDescriptor_ArgumentAnnotationType();
+  /*package*/ final EnumerationDescriptor myEnumerationHeaderKind = new EnumerationDescriptor_HeaderKind();
   /*package*/ final EnumerationDescriptor myEnumerationStructAnnotationType = new EnumerationDescriptor_StructAnnotationType();
   /*package*/ final EnumerationDescriptor myEnumerationTopologyDirection = new EnumerationDescriptor_TopologyDirection();
   /*package*/ final EnumerationDescriptor myEnumerationTopologyGeometry = new EnumerationDescriptor_TopologyGeometry();
@@ -113,12 +121,12 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public void reportDependencies(jetbrains.mps.smodel.runtime.StructureAspectDescriptor.Dependencies deps) {
-    deps.extendedLanguage(0xa9d696470840491eL, 0xbf392eb0805d2011L, "com.mbeddr.core.statements");
+    deps.extendedLanguage(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, "ReversibleStatements");
     deps.extendedLanguage(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, "com.mbeddr.core.modules");
     deps.extendedLanguage(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, "jetbrains.mps.lang.core");
     deps.extendedLanguage(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, "ReversibleExpressions");
     deps.extendedLanguage(0xefda956e491e4f00L, 0xba1436af2f213ecfL, "com.mbeddr.core.udt");
-    deps.extendedLanguage(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, "ReversibleStatements");
+    deps.extendedLanguage(0xa9d696470840491eL, 0xbf392eb0805d2011L, "com.mbeddr.core.statements");
     deps.extendedLanguage(0x61c69711ed614850L, 0x81d97714ff227fb0L, "com.mbeddr.core.expressions");
     deps.extendedLanguage(0xd4280a54f6df4383L, 0xaa41d1b2bffa7eb1L, "com.mbeddr.core.base");
     deps.aggregatedLanguage(0x61c69711ed614850L, 0x81d97714ff227fb0L, "com.mbeddr.core.expressions");
@@ -135,7 +143,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptABMInitSimulation, myConceptArgument, myConceptArgumentAnnotation, myConceptClassDefinition, myConceptCreateArray, myConceptDESLModel, myConceptDocsEntry, myConceptDocsM2M, myConceptEmptyLine, myConceptEventDefinition, myConceptEventDocs, myConceptEventHandler, myConceptEventHandlerDocs, myConceptEventReference, myConceptEventType, myConceptExpent, myConceptExternalEnum, myConceptExternalFunction, myConceptExternalFunctionPrototype, myConceptExternalGlobalVarDecl, myConceptExternalMacro, myConceptExternalStructDefinition, myConceptFunctionAnnotation, myConceptFunctionDocs, myConceptFunctionProt, myConceptGetRandContext, myConceptGetReceiver, myConceptGlobalVarDecl, myConceptHeader, myConceptIAllocateMemory, myConceptIClassDefinition, myConceptIDocs, myConceptIDocsElement, myConceptIEventDefinition, myConceptIEventHandler, myConceptIExternal, myConceptIExternalFunction, myConceptIFiller, myConceptIGlobalVarDecl, myConceptIHandler, myConceptIMacro, myConceptIProcessAllocation, myConceptIProcessList, myConceptIRNGCall, myConceptIStartupFunction, myConceptIStructAnnotation, myConceptIStructDefinition, myConceptITerminationFunction, myConceptIText, myConceptITypeDefinition, myConceptInitRandomContext, myConceptInitTopology, myConceptInitializeState, myConceptItem, myConceptItemList, myConceptMacroFunction, myConceptMacroVariable, myConceptParameterDocs, myConceptPlainText, myConceptProcessAllocation, myConceptProcessArray, myConceptProcessSequence, myConceptPrologue, myConceptRandom, myConceptReversibleEventHandler, myConceptReversibleSendEvent, myConceptRngContext, myConceptRootSimGPUM2M, myConceptRootSimM2M, myConceptRossM2M, myConceptSendEvent, myConceptStartupFunction, myConceptStartupHandler, myConceptStateSavingStack, myConceptStateStructAnnotation, myConceptStringValue, myConceptStructAnnotation, myConceptStructDefinition, myConceptStructDocs, myConceptStructMemberDocs, myConceptTerminationFunction, myConceptTypeDefinition, myConceptUseM2M);
+    return Arrays.asList(myConceptABMInitSimulation, myConceptArgument, myConceptArgumentAnnotation, myConceptClassDefinition, myConceptCreateArray, myConceptDESLModel, myConceptDocsEntry, myConceptDocsM2M, myConceptEmptyLine, myConceptEventDefinition, myConceptEventDocs, myConceptEventHandler, myConceptEventHandlerDocs, myConceptEventReference, myConceptEventType, myConceptExpent, myConceptExternalEnum, myConceptExternalFunction, myConceptExternalFunctionPrototype, myConceptExternalGlobalVarDecl, myConceptExternalMacro, myConceptExternalStructDefinition, myConceptFiniHandler, myConceptFunctionAnnotation, myConceptFunctionDocs, myConceptFunctionProt, myConceptGetRandContext, myConceptGetReceiver, myConceptGlobalVarDecl, myConceptHeader, myConceptHeaderDeclaration, myConceptHeaderReference, myConceptIAllocateMemory, myConceptIClassDefinition, myConceptIDocs, myConceptIDocsElement, myConceptIEventDefinition, myConceptIEventHandler, myConceptIExternal, myConceptIExternalFunction, myConceptIFiller, myConceptIFixedHandler, myConceptIGlobalVarDecl, myConceptIHandler, myConceptIMacro, myConceptIProcessAllocation, myConceptIProcessList, myConceptIRNGCall, myConceptIReferencesHeader, myConceptIStartupFunction, myConceptIStructAnnotation, myConceptIStructDefinition, myConceptITerminationFunction, myConceptIText, myConceptITypeDefinition, myConceptInitHandler, myConceptInitRandomContext, myConceptInitTopology, myConceptInitializeState, myConceptItem, myConceptItemList, myConceptMacroFunction, myConceptMacroVariable, myConceptParameterDocs, myConceptPlainText, myConceptProcessAllocation, myConceptProcessArray, myConceptProcessSequence, myConceptPrologue, myConceptRandom, myConceptReversibleEventHandler, myConceptReversibleSendEvent, myConceptRngContext, myConceptRootSimGPUM2M, myConceptRootSimM2M, myConceptRossM2M, myConceptSendEvent, myConceptSimulationConfiguration, myConceptStartupFunction, myConceptStartupHandler, myConceptStateSavingStack, myConceptStateStructAnnotation, myConceptStringValue, myConceptStructAnnotation, myConceptStructDefinition, myConceptStructDocs, myConceptStructMemberDocs, myConceptTerminationFunction, myConceptTypeDefinition, myConceptUseM2M);
   }
 
   @Override
@@ -186,6 +194,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptExternalMacro;
       case LanguageConceptSwitch.ExternalStructDefinition:
         return myConceptExternalStructDefinition;
+      case LanguageConceptSwitch.FiniHandler:
+        return myConceptFiniHandler;
       case LanguageConceptSwitch.FunctionAnnotation:
         return myConceptFunctionAnnotation;
       case LanguageConceptSwitch.FunctionDocs:
@@ -200,6 +210,10 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptGlobalVarDecl;
       case LanguageConceptSwitch.Header:
         return myConceptHeader;
+      case LanguageConceptSwitch.HeaderDeclaration:
+        return myConceptHeaderDeclaration;
+      case LanguageConceptSwitch.HeaderReference:
+        return myConceptHeaderReference;
       case LanguageConceptSwitch.IAllocateMemory:
         return myConceptIAllocateMemory;
       case LanguageConceptSwitch.IClassDefinition:
@@ -218,6 +232,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptIExternalFunction;
       case LanguageConceptSwitch.IFiller:
         return myConceptIFiller;
+      case LanguageConceptSwitch.IFixedHandler:
+        return myConceptIFixedHandler;
       case LanguageConceptSwitch.IGlobalVarDecl:
         return myConceptIGlobalVarDecl;
       case LanguageConceptSwitch.IHandler:
@@ -230,6 +246,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptIProcessList;
       case LanguageConceptSwitch.IRNGCall:
         return myConceptIRNGCall;
+      case LanguageConceptSwitch.IReferencesHeader:
+        return myConceptIReferencesHeader;
       case LanguageConceptSwitch.IStartupFunction:
         return myConceptIStartupFunction;
       case LanguageConceptSwitch.IStructAnnotation:
@@ -242,6 +260,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptIText;
       case LanguageConceptSwitch.ITypeDefinition:
         return myConceptITypeDefinition;
+      case LanguageConceptSwitch.InitHandler:
+        return myConceptInitHandler;
       case LanguageConceptSwitch.InitRandomContext:
         return myConceptInitRandomContext;
       case LanguageConceptSwitch.InitTopology:
@@ -284,6 +304,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptRossM2M;
       case LanguageConceptSwitch.SendEvent:
         return myConceptSendEvent;
+      case LanguageConceptSwitch.SimulationConfiguration:
+        return myConceptSimulationConfiguration;
       case LanguageConceptSwitch.StartupFunction:
         return myConceptStartupFunction;
       case LanguageConceptSwitch.StartupHandler:
@@ -315,7 +337,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<DataTypeDescriptor> getDataTypeDescriptors() {
-    return Arrays.asList(myEnumerationAnnotationType, myEnumerationArgumentAnnotationType, myEnumerationStructAnnotationType, myEnumerationTopologyDirection, myEnumerationTopologyGeometry);
+    return Arrays.asList(myEnumerationAnnotationType, myEnumerationArgumentAnnotationType, myEnumerationHeaderKind, myEnumerationStructAnnotationType, myEnumerationTopologyDirection, myEnumerationTopologyGeometry);
   }
 
   /*package*/ int internalIndex(SAbstractConcept c) {
@@ -325,8 +347,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   private static ConceptDescriptor createDescriptorForABMInitSimulation() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "ABMInitSimulation", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x44239ce7852f8ba8L);
     b.class_(false, false, false);
-    // extends: com.mbeddr.core.statements.structure.Statement
-    b.super_(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad6d03L);
+    // extends: ReversibleStatements.structure.ReversibleStatement
+    b.super_(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L);
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4909940536949836712");
     b.version(3);
     b.associate("class", 0x44239ce785b0c84dL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L).optional(false).origin("4909940536958306381").done();
@@ -368,11 +390,14 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.property("uIntStackSize", 0x54df585342cdde6cL).type(PrimitiveTypeId.INTEGER).origin("6115703933618740844").done();
     b.property("uInt16StackSize", 0x54df585342cdde6eL).type(PrimitiveTypeId.INTEGER).origin("6115703933618740846").done();
     b.aggregate("stateStruct", 0x4117a694e5b8c1a2L).target(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x58bef62304fc0a2fL).optional(false).ordered(true).multiple(false).origin("4690400695369122210").done();
+    b.aggregate("initHandler", 0xa776098abb21a58L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098abee6e14L).optional(false).ordered(true).multiple(false).origin("754177671439719000").done();
+    b.aggregate("finiHandler", 0xa776098abb8109fL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac3ce949L).optional(true).ordered(true).multiple(false).origin("754177671440109727").done();
     b.aggregate("handlers", 0x4117a694e5b8c1a3L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x549487e5d88a4291L).optional(true).ordered(true).multiple(true).origin("4690400695369122211").done();
     b.aggregate("startup", 0x6ea143d20905c7edL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0a48d39L).optional(true).ordered(true).multiple(false).origin("7971727384796055533").done();
     b.aggregate("prologue", 0x4c1993709d99f006L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L).optional(true).ordered(true).multiple(false).origin("5483576133190021126").done();
     b.aggregate("commonVariables", 0x323127c5741c9443L).target(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad96e6L).optional(true).ordered(true).multiple(true).origin("3616715704765289539").done();
     b.aggregate("termination", 0x148075313bb9b63dL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x148075313bb5466dL).optional(true).ordered(true).multiple(false).origin("1477309532093396541").done();
+    b.alias("class");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForCreateArray() {
@@ -398,6 +423,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     b.property("description", 0x3507db05f7c560b5L).type(PrimitiveTypeId.STRING).origin("3821263627525382325").done();
     b.property("requiresReversibleHandlers", 0x549487e5d9e6dfe7L).type(PrimitiveTypeId.BOOLEAN).origin("6094645617012170727").done();
+    b.aggregate("headers", 0x2a7ed99cc54f7c88L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc513e4b8L).optional(true).ordered(true).multiple(true).origin("3062124064006962312").done();
+    b.aggregate("config", 0x2a7ed99ccea1f233L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cce6c498fL).optional(false).ordered(true).multiple(false).origin("3062124064163361331").done();
     b.aggregate("opaqueTypes", 0x6f36cc77d0d825c5L).target(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x2fdc4aa2eaa02L).optional(true).ordered(true).multiple(true).origin("8013817401929377221").done();
     b.aggregate("structs", 0x6e7ca07799a0fb0fL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c578L).optional(true).ordered(true).multiple(true).origin("7961414676823210767").done();
     b.aggregate("messageStruct", 0x6de6339fa564bed8L).target(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x58bef62304fc0a2fL).optional(false).ordered(true).multiple(false).origin("7919073755545255640").done();
@@ -516,6 +543,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4909940537001985553");
     b.version(3);
     b.property("headerName", 0x44239ce7885232afL).type(PrimitiveTypeId.STRING).origin("4909940537002439343").done();
+    b.aggregate("header", 0x2a7ed99cc97e145eL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc95b3e51L).optional(false).ordered(true).multiple(false).origin("3062124064077124702").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForExternalFunction() {
@@ -539,6 +567,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.aggregate("prototype", 0x6f36cc77d0d15795L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L).optional(false).ordered(true).multiple(false).origin("8013817401928931221").done();
     b.aggregate("reversePrototype", 0x7af97dfb356ba7f0L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L).optional(false).ordered(true).multiple(false).origin("8861252259714672624").done();
     b.aggregate("annotation", 0x323baccc1c16ced2L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1c11dcaaL).optional(true).ordered(true).multiple(false).origin("3619676718166888146").done();
+    b.aggregate("header", 0x2a7ed99cc98a08f5L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc95b3e51L).optional(false).ordered(true).multiple(false).origin("3062124064077908213").done();
     b.alias("extern");
     return b.create();
   }
@@ -551,19 +580,21 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x3adbc53697f83302L);
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4241200312362473085");
     b.version(3);
+    b.aggregate("header", 0xa776098b1bdf9d2L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc95b3e51L).optional(false).ordered(true).multiple(false).origin("754177671541160402").done();
     b.alias("extern");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForExternalMacro() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "ExternalMacro", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x28a47bf149ea91f0L);
     b.class_(false, false, false);
-    // extends: com.mbeddr.core.modules.structure.GlobalVariableDeclaration
-    b.super_(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x5bbe8a6d23a1b6ceL);
+    // extends: com.mbeddr.core.modules.structure.GlobalConstantDeclaration
+    b.super_(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x349531423067ef96L);
     b.parent(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L);
     b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x74450034d00e6944L);
     b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x3adbc53697f83302L);
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/2928601933955109360");
     b.version(3);
+    b.aggregate("header", 0x2a7ed99cc994067dL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc95b3e51L).optional(false).ordered(true).multiple(false).origin("3062124064078562941").done();
     b.alias("#define");
     return b.create();
   }
@@ -576,7 +607,17 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/6343394003426723193");
     b.version(3);
     b.aggregate("declaration", 0x5808433cc4985d2bL).target(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x58bef62304fc0a2fL).optional(true).ordered(true).multiple(false).origin("6343394003426762027").done();
-    b.alias("struct");
+    b.aggregate("header", 0x2a7ed99cc99b03f4L).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc95b3e51L).optional(false).ordered(true).multiple(false).origin("3062124064079021044").done();
+    b.alias("external");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForFiniHandler() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "FiniHandler", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac3ce949L);
+    b.class_(false, false, false);
+    b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L);
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/754177671448815945");
+    b.version(3);
+    b.alias("fini");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForFunctionAnnotation() {
@@ -647,6 +688,23 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.property("text", 0x4ba181fb080e4ae0L).type(PrimitiveTypeId.STRING).origin("5449779939266939616").done();
     return b.create();
   }
+  private static ConceptDescriptor createDescriptorForHeaderDeclaration() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "HeaderDeclaration", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc513e4b8L);
+    b.class_(false, false, false);
+    b.parent(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L);
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3062124064003056824");
+    b.version(3);
+    b.property("kind", 0x2a7ed99cc527b8dcL).type(MetaIdFactory.dataTypeId(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc623e819L)).origin("3062124064004356316").done();
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForHeaderReference() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "HeaderReference", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc95b3e51L);
+    b.class_(false, false, false);
+    b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc7997577L);
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3062124064074841681");
+    b.version(3);
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForIAllocateMemory() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "IAllocateMemory", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7af97dfb35e0fee8L);
     b.interface_();
@@ -698,7 +756,6 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.interface_();
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4241200312367985410");
     b.version(3);
-    b.property("header", 0x3adbc53697fe1810L).type(PrimitiveTypeId.STRING).origin("4241200312368371728").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForIExternalFunction() {
@@ -724,6 +781,14 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x148075313bb54673L);
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5449779939259122050");
     b.version(3);
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForIFixedHandler() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "IFixedHandler", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L);
+    b.interface_();
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/754177671446966688");
+    b.version(3);
+    b.aggregate("function", 0xa776098ac2bbe34L).target(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL).optional(false).ordered(true).multiple(false).origin("754177671447690804").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForIGlobalVarDecl() {
@@ -771,6 +836,14 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     return b.create();
   }
+  private static ConceptDescriptor createDescriptorForIReferencesHeader() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "IReferencesHeader", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc7997577L);
+    b.interface_();
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3062124064045364599");
+    b.version(3);
+    b.associate("header", 0x2a7ed99cc7a0661aL).target(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc513e4b8L).optional(false).origin("3062124064045819418").done();
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForIStartupFunction() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "IStartupFunction", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1c3fbbed3bec8f94L);
     b.interface_();
@@ -812,6 +885,15 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.interface_();
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5449779939273584165");
     b.version(3);
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForInitHandler() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "InitHandler", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098abee6e14L);
+    b.class_(false, false, false);
+    b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L);
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/754177671443672596");
+    b.version(3);
+    b.alias("init");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForInitRandomContext() {
@@ -1033,13 +1115,21 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.aggregate("with", 0x113f0963d4b62079L).target(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("1242722346552664185").done();
     return b.create();
   }
+  private static ConceptDescriptor createDescriptorForSimulationConfiguration() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "SimulationConfiguration", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cce6c498fL);
+    b.class_(false, false, false);
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3062124064159844751");
+    b.version(3);
+    b.property("terminationTime", 0x2a7ed99cce7c2fbaL).type(MetaIdFactory.dataTypeId(0xf3061a5392264cc5L, 0xa443f952ceaf5816L, 0x10324579ea7L)).origin("3062124064160886714").done();
+    return b.create();
+  }
   private static ConceptDescriptor createDescriptorForStartupFunction() {
     ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "StartupFunction", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0a48d39L);
     b.class_(false, false, false);
     b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1c3fbbed3bec8f94L);
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/8013817401925995833");
     b.version(3);
-    b.aggregate("function", 0x6f36cc77d0a48d3aL).target(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x595522006a5b97e1L).optional(false).ordered(true).multiple(false).origin("8013817401925995834").done();
+    b.aggregate("function", 0x6f36cc77d0a48d3aL).target(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL).optional(false).ordered(true).multiple(false).origin("8013817401925995834").done();
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForStartupHandler() {

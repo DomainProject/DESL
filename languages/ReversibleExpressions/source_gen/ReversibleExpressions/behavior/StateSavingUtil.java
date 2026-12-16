@@ -12,6 +12,7 @@ import jetbrains.mps.baseLanguage.logging.rt.LogContext;
 import java.util.Objects;
 import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
+import jetbrains.mps.internal.collections.runtime.Sequence;
 import org.jetbrains.mps.openapi.language.SConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
@@ -257,6 +258,39 @@ public class StateSavingUtil {
   }
 
 
+  public static boolean isStateType(SNode type) {
+    {
+      final SNode structType = type;
+      if (SNodeOperations.isInstanceOf(structType, CONCEPTS.StructType$B3)) {
+        {
+          final SNode structDef = SNodeOperations.getParent(SLinkOperations.getTarget(structType, LINKS.struct$WCsg));
+          if (SNodeOperations.isInstanceOf(structDef, CONCEPTS.StructDefinition$7R)) {
+            return SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SLinkOperations.getTarget(structDef, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj);
+          }
+        }
+        for (SNode c : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(SNodeOperations.getNodeAncestor(type, CONCEPTS.DESLModel$DK, false, false), LINKS.classes$SNAM), CONCEPTS.ClassDefinition$NR))) {
+          if (SPropertyOperations.getString(SLinkOperations.getTarget(c, LINKS.stateStruct$NqNO), PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(structType, LINKS.struct$WCsg), PROPS.name$MnvL))) {
+            return true;
+          }
+        }
+
+      }
+    }
+    return false;
+  }
+
+  public static boolean hasFollowingStatements(SNode b, SNode loop) {
+    SNode cur = b;
+    while (cur != null && cur != loop) {
+      if (SNodeOperations.isInstanceOf(cur, CONCEPTS.IReversibleStatement$hm) && SNodeOperations.getNextSibling(cur) != null) {
+        return true;
+      }
+      cur = SNodeOperations.getParent(cur);
+    }
+    return false;
+  }
+
+
   private static final class CONCEPTS {
     /*package*/ static final SConcept PointerType$HX = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType");
     /*package*/ static final SConcept ArrayType$WW = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, "com.mbeddr.core.pointers.structure.ArrayType");
@@ -270,6 +304,11 @@ public class StateSavingUtil {
     /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");
     /*package*/ static final SConcept AllocateStruct$Pb = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4f052dce270158d9L, "ReversibleStatements.structure.AllocateStruct");
     /*package*/ static final SInterfaceConcept IPersistentWrite$Ac = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, "ReversibleExpressions.structure.IPersistentWrite");
+    /*package*/ static final SConcept StructDefinition$7R = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c577L, "DESL.structure.StructDefinition");
+    /*package*/ static final SConcept StateStructAnnotation$Yj = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5fa49713b30610fbL, "DESL.structure.StateStructAnnotation");
+    /*package*/ static final SConcept DESLModel$DK = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, "DESL.structure.DESLModel");
+    /*package*/ static final SConcept ClassDefinition$NR = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, "DESL.structure.ClassDefinition");
+    /*package*/ static final SInterfaceConcept IReversibleStatement$hm = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, "ReversibleStatements.structure.IReversibleStatement");
   }
 
   private static final class LINKS {
@@ -282,6 +321,10 @@ public class StateSavingUtil {
     /*package*/ static final SContainmentLink target$xbCZ = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x401df715da462c0cL, 0x619e8ce80b7ff48bL, "target");
     /*package*/ static final SContainmentLink allocationVariable$GPxN = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7af97dfb35e0fee8L, 0x7af97dfb363145a9L, "allocationVariable");
     /*package*/ static final SContainmentLink init$41s$ = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x3a16e3a9c7ae01f7L, "init");
+    /*package*/ static final SContainmentLink annotation$uKc0 = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5808433cc497c578L, 0x323baccc1c710194L, "annotation");
+    /*package*/ static final SContainmentLink annotation$Yk6d = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1c476c4eL, 0x5fa49713b38e45e8L, "annotation");
+    /*package*/ static final SContainmentLink stateStruct$NqNO = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x4117a694e5b8c1a2L, "stateStruct");
+    /*package*/ static final SContainmentLink classes$SNAM = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x4117a694e5ba8536L, "classes");
   }
 
   private static final class PROPS {

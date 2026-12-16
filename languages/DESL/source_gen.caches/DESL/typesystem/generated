@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="5pvfai3zma2x00mr7hnstztn7z1b4z8">
+<product version="3" modelHash="-9abjwbg83qt7swfocdso8bbt1pl7zfn">
   <files names="TypesystemDescriptor.java:check_ClassDefinition_NonTypesystemRule.java:check_CreateArray_NonTypesystemRule.java:check_DESModel_NonTypesystemRule.java:check_ExternalFunctionPrototype_NonTypesystemRule.java:check_IExternalFunction_NonTypesystemRule.java:check_ReversibleSendEvent_NonTypesystemRule.java" />
 </product>
 

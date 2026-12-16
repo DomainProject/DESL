@@ -12,6 +12,7 @@
       <concept id="1140524381322" name="jetbrains.mps.lang.editor.structure.CellModel_ListWithRole" flags="ng" index="2czfm3">
         <child id="1176897874615" name="nodeFactory" index="4_6I_" />
         <child id="1140524464360" name="cellLayout" index="2czzBx" />
+        <child id="1140524464359" name="emptyCellModel" index="2czzBI" />
         <child id="928328222691832421" name="separatorTextQuery" index="2gpyvW" />
       </concept>
       <concept id="1106270549637" name="jetbrains.mps.lang.editor.structure.CellLayout_Horizontal" flags="nn" index="2iRfu4" />
@@ -127,12 +128,59 @@
       <node concept="3F0ifn" id="1znE8iC$ZJG" role="3EZMnx">
         <property role="3F0ifm" value="{" />
       </node>
+      <node concept="PMmxH" id="2DYQpNeDJH7" role="3EZMnx">
+        <ref role="PMmxG" node="1znE8iDq08M" resolve="DESModelSpacer" />
+        <node concept="pVoyu" id="2DYQpNeDZJ_" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="2DYQpNeDZJA" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F1sOY" id="2DYQpNeEw1L" role="3EZMnx">
+        <ref role="1NtTu8" to="rdv6:2DYQpNeCv8N" resolve="config" />
+        <node concept="pVoyu" id="2DYQpNeEwoV" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="2DYQpNeEKit" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
       <node concept="PMmxH" id="5ikxYnpTLXm" role="3EZMnx">
         <ref role="PMmxG" node="1znE8iDq08M" resolve="DESModelSpacer" />
         <node concept="pVoyu" id="5ikxYnpTMne" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
         <node concept="lj46D" id="5ikxYnpTMnf" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="2DYQpN5nncS" role="3EZMnx">
+        <property role="3F0ifm" value="Headers:" />
+        <ref role="1k5W1q" node="2R3DD23u1NA" resolve="Keyword" />
+        <node concept="pVoyu" id="2DYQpN5o79G" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="2DYQpN5pQEv" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F2HdR" id="2DYQpN5qmxT" role="3EZMnx">
+        <ref role="1NtTu8" to="rdv6:2DYQpN5jRM8" resolve="headers" />
+        <node concept="l2Vlx" id="2DYQpN5qmxV" role="2czzBx" />
+        <node concept="pj6Ft" id="2DYQpN5qASh" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="pVoyu" id="2DYQpN5qQWE" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="lj46D" id="2DYQpN5r6NT" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="PMmxH" id="2DYQpN5rQKH" role="3EZMnx">
+        <ref role="PMmxG" node="1znE8iDq08M" resolve="DESModelSpacer" />
+        <node concept="lj46D" id="2DYQpN5s6KS" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
       </node>
@@ -873,6 +921,9 @@
               </node>
             </node>
           </node>
+        </node>
+        <node concept="3F0ifn" id="6z0oxy6sCIN" role="2czzBI">
+          <property role="3F0ifm" value="no classes" />
         </node>
       </node>
       <node concept="PMmxH" id="44nDDjAgb6j" role="3EZMnx">

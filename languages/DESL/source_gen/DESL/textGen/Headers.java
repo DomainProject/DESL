@@ -10,10 +10,12 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
-import org.jetbrains.mps.openapi.language.SProperty;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SEnumOperations;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
+import org.jetbrains.mps.openapi.language.SProperty;
 import org.jetbrains.mps.openapi.language.SConcept;
-import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SContainmentLink;
 
 public abstract class Headers {
   public static void headers(SNode root, List<String> headers, final TextGenContext ctx) {
@@ -26,41 +28,40 @@ public abstract class Headers {
       tgs.append("#include \"malloc.h\"");
       tgs.newLine();
     }
-    ListSequence.fromList(headers).addElement("malloc");
-    ListSequence.fromList(headers).addElement("stdio");
-    ListSequence.fromList(headers).addElement("stdlib");
+    ListSequence.fromList(headers).addElement("malloc.h");
+    ListSequence.fromList(headers).addElement("stdio.h");
+    ListSequence.fromList(headers).addElement("stdlib.h");
 
-    // todo include list only if collections are used
     if (ListSequence.fromList(SNodeOperations.getNodeDescendants(root, CONCEPTS.Collection$YT, false, new SAbstractConcept[]{})).isNotEmpty()) {
       tgs.append("#include <datatypes/list.h>");
       tgs.newLine();
     }
 
-    for (final SNode e : ListSequence.fromList(SNodeOperations.getNodeDescendants(root, CONCEPTS.IExternal$NF, false, new SAbstractConcept[]{}))) {
-      if (isNotEmptyString(SPropertyOperations.getString(e, PROPS.header$3Z8h)) && isEmptyString(ListSequence.fromList(headers).findFirst((it) -> it.equals(SPropertyOperations.getString(e, PROPS.header$3Z8h))))) {
-        ListSequence.fromList(headers).addElement(SPropertyOperations.getString(e, PROPS.header$3Z8h));
-        tgs.append("#include <");
-        tgs.append(SPropertyOperations.getString(e, PROPS.header$3Z8h));
-        tgs.append(".h>");
-        tgs.newLine();
-      }
+    for (SNode h : ListSequence.fromList(SLinkOperations.getChildren(root, LINKS.headers$C_Nf))) {
+      ListSequence.fromList(headers).addElement(SPropertyOperations.getString(h, PROPS.name$MnvL));
+      boolean isLocal = SPropertyOperations.getEnum(h, PROPS.kind$r_Bp) == SEnumOperations.getMember(MetaAdapterFactory.getEnumeration(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc623e819L, "DESL.structure.HeaderKind"), 0x2a7ed99cc626e185L, "LOCAL");
+      String marks = String.valueOf('"');
+      tgs.append("#include ");
+      tgs.append((isLocal ? marks : "<"));
+      tgs.append(SPropertyOperations.getString(h, PROPS.name$MnvL));
+      tgs.append((isLocal ? marks : ">"));
+      tgs.newLine();
     }
+
     tgs.newLine();
-  }
-  private static boolean isNotEmptyString(String str) {
-    return str != null && str.length() > 0;
-  }
-  private static boolean isEmptyString(String str) {
-    return str == null || str.isEmpty();
   }
 
   private static final class PROPS {
     /*package*/ static final SProperty requiresReversibleHandlers$ve_R = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x549487e5d9e6dfe7L, "requiresReversibleHandlers");
-    /*package*/ static final SProperty header$3Z8h = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x3adbc53697f83302L, 0x3adbc53697fe1810L, "header");
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
+    /*package*/ static final SProperty kind$r_Bp = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cc513e4b8L, 0x2a7ed99cc527b8dcL, "kind");
   }
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept Collection$YT = MetaAdapterFactory.getConcept(0x99e1808be2d74c11L, 0xa40f23376c03dda3L, 0x6f36cc77d0af8690L, "Collections.structure.Collection");
-    /*package*/ static final SInterfaceConcept IExternal$NF = MetaAdapterFactory.getInterfaceConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x3adbc53697f83302L, "DESL.structure.IExternal");
+  }
+
+  private static final class LINKS {
+    /*package*/ static final SContainmentLink headers$C_Nf = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x2a7ed99cc54f7c88L, "headers");
   }
 }

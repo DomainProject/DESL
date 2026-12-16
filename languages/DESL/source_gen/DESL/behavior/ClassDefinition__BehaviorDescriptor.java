@@ -21,7 +21,6 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.baseLanguage.logging.rt.LogContext;
 import java.util.LinkedList;
 import java.util.Objects;
-import ReversibleStatements.behavior.ForStatement__BehaviorDescriptor;
 import ReversibleExpressions.behavior.ReversibleMacroCall__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.Expression__BehaviorDescriptor;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
@@ -138,12 +137,12 @@ public final class ClassDefinition__BehaviorDescriptor extends BaseBHDescriptor 
 
       int numIterations;
       for (SNode forStmt : Sequence.fromIterable(SNodeOperations.ofConcept(SNodeOperations.getNodeAncestors(destructiveOperation, null, false), CONCEPTS.ForStatement$Bb))) {
-        numIterations = (int) ForStatement__BehaviorDescriptor.computeNumberOfIterations_id5jvm5d2Pqj_.invoke(forStmt);
+        numIterations = 0;
         if (numIterations == 0) {
           // todo determine a better loop iterations number estimation
           curResult *= 500;
         } else {
-          curResult *= (int) ForStatement__BehaviorDescriptor.computeNumberOfIterations_id5jvm5d2Pqj_.invoke(forStmt);
+          curResult *= 0;
         }
       }
       result += curResult;
@@ -192,7 +191,7 @@ public final class ClassDefinition__BehaviorDescriptor extends BaseBHDescriptor 
     for (SNode ifStmt : ListSequence.fromList(SNodeOperations.getNodeDescendants(stmtContainer, CONCEPTS.IfStatement$AR, false, new SAbstractConcept[]{})).where((it) -> !(SPropertyOperations.getBoolean(it, PROPS.skipStateSaving$3wRV)))) {
       int curResult = 1 + ListSequence.fromList(SLinkOperations.getChildren(ifStmt, LINKS.elseIfs$3PWK)).count();
       for (SNode forStmt : Sequence.fromIterable(SNodeOperations.ofConcept(SNodeOperations.getNodeAncestors(ifStmt, null, false), CONCEPTS.ForStatement$Bb))) {
-        curResult *= (int) ForStatement__BehaviorDescriptor.computeNumberOfIterations_id5jvm5d2Pqj_.invoke(forStmt);
+        curResult *= 1;
       }
       result += curResult;
     }

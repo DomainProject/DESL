@@ -19,75 +19,83 @@
     <file name="RemoveFromCollection_TextGen.java">
       <node id="1393584806738547883" at="24,54,25,55" concept="5" />
       <node id="1393584806738547883" at="25,55,26,29" concept="1" />
-      <node id="737918942054695823" at="26,29,27,0" concept="8" />
-      <node id="737918942054669283" at="28,86,29,21" concept="7" />
-      <node id="737918942054670280" at="29,21,30,296" concept="1" />
-      <node id="737918942056299116" at="30,296,31,20" concept="1" />
-      <node id="737918942056302291" at="31,20,32,0" concept="8" />
-      <node id="737918942054692211" at="32,0,33,33" concept="7" />
-      <node id="1393584806738547936" at="33,33,34,19" concept="1" />
-      <node id="1393584806738547936" at="34,19,35,44" concept="1" />
-      <node id="1393584806738547990" at="35,44,36,94" concept="1" />
-      <node id="1393584806738550899" at="36,94,37,23" concept="1" />
-      <node id="1393584806738551001" at="37,23,38,96" concept="1" />
-      <node id="1393584806738735028" at="38,96,39,23" concept="1" />
-      <node id="1393584806738553064" at="39,23,40,20" concept="1" />
-      <node id="737918942054663246" at="41,12,42,0" concept="8" />
-      <node id="737918942054699910" at="42,0,43,25" concept="7" />
-      <node id="737918942056304540" at="43,25,44,19" concept="1" />
-      <node id="737918942054700359" at="44,19,45,297" concept="1" />
-      <node id="5342445163838880535" at="45,297,46,0" concept="8" />
-      <node id="5342445163838880646" at="46,0,47,29" concept="5" />
-      <node id="5342445163838880651" at="48,212,49,533" concept="1" />
-      <node id="5342445163838880686" at="50,14,51,438" concept="1" />
-      <node id="737918942054700165" at="52,7,53,0" concept="8" />
-      <node id="6646887330773792398" at="53,0,54,19" concept="1" />
-      <node id="6646887330773792398" at="54,19,55,33" concept="1" />
-      <node id="6646887330773792399" at="55,33,56,94" concept="1" />
-      <node id="6646887330773792403" at="56,94,57,23" concept="1" />
-      <node id="737918942054715596" at="57,23,58,34" concept="1" />
-      <node id="737918942054715794" at="58,34,59,23" concept="1" />
-      <node id="8017251528240919240" at="59,23,60,96" concept="1" />
-      <node id="8017251528240923086" at="60,96,61,23" concept="1" />
-      <node id="6646887330773792411" at="61,23,62,20" concept="1" />
-      <node id="1393584806738547883" at="64,30,65,181" concept="1" />
-      <node id="1393584806738547883" at="70,0,71,0" concept="9" trace="variableName$6uCq" />
-      <node id="1393584806738547883" at="71,0,72,0" concept="9" trace="isForward$pAg5" />
-      <node id="1393584806738547883" at="72,0,73,0" concept="9" trace="name$MnvL" />
-      <node id="1393584806738547883" at="76,0,77,0" concept="9" trace="supportVariable$WrxR" />
-      <node id="1393584806738547883" at="77,0,78,0" concept="9" trace="type$sXU3" />
-      <node id="1393584806738547883" at="78,0,79,0" concept="9" trace="collection$icQi" />
-      <node id="1393584806738547883" at="79,0,80,0" concept="9" trace="item$jK4r" />
-      <node id="1393584806738547883" at="80,0,81,0" concept="9" trace="baseType$zMGV" />
-      <node id="1393584806738547883" at="81,0,82,0" concept="9" trace="struct$WCsg" />
-      <node id="1393584806738547883" at="82,0,83,0" concept="9" trace="members$C59R" />
-      <node id="1393584806738547883" at="86,0,87,0" concept="9" trace="PointerType$HX" />
-      <node id="1393584806738547883" at="87,0,88,0" concept="9" trace="StructType$B3" />
-      <node id="1393584806738547883" at="88,0,89,0" concept="9" trace="Member$J1" />
-      <node id="1393584806738547883" at="89,0,90,0" concept="9" trace="TraceableConcept$L" />
-      <node id="5342445163838880684" at="50,12,52,7" concept="0" />
-      <node id="1393584806738547883" at="63,5,66,5" concept="3" />
-      <node id="5342445163838880649" at="47,29,52,7" concept="3" />
-      <node id="3415911555229007949" at="41,10,63,5" concept="0" />
-      <node id="3415911555229002209" at="27,0,63,5" concept="3" />
-      <node id="1393584806738547883" at="23,0,68,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
-      <scope id="5342445163838880650" at="48,212,49,533" />
-      <scope id="5342445163838880685" at="50,14,51,438" />
-      <scope id="1393584806738547883" at="64,30,65,181" />
-      <scope id="3415911555229002211" at="28,86,40,20" />
-      <scope id="3415911555229007950" at="41,12,62,20">
+      <node id="754177671518606086" at="26,29,27,0" concept="8" />
+      <node id="754177671518671772" at="27,0,28,203" concept="5" />
+      <node id="737918942054695823" at="28,203,29,0" concept="8" />
+      <node id="754177671519274103" at="30,86,31,0" concept="8" />
+      <node id="737918942054669283" at="32,34,33,23" concept="7" />
+      <node id="737918942054670280" at="33,23,34,298" concept="1" />
+      <node id="737918942056299116" at="34,298,35,22" concept="1" />
+      <node id="737918942056302291" at="36,7,37,0" concept="8" />
+      <node id="737918942054692211" at="37,0,38,33" concept="7" />
+      <node id="1393584806738547936" at="38,33,39,19" concept="1" />
+      <node id="1393584806738547936" at="39,19,40,44" concept="1" />
+      <node id="1393584806738547990" at="40,44,41,94" concept="1" />
+      <node id="1393584806738550899" at="41,94,42,23" concept="1" />
+      <node id="1393584806738551001" at="42,23,43,96" concept="1" />
+      <node id="1393584806738735028" at="43,96,44,23" concept="1" />
+      <node id="1393584806738553064" at="44,23,45,20" concept="1" />
+      <node id="737918942054663246" at="46,12,47,0" concept="8" />
+      <node id="737918942054699910" at="47,0,48,25" concept="7" />
+      <node id="737918942056304540" at="48,25,49,19" concept="1" />
+      <node id="737918942054700359" at="49,19,50,297" concept="1" />
+      <node id="5342445163838880535" at="50,297,51,0" concept="8" />
+      <node id="5342445163838880646" at="51,0,52,29" concept="5" />
+      <node id="5342445163838880651" at="53,212,54,533" concept="1" />
+      <node id="5342445163838880686" at="55,14,56,438" concept="1" />
+      <node id="737918942054700165" at="57,7,58,0" concept="8" />
+      <node id="6646887330773792398" at="58,0,59,19" concept="1" />
+      <node id="6646887330773792398" at="59,19,60,33" concept="1" />
+      <node id="6646887330773792399" at="60,33,61,94" concept="1" />
+      <node id="6646887330773792403" at="61,94,62,23" concept="1" />
+      <node id="737918942054715596" at="62,23,63,34" concept="1" />
+      <node id="737918942054715794" at="63,34,64,23" concept="1" />
+      <node id="8017251528240919240" at="64,23,65,96" concept="1" />
+      <node id="8017251528240923086" at="65,96,66,23" concept="1" />
+      <node id="6646887330773792411" at="66,23,67,20" concept="1" />
+      <node id="1393584806738547883" at="69,30,70,181" concept="1" />
+      <node id="1393584806738547883" at="75,0,76,0" concept="9" trace="ReversibleFunction$IL" />
+      <node id="1393584806738547883" at="76,0,77,0" concept="9" trace="PointerType$HX" />
+      <node id="1393584806738547883" at="77,0,78,0" concept="9" trace="StructType$B3" />
+      <node id="1393584806738547883" at="78,0,79,0" concept="9" trace="Member$J1" />
+      <node id="1393584806738547883" at="79,0,80,0" concept="9" trace="TraceableConcept$L" />
+      <node id="1393584806738547883" at="83,0,84,0" concept="9" trace="reversibilityRequired$Zgdy" />
+      <node id="1393584806738547883" at="84,0,85,0" concept="9" trace="variableName$6uCq" />
+      <node id="1393584806738547883" at="85,0,86,0" concept="9" trace="isForward$pAg5" />
+      <node id="1393584806738547883" at="86,0,87,0" concept="9" trace="name$MnvL" />
+      <node id="1393584806738547883" at="90,0,91,0" concept="9" trace="supportVariable$WrxR" />
+      <node id="1393584806738547883" at="91,0,92,0" concept="9" trace="type$sXU3" />
+      <node id="1393584806738547883" at="92,0,93,0" concept="9" trace="collection$icQi" />
+      <node id="1393584806738547883" at="93,0,94,0" concept="9" trace="item$jK4r" />
+      <node id="1393584806738547883" at="94,0,95,0" concept="9" trace="baseType$zMGV" />
+      <node id="1393584806738547883" at="95,0,96,0" concept="9" trace="struct$WCsg" />
+      <node id="1393584806738547883" at="96,0,97,0" concept="9" trace="members$C59R" />
+      <node id="5342445163838880684" at="55,12,57,7" concept="0" />
+      <node id="1393584806738547883" at="68,5,71,5" concept="3" />
+      <node id="754177671519275197" at="31,0,36,7" concept="3" />
+      <node id="5342445163838880649" at="52,29,57,7" concept="3" />
+      <node id="3415911555229007949" at="46,10,68,5" concept="0" />
+      <node id="3415911555229002209" at="29,0,68,5" concept="3" />
+      <node id="1393584806738547883" at="23,0,73,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <scope id="5342445163838880650" at="53,212,54,533" />
+      <scope id="5342445163838880685" at="55,14,56,438" />
+      <scope id="1393584806738547883" at="69,30,70,181" />
+      <scope id="754177671519275199" at="32,34,35,22" />
+      <scope id="3415911555229002211" at="30,86,45,20" />
+      <scope id="3415911555229007950" at="46,12,67,20">
         <var name="firstMemberName" id="5342445163838880647" />
       </scope>
-      <scope id="1393584806738547883" at="24,54,66,5">
+      <scope id="1393584806738547883" at="24,54,71,5">
+        <var name="reversibilityRequired" id="754177671518671775" />
         <var name="tgs" id="1393584806738547883" />
       </scope>
-      <scope id="1393584806738547883" at="23,0,68,0">
+      <scope id="1393584806738547883" at="23,0,73,0">
         <var name="ctx" id="1393584806738547883" />
       </scope>
-      <unit id="1393584806738547883" at="69,0,74,0" name="Collections.textGen.RemoveFromCollection_TextGen$PROPS" />
-      <unit id="1393584806738547883" at="85,0,91,0" name="Collections.textGen.RemoveFromCollection_TextGen$CONCEPTS" />
-      <unit id="1393584806738547883" at="75,0,84,0" name="Collections.textGen.RemoveFromCollection_TextGen$LINKS" />
-      <unit id="1393584806738547883" at="22,0,92,0" name="Collections.textGen.RemoveFromCollection_TextGen" />
+      <unit id="1393584806738547883" at="82,0,88,0" name="Collections.textGen.RemoveFromCollection_TextGen$PROPS" />
+      <unit id="1393584806738547883" at="74,0,81,0" name="Collections.textGen.RemoveFromCollection_TextGen$CONCEPTS" />
+      <unit id="1393584806738547883" at="89,0,98,0" name="Collections.textGen.RemoveFromCollection_TextGen$LINKS" />
+      <unit id="1393584806738547883" at="22,0,99,0" name="Collections.textGen.RemoveFromCollection_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="1393584806738547883" at="34,54,35,50" concept="6" />
@@ -407,7 +415,7 @@
       <node id="706497091509712198" at="139,0,140,0" concept="9" trace="variableName$xecS" />
       <node id="706497091509712198" at="140,0,141,0" concept="9" trace="isForward$pAg5" />
       <node id="706497091509712198" at="144,0,145,0" concept="9" trace="collection$nEF" />
-      <node id="706497091509712198" at="145,0,146,0" concept="9" trace="body$6qqU" />
+      <node id="706497091509712198" at="145,0,146,0" concept="9" trace="body$c0eI" />
       <node id="706497091509712198" at="146,0,147,0" concept="9" trace="revStatements$IdM8" />
       <node id="706497091509712198" at="126,0,129,5" concept="3" />
       <node id="7641769780003816907" at="45,46,50,7" concept="2" />
@@ -446,69 +454,76 @@
     <file name="AddToCollection_TextGen.java">
       <node id="706497091509945467" at="24,54,25,55" concept="5" />
       <node id="706497091509945467" at="25,55,26,29" concept="1" />
-      <node id="8620506347820048071" at="26,29,27,0" concept="8" />
-      <node id="8017251528225607136" at="28,86,29,302" concept="1" />
-      <node id="5342445163838272595" at="29,302,30,0" concept="8" />
-      <node id="5342445163838274585" at="30,0,31,29" concept="5" />
-      <node id="5342445163838284621" at="32,212,33,533" concept="1" />
-      <node id="5342445163838371231" at="34,14,35,438" concept="1" />
-      <node id="5342445163838272599" at="36,7,37,0" concept="8" />
-      <node id="706497091509951675" at="37,0,38,19" concept="1" />
-      <node id="706497091509951675" at="38,19,39,33" concept="1" />
-      <node id="706497091509951887" at="39,33,40,94" concept="1" />
-      <node id="706497091509951986" at="40,94,41,23" concept="1" />
-      <node id="5342445163837665141" at="41,23,42,34" concept="1" />
-      <node id="5342445163837664509" at="42,34,43,23" concept="1" />
-      <node id="706497091509952060" at="43,23,44,96" concept="1" />
-      <node id="706497091509956607" at="44,96,45,23" concept="1" />
-      <node id="706497091509957406" at="45,23,46,20" concept="1" />
-      <node id="8017251528225624520" at="47,12,48,303" concept="1" />
-      <node id="6646887330773723503" at="48,303,49,19" concept="1" />
-      <node id="6646887330773723503" at="49,19,50,44" concept="1" />
-      <node id="6646887330773723504" at="50,44,51,94" concept="1" />
-      <node id="8017251528225647098" at="51,94,52,23" concept="1" />
-      <node id="8017251528225647288" at="52,23,53,96" concept="1" />
-      <node id="8017251528230428341" at="53,96,54,23" concept="1" />
-      <node id="6646887330773723516" at="54,23,55,20" concept="1" />
-      <node id="706497091509945467" at="57,30,58,181" concept="1" />
-      <node id="706497091509945467" at="63,0,64,0" concept="9" trace="variableToSaveName$udlR" />
-      <node id="706497091509945467" at="64,0,65,0" concept="9" trace="name$MnvL" />
-      <node id="706497091509945467" at="65,0,66,0" concept="9" trace="variableName$6uCq" />
-      <node id="706497091509945467" at="66,0,67,0" concept="9" trace="isForward$pAg5" />
-      <node id="706497091509945467" at="70,0,71,0" concept="9" trace="supportVariable$WrxR" />
-      <node id="706497091509945467" at="71,0,72,0" concept="9" trace="type$sXU3" />
-      <node id="706497091509945467" at="72,0,73,0" concept="9" trace="item$jK4r" />
-      <node id="706497091509945467" at="73,0,74,0" concept="9" trace="baseType$zMGV" />
-      <node id="706497091509945467" at="74,0,75,0" concept="9" trace="struct$WCsg" />
-      <node id="706497091509945467" at="75,0,76,0" concept="9" trace="members$C59R" />
-      <node id="706497091509945467" at="76,0,77,0" concept="9" trace="collection$icQi" />
-      <node id="706497091509945467" at="80,0,81,0" concept="9" trace="PointerType$HX" />
-      <node id="706497091509945467" at="81,0,82,0" concept="9" trace="StructType$B3" />
-      <node id="706497091509945467" at="82,0,83,0" concept="9" trace="Member$J1" />
-      <node id="706497091509945467" at="83,0,84,0" concept="9" trace="TraceableConcept$L" />
-      <node id="5342445163838370924" at="34,12,36,7" concept="0" />
-      <node id="706497091509945467" at="56,5,59,5" concept="3" />
-      <node id="5342445163838275402" at="31,29,36,7" concept="3" />
-      <node id="3415911555228998958" at="47,10,56,5" concept="0" />
-      <node id="3415911555228993432" at="27,0,56,5" concept="3" />
-      <node id="706497091509945467" at="23,0,61,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
-      <scope id="5342445163838275404" at="32,212,33,533" />
-      <scope id="5342445163838370925" at="34,14,35,438" />
-      <scope id="706497091509945467" at="57,30,58,181" />
-      <scope id="3415911555228998959" at="47,12,55,20" />
-      <scope id="3415911555228993434" at="28,86,46,20">
+      <node id="754177671515100925" at="26,29,27,0" concept="8" />
+      <node id="754177671515167172" at="27,0,28,202" concept="5" />
+      <node id="754177671515101488" at="28,202,29,0" concept="8" />
+      <node id="8017251528225607136" at="31,34,32,304" concept="1" />
+      <node id="5342445163838272595" at="33,7,34,0" concept="8" />
+      <node id="5342445163838274585" at="34,0,35,29" concept="5" />
+      <node id="5342445163838284621" at="36,212,37,533" concept="1" />
+      <node id="5342445163838371231" at="38,14,39,438" concept="1" />
+      <node id="5342445163838272599" at="40,7,41,0" concept="8" />
+      <node id="706497091509951675" at="41,0,42,19" concept="1" />
+      <node id="706497091509951675" at="42,19,43,33" concept="1" />
+      <node id="706497091509951887" at="43,33,44,94" concept="1" />
+      <node id="706497091509951986" at="44,94,45,23" concept="1" />
+      <node id="5342445163837665141" at="45,23,46,34" concept="1" />
+      <node id="5342445163837664509" at="46,34,47,23" concept="1" />
+      <node id="706497091509952060" at="47,23,48,96" concept="1" />
+      <node id="706497091509956607" at="48,96,49,23" concept="1" />
+      <node id="706497091509957406" at="49,23,50,20" concept="1" />
+      <node id="8017251528225624520" at="51,12,52,303" concept="1" />
+      <node id="6646887330773723503" at="52,303,53,19" concept="1" />
+      <node id="6646887330773723503" at="53,19,54,44" concept="1" />
+      <node id="6646887330773723504" at="54,44,55,94" concept="1" />
+      <node id="8017251528225647098" at="55,94,56,23" concept="1" />
+      <node id="8017251528225647288" at="56,23,57,96" concept="1" />
+      <node id="8017251528230428341" at="57,96,58,23" concept="1" />
+      <node id="6646887330773723516" at="58,23,59,20" concept="1" />
+      <node id="706497091509945467" at="61,30,62,181" concept="1" />
+      <node id="706497091509945467" at="67,0,68,0" concept="9" trace="ReversibleFunction$IL" />
+      <node id="706497091509945467" at="68,0,69,0" concept="9" trace="PointerType$HX" />
+      <node id="706497091509945467" at="69,0,70,0" concept="9" trace="StructType$B3" />
+      <node id="706497091509945467" at="70,0,71,0" concept="9" trace="Member$J1" />
+      <node id="706497091509945467" at="71,0,72,0" concept="9" trace="TraceableConcept$L" />
+      <node id="706497091509945467" at="75,0,76,0" concept="9" trace="reversibilityRequired$Zgdy" />
+      <node id="706497091509945467" at="76,0,77,0" concept="9" trace="variableToSaveName$udlR" />
+      <node id="706497091509945467" at="77,0,78,0" concept="9" trace="name$MnvL" />
+      <node id="706497091509945467" at="78,0,79,0" concept="9" trace="variableName$6uCq" />
+      <node id="706497091509945467" at="79,0,80,0" concept="9" trace="isForward$pAg5" />
+      <node id="706497091509945467" at="83,0,84,0" concept="9" trace="supportVariable$WrxR" />
+      <node id="706497091509945467" at="84,0,85,0" concept="9" trace="type$sXU3" />
+      <node id="706497091509945467" at="85,0,86,0" concept="9" trace="item$jK4r" />
+      <node id="706497091509945467" at="86,0,87,0" concept="9" trace="baseType$zMGV" />
+      <node id="706497091509945467" at="87,0,88,0" concept="9" trace="struct$WCsg" />
+      <node id="706497091509945467" at="88,0,89,0" concept="9" trace="members$C59R" />
+      <node id="706497091509945467" at="89,0,90,0" concept="9" trace="collection$icQi" />
+      <node id="5342445163838370924" at="38,12,40,7" concept="0" />
+      <node id="754177671516562947" at="30,86,33,7" concept="3" />
+      <node id="706497091509945467" at="60,5,63,5" concept="3" />
+      <node id="5342445163838275402" at="35,29,40,7" concept="3" />
+      <node id="3415911555228998958" at="51,10,60,5" concept="0" />
+      <node id="3415911555228993432" at="29,0,60,5" concept="3" />
+      <node id="706497091509945467" at="23,0,65,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <scope id="754177671516562949" at="31,34,32,304" />
+      <scope id="5342445163838275404" at="36,212,37,533" />
+      <scope id="5342445163838370925" at="38,14,39,438" />
+      <scope id="706497091509945467" at="61,30,62,181" />
+      <scope id="3415911555228998959" at="51,12,59,20" />
+      <scope id="3415911555228993434" at="30,86,50,20">
         <var name="firstMemberName" id="5342445163838274588" />
       </scope>
-      <scope id="706497091509945467" at="24,54,59,5">
+      <scope id="706497091509945467" at="24,54,63,5">
+        <var name="reversibilityRequired" id="754177671515167175" />
         <var name="tgs" id="706497091509945467" />
       </scope>
-      <scope id="706497091509945467" at="23,0,61,0">
+      <scope id="706497091509945467" at="23,0,65,0">
         <var name="ctx" id="706497091509945467" />
       </scope>
-      <unit id="706497091509945467" at="62,0,68,0" name="Collections.textGen.AddToCollection_TextGen$PROPS" />
-      <unit id="706497091509945467" at="79,0,85,0" name="Collections.textGen.AddToCollection_TextGen$CONCEPTS" />
-      <unit id="706497091509945467" at="69,0,78,0" name="Collections.textGen.AddToCollection_TextGen$LINKS" />
-      <unit id="706497091509945467" at="22,0,86,0" name="Collections.textGen.AddToCollection_TextGen" />
+      <unit id="706497091509945467" at="66,0,73,0" name="Collections.textGen.AddToCollection_TextGen$CONCEPTS" />
+      <unit id="706497091509945467" at="74,0,81,0" name="Collections.textGen.AddToCollection_TextGen$PROPS" />
+      <unit id="706497091509945467" at="82,0,91,0" name="Collections.textGen.AddToCollection_TextGen$LINKS" />
+      <unit id="706497091509945467" at="22,0,92,0" name="Collections.textGen.AddToCollection_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="706497091509945467" at="22,49,23,45" concept="6" />

@@ -51,10 +51,10 @@ public class ReversibleFunctionCall_TextGen extends TextGenDescriptorBase {
           }
         }
         if (requiresReversibility && SNodeOperations.isInstanceOf(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.function$EyYZ), CONCEPTS.ReversibleFunction$IL)) {
-          if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleFunction$IL, false, false) != null) && (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleEventHandler$Ov, false, false) == null) && (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.Prologue$Vw, false, false) == null)) {
+          if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleFunction$IL, false, false) != null) && (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleEventHandler$Ov, false, false) == null) && (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.Prologue$Vw, false, false) == null) && (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.IFixedHandler$l1, false, false) == null)) {
             tgs.append(", saveState");
           } else {
-            if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleEventHandler$Ov, false, false) != null) && SPropertyOperations.getString(SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleEventHandler$Ov, false, false), PROPS.eventName$rI8o).contains("INIT")) {
+            if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.IFixedHandler$l1, false, false) != null)) {
               tgs.append(", false");
             } else {
               tgs.append(", true");
@@ -83,7 +83,6 @@ public class ReversibleFunctionCall_TextGen extends TextGenDescriptorBase {
         }
       }
 
-      // if the arguments of the called function's reverse have annotations, restore the saved values from the stack and use them as actual arguments
       {
         final SNode prot = SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.function$EyYZ);
         if (SNodeOperations.isInstanceOf(prot, CONCEPTS.FunctionProt$qt)) {
@@ -96,6 +95,7 @@ public class ReversibleFunctionCall_TextGen extends TextGenDescriptorBase {
           tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(SNodeOperations.getParent(prot), CONCEPTS.ExternalFunctionPrototype$V4), LINKS.reversePrototype$Ibmx), PROPS.name$MnvL));
           tgs.append("(");
 
+          // if the arguments of the called function's reverse have annotations, restore the saved values from the stack and use them as actual arguments
           // annotated arguments are retrieved from the stack
           for (SNode arg : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(SNodeOperations.cast(SNodeOperations.getParent(prot), CONCEPTS.ExternalFunctionPrototype$V4), LINKS.reversePrototype$Ibmx), LINKS.args$3Hkf))) {
             if ((SLinkOperations.getTarget(arg, LINKS.annotation$cUxw) != null) && SPropertyOperations.getEnum(SLinkOperations.getTarget(arg, LINKS.annotation$cUxw), PROPS.type$BpIX) == SEnumOperations.getMember(MetaAdapterFactory.getEnumeration(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d632f19L, "DESL.structure.ArgumentAnnotationType"), 0x323baccc1d672407L, "FORWARD_ARG")) {
@@ -146,9 +146,10 @@ public class ReversibleFunctionCall_TextGen extends TextGenDescriptorBase {
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept RossM2M$aQ = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7dd219cad75cd6eeL, "DESL.structure.RossM2M");
-    /*package*/ static final SConcept Prologue$Vw = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L, "DESL.structure.Prologue");
+    /*package*/ static final SInterfaceConcept IFixedHandler$l1 = MetaAdapterFactory.getInterfaceConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L, "DESL.structure.IFixedHandler");
     /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");
     /*package*/ static final SConcept ReversibleEventHandler$Ov = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2dc3a690836fd0d0L, "DESL.structure.ReversibleEventHandler");
+    /*package*/ static final SConcept Prologue$Vw = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L, "DESL.structure.Prologue");
     /*package*/ static final SInterfaceConcept IDestructiveOperation$SP = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
     /*package*/ static final SConcept Argument$9m = MetaAdapterFactory.getConcept(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x6d872ef9245a20d7L, "com.mbeddr.core.modules.structure.Argument");
     /*package*/ static final SConcept FunctionProt$qt = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L, "DESL.structure.FunctionProt");
@@ -169,7 +170,6 @@ public class ReversibleFunctionCall_TextGen extends TextGenDescriptorBase {
 
   private static final class PROPS {
     /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
-    /*package*/ static final SProperty eventName$rI8o = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x549487e5d88a4291L, 0x113f0963d355264aL, "eventName");
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty isReversible$Q46w = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228cL, 0x118621707fbc295cL, "isReversible");
     /*package*/ static final SProperty type$BpIX = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d584d8bL, 0x323baccc1d6c162fL, "type");

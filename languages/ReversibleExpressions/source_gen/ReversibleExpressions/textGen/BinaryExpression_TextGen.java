@@ -26,7 +26,7 @@ public class BinaryExpression_TextGen extends TextGenDescriptorBase {
     boolean skipReverse = SNodeOperations.isInstanceOf(ctx.getPrimaryInput(), CONCEPTS.IDestructiveOperation$SP) && !(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.disableStateSaving$rNjh)) || SNodeOperations.isInstanceOf(ctx.getPrimaryInput(), CONCEPTS.IPersistentWrite$Ac) && SPropertyOperations.getBoolean(SNodeOperations.cast(ctx.getPrimaryInput(), CONCEPTS.IPersistentWrite$Ac), PROPS.saveOldValue$BelL);
 
     // if the binary expression is a Div-, Minus-, Multi- or PlusExpression, reversibility is only needed if this expression is the statement, while not if the expression is used to evaluate something within another expression
-    boolean reversibilityNotNeeded = (SNodeOperations.isInstanceOf(ctx.getPrimaryInput(), CONCEPTS.IBinArithmetic$8B) && !(SNodeOperations.hasRole(ctx.getPrimaryInput(), LINKS.expr$YTeC))) && !(SNodeOperations.hasRole(ctx.getPrimaryInput(), LINKS.content$L7Vn) || (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleMacro$EH, false, false) != null));
+    boolean reversibilityNotNeeded = ((SNodeOperations.isInstanceOf(ctx.getPrimaryInput(), CONCEPTS.IBinArithmetic$8B) && !(SNodeOperations.hasRole(ctx.getPrimaryInput(), LINKS.expr$YTeC))) && !(SNodeOperations.hasRole(ctx.getPrimaryInput(), LINKS.content$L7Vn) || (SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleMacro$EH, false, false) != null))) || !(SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleFunction$IL, true, false), PROPS.reversibilityRequired$Zgdy));
 
     if (skipReverse && !(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5))) {
       return;
@@ -69,6 +69,7 @@ public class BinaryExpression_TextGen extends TextGenDescriptorBase {
   private static final class CONCEPTS {
     /*package*/ static final SInterfaceConcept IDestructiveOperation$SP = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
     /*package*/ static final SInterfaceConcept IPersistentWrite$Ac = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, "ReversibleExpressions.structure.IPersistentWrite");
+    /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");
     /*package*/ static final SInterfaceConcept IBinArithmetic$8B = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x72751670f350a6b0L, "ReversibleExpressions.structure.IBinArithmetic");
     /*package*/ static final SConcept ReversibleMacro$EH = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145008fL, "ReversibleFunctions.structure.ReversibleMacro");
     /*package*/ static final SInterfaceConcept TraceableConcept$L = MetaAdapterFactory.getInterfaceConcept(0x9ded098bad6a4657L, 0xbfd948636cfe8bc3L, 0x465516cf87c705a3L, "jetbrains.mps.lang.traceable.structure.TraceableConcept");
@@ -77,6 +78,7 @@ public class BinaryExpression_TextGen extends TextGenDescriptorBase {
   private static final class PROPS {
     /*package*/ static final SProperty disableStateSaving$rNjh = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L, 0x3bc958288c005be7L, "disableStateSaving");
     /*package*/ static final SProperty saveOldValue$BelL = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, 0x4a00ae0741679a31L, "saveOldValue");
+    /*package*/ static final SProperty reversibilityRequired$Zgdy = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, 0x56ee1731ff5a6482L, "reversibilityRequired");
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
   }
 

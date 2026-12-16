@@ -93,6 +93,8 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
         return new ReversibleStatement_TextGen();
       case LanguageConceptSwitch.ReversibleStatementList:
         return new ReversibleStatementList_TextGen();
+      case LanguageConceptSwitch.StateSavingStatement:
+        return new StateSavingStatement_TextGen();
       case LanguageConceptSwitch.SwitchCase:
         return new SwitchCase_TextGen();
       case LanguageConceptSwitch.SwitchDefault:
