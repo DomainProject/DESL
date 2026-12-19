@@ -86,7 +86,9 @@ public class IfStatement_TextGen extends TextGenDescriptorBase {
 
       ReversibleStatementListUtils.statements(ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.thenPart$JklD), LINKS.revStatements$IdM8)).where((it) -> !(SNodeOperations.isInstanceOf(it, CONCEPTS.IInterruptExecution$f5))).toList(), SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5), ctx);
 
-      ReversibleStatementListUtils.statementListTail(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5), SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.thenPart$JklD), ctx);
+      if ((interruptingStmt == null)) {
+        ReversibleStatementListUtils.statementListTail(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5), SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.thenPart$JklD), ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.thenPart$JklD), LINKS.revStatements$IdM8)).count(), ctx);
+      }
 
       // save branch choice in support variable
       tgs.indent();

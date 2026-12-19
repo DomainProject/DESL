@@ -7,23 +7,32 @@ import jetbrains.mps.lang.typesystem.runtime.NonTypesystemRule_Runtime;
 import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.typesystem.inference.TypeCheckingContext;
 import jetbrains.mps.lang.typesystem.runtime.IsApplicableStatus;
-import jetbrains.mps.typechecking.TypecheckingFacade;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
-import com.mbeddr.core.expressions.behavior.Expression__BehaviorDescriptor;
-import java.math.BigInteger;
+import ReversibleExpressions.behavior.TypeHelper;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.errors.messageTargets.MessageTarget;
 import jetbrains.mps.errors.messageTargets.NodeMessageTarget;
 import jetbrains.mps.errors.IErrorReporter;
+import jetbrains.mps.typechecking.TypecheckingFacade;
+import com.mbeddr.core.expressions.behavior.Expression__BehaviorDescriptor;
+import java.math.BigInteger;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import org.jetbrains.mps.openapi.language.SConcept;
 
 public class check_ArrayAccessExpression_NonTypesystemRule extends AbstractNonTypesystemRule_Runtime implements NonTypesystemRule_Runtime {
   public check_ArrayAccessExpression_NonTypesystemRule() {
   }
   public void applyRule(final SNode aae, final TypeCheckingContext typeCheckingContext, IsApplicableStatus status) {
+    if (!(SNodeOperations.isInstanceOf(TypeHelper.stripReference(SLinkOperations.getTarget(aae, LINKS.expression$HKAI)), CONCEPTS.IAssignmentLeftValue$l1))) {
+      {
+        final MessageTarget errorTarget = new NodeMessageTarget();
+        IErrorReporter _reporter_2309309498 = typeCheckingContext.reportTypeError(SLinkOperations.getTarget(aae, LINKS.expression$HKAI), "Invalid array expression", "r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)", "2165297440463773075", null, errorTarget);
+      }
+    }
+
     SNode arrayType = TypecheckingFacade.getFromContext().getTypeOf(SLinkOperations.getTarget(aae, LINKS.expression$HKAI));
     if (SNodeOperations.isInstanceOf(arrayType, CONCEPTS.ArrayType$WW)) {
       if ((boolean) Expression__BehaviorDescriptor.isStaticallyEvaluatable_id3ilck8Kr3zN.invoke(SLinkOperations.getTarget(SNodeOperations.cast(arrayType, CONCEPTS.ArrayType$WW), LINKS.sizeExpr$S0Eu)) && (boolean) Expression__BehaviorDescriptor.isStaticallyEvaluatable_id3ilck8Kr3zN.invoke(SLinkOperations.getTarget(aae, LINKS.indexExpr$M5fL))) {
@@ -71,6 +80,7 @@ public class check_ArrayAccessExpression_NonTypesystemRule extends AbstractNonTy
   }
 
   private static final class CONCEPTS {
+    /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
     /*package*/ static final SConcept ArrayType$WW = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, "com.mbeddr.core.pointers.structure.ArrayType");
     /*package*/ static final SConcept PointerType$HX = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType");
     /*package*/ static final SConcept VoidType$GT = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x6d872ef9245a0d19L, "com.mbeddr.core.expressions.structure.VoidType");

@@ -31,6 +31,8 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
         return new ClassDefinition_TextGen();
       case LanguageConceptSwitch.CreateArray:
         return new CreateArray_TextGen();
+      case LanguageConceptSwitch.CustomTypeReference:
+        return new CustomTypeReference_TextGen();
       case LanguageConceptSwitch.DocsEntry:
         return new DocsEntry_TextGen();
       case LanguageConceptSwitch.DocsM2M:

@@ -13,9 +13,10 @@ import org.jetbrains.mps.openapi.model.SNode;
 import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
+import jetbrains.mps.baseLanguage.logging.rt.LogContext;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import ReversibleExpressions.behavior.IAssignmentLeftValue__BehaviorDescriptor;
 import jetbrains.mps.baseLanguage.closures.runtime.Wrappers;
@@ -26,8 +27,8 @@ import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SProperty;
-import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
 
@@ -50,10 +51,17 @@ public final class ReversibleFunction__BehaviorDescriptor extends BaseBHDescript
   }
 
   /*package*/ static void propagateReversibility_id5U1XgQ$bWsf(@NotNull SNode __thisNode__) {
+
+    LogContext.with(ReversibleFunction__BehaviorDescriptor.class, null, null, null).info("Propagating reversibility for function " + SPropertyOperations.getString(__thisNode__, PROPS.name$MnvL));
+
     for (SNode rev : ListSequence.fromList(SNodeOperations.getNodeDescendants(__thisNode__, CONCEPTS.IReversible$$B, false, new SAbstractConcept[]{}))) {
 
       if ((SNodeOperations.getNodeAncestor(rev, CONCEPTS.ReversibleFunctionCall$TO, false, false) != null)) {
-        SPropertyOperations.assign(rev, PROPS.isForward$pAg5, true);
+        if (SNodeOperations.isInstanceOf(rev, CONCEPTS.IRNGCall$1j)) {
+          SPropertyOperations.assign(rev, PROPS.isForward$pAg5, SPropertyOperations.getBoolean(__thisNode__, PROPS.isForward$pAg5));
+        } else {
+          SPropertyOperations.assign(rev, PROPS.isForward$pAg5, true);
+        }
         continue;
       }
 
@@ -259,11 +267,12 @@ public final class ReversibleFunction__BehaviorDescriptor extends BaseBHDescript
   }
 
   private static final class PROPS {
-    /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
+    /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
   }
 
   private static final class CONCEPTS {
+    /*package*/ static final SInterfaceConcept IRNGCall$1j = MetaAdapterFactory.getInterfaceConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x263a24c3a7a97014L, "DESL.structure.IRNGCall");
     /*package*/ static final SConcept ReversibleFunctionCall$TO = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x2e6ecb766f1587b4L, "ReversibleExpressions.structure.ReversibleFunctionCall");
     /*package*/ static final SConcept ForStatement$Bb = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a40186e676L, "ReversibleStatements.structure.ForStatement");
     /*package*/ static final SInterfaceConcept IReversible$$B = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, "ReversibleStatements.structure.IReversible");

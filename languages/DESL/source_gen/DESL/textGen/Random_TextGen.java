@@ -29,13 +29,10 @@ public class Random_TextGen extends TextGenDescriptorBase {
       tgs.append("Random()");
     } else if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.RossM2M$aQ, false, false) != null) || SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleFunction$IL, false, false), PROPS.reversibilityRequired$Zgdy)) {
       if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5)) {
-        tgs.append("tw_rand_unif(");
+        tgs.append("rng_unif(content, ");
         tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.ctx$bQr0));
         tgs.append(")");
       } else {
-        tgs.append("tw_rand_reverse_unif(");
-        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.ctx$bQr0));
-        tgs.append(")");
       }
     } else if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.RootSimGPUM2M$GC, false, false) != null)) {
       tgs.append("random(");

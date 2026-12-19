@@ -197,6 +197,12 @@ public class ReversibleSendEvent_TextGen extends TextGenDescriptorBase {
         }
         tgs.newLine();
 
+        // initialize the rng calls counter
+        tgs.indent();
+        tgs.append(payloadName);
+        tgs.append("->rng_calls = 0;");
+        tgs.newLine();
+
         tgs.indent();
         tgs.append(payloadName);
         tgs.append("->doubleStack = ");

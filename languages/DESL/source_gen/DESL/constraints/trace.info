@@ -14,7 +14,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
   <root>
     <file name="ConstraintsAspectDescriptor.java">
-      <unit at="15,0,70,0" name="DESL.constraints.ConstraintsAspectDescriptor" />
+      <unit at="15,0,74,0" name="DESL.constraints.ConstraintsAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/1242722346542122427">
@@ -229,6 +229,49 @@
       <unit id="3471844367041254621" at="45,0,50,0" name="DESL.constraints.FunctionDocs_Constraints$LINKS" />
       <unit id="3471844367041254622" at="25,0,40,0" name="DESL.constraints.FunctionDocs_Constraints$RD1" />
       <unit id="3471844367041254621" at="19,0,56,0" name="DESL.constraints.FunctionDocs_Constraints" />
+    </file>
+  </root>
+  <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/3499856539183804621">
+    <file name="ExternalTypeDefinition_Constraints.java">
+      <node id="3499856539183804621" at="19,96,20,59" concept="11" />
+      <node id="3499856539199065351" at="20,59,21,30" concept="2" />
+      <node id="3499856539199065351" at="25,53,26,60" concept="11" />
+      <node id="3499856539199065351" at="29,68,30,82" concept="2" />
+      <node id="3499856539199608491" at="33,77,34,220" concept="2" />
+      <node id="3499856539200155915" at="35,7,36,121" concept="2" />
+      <node id="3499856539199131577" at="36,121,37,71" concept="2" />
+      <node id="3499856539183804621" at="42,0,43,0" concept="9" trace="ExternalTypeDefinition$Oi" />
+      <node id="3499856539183804621" at="46,0,47,0" concept="9" trace="name$MnvL" />
+      <node id="3499856539183804621" at="50,0,51,0" concept="9" trace="customType$vLaG" />
+      <node id="3499856539199065351" at="25,0,28,0" concept="1" trace="Name_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="3499856539199882291" at="32,82,35,7" concept="3" />
+      <node id="3499856539183804621" at="19,0,23,0" concept="1" trace="ExternalTypeDefinition_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <node id="3499856539199065351" at="28,0,32,0" concept="4" trace="setPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;)V" />
+      <node id="3499856539199065351" at="32,0,39,0" concept="10" trace="staticSetPropertyValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)V" />
+      <scope id="3499856539199065351" at="25,53,26,60" />
+      <scope id="3499856539199065351" at="29,68,30,82" />
+      <scope id="3499856539199882293" at="33,77,34,220" />
+      <scope id="3499856539183804621" at="19,96,21,30" />
+      <scope id="3499856539199065351" at="25,0,28,0">
+        <var name="container" id="3499856539199065351" />
+      </scope>
+      <scope id="3499856539183804621" at="19,0,23,0">
+        <var name="initContext" id="3499856539183804621" />
+      </scope>
+      <scope id="3499856539199065351" at="28,0,32,0">
+        <var name="node" id="3499856539199065351" />
+        <var name="propertyValue" id="3499856539199065351" />
+      </scope>
+      <scope id="3499856539199131209" at="32,82,37,71" />
+      <scope id="3499856539199065351" at="32,0,39,0">
+        <var name="node" id="3499856539199065351" />
+        <var name="propertyValue" id="3499856539199065351" />
+      </scope>
+      <unit id="3499856539183804621" at="41,0,44,0" name="DESL.constraints.ExternalTypeDefinition_Constraints$CONCEPTS" />
+      <unit id="3499856539183804621" at="45,0,48,0" name="DESL.constraints.ExternalTypeDefinition_Constraints$PROPS" />
+      <unit id="3499856539183804621" at="49,0,52,0" name="DESL.constraints.ExternalTypeDefinition_Constraints$LINKS" />
+      <unit id="3499856539199065351" at="24,0,40,0" name="DESL.constraints.ExternalTypeDefinition_Constraints$Name_PD" />
+      <unit id="3499856539183804621" at="18,0,53,0" name="DESL.constraints.ExternalTypeDefinition_Constraints" />
     </file>
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/3616715704758546630">
@@ -533,6 +576,47 @@
       <unit id="6343394003426729574" at="52,0,55,0" name="DESL.constraints.ExternalStructDefinition_Constraints$LINKS" />
       <unit id="6343394003426729575" at="24,0,43,0" name="DESL.constraints.ExternalStructDefinition_Constraints$Name_PD" />
       <unit id="6343394003426729574" at="18,0,56,0" name="DESL.constraints.ExternalStructDefinition_Constraints" />
+    </file>
+  </root>
+  <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/6869001033459871997">
+    <file name="ABMInitSimulation_Constraints.java">
+      <node id="6869001033459871997" at="25,91,26,54" concept="11" />
+      <node id="6869001033459937854" at="26,54,27,26" concept="2" />
+      <node id="6869001033459937854" at="31,54,32,54" concept="11" />
+      <node id="6869001033459937854" at="39,61,40,117" concept="6" />
+      <node id="6869001033460269318" at="43,78,44,245" concept="6" />
+      <node id="6869001033459871997" at="51,0,52,0" concept="9" trace="ABMInitSimulation$Ul" />
+      <node id="6869001033459871997" at="52,0,53,0" concept="9" trace="DESLModel$DK" />
+      <node id="6869001033459871997" at="53,0,54,0" concept="9" trace="ClassDefinition$NR" />
+      <node id="6869001033459871997" at="57,0,58,0" concept="9" trace="class$AGsL" />
+      <node id="6869001033459871997" at="58,0,59,0" concept="9" trace="classes$SNAM" />
+      <node id="6869001033459937854" at="31,0,34,0" concept="1" trace="RD1#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="6869001033459871997" at="25,0,29,0" concept="1" trace="ABMInitSimulation_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <node id="6869001033459937854" at="38,0,42,0" concept="4" trace="getSearchScopeValidatorNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
+      <node id="6869001033459937854" at="42,0,46,0" concept="4" trace="createScope#(Ljetbrains/mps/smodel/runtime/ReferenceConstraintsContext;)Ljetbrains/mps/scope/Scope;" />
+      <node id="6869001033459937854" at="36,54,46,8" concept="6" />
+      <node id="6869001033459937854" at="34,0,48,0" concept="4" trace="getScopeProvider#()Ljetbrains/mps/smodel/runtime/ReferenceScopeProvider;" />
+      <scope id="6869001033459937854" at="31,54,32,54" />
+      <scope id="6869001033459937854" at="39,61,40,117" />
+      <scope id="6869001033459937854" at="43,78,44,245" />
+      <scope id="6869001033459871997" at="25,91,27,26" />
+      <scope id="6869001033459937854" at="31,0,34,0">
+        <var name="container" id="6869001033459937854" />
+      </scope>
+      <scope id="6869001033459871997" at="25,0,29,0">
+        <var name="initContext" id="6869001033459871997" />
+      </scope>
+      <scope id="6869001033459937854" at="38,0,42,0" />
+      <scope id="6869001033459937854" at="42,0,46,0">
+        <var name="_context" id="6869001033459937854" />
+      </scope>
+      <scope id="6869001033459937854" at="36,54,46,8" />
+      <scope id="6869001033459937854" at="34,0,48,0" />
+      <unit id="6869001033459871997" at="56,0,60,0" name="DESL.constraints.ABMInitSimulation_Constraints$LINKS" />
+      <unit id="6869001033459871997" at="50,0,55,0" name="DESL.constraints.ABMInitSimulation_Constraints$CONCEPTS" />
+      <unit id="6869001033459937854" at="37,17,46,7" name="DESL.constraints.ABMInitSimulation_Constraints$RD1$1" />
+      <unit id="6869001033459937854" at="30,0,49,0" name="DESL.constraints.ABMInitSimulation_Constraints$RD1" />
+      <unit id="6869001033459871997" at="24,0,61,0" name="DESL.constraints.ABMInitSimulation_Constraints" />
     </file>
   </root>
   <root nodeRef="r:048a4be0-4bfd-44e1-a4fe-33b591fb5056(DESL.constraints)/6891799440672776770">

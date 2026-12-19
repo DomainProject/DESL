@@ -16,7 +16,7 @@ import org.jetbrains.mps.openapi.language.SProperty;
 import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 
-public class fixedHandlerFactory {
+public class FixedHandlerFactory {
   public static class NodeFactory_754177671447162053 implements NodeFactory {
     public void setup(SNode newNode, SNode sampleNode, SNode enclosingNode, int index, SModel model) {
       // Create function
@@ -58,7 +58,7 @@ public class fixedHandlerFactory {
 
       // Create "content" argument
       SNode ptr = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType"));
-      SLinkOperations.setTarget(ptr, LINKS.baseType$zMGV, ITypeDeclaration__BehaviorDescriptor.createType_id3o2OLGv7CoR.invoke(SLinkOperations.getTarget(SNodeOperations.cast(SNodeOperations.getParent(enclosingNode), CONCEPTS.DESLModel$DK), LINKS.messageStruct$xVlJ)));
+      SLinkOperations.setTarget(ptr, LINKS.baseType$zMGV, ITypeDeclaration__BehaviorDescriptor.createType_id3o2OLGv7CoR.invoke(SLinkOperations.getTarget(SNodeOperations.getNodeAncestor(enclosingNode, CONCEPTS.DESLModel$DK, true, false), LINKS.messageStruct$xVlJ)));
       SNode content = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x6d872ef9245a20d7L, "com.mbeddr.core.modules.structure.Argument"));
       SPropertyOperations.assign(content, PROPS.name$MnvL, "content");
       SLinkOperations.setTarget(content, LINKS.type$sXU3, ptr);
@@ -68,7 +68,7 @@ public class fixedHandlerFactory {
       SNode data = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x6d872ef9245a20d7L, "com.mbeddr.core.modules.structure.Argument"));
       SPropertyOperations.assign(data, PROPS.name$MnvL, "state");
       SNode statePointer = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x3e0cae5e366d630L, "com.mbeddr.core.pointers.structure.PointerType"));
-      SLinkOperations.setTarget(statePointer, LINKS.baseType$zMGV, ITypeDeclaration__BehaviorDescriptor.createType_id3o2OLGv7CoR.invoke(SLinkOperations.getTarget(SNodeOperations.cast(enclosingNode, CONCEPTS.ClassDefinition$NR), LINKS.stateStruct$NqNO)));
+      SLinkOperations.setTarget(statePointer, LINKS.baseType$zMGV, ITypeDeclaration__BehaviorDescriptor.createType_id3o2OLGv7CoR.invoke(SLinkOperations.getTarget(SNodeOperations.getNodeAncestor(enclosingNode, CONCEPTS.ClassDefinition$NR, true, false), LINKS.stateStruct$NqNO)));
       SLinkOperations.setTarget(data, LINKS.type$sXU3, statePointer);
       ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(newNode, LINKS.function$vQdg), LINKS.arguments$6da0)).addElement(data);
     }

@@ -3787,7 +3787,7 @@
               <node concept="2ShNRf" id="1CCahR6PTat" role="37wK5m">
                 <node concept="3zrR0B" id="1CCahR6PTau" role="2ShVmc">
                   <node concept="3Tqbb2" id="1CCahR6PTav" role="3zrR0E">
-                    <ref role="ehGHo" to="mj1l:7lNBHBNB4PU" resolve="UnsignedIntType" />
+                    <ref role="ehGHo" to="mj1l:7lNBHBNBzyi" resolve="UnsignedInt32tType" />
                   </node>
                 </node>
               </node>
@@ -5193,7 +5193,7 @@
               <node concept="2ShNRf" id="4aG7XNWiA8A" role="37wK5m">
                 <node concept="3zrR0B" id="4aG7XNWiA8B" role="2ShVmc">
                   <node concept="3Tqbb2" id="4aG7XNWiA8C" role="3zrR0E">
-                    <ref role="ehGHo" to="mj1l:7lNBHBNB4PU" resolve="UnsignedIntType" />
+                    <ref role="ehGHo" to="mj1l:7lNBHBNBzyi" resolve="UnsignedInt32tType" />
                   </node>
                 </node>
               </node>

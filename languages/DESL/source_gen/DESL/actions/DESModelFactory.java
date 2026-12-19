@@ -20,6 +20,12 @@ public class DESModelFactory {
       SNode bitmapOpaqueType = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x2fdc4aa2eaa02L, "com.mbeddr.core.udt.structure.OpaqueTypeDecl"));
       SPropertyOperations.assign(bitmapOpaqueType, PROPS.name$MnvL, "bitmap");
       ListSequence.fromList(SLinkOperations.getChildren(newNode, LINKS.opaqueTypes$lHSV)).addElement(bitmapOpaqueType);
+
+      SNode numLPs = SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4ba181fb0880155eL, "DESL.structure.GlobalVarDecl"));
+      SPropertyOperations.assign(numLPs, PROPS.name$MnvL, "num_lps");
+      SLinkOperations.setTarget(numLPs, LINKS.type$sXU3, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39e3898L, "com.mbeddr.core.expressions.structure.UnsignedInt64tType")));
+
+      ListSequence.fromList(SLinkOperations.getChildren(newNode, LINKS.utilsVariables$g9Ta)).addElement(numLPs);
     }
   }
 
@@ -29,5 +35,7 @@ public class DESModelFactory {
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink opaqueTypes$lHSV = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x6f36cc77d0d825c5L, "opaqueTypes");
+    /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
+    /*package*/ static final SContainmentLink utilsVariables$g9Ta = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x9f4c2291d29283dL, "utilsVariables");
   }
 }

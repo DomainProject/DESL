@@ -2188,87 +2188,98 @@
       </scope>
     </file>
     <file name="check_ArrayAccessExpression_NonTypesystemRule.java">
-      <node id="1071471145938677236" at="26,116,27,123" concept="8" />
-      <node id="1071471145938677323" at="29,345,30,222" concept="8" />
-      <node id="1071471145938690067" at="30,222,31,173" concept="8" />
-      <node id="1071471145938690230" at="33,11,34,70" concept="8" />
-      <node id="1071471145938690230" at="34,70,35,327" concept="8" />
-      <node id="104104343985903381" at="38,11,39,70" concept="8" />
-      <node id="104104343985903381" at="39,70,40,293" concept="8" />
-      <node id="3038320686443499736" at="45,7,46,66" concept="8" />
-      <node id="3038320686443499736" at="46,66,47,256" concept="8" />
-      <node id="2204144152559438967" at="50,7,51,66" concept="8" />
-      <node id="2204144152559438967" at="51,66,52,239" concept="8" />
-      <node id="5718859801822689250" at="56,50,57,45" concept="9" />
-      <node id="5718859801822689250" at="59,68,60,102" concept="9" />
-      <node id="5718859801822689250" at="62,30,63,17" concept="9" />
-      <node id="5718859801822689250" at="67,0,68,0" concept="12" trace="expression$HKAI" />
-      <node id="5718859801822689250" at="68,0,69,0" concept="12" trace="sizeExpr$S0Eu" />
-      <node id="5718859801822689250" at="69,0,70,0" concept="12" trace="indexExpr$M5fL" />
-      <node id="5718859801822689250" at="70,0,71,0" concept="12" trace="baseType$zMGV" />
-      <node id="5718859801822689250" at="74,0,75,0" concept="12" trace="ArrayType$WW" />
-      <node id="5718859801822689250" at="75,0,76,0" concept="12" trace="PointerType$HX" />
-      <node id="5718859801822689250" at="76,0,77,0" concept="12" trace="VoidType$GT" />
-      <node id="5718859801822689250" at="77,0,78,0" concept="12" trace="NullType$jz" />
-      <node id="5718859801822689250" at="78,0,79,0" concept="12" trace="ArrayAccessExpression$xX" />
-      <node id="5718859801822689250" at="24,0,26,0" concept="2" trace="check_ArrayAccessExpression_NonTypesystemRule#()V" />
-      <node id="5718859801822689250" at="56,0,59,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="5718859801822689250" at="59,0,62,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="5718859801822689250" at="62,0,65,0" concept="7" trace="overrides#()Z" />
-      <node id="1071471145938690230" at="32,53,36,11" concept="0" />
-      <node id="104104343985903381" at="37,64,41,11" concept="0" />
-      <node id="3038320686443499736" at="44,242,48,7" concept="0" />
-      <node id="2204144152559438967" at="49,79,53,7" concept="0" />
-      <node id="1071471145938690010" at="31,173,42,9" concept="6" />
-      <node id="1071471145938679172" at="28,73,43,7" concept="6" />
-      <node id="1071471145938677149" at="27,123,54,5" concept="6" />
-      <node id="5718859801822689250" at="26,0,56,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
-      <scope id="5718859801822689250" at="24,58,24,58" />
-      <scope id="5718859801822689250" at="56,50,57,45" />
-      <scope id="5718859801822689250" at="59,68,60,102" />
-      <scope id="5718859801822689250" at="62,30,63,17" />
-      <scope id="5718859801822689250" at="24,0,26,0" />
-      <scope id="1071471145938690230" at="33,11,35,327">
+      <node id="2165297440463773075" at="30,7,31,66" concept="8" />
+      <node id="2165297440463773075" at="31,66,32,283" concept="8" />
+      <node id="2165297440458499716" at="34,5,35,0" concept="11" />
+      <node id="1071471145938677236" at="35,0,36,123" concept="8" />
+      <node id="1071471145938677323" at="38,345,39,222" concept="8" />
+      <node id="1071471145938690067" at="39,222,40,173" concept="8" />
+      <node id="1071471145938690230" at="42,11,43,70" concept="8" />
+      <node id="1071471145938690230" at="43,70,44,327" concept="8" />
+      <node id="104104343985903381" at="47,11,48,70" concept="8" />
+      <node id="104104343985903381" at="48,70,49,293" concept="8" />
+      <node id="3038320686443499736" at="54,7,55,66" concept="8" />
+      <node id="3038320686443499736" at="55,66,56,256" concept="8" />
+      <node id="2204144152559438967" at="59,7,60,66" concept="8" />
+      <node id="2204144152559438967" at="60,66,61,239" concept="8" />
+      <node id="5718859801822689250" at="65,50,66,45" concept="9" />
+      <node id="5718859801822689250" at="68,68,69,102" concept="9" />
+      <node id="5718859801822689250" at="71,30,72,17" concept="9" />
+      <node id="5718859801822689250" at="76,0,77,0" concept="12" trace="expression$HKAI" />
+      <node id="5718859801822689250" at="77,0,78,0" concept="12" trace="sizeExpr$S0Eu" />
+      <node id="5718859801822689250" at="78,0,79,0" concept="12" trace="indexExpr$M5fL" />
+      <node id="5718859801822689250" at="79,0,80,0" concept="12" trace="baseType$zMGV" />
+      <node id="5718859801822689250" at="83,0,84,0" concept="12" trace="IAssignmentLeftValue$l1" />
+      <node id="5718859801822689250" at="84,0,85,0" concept="12" trace="ArrayType$WW" />
+      <node id="5718859801822689250" at="85,0,86,0" concept="12" trace="PointerType$HX" />
+      <node id="5718859801822689250" at="86,0,87,0" concept="12" trace="VoidType$GT" />
+      <node id="5718859801822689250" at="87,0,88,0" concept="12" trace="NullType$jz" />
+      <node id="5718859801822689250" at="88,0,89,0" concept="12" trace="ArrayAccessExpression$xX" />
+      <node id="5718859801822689250" at="26,0,28,0" concept="2" trace="check_ArrayAccessExpression_NonTypesystemRule#()V" />
+      <node id="5718859801822689250" at="65,0,68,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="5718859801822689250" at="68,0,71,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="5718859801822689250" at="71,0,74,0" concept="7" trace="overrides#()Z" />
+      <node id="2165297440463773075" at="29,158,33,7" concept="0" />
+      <node id="1071471145938690230" at="41,53,45,11" concept="0" />
+      <node id="104104343985903381" at="46,64,50,11" concept="0" />
+      <node id="3038320686443499736" at="53,242,57,7" concept="0" />
+      <node id="2204144152559438967" at="58,79,62,7" concept="0" />
+      <node id="2165297440457158539" at="28,116,34,5" concept="6" />
+      <node id="1071471145938690010" at="40,173,51,9" concept="6" />
+      <node id="1071471145938679172" at="37,73,52,7" concept="6" />
+      <node id="1071471145938677149" at="36,123,63,5" concept="6" />
+      <node id="5718859801822689250" at="28,0,65,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="5718859801822689250" at="26,58,26,58" />
+      <scope id="5718859801822689250" at="65,50,66,45" />
+      <scope id="5718859801822689250" at="68,68,69,102" />
+      <scope id="5718859801822689250" at="71,30,72,17" />
+      <scope id="5718859801822689250" at="26,0,28,0" />
+      <scope id="2165297440463773075" at="30,7,32,283">
+        <var name="_reporter_2309309498" id="2165297440463773075" />
+        <var name="errorTarget" id="2165297440463773075" />
+      </scope>
+      <scope id="1071471145938690230" at="42,11,44,327">
         <var name="_reporter_2309309498" id="1071471145938690230" />
         <var name="errorTarget" id="1071471145938690230" />
       </scope>
-      <scope id="104104343985903381" at="38,11,40,293">
+      <scope id="104104343985903381" at="47,11,49,293">
         <var name="_reporter_2309309498" id="104104343985903381" />
         <var name="errorTarget" id="104104343985903381" />
       </scope>
-      <scope id="3038320686443499736" at="45,7,47,256">
+      <scope id="3038320686443499736" at="54,7,56,256">
         <var name="_reporter_2309309498" id="3038320686443499736" />
         <var name="errorTarget" id="3038320686443499736" />
       </scope>
-      <scope id="2204144152559438967" at="50,7,52,239">
+      <scope id="2204144152559438967" at="59,7,61,239">
         <var name="_reporter_2309309498" id="2204144152559438967" />
         <var name="errorTarget" id="2204144152559438967" />
       </scope>
-      <scope id="5718859801822689250" at="56,0,59,0" />
-      <scope id="5718859801822689250" at="59,0,62,0">
+      <scope id="5718859801822689250" at="65,0,68,0" />
+      <scope id="5718859801822689250" at="68,0,71,0">
         <var name="argument" id="5718859801822689250" />
       </scope>
-      <scope id="5718859801822689250" at="62,0,65,0" />
-      <scope id="1071471145938690011" at="32,53,36,11" />
-      <scope id="104104343985816879" at="37,64,41,11" />
-      <scope id="3038320686443496708" at="44,242,48,7" />
-      <scope id="2204144152559423687" at="49,79,53,7" />
-      <scope id="1071471145938679173" at="29,345,42,9">
+      <scope id="5718859801822689250" at="71,0,74,0" />
+      <scope id="2165297440457158541" at="29,158,33,7" />
+      <scope id="1071471145938690011" at="41,53,45,11" />
+      <scope id="104104343985816879" at="46,64,50,11" />
+      <scope id="3038320686443496708" at="53,242,57,7" />
+      <scope id="2204144152559423687" at="58,79,62,7" />
+      <scope id="1071471145938679173" at="38,345,51,9">
         <var name="staticIndex" id="1071471145938690068" />
         <var name="staticSize" id="1071471145938677324" />
       </scope>
-      <scope id="1071471145938677151" at="28,73,43,7" />
-      <scope id="5718859801822689251" at="26,116,54,5">
+      <scope id="1071471145938677151" at="37,73,52,7" />
+      <scope id="5718859801822689251" at="28,116,63,5">
         <var name="arrayType" id="1071471145938677237" />
       </scope>
-      <scope id="5718859801822689250" at="26,0,56,0">
+      <scope id="5718859801822689250" at="28,0,65,0">
         <var name="aae" id="5718859801822689250" />
         <var name="status" id="5718859801822689250" />
         <var name="typeCheckingContext" id="5718859801822689250" />
       </scope>
-      <unit id="5718859801822689250" at="66,0,72,0" name="ReversibleExpressions.typesystem.check_ArrayAccessExpression_NonTypesystemRule$LINKS" />
-      <unit id="5718859801822689250" at="73,0,80,0" name="ReversibleExpressions.typesystem.check_ArrayAccessExpression_NonTypesystemRule$CONCEPTS" />
-      <unit id="5718859801822689250" at="23,0,81,0" name="ReversibleExpressions.typesystem.check_ArrayAccessExpression_NonTypesystemRule" />
+      <unit id="5718859801822689250" at="75,0,81,0" name="ReversibleExpressions.typesystem.check_ArrayAccessExpression_NonTypesystemRule$LINKS" />
+      <unit id="5718859801822689250" at="82,0,90,0" name="ReversibleExpressions.typesystem.check_ArrayAccessExpression_NonTypesystemRule$CONCEPTS" />
+      <unit id="5718859801822689250" at="25,0,91,0" name="ReversibleExpressions.typesystem.check_ArrayAccessExpression_NonTypesystemRule" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/5763383285156533462">

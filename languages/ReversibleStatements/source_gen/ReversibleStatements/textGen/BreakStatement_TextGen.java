@@ -34,8 +34,25 @@ public class BreakStatement_TextGen extends TextGenDescriptorBase {
       SNode loop = SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.IReversibleLoop$k1, false, false);
 
       if (!(SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.implicit$7B7_))) {
+
         boolean first = true;
+        SNode child = ctx.getPrimaryInput();
+
         for (SNode a : ListSequence.fromList(SNodeOperations.getNodeAncestors(ctx.getPrimaryInput(), null, false))) {
+          SNode prevChild = child;
+          child = a;
+
+          {
+            final SNode sl = a;
+            if (SNodeOperations.isInstanceOf(sl, CONCEPTS.ReversibleStatementList$qe)) {
+              ReversibleStatementListUtils.statementListTail(true, sl, SNodeOperations.getIndexInParent(prevChild), ctx);
+              if (SNodeOperations.getParent(sl) == loop) {
+                break;
+              }
+              continue;
+            }
+          }
+
           if (a == loop) {
             break;
           }
@@ -90,6 +107,7 @@ public class BreakStatement_TextGen extends TextGenDescriptorBase {
   private static final class CONCEPTS {
     /*package*/ static final SConcept RossM2M$aQ = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7dd219cad75cd6eeL, "DESL.structure.RossM2M");
     /*package*/ static final SInterfaceConcept IReversibleLoop$k1 = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, "ReversibleStatements.structure.IReversibleLoop");
+    /*package*/ static final SConcept ReversibleStatementList$qe = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, "ReversibleStatements.structure.ReversibleStatementList");
     /*package*/ static final SConcept IfStatement$AR = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5718179e5b1bb7d7L, "ReversibleStatements.structure.IfStatement");
     /*package*/ static final SConcept BreakStatement$8H = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x7525a1fdf25d5076L, "ReversibleStatements.structure.BreakStatement");
     /*package*/ static final SInterfaceConcept TraceableConcept$L = MetaAdapterFactory.getInterfaceConcept(0x9ded098bad6a4657L, 0xbfd948636cfe8bc3L, 0x465516cf87c705a3L, "jetbrains.mps.lang.traceable.structure.TraceableConcept");

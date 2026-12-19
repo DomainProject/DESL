@@ -18,7 +18,6 @@
         <property id="1160590307797" name="usesFolding" index="S$F3r" />
         <child id="1140524464360" name="cellLayout" index="2czzBx" />
       </concept>
-      <concept id="1106270549637" name="jetbrains.mps.lang.editor.structure.CellLayout_Horizontal" flags="nn" index="2iRfu4" />
       <concept id="1106270571710" name="jetbrains.mps.lang.editor.structure.CellLayout_Vertical" flags="nn" index="2iRkQZ" />
       <concept id="1237303669825" name="jetbrains.mps.lang.editor.structure.CellLayout_Indent" flags="nn" index="l2Vlx" />
       <concept id="1237307900041" name="jetbrains.mps.lang.editor.structure.IndentLayoutIndentStyleClassItem" flags="ln" index="lj46D" />
@@ -32,13 +31,11 @@
       <concept id="1078939183254" name="jetbrains.mps.lang.editor.structure.CellModel_Component" flags="sg" stub="3162947552742194261" index="PMmxH">
         <reference id="1078939183255" name="editorComponent" index="PMmxG" />
       </concept>
-      <concept id="1186403751766" name="jetbrains.mps.lang.editor.structure.FontStyleStyleClassItem" flags="ln" index="Vb9p2" />
       <concept id="1186414536763" name="jetbrains.mps.lang.editor.structure.BooleanStyleSheetItem" flags="ln" index="VOi$J">
         <property id="1186414551515" name="flag" index="VOm3f" />
         <child id="1223387335081" name="query" index="3n$kyP" />
       </concept>
       <concept id="1186414928363" name="jetbrains.mps.lang.editor.structure.SelectableStyleSheetItem" flags="ln" index="VPM3Z" />
-      <concept id="1233758997495" name="jetbrains.mps.lang.editor.structure.PunctuationLeftStyleClassItem" flags="ln" index="11L4FC" />
       <concept id="1381004262292414836" name="jetbrains.mps.lang.editor.structure.ICellStyle" flags="ngI" index="1k5N5V">
         <reference id="1381004262292426837" name="parentStyleClass" index="1k5W1q" />
       </concept>
@@ -136,7 +133,7 @@
           </node>
         </node>
         <node concept="3F0ifn" id="7D99css6O0B" role="3EZMnx">
-          <property role="3F0ifm" value="enum" />
+          <property role="3F0ifm" value="extern enum" />
           <ref role="1k5W1q" to="r4b4:2CEi94dgHKA" resolve="KW" />
         </node>
         <node concept="3F0A7n" id="7D99css6O0D" role="3EZMnx">
@@ -189,27 +186,9 @@
           <property role="3F0ifm" value="}" />
           <ref role="1k5W1q" to="r4b4:2CEi94dgZq3" resolve="Braces" />
         </node>
-      </node>
-      <node concept="3EZMnI" id="4gzBeu8o334" role="3EZMnx">
-        <node concept="VPM3Z" id="4gzBeu8o336" role="3F10Kt" />
-        <node concept="3F0ifn" id="4gzBeu8o338" role="3EZMnx">
-          <property role="3F0ifm" value="defined in" />
-          <node concept="Vb9p2" id="4gzBeu8p2M$" role="3F10Kt" />
-        </node>
-        <node concept="3F0A7n" id="4gzBeu8oz8D" role="3EZMnx">
-          <ref role="1NtTu8" to="rdv6:4gzBeu8kzaJ" resolve="headerName" />
-        </node>
-        <node concept="3F0ifn" id="4gzBeu8oz8G" role="3EZMnx">
-          <property role="3F0ifm" value=".h" />
-          <node concept="Vb9p2" id="4gzBeu8pysr" role="3F10Kt" />
-          <node concept="11L4FC" id="4gzBeu8pMho" role="3F10Kt">
-            <property role="VOm3f" value="true" />
-          </node>
-        </node>
         <node concept="3F1sOY" id="2DYQpN9xKRF" role="3EZMnx">
           <ref role="1NtTu8" to="rdv6:2DYQpN9vxhu" resolve="header" />
         </node>
-        <node concept="2iRfu4" id="4gzBeu8o339" role="2iSdaV" />
       </node>
       <node concept="2iRkQZ" id="2ofiXe_u2pc" role="2iSdaV" />
     </node>

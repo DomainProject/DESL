@@ -16,7 +16,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1164991038168:jetbrains.mps.baseLanguage.structure.ThrowStatement" />
   <root>
     <file name="BehaviorAspectDescriptor.java">
-      <unit at="14,0,74,0" name="DESL.behavior.BehaviorAspectDescriptor" />
+      <unit at="14,0,80,0" name="DESL.behavior.BehaviorAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/1242722346529559290">
@@ -638,6 +638,80 @@
       <unit id="3297662491777059709" at="113,0,116,0" name="DESL.behavior.ReversibleEventHandler__BehaviorDescriptor$PROPS" />
       <unit id="3297662491777059709" at="117,0,122,0" name="DESL.behavior.ReversibleEventHandler__BehaviorDescriptor$LINKS" />
       <unit id="3297662491777059709" at="26,0,123,0" name="DESL.behavior.ReversibleEventHandler__BehaviorDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/3499856539194125888">
+    <file name="ExternalTypeDefinition__BehaviorDescriptor.java">
+      <node id="3499856539194125888" at="23,0,24,0" concept="10" trace="CONCEPT" />
+      <node id="3499856539194125888" at="25,0,26,0" concept="10" trace="createType_id3o2OLGv7CoR" />
+      <node id="3499856539194125888" at="27,0,28,0" concept="10" trace="BH_METHODS" />
+      <node id="3499856539200365792" at="32,82,33,74" concept="7" />
+      <node id="3499856539194125888" at="40,114,41,21" concept="2" />
+      <node id="3499856539194125888" at="45,114,46,49" concept="6" />
+      <node id="3499856539194125888" at="47,26,48,56" concept="13" />
+      <node id="3499856539194125888" at="51,13,52,60" concept="7" />
+      <node id="3499856539194125888" at="53,14,54,58" concept="13" />
+      <node id="3499856539194125888" at="59,128,60,49" concept="6" />
+      <node id="3499856539194125888" at="61,26,62,56" concept="13" />
+      <node id="3499856539194125888" at="65,14,66,58" concept="13" />
+      <node id="3499856539194125888" at="72,48,73,22" concept="7" />
+      <node id="3499856539194125888" at="78,40,79,19" concept="7" />
+      <node id="3499856539194125888" at="83,0,84,0" concept="10" trace="customType$vLaG" />
+      <node id="3499856539194125888" at="29,0,31,0" concept="11" trace="___init___#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3499856539194125888" at="36,0,38,0" concept="1" trace="ExternalTypeDefinition__BehaviorDescriptor#()V" />
+      <node id="3499856539194125888" at="32,0,35,0" concept="11" trace="createType_id3o2OLGv7CoR#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3499856539194125888" at="46,49,49,5" concept="4" />
+      <node id="3499856539194125888" at="60,49,63,5" concept="4" />
+      <node id="3499856539194125888" at="39,0,43,0" concept="5" trace="initNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SConstructor;[Ljava/lang/Object;)V" />
+      <node id="3499856539194125888" at="63,5,67,5" concept="12" />
+      <node id="3499856539194125888" at="70,0,75,0" concept="5" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="3499856539194125888" at="76,0,81,0" concept="5" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="3499856539194125888" at="49,5,55,5" concept="12" />
+      <node id="3499856539194125888" at="58,0,69,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="3499856539194125888" at="44,0,57,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="3499856539194125888" at="29,63,29,63" />
+      <scope id="3499856539194125888" at="36,60,36,60" />
+      <scope id="3499856539194257622" at="32,82,33,74" />
+      <scope id="3499856539194125888" at="40,114,41,21" />
+      <scope id="3499856539194125888" at="47,26,48,56" />
+      <scope id="3499856539194125888" at="51,13,52,60" />
+      <scope id="3499856539194125888" at="53,14,54,58" />
+      <scope id="3499856539194125888" at="61,26,62,56" />
+      <scope id="3499856539194125888" at="65,14,66,58" />
+      <scope id="3499856539194125888" at="72,48,73,22" />
+      <scope id="3499856539194125888" at="78,40,79,19" />
+      <scope id="3499856539194125888" at="29,0,31,0">
+        <var name="__thisNode__" id="3499856539194125888" />
+      </scope>
+      <scope id="3499856539194125888" at="36,0,38,0" />
+      <scope id="3499856539194125888" at="32,0,35,0">
+        <var name="__thisNode__" id="3499856539194125888" />
+      </scope>
+      <scope id="3499856539194125888" at="39,0,43,0">
+        <var name="constructor" id="3499856539194125888" />
+        <var name="node" id="3499856539194125888" />
+        <var name="parameters" id="3499856539194125888" />
+      </scope>
+      <scope id="3499856539194125888" at="70,0,75,0" />
+      <scope id="3499856539194125888" at="76,0,81,0" />
+      <scope id="3499856539194125888" at="59,128,67,5">
+        <var name="methodIndex" id="3499856539194125888" />
+      </scope>
+      <scope id="3499856539194125888" at="45,114,55,5">
+        <var name="methodIndex" id="3499856539194125888" />
+      </scope>
+      <scope id="3499856539194125888" at="58,0,69,0">
+        <var name="concept" id="3499856539194125888" />
+        <var name="method" id="3499856539194125888" />
+        <var name="parameters" id="3499856539194125888" />
+      </scope>
+      <scope id="3499856539194125888" at="44,0,57,0">
+        <var name="method" id="3499856539194125888" />
+        <var name="node" id="3499856539194125888" />
+        <var name="parameters" id="3499856539194125888" />
+      </scope>
+      <unit id="3499856539194125888" at="82,0,85,0" name="DESL.behavior.ExternalTypeDefinition__BehaviorDescriptor$LINKS" />
+      <unit id="3499856539194125888" at="22,0,86,0" name="DESL.behavior.ExternalTypeDefinition__BehaviorDescriptor" />
     </file>
   </root>
   <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/4153005264949722055">
@@ -1389,6 +1463,101 @@
       <unit id="5764931218107061776" at="23,0,87,0" name="DESL.behavior.ExternalStructDefinition__BehaviorDescriptor" />
     </file>
   </root>
+  <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/6869001033487341414">
+    <file name="AfterSimBlock__BehaviorDescriptor.java">
+      <node id="6869001033487341414" at="27,0,28,0" concept="10" trace="CONCEPT" />
+      <node id="6869001033487341414" at="29,0,30,0" concept="10" trace="isInclusionIndexDependent_id2tBHhziHcNe" />
+      <node id="6869001033487341414" at="30,0,31,0" concept="10" trace="getContributedLocalVariables_id3LB9aGm4C$b" />
+      <node id="6869001033487341414" at="32,0,33,0" concept="10" trace="BH_METHODS" />
+      <node id="6869001033495046562" at="37,99,38,17" concept="7" />
+      <node id="6869001033488065934" at="40,122,41,111" concept="6" />
+      <node id="6869001033488730778" at="42,28,43,422" concept="7" />
+      <node id="6869001033495652389" at="44,5,45,65" concept="7" />
+      <node id="6869001033487341414" at="52,114,53,21" concept="2" />
+      <node id="6869001033487341414" at="57,114,58,49" concept="6" />
+      <node id="6869001033487341414" at="59,26,60,56" concept="13" />
+      <node id="6869001033487341414" at="63,13,64,77" concept="7" />
+      <node id="6869001033487341414" at="65,13,66,111" concept="7" />
+      <node id="6869001033487341414" at="67,14,68,58" concept="13" />
+      <node id="6869001033487341414" at="73,128,74,49" concept="6" />
+      <node id="6869001033487341414" at="75,26,76,56" concept="13" />
+      <node id="6869001033487341414" at="79,14,80,58" concept="13" />
+      <node id="6869001033487341414" at="86,48,87,22" concept="7" />
+      <node id="6869001033487341414" at="92,40,93,19" concept="7" />
+      <node id="6869001033487341414" at="97,0,98,0" concept="10" trace="StartupFunction$EL" />
+      <node id="6869001033487341414" at="98,0,99,0" concept="10" trace="LocalVariableDeclaration$7E" />
+      <node id="6869001033487341414" at="102,0,103,0" concept="10" trace="function$Ah6u" />
+      <node id="6869001033487341414" at="103,0,104,0" concept="10" trace="revBody$QkEt" />
+      <node id="6869001033487341414" at="104,0,105,0" concept="10" trace="revStatements$IdM8" />
+      <node id="6869001033487341414" at="34,0,36,0" concept="11" trace="___init___#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6869001033487341414" at="48,0,50,0" concept="1" trace="AfterSimBlock__BehaviorDescriptor#()V" />
+      <node id="6869001033487341414" at="37,0,40,0" concept="11" trace="isInclusionIndexDependent_id2tBHhziHcNe#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="6869001033495245243" at="41,111,44,5" concept="4" />
+      <node id="6869001033487341414" at="58,49,61,5" concept="4" />
+      <node id="6869001033487341414" at="74,49,77,5" concept="4" />
+      <node id="6869001033487341414" at="51,0,55,0" concept="5" trace="initNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SConstructor;[Ljava/lang/Object;)V" />
+      <node id="6869001033487341414" at="77,5,81,5" concept="12" />
+      <node id="6869001033487341414" at="84,0,89,0" concept="5" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="6869001033487341414" at="90,0,95,0" concept="5" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="6869001033487341414" at="40,0,47,0" concept="11" trace="getContributedLocalVariables_id3LB9aGm4C$b#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/Iterable;" />
+      <node id="6869001033487341414" at="61,5,69,5" concept="12" />
+      <node id="6869001033487341414" at="72,0,83,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="6869001033487341414" at="56,0,71,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="6869001033487341414" at="34,63,34,63" />
+      <scope id="6869001033487341414" at="48,51,48,51" />
+      <scope id="6869001033494848649" at="37,99,38,17" />
+      <scope id="6869001033495245245" at="42,28,43,422" />
+      <scope id="6869001033487341414" at="52,114,53,21" />
+      <scope id="6869001033487341414" at="59,26,60,56" />
+      <scope id="6869001033487341414" at="63,13,64,77" />
+      <scope id="6869001033487341414" at="65,13,66,111" />
+      <scope id="6869001033487341414" at="67,14,68,58" />
+      <scope id="6869001033487341414" at="75,26,76,56" />
+      <scope id="6869001033487341414" at="79,14,80,58" />
+      <scope id="6869001033487341414" at="86,48,87,22" />
+      <scope id="6869001033487341414" at="92,40,93,19" />
+      <scope id="6869001033487341414" at="34,0,36,0">
+        <var name="__thisNode__" id="6869001033487341414" />
+      </scope>
+      <scope id="6869001033487341414" at="48,0,50,0" />
+      <scope id="6869001033487341414" at="37,0,40,0">
+        <var name="__thisNode__" id="6869001033487341414" />
+      </scope>
+      <scope id="6869001033487341414" at="51,0,55,0">
+        <var name="constructor" id="6869001033487341414" />
+        <var name="node" id="6869001033487341414" />
+        <var name="parameters" id="6869001033487341414" />
+      </scope>
+      <scope id="6869001033487407292" at="40,122,45,65">
+        <var name="startup" id="6869001033488065937" />
+      </scope>
+      <scope id="6869001033487341414" at="84,0,89,0" />
+      <scope id="6869001033487341414" at="90,0,95,0" />
+      <scope id="6869001033487341414" at="40,0,47,0">
+        <var name="__thisNode__" id="6869001033487341414" />
+        <var name="node" id="6869001033487736589" />
+      </scope>
+      <scope id="6869001033487341414" at="73,128,81,5">
+        <var name="methodIndex" id="6869001033487341414" />
+      </scope>
+      <scope id="6869001033487341414" at="72,0,83,0">
+        <var name="concept" id="6869001033487341414" />
+        <var name="method" id="6869001033487341414" />
+        <var name="parameters" id="6869001033487341414" />
+      </scope>
+      <scope id="6869001033487341414" at="57,114,69,5">
+        <var name="methodIndex" id="6869001033487341414" />
+      </scope>
+      <scope id="6869001033487341414" at="56,0,71,0">
+        <var name="method" id="6869001033487341414" />
+        <var name="node" id="6869001033487341414" />
+        <var name="parameters" id="6869001033487341414" />
+      </scope>
+      <unit id="6869001033487341414" at="96,0,100,0" name="DESL.behavior.AfterSimBlock__BehaviorDescriptor$CONCEPTS" />
+      <unit id="6869001033487341414" at="101,0,106,0" name="DESL.behavior.AfterSimBlock__BehaviorDescriptor$LINKS" />
+      <unit id="6869001033487341414" at="26,0,107,0" name="DESL.behavior.AfterSimBlock__BehaviorDescriptor" />
+    </file>
+  </root>
   <root nodeRef="r:d910ec39-73e2-4343-990c-745a4cab7688(DESL.behavior)/7223535474937315889">
     <file name="IAllocateMemory__BehaviorDescriptor.java">
       <node id="7223535474937315889" at="32,0,33,0" concept="10" trace="CONCEPT" />
@@ -1497,148 +1666,158 @@
       <node id="7585097954833394629" at="33,0,34,0" concept="10" trace="BH_METHODS" />
       <node id="3821263627525074706" at="38,113,39,110" concept="6" />
       <node id="3821263627525090799" at="39,110,40,47" concept="6" />
-      <node id="3821263627525095140" at="40,47,41,232" concept="2" />
-      <node id="6343394003426998494" at="41,232,42,245" concept="2" />
-      <node id="8947624931137350929" at="42,245,43,191" concept="2" />
-      <node id="4241200312380217201" at="43,191,44,199" concept="2" />
-      <node id="8013817401928254300" at="46,7,47,33" concept="6" />
-      <node id="8013817401928273141" at="48,68,49,53" concept="2" />
-      <node id="2732926576852285449" at="52,7,53,50" concept="6" />
-      <node id="2732926576852318232" at="54,95,55,70" concept="2" />
-      <node id="8013817401928348137" at="58,7,59,33" concept="6" />
-      <node id="8013817401928365380" at="60,85,61,102" concept="2" />
-      <node id="8241728834325286060" at="64,5,65,184" concept="2" />
-      <node id="8378102908621883166" at="65,184,66,184" concept="2" />
-      <node id="2928601933955677055" at="66,184,67,184" concept="2" />
-      <node id="5694007667294511420" at="67,184,68,186" concept="2" />
-      <node id="8241728834325368108" at="68,186,69,187" concept="2" />
-      <node id="4909940537009576120" at="69,187,70,185" concept="2" />
-      <node id="8378102908620337242" at="71,162,72,100" concept="2" />
-      <node id="7919073755545967030" at="73,5,74,111" concept="2" />
-      <node id="3821263627525143726" at="74,111,75,74" concept="2" />
-      <node id="3821263627525227630" at="75,74,76,16" concept="7" />
-      <node id="7585097954833394629" at="83,114,84,21" concept="2" />
-      <node id="7585097954833394629" at="88,114,89,49" concept="6" />
-      <node id="7585097954833394629" at="90,26,91,56" concept="13" />
-      <node id="7585097954833394629" at="94,13,95,91" concept="7" />
-      <node id="7585097954833394629" at="96,14,97,58" concept="13" />
-      <node id="7585097954833394629" at="102,128,103,49" concept="6" />
-      <node id="7585097954833394629" at="104,26,105,56" concept="13" />
-      <node id="7585097954833394629" at="108,14,109,58" concept="13" />
-      <node id="7585097954833394629" at="115,48,116,22" concept="7" />
-      <node id="7585097954833394629" at="121,40,122,19" concept="7" />
-      <node id="7585097954833394629" at="126,0,127,0" concept="10" trace="structs$JAXN" />
-      <node id="7585097954833394629" at="127,0,128,0" concept="10" trace="struct$10Oz" />
-      <node id="7585097954833394629" at="128,0,129,0" concept="10" trace="declaration$PHIG" />
-      <node id="7585097954833394629" at="129,0,130,0" concept="10" trace="configuration$XHIx" />
-      <node id="7585097954833394629" at="130,0,131,0" concept="10" trace="prototype$lY0a" />
-      <node id="7585097954833394629" at="131,0,132,0" concept="10" trace="externalFunctions$LqEg" />
-      <node id="7585097954833394629" at="132,0,133,0" concept="10" trace="macros$Sq68" />
-      <node id="7585097954833394629" at="133,0,134,0" concept="10" trace="typedefs$4qMf" />
-      <node id="7585097954833394629" at="134,0,135,0" concept="10" trace="stateStruct$NqNO" />
-      <node id="7585097954833394629" at="135,0,136,0" concept="10" trace="classes$SNAM" />
-      <node id="7585097954833394629" at="136,0,137,0" concept="10" trace="messageStruct$xVlJ" />
-      <node id="7585097954833394629" at="140,0,141,0" concept="10" trace="StructDefinition$7R" />
-      <node id="7585097954833394629" at="141,0,142,0" concept="10" trace="ExternalStructDefinition$8P" />
-      <node id="7585097954833394629" at="142,0,143,0" concept="10" trace="GlobalVarDecl$PV" />
-      <node id="7585097954833394629" at="143,0,144,0" concept="10" trace="ExternalGlobalVarDecl$og" />
-      <node id="7585097954833394629" at="144,0,145,0" concept="10" trace="Function$K8" />
-      <node id="7585097954833394629" at="145,0,146,0" concept="10" trace="ReversibleFunction$IL" />
-      <node id="7585097954833394629" at="146,0,147,0" concept="10" trace="ExternalFunctionPrototype$V4" />
-      <node id="7585097954833394629" at="147,0,148,0" concept="10" trace="MacroVariable$z9" />
-      <node id="7585097954833394629" at="148,0,149,0" concept="10" trace="MacroFunction$$7" />
-      <node id="7585097954833394629" at="149,0,150,0" concept="10" trace="ExternalMacro$H2" />
-      <node id="7585097954833394629" at="150,0,151,0" concept="10" trace="ReversibleMacro$EH" />
-      <node id="7585097954833394629" at="151,0,152,0" concept="10" trace="TypeDefinition$Jr" />
-      <node id="7585097954833394629" at="152,0,153,0" concept="10" trace="ExternalEnum$A3" />
-      <node id="7585097954833394629" at="153,0,154,0" concept="10" trace="ClassDefinition$NR" />
+      <node id="717411722509203468" at="40,47,41,138" concept="2" />
+      <node id="3821263627525095140" at="41,138,42,232" concept="2" />
+      <node id="6343394003426998494" at="42,232,43,245" concept="2" />
+      <node id="8947624931137350929" at="43,245,44,191" concept="2" />
+      <node id="4241200312380217201" at="44,191,45,199" concept="2" />
+      <node id="8013817401928254300" at="47,7,48,33" concept="6" />
+      <node id="8013817401928273141" at="49,68,50,53" concept="2" />
+      <node id="2732926576852285449" at="53,7,54,50" concept="6" />
+      <node id="2732926576852318232" at="55,95,56,70" concept="2" />
+      <node id="8013817401928348137" at="59,7,60,33" concept="6" />
+      <node id="8013817401928365380" at="61,85,62,102" concept="2" />
+      <node id="8241728834325286060" at="65,5,66,184" concept="2" />
+      <node id="8378102908621883166" at="66,184,67,184" concept="2" />
+      <node id="2928601933955677055" at="67,184,68,184" concept="2" />
+      <node id="5694007667294511420" at="68,184,69,186" concept="2" />
+      <node id="8241728834325368108" at="69,186,70,187" concept="2" />
+      <node id="4909940537009576120" at="70,187,71,185" concept="2" />
+      <node id="3499856539228500559" at="72,176,73,105" concept="2" />
+      <node id="8378102908620337242" at="75,162,76,100" concept="2" />
+      <node id="7919073755545967030" at="77,5,78,111" concept="2" />
+      <node id="3821263627525143726" at="78,111,79,74" concept="2" />
+      <node id="3821263627525227630" at="79,74,80,16" concept="7" />
+      <node id="7585097954833394629" at="87,114,88,21" concept="2" />
+      <node id="7585097954833394629" at="92,114,93,49" concept="6" />
+      <node id="7585097954833394629" at="94,26,95,56" concept="13" />
+      <node id="7585097954833394629" at="98,13,99,91" concept="7" />
+      <node id="7585097954833394629" at="100,14,101,58" concept="13" />
+      <node id="7585097954833394629" at="106,128,107,49" concept="6" />
+      <node id="7585097954833394629" at="108,26,109,56" concept="13" />
+      <node id="7585097954833394629" at="112,14,113,58" concept="13" />
+      <node id="7585097954833394629" at="119,48,120,22" concept="7" />
+      <node id="7585097954833394629" at="125,40,126,19" concept="7" />
+      <node id="7585097954833394629" at="130,0,131,0" concept="10" trace="utilsVariables$g9Ta" />
+      <node id="7585097954833394629" at="131,0,132,0" concept="10" trace="structs$JAXN" />
+      <node id="7585097954833394629" at="132,0,133,0" concept="10" trace="struct$10Oz" />
+      <node id="7585097954833394629" at="133,0,134,0" concept="10" trace="declaration$PHIG" />
+      <node id="7585097954833394629" at="134,0,135,0" concept="10" trace="configuration$XHIx" />
+      <node id="7585097954833394629" at="135,0,136,0" concept="10" trace="prototype$lY0a" />
+      <node id="7585097954833394629" at="136,0,137,0" concept="10" trace="externalFunctions$LqEg" />
+      <node id="7585097954833394629" at="137,0,138,0" concept="10" trace="macros$Sq68" />
+      <node id="7585097954833394629" at="138,0,139,0" concept="10" trace="typedefs$4qMf" />
+      <node id="7585097954833394629" at="139,0,140,0" concept="10" trace="customType$vLaG" />
+      <node id="7585097954833394629" at="140,0,141,0" concept="10" trace="stateStruct$NqNO" />
+      <node id="7585097954833394629" at="141,0,142,0" concept="10" trace="classes$SNAM" />
+      <node id="7585097954833394629" at="142,0,143,0" concept="10" trace="messageStruct$xVlJ" />
+      <node id="7585097954833394629" at="146,0,147,0" concept="10" trace="StructDefinition$7R" />
+      <node id="7585097954833394629" at="147,0,148,0" concept="10" trace="ExternalStructDefinition$8P" />
+      <node id="7585097954833394629" at="148,0,149,0" concept="10" trace="GlobalVarDecl$PV" />
+      <node id="7585097954833394629" at="149,0,150,0" concept="10" trace="ExternalGlobalVarDecl$og" />
+      <node id="7585097954833394629" at="150,0,151,0" concept="10" trace="Function$K8" />
+      <node id="7585097954833394629" at="151,0,152,0" concept="10" trace="ReversibleFunction$IL" />
+      <node id="7585097954833394629" at="152,0,153,0" concept="10" trace="ExternalFunctionPrototype$V4" />
+      <node id="7585097954833394629" at="153,0,154,0" concept="10" trace="MacroVariable$z9" />
+      <node id="7585097954833394629" at="154,0,155,0" concept="10" trace="MacroFunction$$7" />
+      <node id="7585097954833394629" at="155,0,156,0" concept="10" trace="ExternalMacro$H2" />
+      <node id="7585097954833394629" at="156,0,157,0" concept="10" trace="ReversibleMacro$EH" />
+      <node id="7585097954833394629" at="157,0,158,0" concept="10" trace="TypeDefinition$Jr" />
+      <node id="7585097954833394629" at="158,0,159,0" concept="10" trace="ExternalEnum$A3" />
+      <node id="7585097954833394629" at="159,0,160,0" concept="10" trace="ExternalTypeDefinition$Oi" />
+      <node id="7585097954833394629" at="160,0,161,0" concept="10" trace="ClassDefinition$NR" />
       <node id="7585097954833394629" at="35,0,37,0" concept="11" trace="___init___#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="7585097954833394629" at="79,0,81,0" concept="1" trace="DESLModel__BehaviorDescriptor#()V" />
-      <node id="8013817401928254300" at="47,33,50,9" concept="4" />
-      <node id="2732926576852285449" at="53,50,56,9" concept="4" />
-      <node id="8013817401928348137" at="59,33,62,9" concept="4" />
-      <node id="8378102908620287862" at="70,185,73,5" concept="3" />
-      <node id="7585097954833394629" at="89,49,92,5" concept="4" />
-      <node id="7585097954833394629" at="103,49,106,5" concept="4" />
-      <node id="7585097954833394629" at="82,0,86,0" concept="5" trace="initNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SConstructor;[Ljava/lang/Object;)V" />
-      <node id="7585097954833394629" at="106,5,110,5" concept="12" />
-      <node id="7585097954833394629" at="113,0,118,0" concept="5" trace="getDeclaredMethods#()Ljava/util/List;" />
-      <node id="7585097954833394629" at="119,0,124,0" concept="5" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8013817401928254300" at="45,123,51,7" concept="0" />
-      <node id="2732926576852285449" at="51,7,57,7" concept="0" />
-      <node id="8013817401928348137" at="57,7,63,7" concept="0" />
-      <node id="7585097954833394629" at="92,5,98,5" concept="12" />
-      <node id="7585097954833394629" at="101,0,112,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
-      <node id="7585097954833394629" at="87,0,100,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
-      <node id="8013817401928209213" at="44,199,64,5" concept="3" />
-      <node id="7585097954833394629" at="38,0,78,0" concept="11" trace="allReferenceableContentsInChunk_id6clJcrKmVSn#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/Iterable;" />
+      <node id="7585097954833394629" at="83,0,85,0" concept="1" trace="DESLModel__BehaviorDescriptor#()V" />
+      <node id="8013817401928254300" at="48,33,51,9" concept="4" />
+      <node id="2732926576852285449" at="54,50,57,9" concept="4" />
+      <node id="8013817401928348137" at="60,33,63,9" concept="4" />
+      <node id="3499856539227702786" at="71,185,74,5" concept="3" />
+      <node id="8378102908620287862" at="74,5,77,5" concept="3" />
+      <node id="7585097954833394629" at="93,49,96,5" concept="4" />
+      <node id="7585097954833394629" at="107,49,110,5" concept="4" />
+      <node id="7585097954833394629" at="86,0,90,0" concept="5" trace="initNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SConstructor;[Ljava/lang/Object;)V" />
+      <node id="7585097954833394629" at="110,5,114,5" concept="12" />
+      <node id="7585097954833394629" at="117,0,122,0" concept="5" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="7585097954833394629" at="123,0,128,0" concept="5" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8013817401928254300" at="46,123,52,7" concept="0" />
+      <node id="2732926576852285449" at="52,7,58,7" concept="0" />
+      <node id="8013817401928348137" at="58,7,64,7" concept="0" />
+      <node id="7585097954833394629" at="96,5,102,5" concept="12" />
+      <node id="7585097954833394629" at="105,0,116,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="7585097954833394629" at="91,0,104,0" concept="5" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="8013817401928209213" at="45,199,65,5" concept="3" />
+      <node id="7585097954833394629" at="38,0,82,0" concept="11" trace="allReferenceableContentsInChunk_id6clJcrKmVSn#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/Iterable;" />
       <scope id="7585097954833394629" at="35,63,35,63" />
-      <scope id="7585097954833394629" at="79,47,79,47" />
-      <scope id="8013817401928254302" at="48,68,49,53" />
-      <scope id="2732926576852285453" at="54,95,55,70" />
-      <scope id="8013817401928348141" at="60,85,61,102" />
-      <scope id="8378102908620287868" at="71,162,72,100" />
-      <scope id="7585097954833394629" at="83,114,84,21" />
-      <scope id="7585097954833394629" at="90,26,91,56" />
-      <scope id="7585097954833394629" at="94,13,95,91" />
-      <scope id="7585097954833394629" at="96,14,97,58" />
-      <scope id="7585097954833394629" at="104,26,105,56" />
-      <scope id="7585097954833394629" at="108,14,109,58" />
-      <scope id="7585097954833394629" at="115,48,116,22" />
-      <scope id="7585097954833394629" at="121,40,122,19" />
+      <scope id="7585097954833394629" at="83,47,83,47" />
+      <scope id="8013817401928254302" at="49,68,50,53" />
+      <scope id="2732926576852285453" at="55,95,56,70" />
+      <scope id="8013817401928348141" at="61,85,62,102" />
+      <scope id="3499856539227702792" at="72,176,73,105" />
+      <scope id="8378102908620287868" at="75,162,76,100" />
+      <scope id="7585097954833394629" at="87,114,88,21" />
+      <scope id="7585097954833394629" at="94,26,95,56" />
+      <scope id="7585097954833394629" at="98,13,99,91" />
+      <scope id="7585097954833394629" at="100,14,101,58" />
+      <scope id="7585097954833394629" at="108,26,109,56" />
+      <scope id="7585097954833394629" at="112,14,113,58" />
+      <scope id="7585097954833394629" at="119,48,120,22" />
+      <scope id="7585097954833394629" at="125,40,126,19" />
       <scope id="7585097954833394629" at="35,0,37,0">
         <var name="__thisNode__" id="7585097954833394629" />
       </scope>
-      <scope id="7585097954833394629" at="79,0,81,0" />
-      <scope id="8378102908620287862" at="70,185,73,5">
+      <scope id="7585097954833394629" at="83,0,85,0" />
+      <scope id="3499856539227702786" at="71,185,74,5">
+        <var name="extType" id="3499856539227702788" />
+      </scope>
+      <scope id="8378102908620287862" at="74,5,77,5">
         <var name="c" id="8378102908620287864" />
       </scope>
-      <scope id="8013817401928254300" at="46,7,50,9">
+      <scope id="8013817401928254300" at="47,7,51,9">
         <var name="f" id="8013817401928254300" />
       </scope>
-      <scope id="2732926576852285449" at="52,7,56,9">
+      <scope id="2732926576852285449" at="53,7,57,9">
         <var name="reversibleFunction" id="2732926576852285449" />
       </scope>
-      <scope id="8013817401928348137" at="58,7,62,9">
+      <scope id="8013817401928348137" at="59,7,63,9">
         <var name="p" id="8013817401928348137" />
       </scope>
-      <scope id="7585097954833394629" at="82,0,86,0">
+      <scope id="7585097954833394629" at="86,0,90,0">
         <var name="constructor" id="7585097954833394629" />
         <var name="node" id="7585097954833394629" />
         <var name="parameters" id="7585097954833394629" />
       </scope>
-      <scope id="7585097954833394629" at="113,0,118,0" />
-      <scope id="7585097954833394629" at="119,0,124,0" />
-      <scope id="7585097954833394629" at="102,128,110,5">
+      <scope id="7585097954833394629" at="117,0,122,0" />
+      <scope id="7585097954833394629" at="123,0,128,0" />
+      <scope id="7585097954833394629" at="106,128,114,5">
         <var name="methodIndex" id="7585097954833394629" />
       </scope>
-      <scope id="7585097954833394629" at="88,114,98,5">
+      <scope id="7585097954833394629" at="92,114,102,5">
         <var name="methodIndex" id="7585097954833394629" />
       </scope>
-      <scope id="7585097954833394629" at="101,0,112,0">
+      <scope id="7585097954833394629" at="105,0,116,0">
         <var name="concept" id="7585097954833394629" />
         <var name="method" id="7585097954833394629" />
         <var name="parameters" id="7585097954833394629" />
       </scope>
-      <scope id="7585097954833394629" at="87,0,100,0">
+      <scope id="7585097954833394629" at="91,0,104,0">
         <var name="method" id="7585097954833394629" />
         <var name="node" id="7585097954833394629" />
         <var name="parameters" id="7585097954833394629" />
       </scope>
-      <scope id="8013817401928209219" at="45,123,63,7" />
-      <scope id="8013817401928209213" at="44,199,64,5">
+      <scope id="8013817401928209219" at="46,123,64,7" />
+      <scope id="8013817401928209213" at="45,199,65,5">
         <var name="function" id="8013817401928209215" />
       </scope>
-      <scope id="7139820346889413119" at="38,113,76,16">
+      <scope id="7139820346889413119" at="38,113,80,16">
         <var name="added" id="3821263627525090802" />
         <var name="base" id="3821263627525074709" />
       </scope>
-      <scope id="7585097954833394629" at="38,0,78,0">
+      <scope id="7585097954833394629" at="38,0,82,0">
         <var name="__thisNode__" id="7585097954833394629" />
       </scope>
-      <unit id="7585097954833394629" at="125,0,138,0" name="DESL.behavior.DESLModel__BehaviorDescriptor$LINKS" />
-      <unit id="7585097954833394629" at="139,0,155,0" name="DESL.behavior.DESLModel__BehaviorDescriptor$CONCEPTS" />
-      <unit id="7585097954833394629" at="28,0,156,0" name="DESL.behavior.DESLModel__BehaviorDescriptor" />
+      <unit id="7585097954833394629" at="129,0,144,0" name="DESL.behavior.DESLModel__BehaviorDescriptor$LINKS" />
+      <unit id="7585097954833394629" at="145,0,162,0" name="DESL.behavior.DESLModel__BehaviorDescriptor$CONCEPTS" />
+      <unit id="7585097954833394629" at="28,0,163,0" name="DESL.behavior.DESLModel__BehaviorDescriptor" />
     </file>
   </root>
 </debug-info>

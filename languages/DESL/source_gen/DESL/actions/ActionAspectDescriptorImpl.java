@@ -16,6 +16,8 @@ public class ActionAspectDescriptorImpl extends BaseActionAspectDescriptor imple
   public Collection<NodeFactory> getFactories(SAbstractConcept concept) {
     if (LANGUAGE_FQ_NAME.equals(concept.getLanguage().getQualifiedName())) {
       switch (concept.getName()) {
+        case "AfterSimBlock":
+          return Collections.<NodeFactory>singletonList(new AfterSimFactory.NodeFactory_6869001033470726148());
         case "DESLModel":
           return Collections.<NodeFactory>singletonList(new DESModelFactory.NodeFactory_3297662491776892432());
         case "EventHandler":
@@ -27,7 +29,7 @@ public class ActionAspectDescriptorImpl extends BaseActionAspectDescriptor imple
         case "ExternalStructDefinition":
           return Collections.<NodeFactory>singletonList(new ExternalStructDefinitionFactory.NodeFactory_1262733512610224351());
         case "IFixedHandler":
-          return Collections.<NodeFactory>singletonList(new fixedHandlerFactory.NodeFactory_754177671447162053());
+          return Collections.<NodeFactory>singletonList(new FixedHandlerFactory.NodeFactory_754177671447162053());
         case "Prologue":
           return Collections.<NodeFactory>singletonList(new PrologueFactory.NodeFactory_5483576133217161623());
         case "ReversibleEventHandler":

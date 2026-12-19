@@ -10,10 +10,13 @@ import jetbrains.mps.smodel.runtime.ConceptPresentationBuilder;
 
 public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase {
   private ConceptPresentation props_ABMInitSimulation;
+  private ConceptPresentation props_AfterSimBlock;
   private ConceptPresentation props_Argument;
   private ConceptPresentation props_ArgumentAnnotation;
   private ConceptPresentation props_ClassDefinition;
   private ConceptPresentation props_CreateArray;
+  private ConceptPresentation props_CustomType;
+  private ConceptPresentation props_CustomTypeReference;
   private ConceptPresentation props_DESLModel;
   private ConceptPresentation props_DocsEntry;
   private ConceptPresentation props_DocsM2M;
@@ -31,6 +34,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_ExternalGlobalVarDecl;
   private ConceptPresentation props_ExternalMacro;
   private ConceptPresentation props_ExternalStructDefinition;
+  private ConceptPresentation props_ExternalTypeDefinition;
   private ConceptPresentation props_FiniHandler;
   private ConceptPresentation props_FunctionAnnotation;
   private ConceptPresentation props_FunctionDocs;
@@ -58,6 +62,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_IProcessList;
   private ConceptPresentation props_IRNGCall;
   private ConceptPresentation props_IReferencesHeader;
+  private ConceptPresentation props_ISkipReversing;
   private ConceptPresentation props_IStartupFunction;
   private ConceptPresentation props_IStructAnnotation;
   private ConceptPresentation props_IStructDefinition;
@@ -112,6 +117,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_ABMInitSimulation = cpb.create();
         }
         return props_ABMInitSimulation;
+      case LanguageConceptSwitch.AfterSimBlock:
+        if (props_AfterSimBlock == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("AfterSimBlock");
+          props_AfterSimBlock = cpb.create();
+        }
+        return props_AfterSimBlock;
       case LanguageConceptSwitch.Argument:
         if (props_Argument == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -141,6 +153,20 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_CreateArray = cpb.create();
         }
         return props_CreateArray;
+      case LanguageConceptSwitch.CustomType:
+        if (props_CustomType == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.presentationByName();
+          props_CustomType = cpb.create();
+        }
+        return props_CustomType;
+      case LanguageConceptSwitch.CustomTypeReference:
+        if (props_CustomTypeReference == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.presentationByReference(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x3091fcfaba08b943L, 0x3091fcfaba0dbf84L, "customType", "", "");
+          props_CustomTypeReference = cpb.create();
+        }
+        return props_CustomTypeReference;
       case LanguageConceptSwitch.DESLModel:
         if (props_DESLModel == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -223,6 +249,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
       case LanguageConceptSwitch.ExternalEnum:
         if (props_ExternalEnum == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("external enum definition");
           cpb.presentationByName();
           props_ExternalEnum = cpb.create();
         }
@@ -266,6 +293,14 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_ExternalStructDefinition = cpb.create();
         }
         return props_ExternalStructDefinition;
+      case LanguageConceptSwitch.ExternalTypeDefinition:
+        if (props_ExternalTypeDefinition == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("external type definition");
+          cpb.presentationByName();
+          props_ExternalTypeDefinition = cpb.create();
+        }
+        return props_ExternalTypeDefinition;
       case LanguageConceptSwitch.FiniHandler:
         if (props_FiniHandler == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
@@ -438,6 +473,12 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_IReferencesHeader = cpb.create();
         }
         return props_IReferencesHeader;
+      case LanguageConceptSwitch.ISkipReversing:
+        if (props_ISkipReversing == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          props_ISkipReversing = cpb.create();
+        }
+        return props_ISkipReversing;
       case LanguageConceptSwitch.IStartupFunction:
         if (props_IStartupFunction == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

@@ -13,7 +13,6 @@ import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
-import com.mbeddr.core.modules.behavior.UniqueNameHelper;
 import com.mbeddr.core.modules.behavior.ITypeDeclaration__BehaviorDescriptor;
 import ReversibleStatements.textGen.ReversibleStatementListUtils;
 import jetbrains.mps.lang.traceable.behavior.UnitConcept__BehaviorDescriptor;
@@ -66,7 +65,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     */
 
     for (final SNode event : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.events$uflG), CONCEPTS.EventDefinition$wO))) {
-      if (SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL) != "INIT" && SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL) != "LP_INIT" && SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL) != "FINI" && SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL) != "LP_FINI" && Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.macros$Sq68), CONCEPTS.MacroVariable$z9)).where((it) -> SPropertyOperations.getString(it, PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL))).isEmpty()) {
+      if (Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.macros$Sq68), CONCEPTS.MacroVariable$z9)).where((it) -> SPropertyOperations.getString(it, PROPS.name$MnvL).equals(SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL))).isEmpty()) {
         tgs.append("#define ");
         tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL));
         tgs.append(" ");
@@ -88,32 +87,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
     */
 
-    int numLPs = 0;
-    for (SNode allocation : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.processAllocations$cuUJ), CONCEPTS.ProcessAllocation$5Z))) {
-      {
-        final SNode interval = SLinkOperations.getTarget(allocation, LINKS.processes$hZqx);
-        if (SNodeOperations.isInstanceOf(interval, CONCEPTS.ProcessArray$Ux)) {
-          numLPs += (SPropertyOperations.getInteger(interval, PROPS.right$2uAQ) - SPropertyOperations.getInteger(interval, PROPS.left$2u8O) + 1);
-        }
-      }
-      {
-        final SNode sequence = SLinkOperations.getTarget(allocation, LINKS.processes$hZqx);
-        if (SNodeOperations.isInstanceOf(sequence, CONCEPTS.ProcessSequence$B$)) {
-          numLPs += ListSequence.fromList(SLinkOperations.getChildren(sequence, LINKS.processes$2JvY)).count();
-        }
-      }
-    }
 
-    String numLPsMacroName = "NUM_LPS";
-    if (Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.macros$Sq68), CONCEPTS.MacroVariable$z9)).where((it) -> SPropertyOperations.getString(it, PROPS.name$MnvL).equals("NUM_LPS")).isNotEmpty()) {
-      numLPsMacroName += "_" + UniqueNameHelper.newUniqueName();
-    }
-    tgs.append("#define ");
-    tgs.append(numLPsMacroName);
-    tgs.append(" ");
-    tgs.append(String.valueOf(numLPs));
-    tgs.newLine();
-    tgs.newLine();
 
     /*
       STACK PUSH/POP MACROS
@@ -197,13 +171,13 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.newLine();
     for (SNode event : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.events$uflG), CONCEPTS.EventDefinition$wO))) {
       ctx.getBuffer().area().increaseIndent();
-      if (!(SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL).contains("INIT"))) {
-        tgs.indent();
-        tgs.append("event_");
-        tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL));
-        tgs.append(",");
-        tgs.newLine();
-      }
+      tgs.indent();
+      tgs.append("event_");
+      tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL));
+      tgs.append(" = ");
+      tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(event, LINKS.eventType$MGmZ), PROPS.name$MnvL));
+      tgs.append(",");
+      tgs.newLine();
       ctx.getBuffer().area().decreaseIndent();
     }
     tgs.append("} ");
@@ -314,6 +288,10 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
       tgs.newLine();
     }
 
+    // rng calls counter
+    tgs.indent();
+    tgs.append("uint32_t rng_calls;");
+
     // other members
     for (SNode member : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ), LINKS.members$C59R))) {
       tgs.indent();
@@ -347,7 +325,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     for (SNode processAllocation : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.processAllocations$cuUJ), CONCEPTS.ProcessAllocation$5Z))) {
       total_lps += (SPropertyOperations.getInteger(SNodeOperations.cast(SLinkOperations.getTarget(processAllocation, LINKS.processes$hZqx), CONCEPTS.ProcessArray$Ux), PROPS.right$2uAQ) - SPropertyOperations.getInteger(SNodeOperations.cast(SLinkOperations.getTarget(processAllocation, LINKS.processes$hZqx), CONCEPTS.ProcessArray$Ux), PROPS.left$2u8O) + 1);
     }
-    tgs.append("unsigned total_lps = ");
+    tgs.append("unsigned num_lps = ");
     tgs.append(String.valueOf(total_lps));
     tgs.append(";");
     tgs.newLine();
@@ -362,6 +340,29 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
     // global variable containing the tw_lp struct of the LP that is currently executing
     tgs.append("static tw_lp *global_lp = NULL;");
+    tgs.newLine();
+
+
+    /*
+      RNG wrapper
+
+    */
+
+    tgs.append("static inline double rng_unif(struct ");
+    tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ), PROPS.name$MnvL));
+    tgs.append(" *c, tw_rng_stream *g) {");
+    tgs.newLine();
+    ctx.getBuffer().area().increaseIndent();
+    tgs.indent();
+    tgs.append("if (c != NULL) c->rng_calls++;");
+    tgs.newLine();
+    tgs.indent();
+    tgs.append("return tw_rand_unif(g);");
+    tgs.newLine();
+    ctx.getBuffer().area().decreaseIndent();
+    tgs.append("}");
+    tgs.newLine();
+    tgs.newLine();
 
     /*
       REVERSIBLE MALLOC 
@@ -369,17 +370,21 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
     */
 
-    tgs.append("struct malloc_state *arenas[");
-    tgs.append(numLPsMacroName);
-    tgs.append("];");
+    tgs.append("struct malloc_state **arenas = NULL;");
     tgs.newLine();
     tgs.newLine();
 
-    tgs.append("void init_arenas() {");
+    tgs.append("void init_arenas(unsigned n) {");
     tgs.newLine();
     ctx.getBuffer().area().increaseIndent();
     tgs.indent();
-    tgs.append("for (int i = 0; i < NUM_LPS; i++) {");
+    tgs.append("arenas = malloc(n * sizeof(*arenas));");
+    tgs.newLine();
+    tgs.indent();
+    tgs.append("if (arenas == NULL) { printf(\"malloc error\"); exit(-1); }");
+    tgs.newLine();
+    tgs.indent();
+    tgs.append("for (unsigned i = 0; i < n; i++) {");
     tgs.newLine();
     ctx.getBuffer().area().increaseIndent();
     tgs.indent();
@@ -409,11 +414,11 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
     */
 
-    tgs.append("tw_peid custom_mapping_lp_to_pe(tw_lpid gid)\n{\n    tw_lpid ret;\n    unsigned min_num_lps_per_pe = total_lps / tw_nnodes();\n    unsigned extra_lps = total_lps % tw_nnodes();\n\n    if (gid < min_num_lps_per_pe + extra_lps)\n        ret = 0;\n    else\n        ret = (gid - extra_lps) / min_num_lps_per_pe;\n#ifdef DEBUG\n    printf(\"LP with GID %lu mapped on node %lu\", gid, ret);\n    puts(\"\");\n#endif\n\n    return ret;\n}\n");
+    tgs.append("tw_peid custom_mapping_lp_to_pe(tw_lpid gid)\n{\n    tw_lpid ret;\n    unsigned min_num_lps_per_pe = num_lps / tw_nnodes();\n    unsigned extra_lps = num_lps % tw_nnodes();\n\n    if (gid < min_num_lps_per_pe + extra_lps)\n        ret = 0;\n    else\n        ret = (gid - extra_lps) / min_num_lps_per_pe;\n#ifdef DEBUG\n    printf(\"LP with GID %lu mapped on node %lu\", gid, ret);\n    puts(\"\");\n#endif\n\n    return ret;\n}\n");
     tgs.newLine();
-    tgs.append("tw_lp *custom_mapping_lpgid_to_local(tw_lpid gid)\n{\n    tw_lpid ret;\n    unsigned min_num_lps_per_pe = total_lps / tw_nnodes();\n    unsigned extra_lps = total_lps % tw_nnodes();\n\n    if (gid < min_num_lps_per_pe + extra_lps) {\n        ret = gid;\n    } else {\n        ret = (gid - extra_lps) % min_num_lps_per_pe;\n    }\n\n#ifdef DEBUG\n    printf(\"[%lu] LP with GID %lu mapped on LID %lu\", g_tw_mynode, gid, ret);\n    puts(\"\");\n#endif\n\n    return g_tw_lp[ret];\n}\n");
+    tgs.append("tw_lp *custom_mapping_lpgid_to_local(tw_lpid gid)\n{\n    tw_lpid ret;\n    unsigned min_num_lps_per_pe = num_lps / tw_nnodes();\n    unsigned extra_lps = num_lps % tw_nnodes();\n\n    if (gid < min_num_lps_per_pe + extra_lps) {\n        ret = gid;\n    } else {\n        ret = (gid - extra_lps) % min_num_lps_per_pe;\n    }\n\n#ifdef DEBUG\n    printf(\"[%lu] LP with GID %lu mapped on LID %lu\", g_tw_mynode, gid, ret);\n    puts(\"\");\n#endif\n\n    return g_tw_lp[ret];\n}\n");
     tgs.newLine();
-    tgs.append("void custom_mapping_setup(void)\n{\n    unsigned int lpid;\n    unsigned long gid;\n\n    // set up KPs\n    for (unsigned long kpid = 0; kpid < g_tw_nkp; kpid++)\n        tw_kp_onpe(kpid, g_tw_pe);\n\n    // figure out how many LPs are on this PE\n    unsigned min_num_lps_per_pe = total_lps/tw_nnodes();\n    unsigned extra_lps = total_lps - (min_num_lps_per_pe * tw_nnodes());\n    unsigned lps_on_pe = min_num_lps_per_pe;\n    if (g_tw_mynode == 0) {\n        lps_on_pe += extra_lps;\n    }\n\n    // set up the LPs\n    for (lpid = 0; lpid < lps_on_pe; lpid++) {\n\n        gid = g_tw_mynode * min_num_lps_per_pe + lpid + extra_lps * (g_tw_mynode != 0);\n#ifdef DEBUG\n        printf(\"[%lu] Setting up mapping: LP %d to GID %lu\", g_tw_mynode, lpid, gid);\n        puts(\"\");\n#endif\n        // map LP to KP\n        tw_lp_onpe(lpid, g_tw_pe, gid);\n        tw_lp_onkp(g_tw_lp[lpid], g_tw_kp[lpid % g_tw_nkp]);\n    }\n}\n");
+    tgs.append("void custom_mapping_setup(void)\n{\n    unsigned int lpid;\n    unsigned long gid;\n\n    // set up KPs\n    for (unsigned long kpid = 0; kpid < g_tw_nkp; kpid++)\n        tw_kp_onpe(kpid, g_tw_pe);\n\n    // figure out how many LPs are on this PE\n    unsigned min_num_lps_per_pe = num_lps/tw_nnodes();\n    unsigned extra_lps = num_lps - (min_num_lps_per_pe * tw_nnodes());\n    unsigned lps_on_pe = min_num_lps_per_pe;\n    if (g_tw_mynode == 0) {\n        lps_on_pe += extra_lps;\n    }\n\n    // set up the LPs\n    for (lpid = 0; lpid < lps_on_pe; lpid++) {\n\n        gid = g_tw_mynode * min_num_lps_per_pe + lpid + extra_lps * (g_tw_mynode != 0);\n#ifdef DEBUG\n        printf(\"[%lu] Setting up mapping: LP %d to GID %lu\", g_tw_mynode, lpid, gid);\n        puts(\"\");\n#endif\n        // map LP to KP\n        tw_lp_onpe(lpid, g_tw_pe, gid);\n        tw_lp_onkp(g_tw_lp[lpid], g_tw_kp[lpid % g_tw_nkp]);\n    }\n}\n");
     tgs.newLine();
 
 
@@ -581,6 +586,12 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
       tgs.indent();
       tgs.append("double now = content->timestamp;");
       tgs.newLine();
+      tgs.newLine();
+
+      // reverse rng calls
+      tgs.append("for (uint32_t k = 0; k < content->rng_calls; k++) { tw_rand_reverse_unif(global_lp->rng); }");
+      tgs.newLine();
+      tgs.append("content->rng_calls = 0;");
       tgs.newLine();
 
       // the same switch case used in the forward generic event handler (see previous comment)
@@ -772,7 +783,9 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
       tgs.newLine();
       tgs.append("static void g_set(void *p,int t){ ((struct ");
       tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ), PROPS.name$MnvL));
-      tgs.append("*)p)->event_type=(robot_explore_EVENT_TYPE)t; }");
+      tgs.append("*)p)->event_type=(");
+      tgs.append(SPropertyOperations.getString(ctx.getPrimaryInput(), PROPS.name$MnvL));
+      tgs.append("_EVENT_TYPE)t; }");
       tgs.newLine();
       tgs.append("static void g_ts(void *p,double t){ ((struct ");
       tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ), PROPS.name$MnvL));
@@ -780,7 +793,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
       tgs.newLine();
       tgs.append("static void g_agent(void *p,agent_t a){ ((struct ");
       tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ), PROPS.name$MnvL));
-      tgs.append("*)p)->agent=a; }");
+      tgs.append("*)p)->agent_id=a; }");
       tgs.newLine();
       tgs.append("static const struct abm_ross_msg_ops ops = { sizeof(struct ");
       tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ), PROPS.name$MnvL));
@@ -807,9 +820,18 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
     StartupCode.startupCode(ctx.getPrimaryInput(), ctx);
 
+    for (SNode c : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.classes$SNAM), CONCEPTS.ClassDefinition$NR)).where((it) -> (SLinkOperations.getTarget(it, LINKS.startup$MRUv) != null))) {
+      for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.startup$MRUv), LINKS.function$Ah6u), LINKS.revBody$QkEt), LINKS.revStatements$IdM8))) {
+        tgs.indent();
+        tgs.appendNode(stmt);
+        tgs.newLine();
+      }
+    }
+    tgs.newLine();
+
     // init reversible malloc arenas
     tgs.indent();
-    tgs.append("init_arenas();");
+    tgs.append("init_arenas(num_lps);");
     tgs.newLine();
     tgs.newLine();
 
@@ -837,15 +859,10 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.append("/* define the number of LPs per PE */");
     tgs.newLine();
     tgs.indent();
-    tgs.append("g_tw_nlp = ");
-    tgs.append(numLPsMacroName);
-    tgs.append(";");
+    tgs.append("unsigned int custom_lps_per_pe = num_lps/tw_nnodes();");
     tgs.newLine();
     tgs.indent();
-    tgs.append("unsigned int custom_lps_per_pe = g_tw_nlp/tw_nnodes();");
-    tgs.newLine();
-    tgs.indent();
-    tgs.append("unsigned int leftover_lps = g_tw_nlp % tw_nnodes();");
+    tgs.append("unsigned int leftover_lps = num_lps % tw_nnodes();");
     tgs.newLine();
     tgs.newLine();
     tgs.indent();
@@ -869,8 +886,14 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.newLine();
     tgs.newLine();
 
+
+    // run the simulation
+    tgs.indent();
+    tgs.append("tw_run();");
+    tgs.newLine();
+
     for (SNode c : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.classes$SNAM), CONCEPTS.ClassDefinition$NR)).where((it) -> (SLinkOperations.getTarget(it, LINKS.startup$MRUv) != null))) {
-      for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.startup$MRUv), LINKS.function$Ah6u), LINKS.revBody$QkEt), LINKS.revStatements$IdM8))) {
+      for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.startup$MRUv), LINKS.afterSimBlock$5N5p), LINKS.revStatements$IdM8))) {
         tgs.indent();
         tgs.appendNode(stmt);
         tgs.newLine();
@@ -878,10 +901,6 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     }
     tgs.newLine();
 
-    // run the simulation
-    tgs.indent();
-    tgs.append("tw_run();");
-    tgs.newLine();
     tgs.indent();
     tgs.append("tw_end();");
     tgs.newLine();
@@ -889,9 +908,10 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
     // wipe reversible malloc arenas
     tgs.indent();
-    tgs.append("for (int i = 0; i < ");
-    tgs.append(numLPsMacroName);
-    tgs.append("; i++) malloc_state_wipe(&arenas[i]);");
+    tgs.append("for (unsigned i = 0; i < num_lps; i++) malloc_state_wipe(&arenas[i]);");
+    tgs.newLine();
+    tgs.indent();
+    tgs.append("free(arenas);");
     tgs.newLine();
     tgs.newLine();
 
@@ -914,15 +934,14 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SContainmentLink eventType$MGmZ = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2e66f9a613f69c80L, 0x2e66f9a613f69c82L, "eventType");
     /*package*/ static final SContainmentLink macros$Sq68 = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x74450034d00e6949L, "macros");
     /*package*/ static final SContainmentLink events$uflG = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x2dc3a69083753b9fL, "events");
-    /*package*/ static final SContainmentLink processes$hZqx = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6393783L, 0x4117a694e6393787L, "processes");
-    /*package*/ static final SContainmentLink processes$2JvY = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e64867a6L, 0x4117a694e64867a7L, "processes");
-    /*package*/ static final SContainmentLink processAllocations$cuUJ = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x4117a694e6409a0eL, "processAllocations");
     /*package*/ static final SContainmentLink typedefs$4qMf = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x726080b55108e3b4L, "typedefs");
     /*package*/ static final SContainmentLink classes$SNAM = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x4117a694e5ba8536L, "classes");
     /*package*/ static final SContainmentLink type$8OOu = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x48f8a3420d5df47cL, 0x48f8a3420d5df47dL, "type");
     /*package*/ static final SContainmentLink additionalStacks$LtQo = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x36feb104c4b4e4fcL, "additionalStacks");
     /*package*/ static final SContainmentLink messageStruct$xVlJ = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x6de6339fa564bed8L, "messageStruct");
     /*package*/ static final SContainmentLink members$C59R = MetaAdapterFactory.getContainmentLink(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x6285e27d4ff6c9f5L, 0x6285e27d4ff7db92L, "members");
+    /*package*/ static final SContainmentLink processes$hZqx = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6393783L, 0x4117a694e6393787L, "processes");
+    /*package*/ static final SContainmentLink processAllocations$cuUJ = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x4117a694e6409a0eL, "processAllocations");
     /*package*/ static final SContainmentLink externalFunctions$LqEg = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x6f36cc77d0a2c4ceL, "externalFunctions");
     /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
     /*package*/ static final SContainmentLink arguments$6da0 = MetaAdapterFactory.getContainmentLink(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x707ac195dd5d51f2L, 0x4f39f90935e92f45L, "arguments");
@@ -938,21 +957,22 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SContainmentLink prologue$dFBc = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x4c1993709d99f006L, "prologue");
     /*package*/ static final SContainmentLink reversedFunction$Ewgd = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4c1993709f17a284L, 0xe267c28f1bcb44bL, "reversedFunction");
     /*package*/ static final SContainmentLink finiHandler$xcpM = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0xa776098abb8109fL, "finiHandler");
-    /*package*/ static final SContainmentLink config$tQxF = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x2a7ed99ccea1f233L, "config");
     /*package*/ static final SContainmentLink startup$MRUv = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x6ea143d20905c7edL, "startup");
     /*package*/ static final SContainmentLink function$Ah6u = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0a48d39L, 0x6f36cc77d0a48d3aL, "function");
+    /*package*/ static final SContainmentLink config$tQxF = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x2a7ed99ccea1f233L, "config");
+    /*package*/ static final SContainmentLink afterSimBlock$5N5p = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0a48d39L, 0x5f53980be25e67abL, "afterSimBlock");
   }
 
   private static final class PROPS {
     /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
-    /*package*/ static final SProperty right$2uAQ = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6486788L, 0x4117a694e648678cL, "right");
-    /*package*/ static final SProperty left$2u8O = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6486788L, 0x4117a694e648678aL, "left");
     /*package*/ static final SProperty doubleStackSize$2G1n = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x54df585342cdde6aL, "doubleStackSize");
     /*package*/ static final SProperty uInt16StackSize$2GXr = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x54df585342cdde6eL, "uInt16StackSize");
     /*package*/ static final SProperty uIntStackSize$2Gvp = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x54df585342cdde6cL, "uIntStackSize");
     /*package*/ static final SProperty intStackSize$onug = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, 0x54df585342e22151L, "intStackSize");
     /*package*/ static final SProperty size$ygYY = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x48f8a3420d5df47cL, 0x36feb104c5b99caeL, "size");
     /*package*/ static final SProperty memberName$SL_3 = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x48f8a3420d5df47cL, 0x36feb104c72eed0bL, "memberName");
+    /*package*/ static final SProperty right$2uAQ = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6486788L, 0x4117a694e648678cL, "right");
+    /*package*/ static final SProperty left$2u8O = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6486788L, 0x4117a694e648678aL, "left");
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty eventName$rI8o = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x549487e5d88a4291L, 0x113f0963d355264aL, "eventName");
     /*package*/ static final SProperty terminationTime$$v8W = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2a7ed99cce6c498fL, 0x2a7ed99cce7c2fbaL, "terminationTime");
@@ -961,11 +981,10 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
   private static final class CONCEPTS {
     /*package*/ static final SConcept MacroVariable$z9 = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x74450034d00e6945L, "DESL.structure.MacroVariable");
     /*package*/ static final SConcept EventDefinition$wO = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2e66f9a613f69c80L, "DESL.structure.EventDefinition");
-    /*package*/ static final SConcept ProcessArray$Ux = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6486788L, "DESL.structure.ProcessArray");
-    /*package*/ static final SConcept ProcessSequence$B$ = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e64867a6L, "DESL.structure.ProcessSequence");
-    /*package*/ static final SConcept ProcessAllocation$5Z = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6393783L, "DESL.structure.ProcessAllocation");
     /*package*/ static final SConcept TypeDefinition$Jr = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4ba181fb0873ae26L, "DESL.structure.TypeDefinition");
     /*package*/ static final SConcept ClassDefinition$NR = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e5b8c1a0L, "DESL.structure.ClassDefinition");
+    /*package*/ static final SConcept ProcessArray$Ux = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6486788L, "DESL.structure.ProcessArray");
+    /*package*/ static final SConcept ProcessAllocation$5Z = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4117a694e6393783L, "DESL.structure.ProcessAllocation");
     /*package*/ static final SConcept ExternalFunction$U_ = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228bL, "DESL.structure.ExternalFunction");
     /*package*/ static final SConcept RngContext$1E = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x23bd070ad14172a2L, "DESL.structure.RngContext");
     /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");

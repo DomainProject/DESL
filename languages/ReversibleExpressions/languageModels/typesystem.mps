@@ -11734,6 +11734,45 @@
   <node concept="18kY7G" id="4Xtub2vTJvy">
     <property role="TrG5h" value="check_ArrayAccessExpression" />
     <node concept="3clFbS" id="4Xtub2vTJvz" role="18ibNy">
+      <node concept="3clFbJ" id="1ScFCN3wIYb" role="3cqZAp">
+        <node concept="3fqX7Q" id="1ScFCN3y37Q" role="3clFbw">
+          <node concept="2OqwBi" id="1ScFCN4j1ow" role="3fr31v">
+            <node concept="2YIFZM" id="1ScFCN4iuIB" role="2Oq$k0">
+              <ref role="37wK5l" to="e32u:9W3SHvjCjR" resolve="stripReference" />
+              <ref role="1Pybhc" to="e32u:1upeZP_bMFy" resolve="TypeHelper" />
+              <node concept="2OqwBi" id="1ScFCN4iJaJ" role="37wK5m">
+                <node concept="1YBJjd" id="1ScFCN4iINR" role="2Oq$k0">
+                  <ref role="1YBMHb" node="4Xtub2vTJv_" resolve="aae" />
+                </node>
+                <node concept="3TrEf2" id="1ScFCN4j17M" role="2OqNvi">
+                  <ref role="3Tt5mk" to="ib4b:6iIoqg1yDLg" resolve="expression" />
+                </node>
+              </node>
+            </node>
+            <node concept="1mIQ4w" id="1ScFCN4jhXU" role="2OqNvi">
+              <node concept="chp4Y" id="1ScFCN4jyaX" role="cj9EA">
+                <ref role="cht4Q" to="ib4b:OvxlvDLtec" resolve="IAssignmentLeftValue" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="1ScFCN3wIYd" role="3clFbx">
+          <node concept="2MkqsV" id="1ScFCN3TXQj" role="3cqZAp">
+            <node concept="Xl_RD" id="1ScFCN3UdVv" role="2MkJ7o">
+              <property role="Xl_RC" value="Invalid array expression" />
+            </node>
+            <node concept="2OqwBi" id="1ScFCN3VYQ3" role="1urrMF">
+              <node concept="1YBJjd" id="1ScFCN3VIqg" role="2Oq$k0">
+                <ref role="1YBMHb" node="4Xtub2vTJv_" resolve="aae" />
+              </node>
+              <node concept="3TrEf2" id="1ScFCN3WhBP" role="2OqNvi">
+                <ref role="3Tt5mk" to="ib4b:6iIoqg1yDLg" resolve="expression" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbH" id="1ScFCN3_Qq4" role="3cqZAp" />
       <node concept="3cpWs8" id="VuCligKmRO" role="3cqZAp">
         <node concept="3cpWsn" id="VuCligKmRP" role="3cpWs9">
           <property role="TrG5h" value="arrayType" />

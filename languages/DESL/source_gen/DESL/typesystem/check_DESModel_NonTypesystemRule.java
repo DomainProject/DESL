@@ -13,10 +13,15 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.errors.messageTargets.MessageTarget;
 import jetbrains.mps.errors.messageTargets.NodeMessageTarget;
 import jetbrains.mps.errors.IErrorReporter;
+import java.util.List;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
+import java.util.LinkedList;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SConcept;
+import org.jetbrains.mps.openapi.language.SProperty;
 
 public class check_DESModel_NonTypesystemRule extends AbstractNonTypesystemRule_Runtime implements NonTypesystemRule_Runtime {
   public check_DESModel_NonTypesystemRule() {
@@ -35,12 +40,44 @@ public class check_DESModel_NonTypesystemRule extends AbstractNonTypesystemRule_
         IErrorReporter _reporter_2309309498 = typeCheckingContext.reportTypeError(SLinkOperations.getTarget(desModel, LINKS.messageStruct$xVlJ), "Flexible array members in the message struct are not supported", "r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)", "1761118089425729952", null, errorTarget);
       }
     }
+
+    List<String> reservedNames = this._additional_getReservedNames();
+    for (SNode gvd : ListSequence.fromList(SLinkOperations.getChildren(desModel, LINKS.configuration$XHIx))) {
+      {
+        final SNode egvd = gvd;
+        if (SNodeOperations.isInstanceOf(egvd, CONCEPTS.ExternalGlobalVarDecl$og)) {
+          if (ListSequence.fromList(reservedNames).contains(SPropertyOperations.getString(egvd, PROPS.name$MnvL))) {
+            {
+              final MessageTarget errorTarget = new NodeMessageTarget();
+              IErrorReporter _reporter_2309309498 = typeCheckingContext.reportTypeError(egvd, "The name " + SPropertyOperations.getString(egvd, PROPS.name$MnvL) + " is reserved and cannot be used", "r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)", "717411722533251375", null, errorTarget);
+            }
+          }
+        }
+      }
+      {
+        final SNode d = gvd;
+        if (SNodeOperations.isInstanceOf(d, CONCEPTS.GlobalVarDecl$PV)) {
+          if (ListSequence.fromList(reservedNames).contains(SPropertyOperations.getString(d, PROPS.name$MnvL))) {
+            {
+              final MessageTarget errorTarget = new NodeMessageTarget();
+              IErrorReporter _reporter_2309309498 = typeCheckingContext.reportTypeError(d, "The name " + SPropertyOperations.getString(d, PROPS.name$MnvL) + " is reserved and cannot be used", "r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)", "717411722533788997", null, errorTarget);
+            }
+          }
+        }
+      }
+    }
   }
   public SAbstractConcept getApplicableConcept() {
     return CONCEPTS.DESLModel$DK;
   }
   public IsApplicableStatus isApplicableAndPattern(SNode argument) {
     return new IsApplicableStatus(argument.getConcept().isSubConceptOf(getApplicableConcept()), null);
+  }
+  private List<String> _additional_getReservedNames() {
+    List<String> reservedNames = ListSequence.fromList(new LinkedList<String>());
+    ListSequence.fromList(reservedNames).addElement("num_lps");
+    ListSequence.fromList(reservedNames).addElement("total_lps");
+    return reservedNames;
   }
   public boolean overrides() {
     return false;
@@ -52,12 +89,19 @@ public class check_DESModel_NonTypesystemRule extends AbstractNonTypesystemRule_
     /*package*/ static final SContainmentLink members$C59R = MetaAdapterFactory.getContainmentLink(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x6285e27d4ff6c9f5L, 0x6285e27d4ff7db92L, "members");
     /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
     /*package*/ static final SContainmentLink sizeExpr$S0Eu = MetaAdapterFactory.getContainmentLink(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, 0x1429cfd56a064333L, "sizeExpr");
+    /*package*/ static final SContainmentLink configuration$XHIx = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x3507db05f7c55ff1L, "configuration");
   }
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept StartupFunction$EL = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0a48d39L, "DESL.structure.StartupFunction");
     /*package*/ static final SConcept Member$J1 = MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x51a277741cc50918L, "com.mbeddr.core.udt.structure.Member");
     /*package*/ static final SConcept ArrayType$WW = MetaAdapterFactory.getConcept(0x3bf5377ae9044dedL, 0x97545a516023bfaaL, 0x4ed16d83a1d30c81L, "com.mbeddr.core.pointers.structure.ArrayType");
+    /*package*/ static final SConcept ExternalGlobalVarDecl$og = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x3adbc53697a4167dL, "DESL.structure.ExternalGlobalVarDecl");
+    /*package*/ static final SConcept GlobalVarDecl$PV = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x4ba181fb0880155eL, "DESL.structure.GlobalVarDecl");
     /*package*/ static final SConcept DESLModel$DK = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, "DESL.structure.DESLModel");
+  }
+
+  private static final class PROPS {
+    /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
   }
 }

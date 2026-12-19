@@ -273,6 +273,20 @@ public abstract class ReversibleStatementListUtils {
             String varName = SPropertyOperations.getString(SLinkOperations.getTarget(rfc, LINKS.function$EyYZ), PROPS.name$MnvL) + "_" + SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.key$Oj7M), PROPS.name$MnvL) + "_" + rfc.getNodeId().toString();
             SNode varType = SLinkOperations.getTarget(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.key$Oj7M), LINKS.type$sXU3);
 
+            // statement of the list that contains this call: the id is pushed only if it has been executed in the forward handler
+            SNode decl = SNodeOperations.getNodeAncestor(rfc, CONCEPTS.IReversibleStatement$hm, false, false);
+            boolean gated = SPropertyOperations.getInteger(decl, PROPS.returnsBefore$yaOO) > 0;
+
+            if (gated) {
+              tgs.indent();
+              tgs.append("if (");
+              tgs.append(IReversibleStatement__BehaviorDescriptor.exitVarOf_id2x$3H5tTXPL.invoke(decl));
+              tgs.append(" >= ");
+              tgs.append(String.valueOf(SPropertyOperations.getInteger(decl, PROPS.returnsBefore$yaOO)));
+              tgs.append(") {");
+              tgs.newLine();
+            }
+
             tgs.indent();
             tgs.appendNode(varType);
             tgs.append(" ");
@@ -316,29 +330,43 @@ public abstract class ReversibleStatementListUtils {
             }
             tgs.append(");");
             tgs.newLine();
+
+            if (gated) {
+              tgs.indent();
+              tgs.append("}");
+              tgs.newLine();
+            }
           }
         }
 
       }
     }
   }
-  public static void statementListTail(boolean isForward, SNode statementList, final TextGenContext ctx) {
+  public static void statementListTail(boolean isForward, SNode statementList, int limit, final TextGenContext ctx) {
     final TextGenSupport tgs = new TextGenSupport(ctx);
     if (isForward) {
       // at the end of the statement list, if a function referenced as 'resolve' for a @state struct has been invoked (i.e., a struct that needs to be saved and restored has been created), save the corresponding key actual argument on the stack
       for (SNode stateStruct : ListSequence.fromList(SLinkOperations.getChildren(SNodeOperations.getNodeAncestor(statementList, CONCEPTS.DESLModel$DK, false, false), LINKS.structs$JAXN)).where((it) -> (SLinkOperations.getTarget(it, LINKS.annotation$uKc0) != null) && SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SLinkOperations.getTarget(it, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj))) {
-        for (SNode rfc : ListSequence.fromList(SNodeOperations.getNodeDescendants(statementList, CONCEPTS.ReversibleFunctionCall$TO, false, new SAbstractConcept[]{}))) {
 
-          if (SNodeOperations.getNodeAncestor(rfc, CONCEPTS.ReversibleStatementList$qe, false, false) != statementList) {
-            continue;
+        int position = 0;
+        for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(statementList, LINKS.revStatements$IdM8))) {
+          // only the statements that precede 'limit' have already been executed at this point
+          if (position >= limit) {
+            break;
           }
+          position++;
 
-          if (SLinkOperations.getTarget(rfc, LINKS.function$EyYZ) == SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.resolve$FkgI)) {
-            tgs.indent();
-            ReversibleStatementListUtils.stackStateHandling(isForward, SPropertyOperations.getString(SLinkOperations.getTarget(rfc, LINKS.function$EyYZ), PROPS.name$MnvL) + "_" + SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.key$Oj7M), PROPS.name$MnvL) + "_" + rfc.getNodeId().toString(), SLinkOperations.getTarget(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.key$Oj7M), LINKS.type$sXU3), SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L, "ReversibleStatements.structure.ReversibleStatement")), false, ctx);
+          for (SNode rfc : ListSequence.fromList(SNodeOperations.getNodeDescendants(stmt, CONCEPTS.ReversibleFunctionCall$TO, false, new SAbstractConcept[]{}))) {
+            if (SNodeOperations.getNodeAncestor(rfc, CONCEPTS.ReversibleStatementList$qe, false, false) != statementList) {
+              continue;
+            }
+
+            if (SLinkOperations.getTarget(rfc, LINKS.function$EyYZ) == SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.resolve$FkgI)) {
+              tgs.indent();
+              ReversibleStatementListUtils.stackStateHandling(isForward, SPropertyOperations.getString(SLinkOperations.getTarget(rfc, LINKS.function$EyYZ), PROPS.name$MnvL) + "_" + SPropertyOperations.getString(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.key$Oj7M), PROPS.name$MnvL) + "_" + rfc.getNodeId().toString(), SLinkOperations.getTarget(SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SLinkOperations.getTarget(stateStruct, LINKS.annotation$uKc0), LINKS.annotation$Yk6d), CONCEPTS.StateStructAnnotation$Yj), LINKS.key$Oj7M), LINKS.type$sXU3), rfc, false, ctx);
+            }
           }
         }
-
       }
     }
   }
@@ -393,18 +421,18 @@ public abstract class ReversibleStatementListUtils {
       // variable declarations (without initialization) must be appended at the beginning of the reversed statement list to avoid compilation issues
       ReversibleStatementListUtils.variableDeclarations(statementList, ctx);
 
-      // restore rng
-
-      // reverse handlers should not have return statements 
-      // (if the return statement invokes a reversible function, keep the return statement to generate the reversed function call)
-
       // reverse statement list
       Collections.reverse(reorderedList);
     }
 
     ReversibleStatementListUtils.statementListHead(isForward, statementList, ctx);
     ReversibleStatementListUtils.statements(reorderedList, isForward, ctx);
-    ReversibleStatementListUtils.statementListTail(isForward, statementList, ctx);
+
+    SNode last = ListSequence.fromList(SLinkOperations.getChildren(statementList, LINKS.revStatements$IdM8)).last();
+    boolean endsWithReturn = isForward && (last != null) && SNodeOperations.isInstanceOf(last, CONCEPTS.ReturnStatement$ow);
+    if (!(endsWithReturn)) {
+      ReversibleStatementListUtils.statementListTail(isForward, statementList, ListSequence.fromList(SLinkOperations.getChildren(statementList, LINKS.revStatements$IdM8)).count(), ctx);
+    }
 
   }
   public static void reversibleFunctionCallArguments(SNode statement, final TextGenContext ctx) {
@@ -471,7 +499,7 @@ public abstract class ReversibleStatementListUtils {
                 tgs.newLine();
               }
               tgs.indent();
-              ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(statement, PROPS.isForward$pAg5), stackValue, SLinkOperations.getTarget(ListSequence.fromList(SLinkOperations.getChildren(SNodeOperations.cast(SLinkOperations.getTarget(rfc, LINKS.function$EyYZ), CONCEPTS.FunctionProt$qt), LINKS.args$3Hkf)).getElement(argToSaveIndex), LINKS.type$sXU3), SNodeOperations.copyNode(rfc), false, ctx);
+              ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(statement, PROPS.isForward$pAg5), stackValue, SLinkOperations.getTarget(ListSequence.fromList(SLinkOperations.getChildren(SNodeOperations.cast(SLinkOperations.getTarget(rfc, LINKS.function$EyYZ), CONCEPTS.FunctionProt$qt), LINKS.args$3Hkf)).getElement(argToSaveIndex), LINKS.type$sXU3), rfc, false, ctx);
             }
           }
         }
@@ -491,7 +519,7 @@ public abstract class ReversibleStatementListUtils {
         tgs.newLine();
 
         tgs.indent();
-        ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(statement, PROPS.isForward$pAg5), SPropertyOperations.getString(SLinkOperations.getTarget(rfc, LINKS.resultVar$kycm), PROPS.name$MnvL), SLinkOperations.getTarget(SLinkOperations.getTarget(rfc, LINKS.resultVar$kycm), LINKS.type$sXU3), SNodeOperations.copyNode(statement), false, ctx);
+        ReversibleStatementListUtils.stackStateHandling(SPropertyOperations.getBoolean(statement, PROPS.isForward$pAg5), SPropertyOperations.getString(SLinkOperations.getTarget(rfc, LINKS.resultVar$kycm), PROPS.name$MnvL), SLinkOperations.getTarget(SLinkOperations.getTarget(rfc, LINKS.resultVar$kycm), LINKS.type$sXU3), statement, false, ctx);
       }
     }
   }
@@ -558,6 +586,8 @@ public abstract class ReversibleStatementListUtils {
 
       ReversibleStatementListUtils.reversibleFunctionCallArguments(statement, ctx);
 
+      boolean callAlreadyEmitted = SPropertyOperations.getBoolean(statement, PROPS.isForward$pAg5) && SNodeOperations.isInstanceOf(statement, CONCEPTS.ExpressionStatement$L7) && SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SNodeOperations.cast(statement, CONCEPTS.ExpressionStatement$L7), LINKS.expr$YTeC), CONCEPTS.ReversibleFunctionCall$TO) && (SLinkOperations.getTarget(SNodeOperations.cast(SLinkOperations.getTarget(SNodeOperations.cast(statement, CONCEPTS.ExpressionStatement$L7), LINKS.expr$YTeC), CONCEPTS.ReversibleFunctionCall$TO), LINKS.resultVar$kycm) != null);
+
       // save state for destructive operations contained in the statement
       if (SPropertyOperations.getBoolean(statement, PROPS.isForward$pAg5)) {
         for (SNode destr : ListSequence.fromList(destrOps).reversedList()) {
@@ -574,6 +604,11 @@ public abstract class ReversibleStatementListUtils {
           tgs.indent();
           ReversibleStatementListUtils.stackStateHandling(isForward, SPropertyOperations.getString(destr, PROPS.variableToSaveName$udlR), SLinkOperations.getTarget(SLinkOperations.getTarget(destr, LINKS.supportVariable$WrxR), LINKS.type$sXU3), destr, SNodeOperations.isInstanceOf(destr, CONCEPTS.IPersistentWrite$Ac) && SPropertyOperations.getBoolean(SNodeOperations.cast(destr, CONCEPTS.IPersistentWrite$Ac), PROPS.needsSavedAddress$xOqV), ctx);
         }
+      }
+
+      if (callAlreadyEmitted) {
+        tgs.newLine();
+        continue;
       }
 
       // if the statement invokes one or more reversible functions in its init, reverse the reversible functions calls
@@ -723,14 +758,15 @@ public abstract class ReversibleStatementListUtils {
     /*package*/ static final SConcept ReversibleFunction$IL = MetaAdapterFactory.getConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, "ReversibleFunctions.structure.ReversibleFunction");
     /*package*/ static final SInterfaceConcept IReversibleLoop$k1 = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, "ReversibleStatements.structure.IReversibleLoop");
     /*package*/ static final SConcept StateStructAnnotation$Yj = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x5fa49713b30610fbL, "DESL.structure.StateStructAnnotation");
+    /*package*/ static final SInterfaceConcept IReversibleStatement$hm = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, "ReversibleStatements.structure.IReversibleStatement");
     /*package*/ static final SConcept AssignmentExpr$aj = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x4e85add925440dL, "ReversibleExpressions.structure.AssignmentExpr");
     /*package*/ static final SConcept FunctionProt$qt = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L, "DESL.structure.FunctionProt");
     /*package*/ static final SConcept ReversibleFunctionCall$TO = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x2e6ecb766f1587b4L, "ReversibleExpressions.structure.ReversibleFunctionCall");
     /*package*/ static final SConcept DESLModel$DK = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, "DESL.structure.DESLModel");
     /*package*/ static final SInterfaceConcept IReversible$$B = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, "ReversibleStatements.structure.IReversible");
     /*package*/ static final SConcept IfStatement$AR = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5718179e5b1bb7d7L, "ReversibleStatements.structure.IfStatement");
+    /*package*/ static final SConcept ReturnStatement$ow = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4b1eecbba5015fabL, "ReversibleStatements.structure.ReturnStatement");
     /*package*/ static final SConcept ExternalFunctionPrototype$V4 = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228cL, "DESL.structure.ExternalFunctionPrototype");
-    /*package*/ static final SInterfaceConcept IReversibleStatement$hm = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, "ReversibleStatements.structure.IReversibleStatement");
     /*package*/ static final SConcept BreakStatement$8H = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x7525a1fdf25d5076L, "ReversibleStatements.structure.BreakStatement");
     /*package*/ static final SInterfaceConcept IDestructiveOperation$SP = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, "ReversibleExpressions.structure.IDestructiveOperation");
     /*package*/ static final SInterfaceConcept IPersistentWrite$Ac = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, "ReversibleExpressions.structure.IPersistentWrite");
@@ -738,7 +774,6 @@ public abstract class ReversibleStatementListUtils {
     /*package*/ static final SConcept ReversibleStatement$s8 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L, "ReversibleStatements.structure.ReversibleStatement");
     /*package*/ static final SConcept ExpressionStatement$L7 = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x64ae61a4018a8592L, "ReversibleStatements.structure.ExpressionStatement");
     /*package*/ static final SConcept TypeDefType$3U = MetaAdapterFactory.getConcept(0xefda956e491e4f00L, 0xba1436af2f213ecfL, 0x54e261614fd09a17L, "com.mbeddr.core.udt.structure.TypeDefType");
-    /*package*/ static final SConcept ReturnStatement$ow = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4b1eecbba5015fabL, "ReversibleStatements.structure.ReturnStatement");
     /*package*/ static final SConcept SizeT$IZ = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7affc525ceeaf5d4L, "com.mbeddr.core.expressions.structure.SizeT");
     /*package*/ static final SConcept UnsignedInt32tType$7z = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39e3892L, "com.mbeddr.core.expressions.structure.UnsignedInt32tType");
     /*package*/ static final SConcept UnsignedInt8tType$n3 = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x75739ed9f39e389dL, "com.mbeddr.core.expressions.structure.UnsignedInt8tType");
@@ -767,8 +802,8 @@ public abstract class ReversibleStatementListUtils {
     /*package*/ static final SContainmentLink args$3Hkf = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L, 0x323baccc1de47e48L, "args");
     /*package*/ static final SContainmentLink arguments$6da0 = MetaAdapterFactory.getContainmentLink(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x707ac195dd5d51f2L, 0x4f39f90935e92f45L, "arguments");
     /*package*/ static final SContainmentLink structs$JAXN = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x1ada9a09174c9630L, 0x6e7ca07799a0fb0fL, "structs");
-    /*package*/ static final SContainmentLink function$vQdg = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L, 0xa776098ac2bbe34L, "function");
     /*package*/ static final SContainmentLink revStatements$IdM8 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, 0x3a16e3a9c7ad9956L, "revStatements");
+    /*package*/ static final SContainmentLink function$vQdg = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0xa776098ac20b1a0L, 0xa776098ac2bbe34L, "function");
     /*package*/ static final SContainmentLink supportVariable$WrxR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x586abb2d5743cb69L, "supportVariable");
     /*package*/ static final SContainmentLink reversePrototype$Ibmx = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228cL, 0x7af97dfb356ba7f0L, "reversePrototype");
     /*package*/ static final SContainmentLink annotation$cUxw = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d423617L, 0x323baccc1dc9709bL, "annotation");
@@ -787,13 +822,13 @@ public abstract class ReversibleStatementListUtils {
     /*package*/ static final SProperty needsExitId$fhyw = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x5e81f50da12f055fL, 0x28640ed1574cf075L, "needsExitId");
     /*package*/ static final SProperty needsExitId$OaXZ = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x66dbbad02b681475L, "needsExitId");
     /*package*/ static final SProperty exitVarName$Zv_R = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6337a44ca461bdf4L, 0x66dbbad02b6b0de0L, "exitVarName");
+    /*package*/ static final SProperty returnsBefore$yaOO = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, 0x28640ed157b22025L, "returnsBefore");
     /*package*/ static final SProperty reversibilityRequired$Zgdy = MetaAdapterFactory.getProperty(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, 0x56ee1731ff5a6482L, "reversibilityRequired");
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty skipStateSaving$3wRV = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x75236ed53cd866f2L, "skipStateSaving");
     /*package*/ static final SProperty type$BpIX = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d584d8bL, 0x323baccc1d6c162fL, "type");
     /*package*/ static final SProperty argIndex$RhcL = MetaAdapterFactory.getProperty(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d584d8bL, 0x323baccc1d6e10a6L, "argIndex");
     /*package*/ static final SProperty breaksBefore$MbF9 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, 0x66dbbad02b7002e7L, "breaksBefore");
-    /*package*/ static final SProperty returnsBefore$yaOO = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5809a94b28aaa352L, 0x28640ed157b22025L, "returnsBefore");
     /*package*/ static final SProperty saveOldValue$BelL = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x46050d5dd508a32eL, 0x4a00ae0741679a31L, "saveOldValue");
     /*package*/ static final SProperty variableToSaveName$udlR = MetaAdapterFactory.getProperty(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x27d0c8e745a2c78dL, 0x1b427f2e4b08b057L, "variableToSaveName");
     /*package*/ static final SProperty disableInversion$hOO$ = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L, 0x7adcf937b1f99471L, "disableInversion");

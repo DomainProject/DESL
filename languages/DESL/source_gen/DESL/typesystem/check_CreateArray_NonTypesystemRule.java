@@ -38,10 +38,6 @@ public class check_CreateArray_NonTypesystemRule extends AbstractNonTypesystemRu
     }
 
     if (!((boolean) Expression__BehaviorDescriptor.isStaticallyEvaluatable_id3ilck8Kr3zN.invoke(SLinkOperations.getTarget(createArray, LINKS.size$QIgu)))) {
-      {
-        final MessageTarget errorTarget = new NodeMessageTarget();
-        IErrorReporter _reporter_2309309498 = typeCheckingContext.reportTypeError(createArray, "Size expression must be evaluatable", "r:6c6f575b-fd8b-4b90-9f2a-6cc39b82d403(DESL.typesystem)", "2088979449565579730", null, errorTarget);
-      }
     }
   }
   public SAbstractConcept getApplicableConcept() {
