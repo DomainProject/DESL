@@ -20,7 +20,7 @@
       <unit at="10,0,216,0" name="DESL.structure.LanguageConceptSwitch" />
     </file>
     <file name="StructureAspectDescriptor.java">
-      <unit at="18,0,1314,0" name="DESL.structure.StructureAspectDescriptor" />
+      <unit at="18,0,1315,0" name="DESL.structure.StructureAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/1242722346529531465">
@@ -147,23 +147,23 @@
     <file name="StructureAspectDescriptor.java">
       <node id="1242722346552664182" at="100,0,101,0" concept="2" trace="myConceptSendEvent" />
       <node id="1242722346552664182" at="320,43,321,34" concept="6" />
-      <node id="1242722346552664182" at="1171,67,1172,148" concept="5" />
-      <node id="1242722346552664182" at="1172,148,1173,34" concept="1" />
-      <node id="1242722346552664182" at="1173,34,1174,62" concept="7" />
-      <node id="1242722346552664182" at="1174,62,1175,76" concept="1" />
-      <node id="1242722346552664182" at="1175,76,1176,91" concept="1" />
-      <node id="1242722346552664182" at="1176,91,1177,17" concept="1" />
-      <node id="1242722346552664190" at="1177,17,1178,168" concept="1" />
-      <node id="1242722346552664183" at="1178,168,1179,197" concept="1" />
-      <node id="1242722346552664184" at="1179,197,1180,195" concept="1" />
-      <node id="1242722346552664185" at="1180,195,1181,197" concept="1" />
-      <node id="1242722346552664182" at="1181,197,1182,22" concept="6" />
-      <node id="1242722346552664182" at="1171,0,1184,0" concept="9" trace="createDescriptorForSendEvent#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="1242722346552664182" at="1172,67,1173,148" concept="5" />
+      <node id="1242722346552664182" at="1173,148,1174,34" concept="1" />
+      <node id="1242722346552664182" at="1174,34,1175,62" concept="7" />
+      <node id="1242722346552664182" at="1175,62,1176,76" concept="1" />
+      <node id="1242722346552664182" at="1176,76,1177,91" concept="1" />
+      <node id="1242722346552664182" at="1177,91,1178,17" concept="1" />
+      <node id="1242722346552664190" at="1178,17,1179,168" concept="1" />
+      <node id="1242722346552664183" at="1179,168,1180,197" concept="1" />
+      <node id="1242722346552664184" at="1180,197,1181,195" concept="1" />
+      <node id="1242722346552664185" at="1181,195,1182,197" concept="1" />
+      <node id="1242722346552664182" at="1182,197,1183,22" concept="6" />
+      <node id="1242722346552664182" at="1172,0,1185,0" concept="9" trace="createDescriptorForSendEvent#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="1242722346552664182" at="320,43,321,34" />
-      <scope id="1242722346552664182" at="1171,67,1182,22">
+      <scope id="1242722346552664182" at="1172,67,1183,22">
         <var name="b" id="1242722346552664182" />
       </scope>
-      <scope id="1242722346552664182" at="1171,0,1184,0" />
+      <scope id="1242722346552664182" at="1172,0,1185,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/1477309532093105773">
@@ -186,18 +186,18 @@
     <file name="StructureAspectDescriptor.java">
       <node id="1477309532093105773" at="111,0,112,0" concept="2" trace="myConceptTerminationFunction" />
       <node id="1477309532093105773" at="342,53,343,44" concept="6" />
-      <node id="1477309532093105773" at="1285,77,1286,158" concept="5" />
-      <node id="1477309532093105773" at="1286,158,1287,34" concept="1" />
-      <node id="1477309532093105773" at="1288,76,1289,91" concept="1" />
-      <node id="1477309532093105773" at="1289,91,1290,17" concept="1" />
-      <node id="1477309532093105774" at="1290,17,1291,202" concept="1" />
-      <node id="1477309532093105773" at="1291,202,1292,22" concept="6" />
-      <node id="1477309532093105773" at="1285,0,1294,0" concept="9" trace="createDescriptorForTerminationFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="1477309532093105773" at="1286,77,1287,158" concept="5" />
+      <node id="1477309532093105773" at="1287,158,1288,34" concept="1" />
+      <node id="1477309532093105773" at="1289,76,1290,91" concept="1" />
+      <node id="1477309532093105773" at="1290,91,1291,17" concept="1" />
+      <node id="1477309532093105774" at="1291,17,1292,202" concept="1" />
+      <node id="1477309532093105773" at="1292,202,1293,22" concept="6" />
+      <node id="1477309532093105773" at="1286,0,1295,0" concept="9" trace="createDescriptorForTerminationFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="1477309532093105773" at="342,53,343,44" />
-      <scope id="1477309532093105773" at="1285,77,1292,22">
+      <scope id="1477309532093105773" at="1286,77,1293,22">
         <var name="b" id="1477309532093105773" />
       </scope>
-      <scope id="1477309532093105773" at="1285,0,1294,0" />
+      <scope id="1477309532093105773" at="1286,0,1295,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/1477309532093105779">
@@ -225,7 +225,7 @@
       <node id="1477309532093105779" at="937,19,938,91" concept="1" />
       <node id="1477309532093105779" at="938,91,939,17" concept="1" />
       <node id="1477309532093105779" at="939,17,940,22" concept="6" />
-      <node id="1477309532093105779" at="1287,34,1288,76" concept="1" />
+      <node id="1477309532093105779" at="1288,34,1289,76" concept="1" />
       <node id="1477309532093105779" at="935,0,942,0" concept="9" trace="createDescriptorForITerminationFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="1477309532093105779" at="272,54,273,45" />
       <scope id="1477309532093105779" at="935,78,940,22">
@@ -254,22 +254,22 @@
     <file name="StructureAspectDescriptor.java">
       <node id="1888908346002612806" at="81,0,82,0" concept="2" trace="myConceptInitTopology" />
       <node id="1888908346002612806" at="282,46,283,37" concept="6" />
-      <node id="1888908346002612806" at="976,70,977,151" concept="5" />
-      <node id="1888908346002612806" at="977,151,978,34" concept="1" />
-      <node id="1888908346002612806" at="978,34,979,62" concept="7" />
-      <node id="1888908346002612806" at="979,62,980,76" concept="1" />
-      <node id="1888908346002612806" at="980,76,981,91" concept="1" />
-      <node id="1888908346002612806" at="981,91,982,17" concept="1" />
-      <node id="1888908346007184087" at="982,17,983,118" concept="1" />
-      <node id="1888908346002612807" at="983,118,984,172" concept="1" />
-      <node id="1888908346002612806" at="984,172,985,28" concept="1" />
-      <node id="1888908346002612806" at="985,28,986,22" concept="6" />
-      <node id="1888908346002612806" at="976,0,988,0" concept="9" trace="createDescriptorForInitTopology#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="1888908346002612806" at="977,70,978,151" concept="5" />
+      <node id="1888908346002612806" at="978,151,979,34" concept="1" />
+      <node id="1888908346002612806" at="979,34,980,62" concept="7" />
+      <node id="1888908346002612806" at="980,62,981,76" concept="1" />
+      <node id="1888908346002612806" at="981,76,982,91" concept="1" />
+      <node id="1888908346002612806" at="982,91,983,17" concept="1" />
+      <node id="1888908346007184087" at="983,17,984,118" concept="1" />
+      <node id="1888908346002612807" at="984,118,985,172" concept="1" />
+      <node id="1888908346002612806" at="985,172,986,28" concept="1" />
+      <node id="1888908346002612806" at="986,28,987,22" concept="6" />
+      <node id="1888908346002612806" at="977,0,989,0" concept="9" trace="createDescriptorForInitTopology#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="1888908346002612806" at="282,46,283,37" />
-      <scope id="1888908346002612806" at="976,70,986,22">
+      <scope id="1888908346002612806" at="977,70,987,22">
         <var name="b" id="1888908346002612806" />
       </scope>
-      <scope id="1888908346002612806" at="976,0,988,0" />
+      <scope id="1888908346002612806" at="977,0,989,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/1935028353745327664">
@@ -352,7 +352,7 @@
       <node id="2035552184181755796" at="915,19,916,91" concept="1" />
       <node id="2035552184181755796" at="916,91,917,17" concept="1" />
       <node id="2035552184181755796" at="917,17,918,22" concept="6" />
-      <node id="2035552184181755796" at="1194,34,1195,76" concept="1" />
+      <node id="2035552184181755796" at="1195,34,1196,76" concept="1" />
       <node id="2035552184181755796" at="913,0,920,0" concept="9" trace="createDescriptorForIStartupFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="2035552184181755796" at="266,50,267,41" />
       <scope id="2035552184181755796" at="913,74,918,22">
@@ -381,19 +381,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="2575222304967586466" at="96,0,97,0" concept="2" trace="myConceptRngContext" />
       <node id="2575222304967586466" at="312,44,313,35" concept="6" />
-      <node id="2575222304967586466" at="1135,68,1136,149" concept="5" />
-      <node id="2575222304967586466" at="1136,149,1137,34" concept="1" />
-      <node id="2575222304967586466" at="1137,34,1138,58" concept="7" />
-      <node id="2575222304967586466" at="1138,58,1139,76" concept="1" />
-      <node id="2575222304967586466" at="1139,76,1140,91" concept="1" />
-      <node id="2575222304967586466" at="1140,91,1141,17" concept="1" />
-      <node id="2575222304967586466" at="1141,17,1142,22" concept="6" />
-      <node id="2575222304967586466" at="1135,0,1144,0" concept="9" trace="createDescriptorForRngContext#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="2575222304967586466" at="1136,68,1137,149" concept="5" />
+      <node id="2575222304967586466" at="1137,149,1138,34" concept="1" />
+      <node id="2575222304967586466" at="1138,34,1139,58" concept="7" />
+      <node id="2575222304967586466" at="1139,58,1140,76" concept="1" />
+      <node id="2575222304967586466" at="1140,76,1141,91" concept="1" />
+      <node id="2575222304967586466" at="1141,91,1142,17" concept="1" />
+      <node id="2575222304967586466" at="1142,17,1143,22" concept="6" />
+      <node id="2575222304967586466" at="1136,0,1145,0" concept="9" trace="createDescriptorForRngContext#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="2575222304967586466" at="312,44,313,35" />
-      <scope id="2575222304967586466" at="1135,68,1142,22">
+      <scope id="2575222304967586466" at="1136,68,1143,22">
         <var name="b" id="2575222304967586466" />
       </scope>
-      <scope id="2575222304967586466" at="1135,0,1144,0" />
+      <scope id="2575222304967586466" at="1136,0,1145,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/2575222304969090883">
@@ -452,21 +452,21 @@
     <file name="StructureAspectDescriptor.java">
       <node id="2627485982916065606" at="93,0,94,0" concept="2" trace="myConceptRandom" />
       <node id="2627485982916065606" at="306,40,307,31" concept="6" />
-      <node id="2627485982916065606" at="1097,64,1098,145" concept="5" />
-      <node id="2627485982916065606" at="1098,145,1099,34" concept="1" />
-      <node id="2627485982916065606" at="1099,34,1100,68" concept="7" />
-      <node id="2627485982916065606" at="1100,68,1101,76" concept="1" />
-      <node id="2627485982916065606" at="1102,76,1103,91" concept="1" />
-      <node id="2627485982916065606" at="1103,91,1104,17" concept="1" />
-      <node id="2627485982924091649" at="1104,17,1105,197" concept="1" />
-      <node id="2627485982916065606" at="1105,197,1106,22" concept="1" />
-      <node id="2627485982916065606" at="1106,22,1107,22" concept="6" />
-      <node id="2627485982916065606" at="1097,0,1109,0" concept="9" trace="createDescriptorForRandom#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="2627485982916065606" at="1098,64,1099,145" concept="5" />
+      <node id="2627485982916065606" at="1099,145,1100,34" concept="1" />
+      <node id="2627485982916065606" at="1100,34,1101,68" concept="7" />
+      <node id="2627485982916065606" at="1101,68,1102,76" concept="1" />
+      <node id="2627485982916065606" at="1103,76,1104,91" concept="1" />
+      <node id="2627485982916065606" at="1104,91,1105,17" concept="1" />
+      <node id="2627485982924091649" at="1105,17,1106,197" concept="1" />
+      <node id="2627485982916065606" at="1106,197,1107,22" concept="1" />
+      <node id="2627485982916065606" at="1107,22,1108,22" concept="6" />
+      <node id="2627485982916065606" at="1098,0,1110,0" concept="9" trace="createDescriptorForRandom#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="2627485982916065606" at="306,40,307,31" />
-      <scope id="2627485982916065606" at="1097,64,1107,22">
+      <scope id="2627485982916065606" at="1098,64,1108,22">
         <var name="b" id="2627485982916065606" />
       </scope>
-      <scope id="2627485982916065606" at="1097,0,1109,0" />
+      <scope id="2627485982916065606" at="1098,0,1110,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/2627485982916065607">
@@ -535,14 +535,15 @@
       <node id="2627485982922773659" at="969,76,970,91" concept="1" />
       <node id="2627485982922773659" at="970,91,971,17" concept="1" />
       <node id="2627485982922774300" at="971,17,972,206" concept="1" />
-      <node id="2627485982922773659" at="972,206,973,33" concept="1" />
-      <node id="2627485982922773659" at="973,33,974,22" concept="6" />
-      <node id="2627485982922773659" at="965,0,976,0" concept="9" trace="createDescriptorForInitRandomContext#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="7652334683629813010" at="972,206,973,197" concept="1" />
+      <node id="2627485982922773659" at="973,197,974,33" concept="1" />
+      <node id="2627485982922773659" at="974,33,975,22" concept="6" />
+      <node id="2627485982922773659" at="965,0,977,0" concept="9" trace="createDescriptorForInitRandomContext#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="2627485982922773659" at="280,51,281,42" />
-      <scope id="2627485982922773659" at="965,75,974,22">
+      <scope id="2627485982922773659" at="965,75,975,22">
         <var name="b" id="2627485982922773659" />
       </scope>
-      <scope id="2627485982922773659" at="965,0,976,0" />
+      <scope id="2627485982922773659" at="965,0,977,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/2627485982950054339">
@@ -746,7 +747,7 @@
       <node id="2754554544840601620" at="893,19,894,91" concept="1" />
       <node id="2754554544840601620" at="894,91,895,17" concept="1" />
       <node id="2754554544840601620" at="895,17,896,22" concept="6" />
-      <node id="2754554544840601620" at="1101,76,1102,76" concept="1" />
+      <node id="2754554544840601620" at="1102,76,1103,76" concept="1" />
       <node id="2754554544840601620" at="891,0,898,0" concept="9" trace="createDescriptorForIRNGCall#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="2754554544840601620" at="260,42,261,33" />
       <scope id="2754554544840601620" at="891,66,896,22">
@@ -966,18 +967,18 @@
     <file name="StructureAspectDescriptor.java">
       <node id="3062124064159844751" at="101,0,102,0" concept="2" trace="myConceptSimulationConfiguration" />
       <node id="3062124064159844751" at="322,57,323,48" concept="6" />
-      <node id="3062124064159844751" at="1184,81,1185,162" concept="5" />
-      <node id="3062124064159844751" at="1185,162,1186,34" concept="1" />
-      <node id="3062124064159844751" at="1186,34,1187,91" concept="1" />
-      <node id="3062124064159844751" at="1187,91,1188,17" concept="1" />
-      <node id="3062124064160886714" at="1188,17,1189,181" concept="1" />
-      <node id="3062124064159844751" at="1189,181,1190,22" concept="6" />
-      <node id="3062124064159844751" at="1184,0,1192,0" concept="9" trace="createDescriptorForSimulationConfiguration#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3062124064159844751" at="1185,81,1186,162" concept="5" />
+      <node id="3062124064159844751" at="1186,162,1187,34" concept="1" />
+      <node id="3062124064159844751" at="1187,34,1188,91" concept="1" />
+      <node id="3062124064159844751" at="1188,91,1189,17" concept="1" />
+      <node id="3062124064160886714" at="1189,17,1190,181" concept="1" />
+      <node id="3062124064159844751" at="1190,181,1191,22" concept="6" />
+      <node id="3062124064159844751" at="1185,0,1193,0" concept="9" trace="createDescriptorForSimulationConfiguration#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3062124064159844751" at="322,57,323,48" />
-      <scope id="3062124064159844751" at="1184,81,1190,22">
+      <scope id="3062124064159844751" at="1185,81,1191,22">
         <var name="b" id="3062124064159844751" />
       </scope>
-      <scope id="3062124064159844751" at="1184,0,1192,0" />
+      <scope id="3062124064159844751" at="1185,0,1193,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3297662491775979728">
@@ -1001,21 +1002,21 @@
     <file name="StructureAspectDescriptor.java">
       <node id="3297662491775979728" at="94,0,95,0" concept="2" trace="myConceptReversibleEventHandler" />
       <node id="3297662491775979728" at="308,56,309,47" concept="6" />
-      <node id="3297662491775979728" at="1109,80,1110,161" concept="5" />
-      <node id="3297662491775979728" at="1110,161,1111,34" concept="1" />
-      <node id="3297662491775979728" at="1112,76,1113,91" concept="1" />
-      <node id="3297662491775979728" at="1113,91,1114,17" concept="1" />
-      <node id="7513565052745563296" at="1114,17,1115,201" concept="1" />
-      <node id="8419620242270595743" at="1115,201,1116,209" concept="1" />
-      <node id="6809993550449090970" at="1116,209,1117,208" concept="1" />
-      <node id="3297662491775979728" at="1117,208,1118,26" concept="1" />
-      <node id="3297662491775979728" at="1118,26,1119,22" concept="6" />
-      <node id="3297662491775979728" at="1109,0,1121,0" concept="9" trace="createDescriptorForReversibleEventHandler#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3297662491775979728" at="1110,80,1111,161" concept="5" />
+      <node id="3297662491775979728" at="1111,161,1112,34" concept="1" />
+      <node id="3297662491775979728" at="1113,76,1114,91" concept="1" />
+      <node id="3297662491775979728" at="1114,91,1115,17" concept="1" />
+      <node id="7513565052745563296" at="1115,17,1116,201" concept="1" />
+      <node id="8419620242270595743" at="1116,201,1117,209" concept="1" />
+      <node id="6809993550449090970" at="1117,209,1118,208" concept="1" />
+      <node id="3297662491775979728" at="1118,208,1119,26" concept="1" />
+      <node id="3297662491775979728" at="1119,26,1120,22" concept="6" />
+      <node id="3297662491775979728" at="1110,0,1122,0" concept="9" trace="createDescriptorForReversibleEventHandler#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3297662491775979728" at="308,56,309,47" />
-      <scope id="3297662491775979728" at="1109,80,1119,22">
+      <scope id="3297662491775979728" at="1110,80,1120,22">
         <var name="b" id="3297662491775979728" />
       </scope>
-      <scope id="3297662491775979728" at="1109,0,1121,0" />
+      <scope id="3297662491775979728" at="1110,0,1122,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3343634265051296610">
@@ -1073,19 +1074,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="3343634265051296611" at="98,0,99,0" concept="2" trace="myConceptRootSimM2M" />
       <node id="3343634265051296611" at="316,44,317,35" concept="6" />
-      <node id="3343634265051296611" at="1153,68,1154,149" concept="5" />
-      <node id="3343634265051296611" at="1154,149,1155,33" concept="1" />
-      <node id="3343634265051296611" at="1155,33,1156,40" concept="7" />
-      <node id="3343634265051296611" at="1156,40,1157,76" concept="1" />
-      <node id="3343634265051296611" at="1157,76,1158,91" concept="1" />
-      <node id="3343634265051296611" at="1158,91,1159,17" concept="1" />
-      <node id="3343634265051296611" at="1159,17,1160,22" concept="6" />
-      <node id="3343634265051296611" at="1153,0,1162,0" concept="9" trace="createDescriptorForRootSimM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3343634265051296611" at="1154,68,1155,149" concept="5" />
+      <node id="3343634265051296611" at="1155,149,1156,33" concept="1" />
+      <node id="3343634265051296611" at="1156,33,1157,40" concept="7" />
+      <node id="3343634265051296611" at="1157,40,1158,76" concept="1" />
+      <node id="3343634265051296611" at="1158,76,1159,91" concept="1" />
+      <node id="3343634265051296611" at="1159,91,1160,17" concept="1" />
+      <node id="3343634265051296611" at="1160,17,1161,22" concept="6" />
+      <node id="3343634265051296611" at="1154,0,1163,0" concept="9" trace="createDescriptorForRootSimM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3343634265051296611" at="316,44,317,35" />
-      <scope id="3343634265051296611" at="1153,68,1160,22">
+      <scope id="3343634265051296611" at="1154,68,1161,22">
         <var name="b" id="3343634265051296611" />
       </scope>
-      <scope id="3343634265051296611" at="1153,0,1162,0" />
+      <scope id="3343634265051296611" at="1154,0,1163,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3343634265063988352">
@@ -1373,18 +1374,18 @@
     <file name="StructureAspectDescriptor.java">
       <node id="3619676718170074190" at="107,0,108,0" concept="2" trace="myConceptStructAnnotation" />
       <node id="3619676718170074190" at="334,50,335,41" concept="6" />
-      <node id="3619676718170074190" at="1245,74,1246,155" concept="5" />
-      <node id="3619676718170074190" at="1246,155,1247,34" concept="1" />
-      <node id="3619676718170074190" at="1247,34,1248,91" concept="1" />
-      <node id="3619676718170074190" at="1248,91,1249,17" concept="1" />
-      <node id="6891799440656319976" at="1249,17,1250,204" concept="1" />
-      <node id="3619676718170074190" at="1250,204,1251,22" concept="6" />
-      <node id="3619676718170074190" at="1245,0,1253,0" concept="9" trace="createDescriptorForStructAnnotation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="3619676718170074190" at="1246,74,1247,155" concept="5" />
+      <node id="3619676718170074190" at="1247,155,1248,34" concept="1" />
+      <node id="3619676718170074190" at="1248,34,1249,91" concept="1" />
+      <node id="3619676718170074190" at="1249,91,1250,17" concept="1" />
+      <node id="6891799440656319976" at="1250,17,1251,204" concept="1" />
+      <node id="3619676718170074190" at="1251,204,1252,22" concept="6" />
+      <node id="3619676718170074190" at="1246,0,1254,0" concept="9" trace="createDescriptorForStructAnnotation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="3619676718170074190" at="334,50,335,41" />
-      <scope id="3619676718170074190" at="1245,74,1251,22">
+      <scope id="3619676718170074190" at="1246,74,1252,22">
         <var name="b" id="3619676718170074190" />
       </scope>
-      <scope id="3619676718170074190" at="1245,0,1253,0" />
+      <scope id="3619676718170074190" at="1246,0,1254,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/3619676718170268672">
@@ -1612,21 +1613,21 @@
     <file name="StructureAspectDescriptor.java">
       <node id="4102562772738731145" at="106,0,107,0" concept="2" trace="myConceptStringValue" />
       <node id="4102562772738731145" at="332,45,333,36" concept="6" />
-      <node id="4102562772738731145" at="1234,69,1235,150" concept="5" />
-      <node id="4102562772738731145" at="1235,150,1236,34" concept="1" />
-      <node id="4102562772738731145" at="1236,34,1237,68" concept="7" />
-      <node id="4102562772738731145" at="1237,68,1238,76" concept="1" />
-      <node id="4102562772738731145" at="1238,76,1239,76" concept="1" />
-      <node id="4102562772738731145" at="1239,76,1240,91" concept="1" />
-      <node id="4102562772738731145" at="1240,91,1241,17" concept="1" />
-      <node id="4102562772738731146" at="1241,17,1242,111" concept="1" />
-      <node id="4102562772738731145" at="1242,111,1243,22" concept="6" />
-      <node id="4102562772738731145" at="1234,0,1245,0" concept="9" trace="createDescriptorForStringValue#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="4102562772738731145" at="1235,69,1236,150" concept="5" />
+      <node id="4102562772738731145" at="1236,150,1237,34" concept="1" />
+      <node id="4102562772738731145" at="1237,34,1238,68" concept="7" />
+      <node id="4102562772738731145" at="1238,68,1239,76" concept="1" />
+      <node id="4102562772738731145" at="1239,76,1240,76" concept="1" />
+      <node id="4102562772738731145" at="1240,76,1241,91" concept="1" />
+      <node id="4102562772738731145" at="1241,91,1242,17" concept="1" />
+      <node id="4102562772738731146" at="1242,17,1243,111" concept="1" />
+      <node id="4102562772738731145" at="1243,111,1244,22" concept="6" />
+      <node id="4102562772738731145" at="1235,0,1246,0" concept="9" trace="createDescriptorForStringValue#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4102562772738731145" at="332,45,333,36" />
-      <scope id="4102562772738731145" at="1234,69,1243,22">
+      <scope id="4102562772738731145" at="1235,69,1244,22">
         <var name="b" id="4102562772738731145" />
       </scope>
-      <scope id="4102562772738731145" at="1234,0,1245,0" />
+      <scope id="4102562772738731145" at="1235,0,1246,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4241200312362473085">
@@ -1723,19 +1724,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="4688771844543407720" at="113,0,114,0" concept="2" trace="myConceptUseM2M" />
       <node id="4688771844543407720" at="346,40,347,31" concept="6" />
-      <node id="4688771844543407720" at="1304,64,1305,145" concept="5" />
-      <node id="4688771844543407720" at="1305,145,1306,33" concept="1" />
-      <node id="4688771844543407720" at="1306,33,1307,40" concept="7" />
-      <node id="4688771844543407720" at="1307,40,1308,76" concept="1" />
-      <node id="4688771844543407720" at="1308,76,1309,91" concept="1" />
-      <node id="4688771844543407720" at="1309,91,1310,17" concept="1" />
-      <node id="4688771844543407720" at="1310,17,1311,22" concept="6" />
-      <node id="4688771844543407720" at="1304,0,1313,0" concept="9" trace="createDescriptorForUseM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="4688771844543407720" at="1305,64,1306,145" concept="5" />
+      <node id="4688771844543407720" at="1306,145,1307,33" concept="1" />
+      <node id="4688771844543407720" at="1307,33,1308,40" concept="7" />
+      <node id="4688771844543407720" at="1308,40,1309,76" concept="1" />
+      <node id="4688771844543407720" at="1309,76,1310,91" concept="1" />
+      <node id="4688771844543407720" at="1310,91,1311,17" concept="1" />
+      <node id="4688771844543407720" at="1311,17,1312,22" concept="6" />
+      <node id="4688771844543407720" at="1305,0,1314,0" concept="9" trace="createDescriptorForUseM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4688771844543407720" at="346,40,347,31" />
-      <scope id="4688771844543407720" at="1304,64,1311,22">
+      <scope id="4688771844543407720" at="1305,64,1312,22">
         <var name="b" id="4688771844543407720" />
       </scope>
-      <scope id="4688771844543407720" at="1304,0,1313,0" />
+      <scope id="4688771844543407720" at="1305,0,1314,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4690400695369122208">
@@ -1806,19 +1807,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="4690400695377540995" at="89,0,90,0" concept="2" trace="myConceptProcessAllocation" />
       <node id="4690400695377540995" at="298,51,299,42" concept="6" />
-      <node id="4690400695377540995" at="1060,75,1061,156" concept="5" />
-      <node id="4690400695377540995" at="1061,156,1062,34" concept="1" />
-      <node id="4690400695377540995" at="1063,76,1064,91" concept="1" />
-      <node id="4690400695377540995" at="1064,91,1065,17" concept="1" />
-      <node id="4690400695377546291" at="1065,17,1066,168" concept="1" />
-      <node id="4690400695377540999" at="1066,168,1067,203" concept="1" />
-      <node id="4690400695377540995" at="1067,203,1068,22" concept="6" />
-      <node id="4690400695377540995" at="1060,0,1070,0" concept="9" trace="createDescriptorForProcessAllocation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="4690400695377540995" at="1061,75,1062,156" concept="5" />
+      <node id="4690400695377540995" at="1062,156,1063,34" concept="1" />
+      <node id="4690400695377540995" at="1064,76,1065,91" concept="1" />
+      <node id="4690400695377540995" at="1065,91,1066,17" concept="1" />
+      <node id="4690400695377546291" at="1066,17,1067,168" concept="1" />
+      <node id="4690400695377540999" at="1067,168,1068,203" concept="1" />
+      <node id="4690400695377540995" at="1068,203,1069,22" concept="6" />
+      <node id="4690400695377540995" at="1061,0,1071,0" concept="9" trace="createDescriptorForProcessAllocation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4690400695377540995" at="298,51,299,42" />
-      <scope id="4690400695377540995" at="1060,75,1068,22">
+      <scope id="4690400695377540995" at="1061,75,1069,22">
         <var name="b" id="4690400695377540995" />
       </scope>
-      <scope id="4690400695377540995" at="1060,0,1070,0" />
+      <scope id="4690400695377540995" at="1061,0,1071,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4690400695378536328">
@@ -1841,19 +1842,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="4690400695378536328" at="90,0,91,0" concept="2" trace="myConceptProcessArray" />
       <node id="4690400695378536328" at="300,46,301,37" concept="6" />
-      <node id="4690400695378536328" at="1070,70,1071,151" concept="5" />
-      <node id="4690400695378536328" at="1071,151,1072,34" concept="1" />
-      <node id="4690400695378536328" at="1073,76,1074,91" concept="1" />
-      <node id="4690400695378536328" at="1074,91,1075,17" concept="1" />
-      <node id="4690400695378536330" at="1075,17,1076,111" concept="1" />
-      <node id="4690400695378536332" at="1076,111,1077,112" concept="1" />
-      <node id="4690400695378536328" at="1077,112,1078,22" concept="6" />
-      <node id="4690400695378536328" at="1070,0,1080,0" concept="9" trace="createDescriptorForProcessArray#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="4690400695378536328" at="1071,70,1072,151" concept="5" />
+      <node id="4690400695378536328" at="1072,151,1073,34" concept="1" />
+      <node id="4690400695378536328" at="1074,76,1075,91" concept="1" />
+      <node id="4690400695378536328" at="1075,91,1076,17" concept="1" />
+      <node id="4690400695378536330" at="1076,17,1077,111" concept="1" />
+      <node id="4690400695378536332" at="1077,111,1078,112" concept="1" />
+      <node id="4690400695378536328" at="1078,112,1079,22" concept="6" />
+      <node id="4690400695378536328" at="1071,0,1081,0" concept="9" trace="createDescriptorForProcessArray#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4690400695378536328" at="300,46,301,37" />
-      <scope id="4690400695378536328" at="1070,70,1078,22">
+      <scope id="4690400695378536328" at="1071,70,1079,22">
         <var name="b" id="4690400695378536328" />
       </scope>
-      <scope id="4690400695378536328" at="1070,0,1080,0" />
+      <scope id="4690400695378536328" at="1071,0,1081,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4690400695378536358">
@@ -1876,18 +1877,18 @@
     <file name="StructureAspectDescriptor.java">
       <node id="4690400695378536358" at="91,0,92,0" concept="2" trace="myConceptProcessSequence" />
       <node id="4690400695378536358" at="302,49,303,40" concept="6" />
-      <node id="4690400695378536358" at="1080,73,1081,154" concept="5" />
-      <node id="4690400695378536358" at="1081,154,1082,34" concept="1" />
-      <node id="4690400695378536358" at="1082,34,1083,91" concept="1" />
-      <node id="4690400695378536358" at="1083,91,1084,17" concept="1" />
-      <node id="4690400695378536359" at="1084,17,1085,196" concept="1" />
-      <node id="4690400695378536358" at="1085,196,1086,22" concept="6" />
-      <node id="4690400695378536358" at="1080,0,1088,0" concept="9" trace="createDescriptorForProcessSequence#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="4690400695378536358" at="1081,73,1082,154" concept="5" />
+      <node id="4690400695378536358" at="1082,154,1083,34" concept="1" />
+      <node id="4690400695378536358" at="1083,34,1084,91" concept="1" />
+      <node id="4690400695378536358" at="1084,91,1085,17" concept="1" />
+      <node id="4690400695378536359" at="1085,17,1086,196" concept="1" />
+      <node id="4690400695378536358" at="1086,196,1087,22" concept="6" />
+      <node id="4690400695378536358" at="1081,0,1089,0" concept="9" trace="createDescriptorForProcessSequence#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4690400695378536358" at="302,49,303,40" />
-      <scope id="4690400695378536358" at="1080,73,1086,22">
+      <scope id="4690400695378536358" at="1081,73,1087,22">
         <var name="b" id="4690400695378536358" />
       </scope>
-      <scope id="4690400695378536358" at="1080,0,1088,0" />
+      <scope id="4690400695378536358" at="1081,0,1089,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4690400695379031994">
@@ -1914,7 +1915,7 @@
       <node id="4690400695379031994" at="886,19,887,91" concept="1" />
       <node id="4690400695379031994" at="887,91,888,17" concept="1" />
       <node id="4690400695379031994" at="888,17,889,22" concept="6" />
-      <node id="4690400695379031994" at="1072,34,1073,76" concept="1" />
+      <node id="4690400695379031994" at="1073,34,1074,76" concept="1" />
       <node id="4690400695379031994" at="884,0,891,0" concept="9" trace="createDescriptorForIProcessList#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4690400695379031994" at="258,46,259,37" />
       <scope id="4690400695379031994" at="884,70,889,22">
@@ -1943,20 +1944,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="4839193101007121452" at="109,0,110,0" concept="2" trace="myConceptStructDocs" />
       <node id="4839193101007121452" at="338,44,339,35" concept="6" />
-      <node id="4839193101007121452" at="1263,68,1264,149" concept="5" />
-      <node id="4839193101007121452" at="1264,149,1265,34" concept="1" />
-      <node id="4839193101007121452" at="1266,76,1267,91" concept="1" />
-      <node id="4839193101007121452" at="1267,91,1268,17" concept="1" />
-      <node id="4839193101007130144" at="1268,17,1269,116" concept="1" />
-      <node id="4839193101007121455" at="1269,116,1270,169" concept="1" />
-      <node id="4839193101007130145" at="1270,169,1271,209" concept="1" />
-      <node id="4839193101007121452" at="1271,209,1272,22" concept="6" />
-      <node id="4839193101007121452" at="1263,0,1274,0" concept="9" trace="createDescriptorForStructDocs#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="4839193101007121452" at="1264,68,1265,149" concept="5" />
+      <node id="4839193101007121452" at="1265,149,1266,34" concept="1" />
+      <node id="4839193101007121452" at="1267,76,1268,91" concept="1" />
+      <node id="4839193101007121452" at="1268,91,1269,17" concept="1" />
+      <node id="4839193101007130144" at="1269,17,1270,116" concept="1" />
+      <node id="4839193101007121455" at="1270,116,1271,169" concept="1" />
+      <node id="4839193101007130145" at="1271,169,1272,209" concept="1" />
+      <node id="4839193101007121452" at="1272,209,1273,22" concept="6" />
+      <node id="4839193101007121452" at="1264,0,1275,0" concept="9" trace="createDescriptorForStructDocs#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4839193101007121452" at="338,44,339,35" />
-      <scope id="4839193101007121452" at="1263,68,1272,22">
+      <scope id="4839193101007121452" at="1264,68,1273,22">
         <var name="b" id="4839193101007121452" />
       </scope>
-      <scope id="4839193101007121452" at="1263,0,1274,0" />
+      <scope id="4839193101007121452" at="1264,0,1275,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4839193101007121453">
@@ -1979,20 +1980,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="4839193101007121453" at="110,0,111,0" concept="2" trace="myConceptStructMemberDocs" />
       <node id="4839193101007121453" at="340,50,341,41" concept="6" />
-      <node id="4839193101007121453" at="1274,74,1275,155" concept="5" />
-      <node id="4839193101007121453" at="1275,155,1276,34" concept="1" />
-      <node id="4839193101007121453" at="1277,76,1278,91" concept="1" />
-      <node id="4839193101007121453" at="1278,91,1279,17" concept="1" />
-      <node id="4839193101007162142" at="1279,17,1280,116" concept="1" />
-      <node id="4839193101007162144" at="1280,116,1281,169" concept="1" />
-      <node id="4839193101007162143" at="1281,169,1282,203" concept="1" />
-      <node id="4839193101007121453" at="1282,203,1283,22" concept="6" />
-      <node id="4839193101007121453" at="1274,0,1285,0" concept="9" trace="createDescriptorForStructMemberDocs#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="4839193101007121453" at="1275,74,1276,155" concept="5" />
+      <node id="4839193101007121453" at="1276,155,1277,34" concept="1" />
+      <node id="4839193101007121453" at="1278,76,1279,91" concept="1" />
+      <node id="4839193101007121453" at="1279,91,1280,17" concept="1" />
+      <node id="4839193101007162142" at="1280,17,1281,116" concept="1" />
+      <node id="4839193101007162144" at="1281,116,1282,169" concept="1" />
+      <node id="4839193101007162143" at="1282,169,1283,203" concept="1" />
+      <node id="4839193101007121453" at="1283,203,1284,22" concept="6" />
+      <node id="4839193101007121453" at="1275,0,1286,0" concept="9" trace="createDescriptorForStructMemberDocs#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="4839193101007121453" at="340,50,341,41" />
-      <scope id="4839193101007121453" at="1274,74,1283,22">
+      <scope id="4839193101007121453" at="1275,74,1284,22">
         <var name="b" id="4839193101007121453" />
       </scope>
-      <scope id="4839193101007121453" at="1274,0,1285,0" />
+      <scope id="4839193101007121453" at="1275,0,1286,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/4909940536949836712">
@@ -2094,21 +2095,21 @@
     <file name="StructureAspectDescriptor.java">
       <node id="5258132069042484348" at="104,0,105,0" concept="2" trace="myConceptStateSavingStack" />
       <node id="5258132069042484348" at="328,50,329,41" concept="6" />
-      <node id="5258132069042484348" at="1213,74,1214,155" concept="5" />
-      <node id="5258132069042484348" at="1214,155,1215,34" concept="1" />
-      <node id="5258132069042484348" at="1215,34,1216,71" concept="1" />
-      <node id="5258132069042484348" at="1216,71,1217,91" concept="1" />
-      <node id="5258132069042484348" at="1217,91,1218,17" concept="1" />
-      <node id="3962799356187876526" at="1218,17,1219,111" concept="1" />
-      <node id="3962799356212342027" at="1219,111,1220,116" concept="1" />
-      <node id="5258132069042484349" at="1220,116,1221,198" concept="1" />
-      <node id="5258132069042484348" at="1221,198,1222,22" concept="6" />
-      <node id="5258132069042484348" at="1213,0,1224,0" concept="9" trace="createDescriptorForStateSavingStack#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="5258132069042484348" at="1214,74,1215,155" concept="5" />
+      <node id="5258132069042484348" at="1215,155,1216,34" concept="1" />
+      <node id="5258132069042484348" at="1216,34,1217,71" concept="1" />
+      <node id="5258132069042484348" at="1217,71,1218,91" concept="1" />
+      <node id="5258132069042484348" at="1218,91,1219,17" concept="1" />
+      <node id="3962799356187876526" at="1219,17,1220,111" concept="1" />
+      <node id="3962799356212342027" at="1220,111,1221,116" concept="1" />
+      <node id="5258132069042484349" at="1221,116,1222,198" concept="1" />
+      <node id="5258132069042484348" at="1222,198,1223,22" concept="6" />
+      <node id="5258132069042484348" at="1214,0,1225,0" concept="9" trace="createDescriptorForStateSavingStack#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5258132069042484348" at="328,50,329,41" />
-      <scope id="5258132069042484348" at="1213,74,1222,22">
+      <scope id="5258132069042484348" at="1214,74,1223,22">
         <var name="b" id="5258132069042484348" />
       </scope>
-      <scope id="5258132069042484348" at="1213,0,1224,0" />
+      <scope id="5258132069042484348" at="1214,0,1225,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5449779939259122050">
@@ -2170,8 +2171,8 @@
       <node id="5449779939266939613" at="793,19,794,91" concept="1" />
       <node id="5449779939266939613" at="794,91,795,17" concept="1" />
       <node id="5449779939266939613" at="795,17,796,22" concept="6" />
-      <node id="5449779939266939613" at="1009,34,1010,76" concept="1" />
-      <node id="5449779939266939613" at="1052,34,1053,76" concept="1" />
+      <node id="5449779939266939613" at="1010,34,1011,76" concept="1" />
+      <node id="5449779939266939613" at="1053,34,1054,76" concept="1" />
       <node id="5449779939266939613" at="791,0,798,0" concept="9" trace="createDescriptorForIDocsElement#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5449779939266939613" at="236,46,237,37" />
       <scope id="5449779939266939613" at="791,70,796,22">
@@ -2234,18 +2235,18 @@
     <file name="StructureAspectDescriptor.java">
       <node id="5449779939266939628" at="88,0,89,0" concept="2" trace="myConceptPlainText" />
       <node id="5449779939266939628" at="296,43,297,34" concept="6" />
-      <node id="5449779939266939628" at="1050,67,1051,148" concept="5" />
-      <node id="5449779939266939628" at="1051,148,1052,34" concept="1" />
-      <node id="5449779939266939628" at="1054,76,1055,91" concept="1" />
-      <node id="5449779939266939628" at="1055,91,1056,17" concept="1" />
-      <node id="5449779939267565410" at="1056,17,1057,110" concept="1" />
-      <node id="5449779939266939628" at="1057,110,1058,22" concept="6" />
-      <node id="5449779939266939628" at="1050,0,1060,0" concept="9" trace="createDescriptorForPlainText#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="5449779939266939628" at="1051,67,1052,148" concept="5" />
+      <node id="5449779939266939628" at="1052,148,1053,34" concept="1" />
+      <node id="5449779939266939628" at="1055,76,1056,91" concept="1" />
+      <node id="5449779939266939628" at="1056,91,1057,17" concept="1" />
+      <node id="5449779939267565410" at="1057,17,1058,110" concept="1" />
+      <node id="5449779939266939628" at="1058,110,1059,22" concept="6" />
+      <node id="5449779939266939628" at="1051,0,1061,0" concept="9" trace="createDescriptorForPlainText#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5449779939266939628" at="296,43,297,34" />
-      <scope id="5449779939266939628" at="1050,67,1058,22">
+      <scope id="5449779939266939628" at="1051,67,1059,22">
         <var name="b" id="5449779939266939628" />
       </scope>
-      <scope id="5449779939266939628" at="1050,0,1060,0" />
+      <scope id="5449779939266939628" at="1051,0,1061,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5449779939266939638">
@@ -2268,18 +2269,18 @@
     <file name="StructureAspectDescriptor.java">
       <node id="5449779939266939638" at="84,0,85,0" concept="2" trace="myConceptItemList" />
       <node id="5449779939266939638" at="288,42,289,33" concept="6" />
-      <node id="5449779939266939638" at="1007,66,1008,147" concept="5" />
-      <node id="5449779939266939638" at="1008,147,1009,34" concept="1" />
-      <node id="5449779939266939638" at="1011,76,1012,91" concept="1" />
-      <node id="5449779939266939638" at="1012,91,1013,17" concept="1" />
-      <node id="5449779939266939643" at="1013,17,1014,197" concept="1" />
-      <node id="5449779939266939638" at="1014,197,1015,22" concept="6" />
-      <node id="5449779939266939638" at="1007,0,1017,0" concept="9" trace="createDescriptorForItemList#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="5449779939266939638" at="1008,66,1009,147" concept="5" />
+      <node id="5449779939266939638" at="1009,147,1010,34" concept="1" />
+      <node id="5449779939266939638" at="1012,76,1013,91" concept="1" />
+      <node id="5449779939266939638" at="1013,91,1014,17" concept="1" />
+      <node id="5449779939266939643" at="1014,17,1015,197" concept="1" />
+      <node id="5449779939266939638" at="1015,197,1016,22" concept="6" />
+      <node id="5449779939266939638" at="1008,0,1018,0" concept="9" trace="createDescriptorForItemList#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5449779939266939638" at="288,42,289,33" />
-      <scope id="5449779939266939638" at="1007,66,1015,22">
+      <scope id="5449779939266939638" at="1008,66,1016,22">
         <var name="b" id="5449779939266939638" />
       </scope>
-      <scope id="5449779939266939638" at="1007,0,1017,0" />
+      <scope id="5449779939266939638" at="1008,0,1018,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5449779939266939639">
@@ -2306,8 +2307,8 @@
       <node id="5449779939266939639" at="944,19,945,91" concept="1" />
       <node id="5449779939266939639" at="945,91,946,17" concept="1" />
       <node id="5449779939266939639" at="946,17,947,22" concept="6" />
-      <node id="5449779939266939639" at="1010,76,1011,76" concept="1" />
-      <node id="5449779939266939639" at="1053,76,1054,76" concept="1" />
+      <node id="5449779939266939639" at="1011,76,1012,76" concept="1" />
+      <node id="5449779939266939639" at="1054,76,1055,76" concept="1" />
       <node id="5449779939266939639" at="942,0,949,0" concept="9" trace="createDescriptorForIText#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5449779939266939639" at="274,39,275,30" />
       <scope id="5449779939266939639" at="942,63,947,22">
@@ -2336,18 +2337,18 @@
     <file name="StructureAspectDescriptor.java">
       <node id="5449779939267565414" at="83,0,84,0" concept="2" trace="myConceptItem" />
       <node id="5449779939267565414" at="286,38,287,29" concept="6" />
-      <node id="5449779939267565414" at="999,62,1000,143" concept="5" />
-      <node id="5449779939267565414" at="1000,143,1001,34" concept="1" />
-      <node id="5449779939267565414" at="1001,34,1002,91" concept="1" />
-      <node id="5449779939267565414" at="1002,91,1003,17" concept="1" />
-      <node id="5449779939267566460" at="1003,17,1004,198" concept="1" />
-      <node id="5449779939267565414" at="1004,198,1005,22" concept="6" />
-      <node id="5449779939267565414" at="999,0,1007,0" concept="9" trace="createDescriptorForItem#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="5449779939267565414" at="1000,62,1001,143" concept="5" />
+      <node id="5449779939267565414" at="1001,143,1002,34" concept="1" />
+      <node id="5449779939267565414" at="1002,34,1003,91" concept="1" />
+      <node id="5449779939267565414" at="1003,91,1004,17" concept="1" />
+      <node id="5449779939267566460" at="1004,17,1005,198" concept="1" />
+      <node id="5449779939267565414" at="1005,198,1006,22" concept="6" />
+      <node id="5449779939267565414" at="1000,0,1008,0" concept="9" trace="createDescriptorForItem#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5449779939267565414" at="286,38,287,29" />
-      <scope id="5449779939267565414" at="999,62,1005,22">
+      <scope id="5449779939267565414" at="1000,62,1006,22">
         <var name="b" id="5449779939267565414" />
       </scope>
-      <scope id="5449779939267565414" at="999,0,1007,0" />
+      <scope id="5449779939267565414" at="1000,0,1008,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5449779939268247020">
@@ -2446,7 +2447,7 @@
       <node id="5449779939273584165" at="951,19,952,91" concept="1" />
       <node id="5449779939273584165" at="952,91,953,17" concept="1" />
       <node id="5449779939273584165" at="953,17,954,22" concept="6" />
-      <node id="5449779939273584165" at="1298,76,1299,76" concept="1" />
+      <node id="5449779939273584165" at="1299,76,1300,76" concept="1" />
       <node id="5449779939273584165" at="949,0,956,0" concept="9" trace="createDescriptorForITypeDefinition#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5449779939273584165" at="276,49,277,40" />
       <scope id="5449779939273584165" at="949,73,954,22">
@@ -2475,19 +2476,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="5449779939273584166" at="112,0,113,0" concept="2" trace="myConceptTypeDefinition" />
       <node id="5449779939273584166" at="344,48,345,39" concept="6" />
-      <node id="5449779939273584166" at="1294,72,1295,153" concept="5" />
-      <node id="5449779939273584166" at="1295,153,1296,34" concept="1" />
-      <node id="5449779939273584166" at="1296,34,1297,53" concept="7" />
-      <node id="5449779939273584166" at="1297,53,1298,76" concept="1" />
-      <node id="5449779939273584166" at="1299,76,1300,91" concept="1" />
-      <node id="5449779939273584166" at="1300,91,1301,17" concept="1" />
-      <node id="5449779939273584166" at="1301,17,1302,22" concept="6" />
-      <node id="5449779939273584166" at="1294,0,1304,0" concept="9" trace="createDescriptorForTypeDefinition#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="5449779939273584166" at="1295,72,1296,153" concept="5" />
+      <node id="5449779939273584166" at="1296,153,1297,34" concept="1" />
+      <node id="5449779939273584166" at="1297,34,1298,53" concept="7" />
+      <node id="5449779939273584166" at="1298,53,1299,76" concept="1" />
+      <node id="5449779939273584166" at="1300,76,1301,91" concept="1" />
+      <node id="5449779939273584166" at="1301,91,1302,17" concept="1" />
+      <node id="5449779939273584166" at="1302,17,1303,22" concept="6" />
+      <node id="5449779939273584166" at="1295,0,1305,0" concept="9" trace="createDescriptorForTypeDefinition#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5449779939273584166" at="344,48,345,39" />
-      <scope id="5449779939273584166" at="1294,72,1302,22">
+      <scope id="5449779939273584166" at="1295,72,1303,22">
         <var name="b" id="5449779939273584166" />
       </scope>
-      <scope id="5449779939273584166" at="1294,0,1304,0" />
+      <scope id="5449779939273584166" at="1295,0,1305,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5449779939274397022">
@@ -2580,19 +2581,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="5483576133215036036" at="92,0,93,0" concept="2" trace="myConceptPrologue" />
       <node id="5483576133215036036" at="304,42,305,33" concept="6" />
-      <node id="5483576133215036036" at="1088,66,1089,147" concept="5" />
-      <node id="5483576133215036036" at="1089,147,1090,34" concept="1" />
-      <node id="5483576133215036036" at="1090,34,1091,91" concept="1" />
-      <node id="5483576133215036036" at="1091,91,1092,17" concept="1" />
-      <node id="5483576133215293581" at="1092,17,1093,202" concept="1" />
-      <node id="1019638880942208075" at="1093,202,1094,208" concept="1" />
-      <node id="5483576133215036036" at="1094,208,1095,22" concept="6" />
-      <node id="5483576133215036036" at="1088,0,1097,0" concept="9" trace="createDescriptorForPrologue#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="5483576133215036036" at="1089,66,1090,147" concept="5" />
+      <node id="5483576133215036036" at="1090,147,1091,34" concept="1" />
+      <node id="5483576133215036036" at="1091,34,1092,91" concept="1" />
+      <node id="5483576133215036036" at="1092,91,1093,17" concept="1" />
+      <node id="5483576133215293581" at="1093,17,1094,202" concept="1" />
+      <node id="1019638880942208075" at="1094,202,1095,208" concept="1" />
+      <node id="5483576133215036036" at="1095,208,1096,22" concept="6" />
+      <node id="5483576133215036036" at="1089,0,1098,0" concept="9" trace="createDescriptorForPrologue#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="5483576133215036036" at="304,42,305,33" />
-      <scope id="5483576133215036036" at="1088,66,1095,22">
+      <scope id="5483576133215036036" at="1089,66,1096,22">
         <var name="b" id="5483576133215036036" />
       </scope>
-      <scope id="5483576133215036036" at="1088,0,1097,0" />
+      <scope id="5483576133215036036" at="1089,0,1098,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/6094645616989323921">
@@ -2622,7 +2623,7 @@
       <node id="1242722346529531466" at="865,17,866,115" concept="1" />
       <node id="1242722346548780862" at="866,115,867,199" concept="1" />
       <node id="6094645616989323921" at="867,199,868,22" concept="6" />
-      <node id="6094645616989323921" at="1111,34,1112,76" concept="1" />
+      <node id="6094645616989323921" at="1112,34,1113,76" concept="1" />
       <node id="6094645616989323921" at="860,0,870,0" concept="9" trace="createDescriptorForIHandler#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6094645616989323921" at="252,42,253,33" />
       <scope id="6094645616989323921" at="860,66,868,22">
@@ -2690,7 +2691,7 @@
       <node id="6130294773045285787" at="879,19,880,91" concept="1" />
       <node id="6130294773045285787" at="880,91,881,17" concept="1" />
       <node id="6130294773045285787" at="881,17,882,22" concept="6" />
-      <node id="6130294773045285787" at="1062,34,1063,76" concept="1" />
+      <node id="6130294773045285787" at="1063,34,1064,76" concept="1" />
       <node id="6130294773045285787" at="877,0,884,0" concept="9" trace="createDescriptorForIProcessAllocation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6130294773045285787" at="256,52,257,43" />
       <scope id="6130294773045285787" at="877,76,882,22">
@@ -2720,19 +2721,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="6343394003426723191" at="108,0,109,0" concept="2" trace="myConceptStructDefinition" />
       <node id="6343394003426723191" at="336,50,337,41" concept="6" />
-      <node id="6343394003426723191" at="1253,74,1254,155" concept="5" />
-      <node id="6343394003426723191" at="1254,155,1255,34" concept="1" />
-      <node id="6343394003426723191" at="1256,76,1257,91" concept="1" />
-      <node id="6343394003426723191" at="1257,91,1258,17" concept="1" />
-      <node id="6343394003426723197" at="1258,17,1259,200" concept="1" />
-      <node id="6343394003426723191" at="1259,200,1260,22" concept="1" />
-      <node id="6343394003426723191" at="1260,22,1261,22" concept="6" />
-      <node id="6343394003426723191" at="1253,0,1263,0" concept="9" trace="createDescriptorForStructDefinition#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="6343394003426723191" at="1254,74,1255,155" concept="5" />
+      <node id="6343394003426723191" at="1255,155,1256,34" concept="1" />
+      <node id="6343394003426723191" at="1257,76,1258,91" concept="1" />
+      <node id="6343394003426723191" at="1258,91,1259,17" concept="1" />
+      <node id="6343394003426723197" at="1259,17,1260,200" concept="1" />
+      <node id="6343394003426723191" at="1260,200,1261,22" concept="1" />
+      <node id="6343394003426723191" at="1261,22,1262,22" concept="6" />
+      <node id="6343394003426723191" at="1254,0,1264,0" concept="9" trace="createDescriptorForStructDefinition#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6343394003426723191" at="336,50,337,41" />
-      <scope id="6343394003426723191" at="1253,74,1261,22">
+      <scope id="6343394003426723191" at="1254,74,1262,22">
         <var name="b" id="6343394003426723191" />
       </scope>
-      <scope id="6343394003426723191" at="1253,0,1263,0" />
+      <scope id="6343394003426723191" at="1254,0,1264,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/6343394003426723192">
@@ -2762,7 +2763,7 @@
       <node id="6343394003426723192" at="930,91,931,17" concept="1" />
       <node id="3619676718172799380" at="931,17,932,203" concept="1" />
       <node id="6343394003426723192" at="932,203,933,22" concept="6" />
-      <node id="6343394003426723192" at="1255,34,1256,76" concept="1" />
+      <node id="6343394003426723192" at="1256,34,1257,76" concept="1" />
       <node id="6343394003426723192" at="927,0,935,0" concept="9" trace="createDescriptorForIStructDefinition#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6343394003426723192" at="270,51,271,42" />
       <scope id="6343394003426723192" at="927,75,933,22">
@@ -2864,19 +2865,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="6891799440647393531" at="105,0,106,0" concept="2" trace="myConceptStateStructAnnotation" />
       <node id="6891799440647393531" at="330,55,331,46" concept="6" />
-      <node id="6891799440647393531" at="1224,79,1225,160" concept="5" />
-      <node id="6891799440647393531" at="1225,160,1226,34" concept="1" />
-      <node id="6891799440647393531" at="1227,76,1228,91" concept="1" />
-      <node id="6891799440647393531" at="1228,91,1229,17" concept="1" />
-      <node id="6891799440668359384" at="1229,17,1230,170" concept="1" />
-      <node id="6891799440672582288" at="1230,170,1231,166" concept="1" />
-      <node id="6891799440647393531" at="1231,166,1232,22" concept="6" />
-      <node id="6891799440647393531" at="1224,0,1234,0" concept="9" trace="createDescriptorForStateStructAnnotation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="6891799440647393531" at="1225,79,1226,160" concept="5" />
+      <node id="6891799440647393531" at="1226,160,1227,34" concept="1" />
+      <node id="6891799440647393531" at="1228,76,1229,91" concept="1" />
+      <node id="6891799440647393531" at="1229,91,1230,17" concept="1" />
+      <node id="6891799440668359384" at="1230,17,1231,170" concept="1" />
+      <node id="6891799440672582288" at="1231,170,1232,166" concept="1" />
+      <node id="6891799440647393531" at="1232,166,1233,22" concept="6" />
+      <node id="6891799440647393531" at="1225,0,1235,0" concept="9" trace="createDescriptorForStateStructAnnotation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6891799440647393531" at="330,55,331,46" />
-      <scope id="6891799440647393531" at="1224,79,1232,22">
+      <scope id="6891799440647393531" at="1225,79,1233,22">
         <var name="b" id="6891799440647393531" />
       </scope>
-      <scope id="6891799440647393531" at="1224,0,1234,0" />
+      <scope id="6891799440647393531" at="1225,0,1235,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/6891799440647652840">
@@ -2903,7 +2904,7 @@
       <node id="6891799440647652840" at="922,19,923,91" concept="1" />
       <node id="6891799440647652840" at="923,91,924,17" concept="1" />
       <node id="6891799440647652840" at="924,17,925,22" concept="6" />
-      <node id="6891799440647652840" at="1226,34,1227,76" concept="1" />
+      <node id="6891799440647652840" at="1227,34,1228,76" concept="1" />
       <node id="6891799440647652840" at="920,0,927,0" concept="9" trace="createDescriptorForIStructAnnotation#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="6891799440647652840" at="268,51,269,42" />
       <scope id="6891799440647652840" at="920,75,925,22">
@@ -2937,7 +2938,7 @@
       <node id="717411722442758734" at="908,19,909,90" concept="1" />
       <node id="717411722442758734" at="909,90,910,17" concept="1" />
       <node id="717411722442758734" at="910,17,911,22" concept="6" />
-      <node id="717411722442758734" at="1195,76,1196,75" concept="1" />
+      <node id="717411722442758734" at="1196,76,1197,75" concept="1" />
       <node id="717411722442758734" at="906,0,913,0" concept="9" trace="createDescriptorForISkipReversing#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="717411722442758734" at="264,48,265,39" />
       <scope id="717411722442758734" at="906,72,911,22">
@@ -3003,20 +3004,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="7312148809882517600" at="87,0,88,0" concept="2" trace="myConceptParameterDocs" />
       <node id="7312148809882517600" at="294,47,295,38" concept="6" />
-      <node id="7312148809882517600" at="1039,71,1040,152" concept="5" />
-      <node id="7312148809882517600" at="1040,152,1041,34" concept="1" />
-      <node id="7312148809882517600" at="1042,76,1043,91" concept="1" />
-      <node id="7312148809882517600" at="1043,91,1044,17" concept="1" />
-      <node id="3471844367036595656" at="1044,17,1045,119" concept="1" />
-      <node id="7312148809884267712" at="1045,119,1046,173" concept="1" />
-      <node id="3471844367036595657" at="1046,173,1047,206" concept="1" />
-      <node id="7312148809882517600" at="1047,206,1048,22" concept="6" />
-      <node id="7312148809882517600" at="1039,0,1050,0" concept="9" trace="createDescriptorForParameterDocs#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="7312148809882517600" at="1040,71,1041,152" concept="5" />
+      <node id="7312148809882517600" at="1041,152,1042,34" concept="1" />
+      <node id="7312148809882517600" at="1043,76,1044,91" concept="1" />
+      <node id="7312148809882517600" at="1044,91,1045,17" concept="1" />
+      <node id="3471844367036595656" at="1045,17,1046,119" concept="1" />
+      <node id="7312148809884267712" at="1046,119,1047,173" concept="1" />
+      <node id="3471844367036595657" at="1047,173,1048,206" concept="1" />
+      <node id="7312148809882517600" at="1048,206,1049,22" concept="6" />
+      <node id="7312148809882517600" at="1040,0,1051,0" concept="9" trace="createDescriptorForParameterDocs#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="7312148809882517600" at="294,47,295,38" />
-      <scope id="7312148809882517600" at="1039,71,1048,22">
+      <scope id="7312148809882517600" at="1040,71,1049,22">
         <var name="b" id="7312148809882517600" />
       </scope>
-      <scope id="7312148809882517600" at="1039,0,1050,0" />
+      <scope id="7312148809882517600" at="1040,0,1051,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/7312148809885083348">
@@ -3048,9 +3049,9 @@
       <node id="7312148809885083353" at="786,17,787,198" concept="1" />
       <node id="7312148809882518348" at="787,198,788,198" concept="1" />
       <node id="7312148809885083348" at="788,198,789,22" concept="6" />
-      <node id="7312148809885083348" at="1041,34,1042,76" concept="1" />
-      <node id="7312148809885083348" at="1265,34,1266,76" concept="1" />
-      <node id="7312148809885083348" at="1276,34,1277,76" concept="1" />
+      <node id="7312148809885083348" at="1042,34,1043,76" concept="1" />
+      <node id="7312148809885083348" at="1266,34,1267,76" concept="1" />
+      <node id="7312148809885083348" at="1277,34,1278,76" concept="1" />
       <node id="7312148809885083348" at="782,0,791,0" concept="9" trace="createDescriptorForIDocs#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="7312148809885083348" at="234,39,235,30" />
       <scope id="7312148809885083348" at="782,63,789,22">
@@ -3079,19 +3080,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="744988696346419362" at="97,0,98,0" concept="2" trace="myConceptRootSimGPUM2M" />
       <node id="744988696346419362" at="314,47,315,38" concept="6" />
-      <node id="744988696346419362" at="1144,71,1145,151" concept="5" />
-      <node id="744988696346419362" at="1145,151,1146,33" concept="1" />
-      <node id="744988696346419362" at="1146,33,1147,40" concept="7" />
-      <node id="744988696346419362" at="1147,40,1148,76" concept="1" />
-      <node id="744988696346419362" at="1148,76,1149,90" concept="1" />
-      <node id="744988696346419362" at="1149,90,1150,17" concept="1" />
-      <node id="744988696346419362" at="1150,17,1151,22" concept="6" />
-      <node id="744988696346419362" at="1144,0,1153,0" concept="9" trace="createDescriptorForRootSimGPUM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="744988696346419362" at="1145,71,1146,151" concept="5" />
+      <node id="744988696346419362" at="1146,151,1147,33" concept="1" />
+      <node id="744988696346419362" at="1147,33,1148,40" concept="7" />
+      <node id="744988696346419362" at="1148,40,1149,76" concept="1" />
+      <node id="744988696346419362" at="1149,76,1150,90" concept="1" />
+      <node id="744988696346419362" at="1150,90,1151,17" concept="1" />
+      <node id="744988696346419362" at="1151,17,1152,22" concept="6" />
+      <node id="744988696346419362" at="1145,0,1154,0" concept="9" trace="createDescriptorForRootSimGPUM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="744988696346419362" at="314,47,315,38" />
-      <scope id="744988696346419362" at="1144,71,1151,22">
+      <scope id="744988696346419362" at="1145,71,1152,22">
         <var name="b" id="744988696346419362" />
       </scope>
-      <scope id="744988696346419362" at="1144,0,1153,0" />
+      <scope id="744988696346419362" at="1145,0,1154,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/7513565052744821879">
@@ -3115,24 +3116,24 @@
     <file name="StructureAspectDescriptor.java">
       <node id="7513565052744821879" at="95,0,96,0" concept="2" trace="myConceptReversibleSendEvent" />
       <node id="7513565052744821879" at="310,53,311,44" concept="6" />
-      <node id="7513565052744821879" at="1121,77,1122,158" concept="5" />
-      <node id="7513565052744821879" at="1122,158,1123,34" concept="1" />
-      <node id="7513565052744821879" at="1123,34,1124,66" concept="7" />
-      <node id="7513565052744821879" at="1124,66,1125,76" concept="1" />
-      <node id="7513565052744821879" at="1125,76,1126,91" concept="1" />
-      <node id="7513565052744821879" at="1126,91,1127,17" concept="1" />
-      <node id="8010487473394592714" at="1127,17,1128,168" concept="1" />
-      <node id="8010487473395078301" at="1128,168,1129,197" concept="1" />
-      <node id="8010487473396465964" at="1129,197,1130,195" concept="1" />
-      <node id="8013817401929197250" at="1130,195,1131,197" concept="1" />
-      <node id="7513565052744821879" at="1131,197,1132,25" concept="1" />
-      <node id="7513565052744821879" at="1132,25,1133,22" concept="6" />
-      <node id="7513565052744821879" at="1121,0,1135,0" concept="9" trace="createDescriptorForReversibleSendEvent#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="7513565052744821879" at="1122,77,1123,158" concept="5" />
+      <node id="7513565052744821879" at="1123,158,1124,34" concept="1" />
+      <node id="7513565052744821879" at="1124,34,1125,66" concept="7" />
+      <node id="7513565052744821879" at="1125,66,1126,76" concept="1" />
+      <node id="7513565052744821879" at="1126,76,1127,91" concept="1" />
+      <node id="7513565052744821879" at="1127,91,1128,17" concept="1" />
+      <node id="8010487473394592714" at="1128,17,1129,168" concept="1" />
+      <node id="8010487473395078301" at="1129,168,1130,197" concept="1" />
+      <node id="8010487473396465964" at="1130,197,1131,195" concept="1" />
+      <node id="8013817401929197250" at="1131,195,1132,197" concept="1" />
+      <node id="7513565052744821879" at="1132,197,1133,25" concept="1" />
+      <node id="7513565052744821879" at="1133,25,1134,22" concept="6" />
+      <node id="7513565052744821879" at="1122,0,1136,0" concept="9" trace="createDescriptorForReversibleSendEvent#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="7513565052744821879" at="310,53,311,44" />
-      <scope id="7513565052744821879" at="1121,77,1133,22">
+      <scope id="7513565052744821879" at="1122,77,1134,22">
         <var name="b" id="7513565052744821879" />
       </scope>
-      <scope id="7513565052744821879" at="1121,0,1135,0" />
+      <scope id="7513565052744821879" at="1122,0,1136,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/754177671443672596">
@@ -3258,20 +3259,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="7971727384796055532" at="103,0,104,0" concept="2" trace="myConceptStartupHandler" />
       <node id="7971727384796055532" at="326,48,327,39" concept="6" />
-      <node id="7971727384796055532" at="1203,72,1204,153" concept="5" />
-      <node id="7971727384796055532" at="1204,153,1205,34" concept="1" />
-      <node id="7971727384796055532" at="1205,34,1206,91" concept="1" />
-      <node id="7971727384796055532" at="1206,91,1207,17" concept="1" />
-      <node id="7971727384797179174" at="1207,17,1208,197" concept="1" />
-      <node id="7971727384797179175" at="1208,197,1209,201" concept="1" />
-      <node id="7971727384797179177" at="1209,201,1210,202" concept="1" />
-      <node id="7971727384796055532" at="1210,202,1211,22" concept="6" />
-      <node id="7971727384796055532" at="1203,0,1213,0" concept="9" trace="createDescriptorForStartupHandler#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="7971727384796055532" at="1204,72,1205,153" concept="5" />
+      <node id="7971727384796055532" at="1205,153,1206,34" concept="1" />
+      <node id="7971727384796055532" at="1206,34,1207,91" concept="1" />
+      <node id="7971727384796055532" at="1207,91,1208,17" concept="1" />
+      <node id="7971727384797179174" at="1208,17,1209,197" concept="1" />
+      <node id="7971727384797179175" at="1209,197,1210,201" concept="1" />
+      <node id="7971727384797179177" at="1210,201,1211,202" concept="1" />
+      <node id="7971727384796055532" at="1211,202,1212,22" concept="6" />
+      <node id="7971727384796055532" at="1204,0,1214,0" concept="9" trace="createDescriptorForStartupHandler#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="7971727384796055532" at="326,48,327,39" />
-      <scope id="7971727384796055532" at="1203,72,1211,22">
+      <scope id="7971727384796055532" at="1204,72,1212,22">
         <var name="b" id="7971727384796055532" />
       </scope>
-      <scope id="7971727384796055532" at="1203,0,1213,0" />
+      <scope id="7971727384796055532" at="1204,0,1214,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/7971727384798611503">
@@ -3295,21 +3296,21 @@
     <file name="StructureAspectDescriptor.java">
       <node id="7971727384798611503" at="82,0,83,0" concept="2" trace="myConceptInitializeState" />
       <node id="7971727384798611503" at="284,49,285,40" concept="6" />
-      <node id="7971727384798611503" at="988,73,989,154" concept="5" />
-      <node id="7971727384798611503" at="989,154,990,34" concept="1" />
-      <node id="7971727384798611503" at="990,34,991,66" concept="7" />
-      <node id="7971727384798611503" at="991,66,992,76" concept="1" />
-      <node id="7971727384798611503" at="992,76,993,91" concept="1" />
-      <node id="7971727384798611503" at="993,91,994,17" concept="1" />
-      <node id="7971727384798611504" at="994,17,995,177" concept="1" />
-      <node id="7971727384798611503" at="995,177,996,25" concept="1" />
-      <node id="7971727384798611503" at="996,25,997,22" concept="6" />
-      <node id="7971727384798611503" at="988,0,999,0" concept="9" trace="createDescriptorForInitializeState#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="7971727384798611503" at="989,73,990,154" concept="5" />
+      <node id="7971727384798611503" at="990,154,991,34" concept="1" />
+      <node id="7971727384798611503" at="991,34,992,66" concept="7" />
+      <node id="7971727384798611503" at="992,66,993,76" concept="1" />
+      <node id="7971727384798611503" at="993,76,994,91" concept="1" />
+      <node id="7971727384798611503" at="994,91,995,17" concept="1" />
+      <node id="7971727384798611504" at="995,17,996,177" concept="1" />
+      <node id="7971727384798611503" at="996,177,997,25" concept="1" />
+      <node id="7971727384798611503" at="997,25,998,22" concept="6" />
+      <node id="7971727384798611503" at="989,0,1000,0" concept="9" trace="createDescriptorForInitializeState#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="7971727384798611503" at="284,49,285,40" />
-      <scope id="7971727384798611503" at="988,73,997,22">
+      <scope id="7971727384798611503" at="989,73,998,22">
         <var name="b" id="7971727384798611503" />
       </scope>
-      <scope id="7971727384798611503" at="988,0,999,0" />
+      <scope id="7971727384798611503" at="989,0,1000,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/7971727384801361905">
@@ -3404,19 +3405,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="8013817401925995833" at="102,0,103,0" concept="2" trace="myConceptStartupFunction" />
       <node id="8013817401925995833" at="324,49,325,40" concept="6" />
-      <node id="8013817401925995833" at="1192,73,1193,154" concept="5" />
-      <node id="8013817401925995833" at="1193,154,1194,34" concept="1" />
-      <node id="8013817401925995833" at="1196,75,1197,91" concept="1" />
-      <node id="8013817401925995833" at="1197,91,1198,17" concept="1" />
-      <node id="8013817401925995834" at="1198,17,1199,202" concept="1" />
-      <node id="6869001033480038315" at="1199,202,1200,206" concept="1" />
-      <node id="8013817401925995833" at="1200,206,1201,22" concept="6" />
-      <node id="8013817401925995833" at="1192,0,1203,0" concept="9" trace="createDescriptorForStartupFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="8013817401925995833" at="1193,73,1194,154" concept="5" />
+      <node id="8013817401925995833" at="1194,154,1195,34" concept="1" />
+      <node id="8013817401925995833" at="1197,75,1198,91" concept="1" />
+      <node id="8013817401925995833" at="1198,91,1199,17" concept="1" />
+      <node id="8013817401925995834" at="1199,17,1200,202" concept="1" />
+      <node id="6869001033480038315" at="1200,202,1201,206" concept="1" />
+      <node id="8013817401925995833" at="1201,206,1202,22" concept="6" />
+      <node id="8013817401925995833" at="1193,0,1204,0" concept="9" trace="createDescriptorForStartupFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="8013817401925995833" at="324,49,325,40" />
-      <scope id="8013817401925995833" at="1192,73,1201,22">
+      <scope id="8013817401925995833" at="1193,73,1202,22">
         <var name="b" id="8013817401925995833" />
       </scope>
-      <scope id="8013817401925995833" at="1192,0,1203,0" />
+      <scope id="8013817401925995833" at="1193,0,1204,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/8013817401928196747">
@@ -3555,8 +3556,8 @@
       <node id="8378102908621580612" at="872,19,873,91" concept="1" />
       <node id="8378102908621580612" at="873,91,874,17" concept="1" />
       <node id="8378102908621580612" at="874,17,875,22" concept="6" />
-      <node id="8378102908621580612" at="1021,76,1022,76" concept="1" />
-      <node id="8378102908621580612" at="1032,76,1033,76" concept="1" />
+      <node id="8378102908621580612" at="1022,76,1023,76" concept="1" />
+      <node id="8378102908621580612" at="1033,76,1034,76" concept="1" />
       <node id="8378102908621580612" at="870,0,877,0" concept="9" trace="createDescriptorForIMacro#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="8378102908621580612" at="254,40,255,31" />
       <scope id="8378102908621580612" at="870,64,875,22">
@@ -3586,20 +3587,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="8378102908621580613" at="86,0,87,0" concept="2" trace="myConceptMacroVariable" />
       <node id="8378102908621580613" at="292,47,293,38" concept="6" />
-      <node id="8378102908621580613" at="1028,71,1029,152" concept="5" />
-      <node id="8378102908621580613" at="1029,152,1030,34" concept="1" />
-      <node id="8378102908621580613" at="1030,34,1031,75" concept="7" />
-      <node id="8378102908621580613" at="1031,75,1032,76" concept="1" />
-      <node id="8378102908621580613" at="1033,76,1034,91" concept="1" />
-      <node id="8378102908621580613" at="1034,91,1035,17" concept="1" />
-      <node id="8378102908621580613" at="1035,17,1036,23" concept="1" />
-      <node id="8378102908621580613" at="1036,23,1037,22" concept="6" />
-      <node id="8378102908621580613" at="1028,0,1039,0" concept="9" trace="createDescriptorForMacroVariable#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="8378102908621580613" at="1029,71,1030,152" concept="5" />
+      <node id="8378102908621580613" at="1030,152,1031,34" concept="1" />
+      <node id="8378102908621580613" at="1031,34,1032,75" concept="7" />
+      <node id="8378102908621580613" at="1032,75,1033,76" concept="1" />
+      <node id="8378102908621580613" at="1034,76,1035,91" concept="1" />
+      <node id="8378102908621580613" at="1035,91,1036,17" concept="1" />
+      <node id="8378102908621580613" at="1036,17,1037,23" concept="1" />
+      <node id="8378102908621580613" at="1037,23,1038,22" concept="6" />
+      <node id="8378102908621580613" at="1029,0,1040,0" concept="9" trace="createDescriptorForMacroVariable#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="8378102908621580613" at="292,47,293,38" />
-      <scope id="8378102908621580613" at="1028,71,1037,22">
+      <scope id="8378102908621580613" at="1029,71,1038,22">
         <var name="b" id="8378102908621580613" />
       </scope>
-      <scope id="8378102908621580613" at="1028,0,1039,0" />
+      <scope id="8378102908621580613" at="1029,0,1040,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/8378102908621580615">
@@ -3623,20 +3624,20 @@
     <file name="StructureAspectDescriptor.java">
       <node id="8378102908621580615" at="85,0,86,0" concept="2" trace="myConceptMacroFunction" />
       <node id="8378102908621580615" at="290,47,291,38" concept="6" />
-      <node id="8378102908621580615" at="1017,71,1018,152" concept="5" />
-      <node id="8378102908621580615" at="1018,152,1019,34" concept="1" />
-      <node id="8378102908621580615" at="1019,34,1020,83" concept="7" />
-      <node id="8378102908621580615" at="1020,83,1021,76" concept="1" />
-      <node id="8378102908621580615" at="1022,76,1023,91" concept="1" />
-      <node id="8378102908621580615" at="1023,91,1024,17" concept="1" />
-      <node id="8378102908621580615" at="1024,17,1025,23" concept="1" />
-      <node id="8378102908621580615" at="1025,23,1026,22" concept="6" />
-      <node id="8378102908621580615" at="1017,0,1028,0" concept="9" trace="createDescriptorForMacroFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="8378102908621580615" at="1018,71,1019,152" concept="5" />
+      <node id="8378102908621580615" at="1019,152,1020,34" concept="1" />
+      <node id="8378102908621580615" at="1020,34,1021,83" concept="7" />
+      <node id="8378102908621580615" at="1021,83,1022,76" concept="1" />
+      <node id="8378102908621580615" at="1023,76,1024,91" concept="1" />
+      <node id="8378102908621580615" at="1024,91,1025,17" concept="1" />
+      <node id="8378102908621580615" at="1025,17,1026,23" concept="1" />
+      <node id="8378102908621580615" at="1026,23,1027,22" concept="6" />
+      <node id="8378102908621580615" at="1018,0,1029,0" concept="9" trace="createDescriptorForMacroFunction#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="8378102908621580615" at="290,47,291,38" />
-      <scope id="8378102908621580615" at="1017,71,1026,22">
+      <scope id="8378102908621580615" at="1018,71,1027,22">
         <var name="b" id="8378102908621580615" />
       </scope>
-      <scope id="8378102908621580615" at="1017,0,1028,0" />
+      <scope id="8378102908621580615" at="1018,0,1029,0" />
     </file>
   </root>
   <root nodeRef="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/8419620242269873778">
@@ -3762,19 +3763,19 @@
     <file name="StructureAspectDescriptor.java">
       <node id="9066337358837503726" at="99,0,100,0" concept="2" trace="myConceptRossM2M" />
       <node id="9066337358837503726" at="318,41,319,32" concept="6" />
-      <node id="9066337358837503726" at="1162,65,1163,146" concept="5" />
-      <node id="9066337358837503726" at="1163,146,1164,33" concept="1" />
-      <node id="9066337358837503726" at="1164,33,1165,40" concept="7" />
-      <node id="9066337358837503726" at="1165,40,1166,76" concept="1" />
-      <node id="9066337358837503726" at="1166,76,1167,91" concept="1" />
-      <node id="9066337358837503726" at="1167,91,1168,17" concept="1" />
-      <node id="9066337358837503726" at="1168,17,1169,22" concept="6" />
-      <node id="9066337358837503726" at="1162,0,1171,0" concept="9" trace="createDescriptorForRossM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
+      <node id="9066337358837503726" at="1163,65,1164,146" concept="5" />
+      <node id="9066337358837503726" at="1164,146,1165,33" concept="1" />
+      <node id="9066337358837503726" at="1165,33,1166,40" concept="7" />
+      <node id="9066337358837503726" at="1166,40,1167,76" concept="1" />
+      <node id="9066337358837503726" at="1167,76,1168,91" concept="1" />
+      <node id="9066337358837503726" at="1168,91,1169,17" concept="1" />
+      <node id="9066337358837503726" at="1169,17,1170,22" concept="6" />
+      <node id="9066337358837503726" at="1163,0,1172,0" concept="9" trace="createDescriptorForRossM2M#()Ljetbrains/mps/smodel/runtime/ConceptDescriptor;" />
       <scope id="9066337358837503726" at="318,41,319,32" />
-      <scope id="9066337358837503726" at="1162,65,1169,22">
+      <scope id="9066337358837503726" at="1163,65,1170,22">
         <var name="b" id="9066337358837503726" />
       </scope>
-      <scope id="9066337358837503726" at="1162,0,1171,0" />
+      <scope id="9066337358837503726" at="1163,0,1172,0" />
     </file>
   </root>
 </debug-info>

@@ -94,41 +94,6 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
     */
 
-    tgs.append("#define PUSH(stack, value)                                  \\");
-    tgs.newLine();
-    tgs.append("    do {                                                    \\");
-    tgs.newLine();
-    tgs.append("        if (!STACK_PUSH(stack, value)) {                    \\");
-    tgs.newLine();
-    tgs.append("            printf(\"Stack overflow!\\n\");                    \\");
-    tgs.newLine();
-    tgs.append("            fflush(stdout);                                 \\");
-    tgs.newLine();
-    tgs.append("            abort();                                        \\");
-    tgs.newLine();
-    tgs.append("        }                                                   \\");
-    tgs.newLine();
-    tgs.append("    } while (0)");
-    tgs.newLine();
-    tgs.newLine();
-
-    tgs.append("#define POP(stack, out_var)                                 \\");
-    tgs.newLine();
-    tgs.append("    do {                                                    \\");
-    tgs.newLine();
-    tgs.append("        if (!STACK_POP(stack, out_var)) {                   \\");
-    tgs.newLine();
-    tgs.append("            printf(\"Stack underflow!\\n\");                   \\");
-    tgs.newLine();
-    tgs.append("            fflush(stdout);                                 \\");
-    tgs.newLine();
-    tgs.append("            abort();                                        \\");
-    tgs.newLine();
-    tgs.append("        }                                                   \\");
-    tgs.newLine();
-    tgs.append("    } while (0)");
-    tgs.newLine();
-    tgs.newLine();
 
 
     /*
@@ -344,7 +309,7 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
 
 
     /*
-      RNG wrapper
+      RNG wrappers
 
     */
 
@@ -363,6 +328,23 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.append("}");
     tgs.newLine();
     tgs.newLine();
+
+    tgs.append("static inline double rng_exponential(struct ");
+    tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.messageStruct$xVlJ), PROPS.name$MnvL));
+    tgs.append(" *c, tw_rng_stream *g, double mean) {");
+    tgs.newLine();
+    ctx.getBuffer().area().increaseIndent();
+    tgs.indent();
+    tgs.append("if (c != NULL) c->rng_calls++;");
+    tgs.newLine();
+    tgs.indent();
+    tgs.append("return tw_rand_exponential(g, mean);");
+    tgs.newLine();
+    ctx.getBuffer().area().decreaseIndent();
+    tgs.append("}");
+    tgs.newLine();
+    tgs.newLine();
+
 
     /*
       REVERSIBLE MALLOC 

@@ -970,6 +970,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/2627485982922773659");
     b.version(3);
     b.aggregate("stateContext", 0x2476b494986e171cL).target(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("2627485982922774300").done();
+    b.aggregate("seed", 0x6a328dd9d827fd12L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("7652334683629813010").done();
     b.alias("InitRandomContext");
     return b.create();
   }

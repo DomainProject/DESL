@@ -34,6 +34,8 @@ public class ActionAspectDescriptorImpl extends BaseActionAspectDescriptor imple
           return Collections.<NodeFactory>singletonList(new PrologueFactory.NodeFactory_5483576133217161623());
         case "ReversibleEventHandler":
           return Collections.<NodeFactory>singletonList(new ReversibleEventHandlerFactory.NodeFactory_5103575337110310022());
+        case "SimulationConfiguration":
+          return Collections.<NodeFactory>singletonList(new SimulationConfigurationFactory.NodeFactory_7652334683575661582());
         case "StartupFunction":
           return Collections.<NodeFactory>singletonList(new StartupFunctionFactory.NodeFactory_8013817401925998386());
         case "StartupHandler":

@@ -32,14 +32,10 @@ public class Expent_TextGen extends TextGenDescriptorBase {
       tgs.append(")");
     } else if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.RossM2M$aQ, false, false) != null) || SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.ReversibleFunction$IL, false, false), PROPS.reversibilityRequired$Zgdy)) {
       if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.isForward$pAg5)) {
-        tgs.append("tw_rand_exponential(");
+        tgs.append("rng_exponential(content, ");
         tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.ctx$bOzn));
         tgs.append(", ");
         tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.mean$hrJN));
-        tgs.append(")");
-      } else {
-        tgs.append("tw_rand_reverse_unif(");
-        tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.ctx$bOzn));
         tgs.append(")");
       }
     } else if ((SNodeOperations.getNodeAncestor(ctx.getPrimaryInput(), CONCEPTS.RootSimGPUM2M$GC, false, false) != null)) {

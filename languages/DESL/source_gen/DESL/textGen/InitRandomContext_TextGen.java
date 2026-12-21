@@ -43,7 +43,9 @@ public class InitRandomContext_TextGen extends TextGenDescriptorBase {
       tgs.newLine();
       tgs.newLine();
       tgs.indent();
-      tgs.append("initialize_stream(me, ");
+      tgs.append("initialize_stream(");
+      tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.seed$gJfx));
+      tgs.append(", ");
       tgs.appendNode(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.stateContext$AbdP));
       tgs.append(");");
 
@@ -70,5 +72,6 @@ public class InitRandomContext_TextGen extends TextGenDescriptorBase {
 
   private static final class LINKS {
     /*package*/ static final SContainmentLink stateContext$AbdP = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2476b494986e149bL, 0x2476b494986e171cL, "stateContext");
+    /*package*/ static final SContainmentLink seed$gJfx = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x2476b494986e149bL, 0x6a328dd9d827fd12L, "seed");
   }
 }

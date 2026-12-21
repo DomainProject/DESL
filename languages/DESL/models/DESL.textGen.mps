@@ -4107,7 +4107,7 @@
                       </node>
                     </node>
                     <node concept="la8eA" id="4OHhT54cOGo" role="lcghm">
-                      <property role="lacIc" value="_timestamp -  now, global_lp);" />
+                      <property role="lacIc" value="_timestamp -  tw_now(global_lp), global_lp);" />
                     </node>
                     <node concept="l8MVK" id="4OHhT54cORf" role="lcghm" />
                   </node>
@@ -8625,104 +8625,172 @@
             </node>
           </node>
         </node>
-        <node concept="lc7rE" id="6AU3ajpEYe" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajpKkP" role="lcghm">
-            <property role="lacIc" value="#define PUSH(stack, value)                                  \\" />
+        <node concept="1X3_iC" id="6CMztBseZYB" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajpEYe" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajpKkP" role="lcghm">
+              <property role="lacIc" value="#define PUSH(stack, value)                                  \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajpNCf" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajpNCf" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajpTmJ" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajpYRL" role="lcghm">
-            <property role="lacIc" value="    do {                                                    \\" />
+        <node concept="1X3_iC" id="6CMztBseZYC" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajpTmJ" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajpYRL" role="lcghm">
+              <property role="lacIc" value="    do {                                                    \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajq28e" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajq28e" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajq8dZ" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajqdZS" role="lcghm">
-            <property role="lacIc" value="        if (!STACK_PUSH(stack, value)) {                    \\" />
+        <node concept="1X3_iC" id="6CMztBseZYD" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajq8dZ" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajqdZS" role="lcghm">
+              <property role="lacIc" value="        if (!STACK_PUSH(stack, value)) {                    \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajqhkP" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajqhkP" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajqmUI" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajqs5W" role="lcghm">
-            <property role="lacIc" value="            printf(&quot;Stack overflow!\\n&quot;);                    \\" />
+        <node concept="1X3_iC" id="6CMztBseZYE" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajqmUI" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajqs5W" role="lcghm">
+              <property role="lacIc" value="            printf(&quot;Stack overflow!\\n&quot;);                    \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajqBPY" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajqBPY" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajqWVB" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajr2zI" role="lcghm">
-            <property role="lacIc" value="            fflush(stdout);                                 \\" />
+        <node concept="1X3_iC" id="6CMztBseZYF" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajqWVB" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajr2zI" role="lcghm">
+              <property role="lacIc" value="            fflush(stdout);                                 \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajr85s" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajr85s" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajreni" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajrjSP" role="lcghm">
-            <property role="lacIc" value="            abort();                                        \\" />
+        <node concept="1X3_iC" id="6CMztBseZYG" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajreni" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajrjSP" role="lcghm">
+              <property role="lacIc" value="            abort();                                        \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajrndg" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajrndg" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajrqOV" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajrwxg" role="lcghm">
-            <property role="lacIc" value="        }                                                   \\" />
+        <node concept="1X3_iC" id="6CMztBseZYH" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajrqOV" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajrwxg" role="lcghm">
+              <property role="lacIc" value="        }                                                   \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajrBTh" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajrBTh" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajrHeV" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajrNbK" role="lcghm">
-            <property role="lacIc" value="    } while (0)" />
+        <node concept="1X3_iC" id="6CMztBseZYI" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajrHeV" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajrNbK" role="lcghm">
+              <property role="lacIc" value="    } while (0)" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajrWo1" role="lcghm" />
+            <node concept="l8MVK" id="6AU3ajsfsE" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajrWo1" role="lcghm" />
-          <node concept="l8MVK" id="6AU3ajsfsE" role="lcghm" />
         </node>
-        <node concept="3clFbH" id="6AU3ajpijR" role="3cqZAp" />
-        <node concept="lc7rE" id="6AU3ajs3sr" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3ss" role="lcghm">
-            <property role="lacIc" value="#define POP(stack, out_var)                                 \\" />
-          </node>
-          <node concept="l8MVK" id="6AU3ajs3st" role="lcghm" />
+        <node concept="1X3_iC" id="6CMztBseZYJ" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="3clFbH" id="6AU3ajpijR" role="8Wnug" />
         </node>
-        <node concept="lc7rE" id="6AU3ajs3su" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3sv" role="lcghm">
-            <property role="lacIc" value="    do {                                                    \\" />
+        <node concept="1X3_iC" id="6CMztBseZYK" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3sr" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3ss" role="lcghm">
+              <property role="lacIc" value="#define POP(stack, out_var)                                 \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3st" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajs3sw" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajs3sx" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3sy" role="lcghm">
-            <property role="lacIc" value="        if (!STACK_POP(stack, out_var)) {                   \\" />
+        <node concept="1X3_iC" id="6CMztBseZYL" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3su" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3sv" role="lcghm">
+              <property role="lacIc" value="    do {                                                    \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3sw" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajs3sz" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajs3s$" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3s_" role="lcghm">
-            <property role="lacIc" value="            printf(&quot;Stack underflow!\\n&quot;);                   \\" />
+        <node concept="1X3_iC" id="6CMztBseZYM" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3sx" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3sy" role="lcghm">
+              <property role="lacIc" value="        if (!STACK_POP(stack, out_var)) {                   \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3sz" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajs3sA" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajs3sE" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3sF" role="lcghm">
-            <property role="lacIc" value="            fflush(stdout);                                 \\" />
+        <node concept="1X3_iC" id="6CMztBseZYN" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3s$" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3s_" role="lcghm">
+              <property role="lacIc" value="            printf(&quot;Stack underflow!\\n&quot;);                   \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3sA" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajs3sG" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajs3sH" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3sI" role="lcghm">
-            <property role="lacIc" value="            abort();                                        \\" />
+        <node concept="1X3_iC" id="6CMztBseZYO" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3sE" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3sF" role="lcghm">
+              <property role="lacIc" value="            fflush(stdout);                                 \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3sG" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajs3sJ" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajs3sK" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3sL" role="lcghm">
-            <property role="lacIc" value="        }                                                   \\" />
+        <node concept="1X3_iC" id="6CMztBseZYP" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3sH" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3sI" role="lcghm">
+              <property role="lacIc" value="            abort();                                        \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3sJ" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajs3sM" role="lcghm" />
         </node>
-        <node concept="lc7rE" id="6AU3ajs3sN" role="3cqZAp">
-          <node concept="la8eA" id="6AU3ajs3sO" role="lcghm">
-            <property role="lacIc" value="    } while (0)" />
+        <node concept="1X3_iC" id="6CMztBseZYQ" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3sK" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3sL" role="lcghm">
+              <property role="lacIc" value="        }                                                   \\" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3sM" role="lcghm" />
           </node>
-          <node concept="l8MVK" id="6AU3ajs3sP" role="lcghm" />
-          <node concept="l8MVK" id="oB1eznO80G" role="lcghm" />
+        </node>
+        <node concept="1X3_iC" id="6CMztBseZYR" role="lGtFl">
+          <property role="3V$3am" value="statement" />
+          <property role="3V$3ak" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123136/1068581517665" />
+          <node concept="lc7rE" id="6AU3ajs3sN" role="8Wnug">
+            <node concept="la8eA" id="6AU3ajs3sO" role="lcghm">
+              <property role="lacIc" value="    } while (0)" />
+            </node>
+            <node concept="l8MVK" id="6AU3ajs3sP" role="lcghm" />
+            <node concept="l8MVK" id="oB1eznO80G" role="lcghm" />
+          </node>
         </node>
         <node concept="3clFbH" id="oB1eznNQXS" role="3cqZAp" />
         <node concept="3clFbH" id="oB1eznOc7M" role="3cqZAp" />
@@ -10427,7 +10495,7 @@
               <property role="3oM_SC" value="RNG" />
             </node>
             <node concept="3oM_SD" id="2p898F3I4Hp" role="1PaTwD">
-              <property role="3oM_SC" value="wrapper" />
+              <property role="3oM_SC" value="wrappers" />
             </node>
           </node>
         </node>
@@ -10479,6 +10547,55 @@
           <node concept="l8MVK" id="2p898F3QvSV" role="lcghm" />
         </node>
         <node concept="3clFbH" id="2p898F3GM9d" role="3cqZAp" />
+        <node concept="lc7rE" id="6CMztBrvoa4" role="3cqZAp">
+          <node concept="la8eA" id="6CMztBrvoa5" role="lcghm">
+            <property role="lacIc" value="static inline double rng_exponential(struct " />
+          </node>
+          <node concept="l9hG8" id="6CMztBrvoa6" role="lcghm">
+            <node concept="2OqwBi" id="6CMztBrvoa7" role="lb14g">
+              <node concept="2OqwBi" id="6CMztBrvoa8" role="2Oq$k0">
+                <node concept="117lpO" id="6CMztBrvoa9" role="2Oq$k0" />
+                <node concept="3TrEf2" id="6CMztBrvoaa" role="2OqNvi">
+                  <ref role="3Tt5mk" to="rdv6:6RAcTY_pbVo" resolve="messageStruct" />
+                </node>
+              </node>
+              <node concept="3TrcHB" id="6CMztBrvoab" role="2OqNvi">
+                <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="6CMztBrvoac" role="lcghm">
+            <property role="lacIc" value=" *c, tw_rng_stream *g, double mean) {" />
+          </node>
+          <node concept="l8MVK" id="6CMztBrvoad" role="lcghm" />
+        </node>
+        <node concept="3izx1p" id="6CMztBrvoae" role="3cqZAp">
+          <node concept="3clFbS" id="6CMztBrvoaf" role="3izTki">
+            <node concept="lc7rE" id="6CMztBrvoag" role="3cqZAp">
+              <node concept="la8eA" id="6CMztBrvoah" role="lcghm">
+                <property role="lacIc" value="if (c != NULL) c-&gt;rng_calls++;" />
+                <property role="ldcpH" value="true" />
+              </node>
+              <node concept="l8MVK" id="6CMztBrvoai" role="lcghm" />
+            </node>
+            <node concept="lc7rE" id="6CMztBrvoaj" role="3cqZAp">
+              <node concept="la8eA" id="6CMztBrvoak" role="lcghm">
+                <property role="lacIc" value="return tw_rand_exponential(g, mean);" />
+                <property role="ldcpH" value="true" />
+              </node>
+              <node concept="l8MVK" id="6CMztBrvoal" role="lcghm" />
+            </node>
+          </node>
+        </node>
+        <node concept="lc7rE" id="6CMztBrvoam" role="3cqZAp">
+          <node concept="la8eA" id="6CMztBrvoan" role="lcghm">
+            <property role="lacIc" value="}" />
+          </node>
+          <node concept="l8MVK" id="6CMztBrvoao" role="lcghm" />
+          <node concept="l8MVK" id="6CMztBrvoap" role="lcghm" />
+        </node>
+        <node concept="3clFbH" id="6CMztBrv5Tr" role="3cqZAp" />
+        <node concept="3clFbH" id="6CMztBrv5Tt" role="3cqZAp" />
         <node concept="2lOVwT" id="oB1eznWrjO" role="3cqZAp">
           <node concept="1PaTwC" id="oB1eznWrjP" role="2lOMFJ">
             <node concept="3oM_SD" id="oB1eznWsKz" role="1PaTwD">
@@ -13839,8 +13956,19 @@
             </node>
             <node concept="lc7rE" id="2hQH9io_IY2" role="3cqZAp">
               <node concept="la8eA" id="2hQH9io_IYs" role="lcghm">
-                <property role="lacIc" value="initialize_stream(me, " />
+                <property role="lacIc" value="initialize_stream(" />
                 <property role="ldcpH" value="true" />
+              </node>
+              <node concept="l9hG8" id="6CMztBocxym" role="lcghm">
+                <node concept="2OqwBi" id="6CMztBocxN8" role="lb14g">
+                  <node concept="117lpO" id="6CMztBocxzf" role="2Oq$k0" />
+                  <node concept="3TrEf2" id="6CMztBocMmn" role="2OqNvi">
+                    <ref role="3Tt5mk" to="rdv6:6CMztBo9ZOi" resolve="seed" />
+                  </node>
+                </node>
+              </node>
+              <node concept="la8eA" id="6CMztBocMrm" role="lcghm">
+                <property role="lacIc" value=", " />
               </node>
               <node concept="l9hG8" id="2hQH9io_J0L" role="lcghm">
                 <node concept="2OqwBi" id="2hQH9io_Je5" role="lb14g">
@@ -14041,7 +14169,7 @@
                 <node concept="3clFbS" id="2XBKnogXG6W" role="3clFbx">
                   <node concept="lc7rE" id="2eX1KFgER9p" role="3cqZAp">
                     <node concept="la8eA" id="2eX1KFgER9N" role="lcghm">
-                      <property role="lacIc" value="tw_rand_exponential(" />
+                      <property role="lacIc" value="rng_exponential(content, " />
                     </node>
                     <node concept="l9hG8" id="3SG_mTieTAY" role="lcghm">
                       <node concept="2OqwBi" id="3SG_mTieTOg" role="lb14g">
@@ -14071,26 +14199,6 @@
                   <node concept="117lpO" id="2XBKnogXG98" role="2Oq$k0" />
                   <node concept="3TrcHB" id="2XBKnogXHkf" role="2OqNvi">
                     <ref role="3TsBF5" to="kmi:5rI5N7Zmx5J" resolve="isForward" />
-                  </node>
-                </node>
-                <node concept="9aQIb" id="2XBKnogXHvA" role="9aQIa">
-                  <node concept="3clFbS" id="2XBKnogXHvB" role="9aQI4">
-                    <node concept="lc7rE" id="2XBKnogXHwS" role="3cqZAp">
-                      <node concept="la8eA" id="2XBKnogXHwT" role="lcghm">
-                        <property role="lacIc" value="tw_rand_reverse_unif(" />
-                      </node>
-                      <node concept="l9hG8" id="2XBKnogXHwU" role="lcghm">
-                        <node concept="2OqwBi" id="2XBKnogXHwV" role="lb14g">
-                          <node concept="117lpO" id="2XBKnogXHwW" role="2Oq$k0" />
-                          <node concept="3TrEf2" id="2XBKnogXHwX" role="2OqNvi">
-                            <ref role="3Tt5mk" to="rdv6:2hQH9iowz3T" resolve="ctx" />
-                          </node>
-                        </node>
-                      </node>
-                      <node concept="la8eA" id="2XBKnogXHwY" role="lcghm">
-                        <property role="lacIc" value=")" />
-                      </node>
-                    </node>
                   </node>
                 </node>
               </node>

@@ -4032,5 +4032,28 @@
       </node>
     </node>
   </node>
+  <node concept="37WguZ" id="6CMztBkVrgd">
+    <property role="TrG5h" value="SimulationConfigurationFactory" />
+    <node concept="37WvkG" id="6CMztBkVrge" role="37WGs$">
+      <ref role="37XkoT" to="rdv6:2DYQpNer4Af" resolve="SimulationConfiguration" />
+      <node concept="37Y9Zx" id="6CMztBkWr$f" role="37ZfLb">
+        <node concept="3clFbS" id="6CMztBkWr$g" role="2VODD2">
+          <node concept="3clFbF" id="6CMztBkWVIy" role="3cqZAp">
+            <node concept="37vLTI" id="6CMztBkXg6E" role="3clFbG">
+              <node concept="Xl_RD" id="6CMztBkXwce" role="37vLTx">
+                <property role="Xl_RC" value="10000.0" />
+              </node>
+              <node concept="2OqwBi" id="6CMztBkWVSQ" role="37vLTJ">
+                <node concept="1r4Lsj" id="6CMztBkWVIx" role="2Oq$k0" />
+                <node concept="3TrcHB" id="6CMztBkXdKM" role="2OqNvi">
+                  <ref role="3TsBF5" to="rdv6:2DYQpNev2YU" resolve="terminationTime" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

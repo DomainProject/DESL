@@ -10,7 +10,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
   <root>
     <file name="ActionAspectDescriptorImpl.java">
-      <unit at="12,0,50,0" name="DESL.actions.ActionAspectDescriptorImpl" />
+      <unit at="12,0,52,0" name="DESL.actions.ActionAspectDescriptorImpl" />
     </file>
   </root>
   <root nodeRef="r:69b854b5-1607-4a31-a5d5-03c17535ea4a(DESL.actions)/1242722346529616690">
@@ -522,6 +522,24 @@
       <unit id="754177671561921366" at="20,0,23,0" name="DESL.actions.ExternalMacroFactory$LINKS" />
       <unit id="754177671561921367" at="14,0,19,0" name="DESL.actions.ExternalMacroFactory$NodeFactory_754177671561921367" />
       <unit id="754177671561921366" at="13,0,24,0" name="DESL.actions.ExternalMacroFactory" />
+    </file>
+  </root>
+  <root nodeRef="r:69b854b5-1607-4a31-a5d5-03c17535ea4a(DESL.actions)/7652334683575661581">
+    <file name="SimulationConfigurationFactory.java">
+      <node id="7652334683576056738" at="14,102,15,81" concept="1" />
+      <node id="7652334683575661581" at="20,0,21,0" concept="7" trace="terminationTime$$v8W" />
+      <node id="7652334683575661582" at="14,0,17,0" concept="3" trace="setup#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;ILorg/jetbrains/mps/openapi/model/SModel;)V" />
+      <scope id="7652334683575661582" at="14,102,15,81" />
+      <scope id="7652334683575661582" at="14,0,17,0">
+        <var name="enclosingNode" id="7652334683575661582" />
+        <var name="index" id="7652334683575661582" />
+        <var name="model" id="7652334683575661582" />
+        <var name="newNode" id="7652334683575661582" />
+        <var name="sampleNode" id="7652334683575661582" />
+      </scope>
+      <unit id="7652334683575661581" at="19,0,22,0" name="DESL.actions.SimulationConfigurationFactory$PROPS" />
+      <unit id="7652334683575661582" at="13,0,18,0" name="DESL.actions.SimulationConfigurationFactory$NodeFactory_7652334683575661582" />
+      <unit id="7652334683575661581" at="12,0,23,0" name="DESL.actions.SimulationConfigurationFactory" />
     </file>
   </root>
   <root nodeRef="r:69b854b5-1607-4a31-a5d5-03c17535ea4a(DESL.actions)/7971727384798017760">
