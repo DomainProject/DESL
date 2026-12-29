@@ -46,7 +46,7 @@ public class ModelListenersDescriptor implements IModelListenersDescriptor {
     ListSequence.fromList(listeners).addElement(new ChildListener(CONCEPTS.IAllocateMemory$Z3, LINKS.allocationVariable$GPxN) {
       @Override
       public void childAdded(final SNode instance, final SNode child) {
-        IDestructiveOperation__BehaviorDescriptor.refreshSupportVariable_id6gZ9NSlMmjy.invoke(instance);
+        IDestructiveOperation__BehaviorDescriptor.createSupportVariable_id6gZ9NSlMmjy.invoke(instance);
       }
     });
 

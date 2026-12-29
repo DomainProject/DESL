@@ -96,6 +96,9 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
       final SNode d = __thisNode__;
       if (SNodeOperations.isInstanceOf(d, CONCEPTS.IDestructiveOperation$SP)) {
         SNode lv = SLinkOperations.getTarget(__thisNode__, LINKS.left$KPKR);
+        if ((SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR) == null)) {
+          SLinkOperations.setTarget(d, LINKS.supportVariable$WrxR, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad96e6L, "com.mbeddr.core.statements.structure.LocalVariableDeclaration")));
+        }
         SLinkOperations.setTarget(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), LINKS.type$sXU3, SNodeOperations.copyNode(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(SNodeOperations.cast(lv, CONCEPTS.IAssignmentLeftValue$l1))));
         SPropertyOperations.assign(d, PROPS.variableToSaveName$udlR, IAssignmentLeftValue__BehaviorDescriptor.getAssignedVariableName_idOvxlvEK$cD.invoke(SNodeOperations.cast(lv, CONCEPTS.IAssignmentLeftValue$l1)));
         SPropertyOperations.assign(SLinkOperations.getTarget(d, LINKS.supportVariable$WrxR), PROPS.name$MnvL, "binary_expr_" + __thisNode__.getNodeId().toString().substring(0, 4));

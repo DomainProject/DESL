@@ -81,7 +81,7 @@ public class ReturnStatement_TextGen extends TextGenDescriptorBase {
             } else {
               for (SNode elseIf : ListSequence.fromList(SLinkOperations.getChildren(ifStatement, LINKS.elseIfs$3PWK))) {
                 if (ListSequence.fromList(SNodeOperations.getNodeDescendants(SLinkOperations.getTarget(elseIf, LINKS.body$_xRC), CONCEPTS.ReturnStatement$ow, false, new SAbstractConcept[]{})).contains(ctx.getPrimaryInput())) {
-                  b = SNodeOperations.getIndexInParent(elseIf);
+                  b = SNodeOperations.getIndexInParent(elseIf) + 1;
                 }
               }
             }

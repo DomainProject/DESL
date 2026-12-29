@@ -122,7 +122,10 @@ public class ReversibleFunctionCall_TextGen extends TextGenDescriptorBase {
 
       tgs.indent();
       tgs.append(SPropertyOperations.getString(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.function$EyYZ), PROPS.name$MnvL));
-      tgs.append("_reverse(");
+      if (!(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.function$EyYZ), CONCEPTS.IReversibleItem$QF)) || (SNodeOperations.isInstanceOf(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.function$EyYZ), CONCEPTS.IReversibleItem$QF) && SPropertyOperations.getBoolean(SNodeOperations.cast(SLinkOperations.getTarget(ctx.getPrimaryInput(), LINKS.function$EyYZ), CONCEPTS.IReversibleItem$QF), PROPS.isForward$pAg5))) {
+        tgs.append("_reverse");
+      }
+      tgs.append("(");
       int i = 0;
       for (SNode actual : ListSequence.fromList(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.actuals$EywX))) {
         if (SNodeOperations.isInstanceOf(actual, CONCEPTS.IDestructiveOperation$SP) || ListSequence.fromList(SNodeOperations.getNodeDescendants(actual, CONCEPTS.IDestructiveOperation$SP, false, new SAbstractConcept[]{})).isNotEmpty()) {
@@ -154,6 +157,7 @@ public class ReversibleFunctionCall_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SConcept Argument$9m = MetaAdapterFactory.getConcept(0x6d11763d483d4b2bL, 0x8efc09336c1b0001L, 0x6d872ef9245a20d7L, "com.mbeddr.core.modules.structure.Argument");
     /*package*/ static final SConcept FunctionProt$qt = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x323baccc1d1c3bd9L, "DESL.structure.FunctionProt");
     /*package*/ static final SConcept ExternalFunctionPrototype$V4 = MetaAdapterFactory.getConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x6f36cc77d0c6228cL, "DESL.structure.ExternalFunctionPrototype");
+    /*package*/ static final SInterfaceConcept IReversibleItem$QF = MetaAdapterFactory.getInterfaceConcept(0x5eb14d5ab5f74626L, 0xa63b80c6b9db7397L, 0x2f67c1761145111cL, "ReversibleFunctions.structure.IReversibleItem");
     /*package*/ static final SInterfaceConcept TraceableConcept$L = MetaAdapterFactory.getInterfaceConcept(0x9ded098bad6a4657L, 0xbfd948636cfe8bc3L, 0x465516cf87c705a3L, "jetbrains.mps.lang.traceable.structure.TraceableConcept");
   }
 

@@ -1389,5 +1389,18 @@
       <ref role="PrY4T" to="vs0r:7jSUHHvkAp9" resolve="IModuleContentRef" />
     </node>
   </node>
+  <node concept="1TIwiD" id="4DW1wXFBFwS">
+    <property role="EcuMT" value="5367171519218628664" />
+    <property role="3GE5qa" value="literals" />
+    <property role="TrG5h" value="StringLiteral" />
+    <property role="34LRSv" value="&quot;" />
+    <property role="R4oN_" value="string literal" />
+    <ref role="1TJDcQ" node="7FQByU3CrCM" resolve="ReversibleExpression" />
+    <node concept="1TJgyi" id="5jmmCdx$f5U" role="1TKVEl">
+      <property role="TrG5h" value="value" />
+      <property role="IQ2nx" value="6113173064526131578" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
+  </node>
 </model>
 

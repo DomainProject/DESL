@@ -3922,92 +3922,91 @@
       <node id="7919073755541325075" at="872,25,873,17" concept="2" />
       <node id="7919073755541325075" at="873,17,874,28" concept="2" />
       <node id="7919073755541325125" at="874,28,875,18" concept="2" />
-      <node id="717411722564964416" at="875,18,876,0" concept="10" />
-      <node id="717411722565280246" at="878,206,879,21" concept="2" />
-      <node id="717411722565280246" at="879,21,880,29" concept="2" />
-      <node id="717411722565280248" at="880,29,881,22" concept="2" />
-      <node id="717411722565280250" at="883,5,884,18" concept="2" />
-      <node id="717411722564964418" at="884,18,885,0" concept="10" />
-      <node id="7919073755541325268" at="885,0,886,17" concept="2" />
-      <node id="7919073755541325268" at="886,17,887,28" concept="2" />
-      <node id="7919073755541325269" at="887,28,888,18" concept="2" />
-      <node id="4480120030396997671" at="888,18,889,18" concept="2" />
-      <node id="6749275141396135018" at="889,18,890,0" concept="10" />
-      <node id="8180242025959470767" at="890,0,891,36" concept="9" />
-      <node id="119037744091595362" at="891,36,892,17" concept="2" />
-      <node id="119037744091595362" at="892,17,893,88" concept="2" />
-      <node id="119037744091596081" at="893,88,894,18" concept="2" />
-      <node id="717411722495909900" at="894,18,895,17" concept="2" />
-      <node id="717411722495909900" at="895,17,896,32" concept="2" />
-      <node id="717411722495909901" at="896,32,897,18" concept="2" />
-      <node id="717411722495909902" at="897,18,898,18" concept="2" />
-      <node id="6749275141396140679" at="898,18,899,0" concept="10" />
-      <node id="7919073755541350999" at="899,0,900,17" concept="2" />
-      <node id="7919073755541350999" at="900,17,901,28" concept="2" />
-      <node id="7919073755541351058" at="901,28,902,18" concept="2" />
-      <node id="9066337358837503729" at="902,18,903,44" concept="2" />
-      <node id="7919073755539581334" at="903,44,904,20" concept="2" />
-      <node id="7919073755539592098" at="904,20,905,18" concept="2" />
-      <node id="7919073755539358574" at="905,18,906,0" concept="10" />
-      <node id="7919073755539358576" at="906,0,907,0" concept="10" />
-      <node id="7919073755539358578" at="907,0,908,0" concept="10" />
-      <node id="7919073755539358580" at="908,0,909,0" concept="10" />
-      <node id="9066337358837503729" at="910,30,911,159" concept="2" />
-      <node id="9066337358837503729" at="916,0,917,0" concept="11" trace="eventType$MGmZ" />
-      <node id="9066337358837503729" at="917,0,918,0" concept="11" trace="macros$Sq68" />
-      <node id="9066337358837503729" at="918,0,919,0" concept="11" trace="events$uflG" />
-      <node id="9066337358837503729" at="919,0,920,0" concept="11" trace="typedefs$4qMf" />
-      <node id="9066337358837503729" at="920,0,921,0" concept="11" trace="classes$SNAM" />
-      <node id="9066337358837503729" at="921,0,922,0" concept="11" trace="type$8OOu" />
-      <node id="9066337358837503729" at="922,0,923,0" concept="11" trace="additionalStacks$LtQo" />
-      <node id="9066337358837503729" at="923,0,924,0" concept="11" trace="messageStruct$xVlJ" />
-      <node id="9066337358837503729" at="924,0,925,0" concept="11" trace="members$C59R" />
-      <node id="9066337358837503729" at="925,0,926,0" concept="11" trace="processes$hZqx" />
-      <node id="9066337358837503729" at="926,0,927,0" concept="11" trace="processAllocations$cuUJ" />
-      <node id="9066337358837503729" at="927,0,928,0" concept="11" trace="externalFunctions$LqEg" />
-      <node id="9066337358837503729" at="928,0,929,0" concept="11" trace="type$sXU3" />
-      <node id="9066337358837503729" at="929,0,930,0" concept="11" trace="arguments$6da0" />
-      <node id="9066337358837503729" at="930,0,931,0" concept="11" trace="revBody$QkEt" />
-      <node id="9066337358837503729" at="931,0,932,0" concept="11" trace="handlers$Nr2P" />
-      <node id="9066337358837503729" at="932,0,933,0" concept="11" trace="stateStruct$NqNO" />
-      <node id="9066337358837503729" at="933,0,934,0" concept="11" trace="initHandler$rdPb" />
-      <node id="9066337358837503729" at="934,0,935,0" concept="11" trace="function$vQdg" />
-      <node id="9066337358837503729" at="935,0,936,0" concept="11" trace="forwardFunction$5bPH" />
-      <node id="9066337358837503729" at="936,0,937,0" concept="11" trace="revStatements$IdM8" />
-      <node id="9066337358837503729" at="937,0,938,0" concept="11" trace="to$WtFs" />
-      <node id="9066337358837503729" at="938,0,939,0" concept="11" trace="arg$bO7D" />
-      <node id="9066337358837503729" at="939,0,940,0" concept="11" trace="prologue$dFBc" />
-      <node id="9066337358837503729" at="940,0,941,0" concept="11" trace="reversedFunction$Ewgd" />
-      <node id="9066337358837503729" at="941,0,942,0" concept="11" trace="finiHandler$xcpM" />
-      <node id="9066337358837503729" at="942,0,943,0" concept="11" trace="startup$MRUv" />
-      <node id="9066337358837503729" at="943,0,944,0" concept="11" trace="function$Ah6u" />
-      <node id="9066337358837503729" at="944,0,945,0" concept="11" trace="config$tQxF" />
-      <node id="9066337358837503729" at="945,0,946,0" concept="11" trace="afterSimBlock$5N5p" />
-      <node id="9066337358837503729" at="949,0,950,0" concept="11" trace="name$MnvL" />
-      <node id="9066337358837503729" at="950,0,951,0" concept="11" trace="doubleStackSize$2G1n" />
-      <node id="9066337358837503729" at="951,0,952,0" concept="11" trace="uInt16StackSize$2GXr" />
-      <node id="9066337358837503729" at="952,0,953,0" concept="11" trace="uIntStackSize$2Gvp" />
-      <node id="9066337358837503729" at="953,0,954,0" concept="11" trace="intStackSize$onug" />
-      <node id="9066337358837503729" at="954,0,955,0" concept="11" trace="size$ygYY" />
-      <node id="9066337358837503729" at="955,0,956,0" concept="11" trace="memberName$SL_3" />
-      <node id="9066337358837503729" at="956,0,957,0" concept="11" trace="right$2uAQ" />
-      <node id="9066337358837503729" at="957,0,958,0" concept="11" trace="left$2u8O" />
-      <node id="9066337358837503729" at="958,0,959,0" concept="11" trace="isForward$pAg5" />
-      <node id="9066337358837503729" at="959,0,960,0" concept="11" trace="eventName$rI8o" />
-      <node id="9066337358837503729" at="960,0,961,0" concept="11" trace="terminationTime$$v8W" />
-      <node id="9066337358837503729" at="964,0,965,0" concept="11" trace="MacroVariable$z9" />
-      <node id="9066337358837503729" at="965,0,966,0" concept="11" trace="EventDefinition$wO" />
-      <node id="9066337358837503729" at="966,0,967,0" concept="11" trace="TypeDefinition$Jr" />
-      <node id="9066337358837503729" at="967,0,968,0" concept="11" trace="ClassDefinition$NR" />
-      <node id="9066337358837503729" at="968,0,969,0" concept="11" trace="ProcessArray$Ux" />
-      <node id="9066337358837503729" at="969,0,970,0" concept="11" trace="ProcessAllocation$5Z" />
-      <node id="9066337358837503729" at="970,0,971,0" concept="11" trace="ExternalFunction$U_" />
-      <node id="9066337358837503729" at="971,0,972,0" concept="11" trace="RngContext$1E" />
-      <node id="9066337358837503729" at="972,0,973,0" concept="11" trace="ReversibleFunction$IL" />
-      <node id="9066337358837503729" at="973,0,974,0" concept="11" trace="ReversibleEventHandler$Ov" />
-      <node id="9066337358837503729" at="974,0,975,0" concept="11" trace="ReversibleSendEvent$u" />
-      <node id="9066337358837503729" at="975,0,976,0" concept="11" trace="ArgumentRef$Ar" />
-      <node id="9066337358837503729" at="976,0,977,0" concept="11" trace="UnitConcept$1g" />
+      <node id="7919073755541325268" at="875,18,876,17" concept="2" />
+      <node id="7919073755541325268" at="876,17,877,28" concept="2" />
+      <node id="7919073755541325269" at="877,28,878,18" concept="2" />
+      <node id="4480120030396997671" at="878,18,879,18" concept="2" />
+      <node id="5941421643245877869" at="879,18,880,0" concept="10" />
+      <node id="717411722565280246" at="882,206,883,21" concept="2" />
+      <node id="717411722565280246" at="883,21,884,29" concept="2" />
+      <node id="717411722565280248" at="884,29,885,22" concept="2" />
+      <node id="717411722565280250" at="887,5,888,18" concept="2" />
+      <node id="6749275141396135018" at="888,18,889,0" concept="10" />
+      <node id="8180242025959470767" at="889,0,890,36" concept="9" />
+      <node id="119037744091595362" at="890,36,891,17" concept="2" />
+      <node id="119037744091595362" at="891,17,892,88" concept="2" />
+      <node id="119037744091596081" at="892,88,893,18" concept="2" />
+      <node id="717411722495909900" at="893,18,894,17" concept="2" />
+      <node id="717411722495909900" at="894,17,895,32" concept="2" />
+      <node id="717411722495909901" at="895,32,896,18" concept="2" />
+      <node id="717411722495909902" at="896,18,897,18" concept="2" />
+      <node id="6749275141396140679" at="897,18,898,0" concept="10" />
+      <node id="7919073755541350999" at="898,0,899,17" concept="2" />
+      <node id="7919073755541350999" at="899,17,900,28" concept="2" />
+      <node id="7919073755541351058" at="900,28,901,18" concept="2" />
+      <node id="9066337358837503729" at="901,18,902,44" concept="2" />
+      <node id="7919073755539581334" at="902,44,903,20" concept="2" />
+      <node id="7919073755539592098" at="903,20,904,18" concept="2" />
+      <node id="7919073755539358574" at="904,18,905,0" concept="10" />
+      <node id="7919073755539358576" at="905,0,906,0" concept="10" />
+      <node id="7919073755539358578" at="906,0,907,0" concept="10" />
+      <node id="7919073755539358580" at="907,0,908,0" concept="10" />
+      <node id="9066337358837503729" at="909,30,910,159" concept="2" />
+      <node id="9066337358837503729" at="915,0,916,0" concept="11" trace="eventType$MGmZ" />
+      <node id="9066337358837503729" at="916,0,917,0" concept="11" trace="macros$Sq68" />
+      <node id="9066337358837503729" at="917,0,918,0" concept="11" trace="events$uflG" />
+      <node id="9066337358837503729" at="918,0,919,0" concept="11" trace="typedefs$4qMf" />
+      <node id="9066337358837503729" at="919,0,920,0" concept="11" trace="classes$SNAM" />
+      <node id="9066337358837503729" at="920,0,921,0" concept="11" trace="type$8OOu" />
+      <node id="9066337358837503729" at="921,0,922,0" concept="11" trace="additionalStacks$LtQo" />
+      <node id="9066337358837503729" at="922,0,923,0" concept="11" trace="messageStruct$xVlJ" />
+      <node id="9066337358837503729" at="923,0,924,0" concept="11" trace="members$C59R" />
+      <node id="9066337358837503729" at="924,0,925,0" concept="11" trace="processes$hZqx" />
+      <node id="9066337358837503729" at="925,0,926,0" concept="11" trace="processAllocations$cuUJ" />
+      <node id="9066337358837503729" at="926,0,927,0" concept="11" trace="externalFunctions$LqEg" />
+      <node id="9066337358837503729" at="927,0,928,0" concept="11" trace="type$sXU3" />
+      <node id="9066337358837503729" at="928,0,929,0" concept="11" trace="arguments$6da0" />
+      <node id="9066337358837503729" at="929,0,930,0" concept="11" trace="revBody$QkEt" />
+      <node id="9066337358837503729" at="930,0,931,0" concept="11" trace="handlers$Nr2P" />
+      <node id="9066337358837503729" at="931,0,932,0" concept="11" trace="stateStruct$NqNO" />
+      <node id="9066337358837503729" at="932,0,933,0" concept="11" trace="initHandler$rdPb" />
+      <node id="9066337358837503729" at="933,0,934,0" concept="11" trace="function$vQdg" />
+      <node id="9066337358837503729" at="934,0,935,0" concept="11" trace="forwardFunction$5bPH" />
+      <node id="9066337358837503729" at="935,0,936,0" concept="11" trace="revStatements$IdM8" />
+      <node id="9066337358837503729" at="936,0,937,0" concept="11" trace="to$WtFs" />
+      <node id="9066337358837503729" at="937,0,938,0" concept="11" trace="arg$bO7D" />
+      <node id="9066337358837503729" at="938,0,939,0" concept="11" trace="prologue$dFBc" />
+      <node id="9066337358837503729" at="939,0,940,0" concept="11" trace="reversedFunction$Ewgd" />
+      <node id="9066337358837503729" at="940,0,941,0" concept="11" trace="finiHandler$xcpM" />
+      <node id="9066337358837503729" at="941,0,942,0" concept="11" trace="startup$MRUv" />
+      <node id="9066337358837503729" at="942,0,943,0" concept="11" trace="function$Ah6u" />
+      <node id="9066337358837503729" at="943,0,944,0" concept="11" trace="config$tQxF" />
+      <node id="9066337358837503729" at="944,0,945,0" concept="11" trace="afterSimBlock$5N5p" />
+      <node id="9066337358837503729" at="948,0,949,0" concept="11" trace="name$MnvL" />
+      <node id="9066337358837503729" at="949,0,950,0" concept="11" trace="doubleStackSize$2G1n" />
+      <node id="9066337358837503729" at="950,0,951,0" concept="11" trace="uInt16StackSize$2GXr" />
+      <node id="9066337358837503729" at="951,0,952,0" concept="11" trace="uIntStackSize$2Gvp" />
+      <node id="9066337358837503729" at="952,0,953,0" concept="11" trace="intStackSize$onug" />
+      <node id="9066337358837503729" at="953,0,954,0" concept="11" trace="size$ygYY" />
+      <node id="9066337358837503729" at="954,0,955,0" concept="11" trace="memberName$SL_3" />
+      <node id="9066337358837503729" at="955,0,956,0" concept="11" trace="right$2uAQ" />
+      <node id="9066337358837503729" at="956,0,957,0" concept="11" trace="left$2u8O" />
+      <node id="9066337358837503729" at="957,0,958,0" concept="11" trace="isForward$pAg5" />
+      <node id="9066337358837503729" at="958,0,959,0" concept="11" trace="eventName$rI8o" />
+      <node id="9066337358837503729" at="959,0,960,0" concept="11" trace="terminationTime$$v8W" />
+      <node id="9066337358837503729" at="963,0,964,0" concept="11" trace="MacroVariable$z9" />
+      <node id="9066337358837503729" at="964,0,965,0" concept="11" trace="EventDefinition$wO" />
+      <node id="9066337358837503729" at="965,0,966,0" concept="11" trace="TypeDefinition$Jr" />
+      <node id="9066337358837503729" at="966,0,967,0" concept="11" trace="ClassDefinition$NR" />
+      <node id="9066337358837503729" at="967,0,968,0" concept="11" trace="ProcessArray$Ux" />
+      <node id="9066337358837503729" at="968,0,969,0" concept="11" trace="ProcessAllocation$5Z" />
+      <node id="9066337358837503729" at="969,0,970,0" concept="11" trace="ExternalFunction$U_" />
+      <node id="9066337358837503729" at="970,0,971,0" concept="11" trace="RngContext$1E" />
+      <node id="9066337358837503729" at="971,0,972,0" concept="11" trace="ReversibleFunction$IL" />
+      <node id="9066337358837503729" at="972,0,973,0" concept="11" trace="ReversibleEventHandler$Ov" />
+      <node id="9066337358837503729" at="973,0,974,0" concept="11" trace="ReversibleSendEvent$u" />
+      <node id="9066337358837503729" at="974,0,975,0" concept="11" trace="ArgumentRef$Ar" />
+      <node id="9066337358837503729" at="975,0,976,0" concept="11" trace="UnitConcept$1g" />
       <node id="7435129377705509467" at="57,24,60,5" concept="4" />
       <node id="6115703933618936875" at="168,185,171,7" concept="4" />
       <node id="6115703933618983196" at="171,7,174,7" concept="4" />
@@ -4019,7 +4018,7 @@
       <node id="4241200312414346319" at="429,28,432,9" concept="4" />
       <node id="3962799356223907689" at="438,12,441,7" concept="0" />
       <node id="7919073755539267201" at="530,0,533,7" concept="4" />
-      <node id="9066337358837503729" at="909,0,912,5" concept="4" />
+      <node id="9066337358837503729" at="908,0,911,5" concept="4" />
       <node id="5258132069037927214" at="107,18,111,5" concept="3" />
       <node id="7919073755547115639" at="260,20,264,5" concept="3" />
       <node id="754177671433223129" at="490,12,494,7" concept="0" />
@@ -4041,7 +4040,7 @@
       <node id="8180242025959302502" at="645,0,650,0" concept="7" />
       <node id="8180242025959392995" at="787,0,792,0" concept="7" />
       <node id="5258132069040392098" at="805,246,810,7" concept="3" />
-      <node id="717411722565280233" at="877,246,882,7" concept="3" />
+      <node id="717411722565280233" at="881,246,886,7" concept="3" />
       <node id="6115703933618178990" at="120,0,126,0" concept="7" />
       <node id="7919073755538714825" at="128,0,134,0" concept="7" />
       <node id="5003094111751820455" at="216,0,222,0" concept="7" />
@@ -4054,7 +4053,7 @@
       <node id="8180242025959149896" at="535,0,542,0" concept="7" />
       <node id="7435129377683757451" at="745,20,752,7" concept="3" />
       <node id="5258132069040317916" at="804,0,811,5" concept="3" />
-      <node id="717411722565280212" at="876,0,883,5" concept="3" />
+      <node id="717411722565280212" at="880,0,887,5" concept="3" />
       <node id="3962799356212240480" at="246,18,254,5" concept="3" />
       <node id="3962799356223872198" at="433,7,441,7" concept="4" />
       <node id="9066337358837671503" at="66,0,75,5" concept="3" />
@@ -4071,7 +4070,7 @@
       <node id="7919073755539389540" at="653,44,712,5" concept="3" />
       <node id="7435129377679790149" at="721,0,785,5" concept="4" />
       <node id="9066337358838250107" at="454,0,620,5" concept="3" />
-      <node id="9066337358837503729" at="27,0,914,0" concept="5" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <node id="9066337358837503729" at="27,0,913,0" concept="5" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
       <scope id="7435129377705509469" at="58,59,59,17" />
       <scope id="6115703933618936877" at="169,106,170,102" />
       <scope id="6115703933618983197" at="172,106,173,102" />
@@ -4082,7 +4081,7 @@
       <scope id="4480120030389523234" at="426,116,427,33" />
       <scope id="4241200312414346321" at="430,149,431,27" />
       <scope id="7919073755539267203" at="531,40,532,140" />
-      <scope id="9066337358837503729" at="910,30,911,159" />
+      <scope id="9066337358837503729" at="909,30,910,159" />
       <scope id="5258132069037927220" at="108,177,110,20" />
       <scope id="7919073755547115641" at="261,173,263,29" />
       <scope id="3962799356223907690" at="438,14,440,22" />
@@ -4096,7 +4095,7 @@
       <scope id="3962799356223872200" at="434,75,437,22" />
       <scope id="754177671433223130" at="490,14,493,22" />
       <scope id="5258132069040392104" at="806,248,809,22" />
-      <scope id="717411722565280244" at="878,206,881,22" />
+      <scope id="717411722565280244" at="882,206,885,22" />
       <scope id="5258132069037927214" at="107,18,111,5">
         <var name="typedef" id="5258132069037927216" />
       </scope>
@@ -4110,8 +4109,8 @@
       <scope id="5258132069040392098" at="805,246,810,7">
         <var name="stmt" id="5258132069040392100" />
       </scope>
-      <scope id="717411722565280232" at="877,246,882,7" />
-      <scope id="717411722565280233" at="877,246,882,7">
+      <scope id="717411722565280232" at="881,246,886,7" />
+      <scope id="717411722565280233" at="881,246,886,7">
         <var name="stmt" id="717411722565280234" />
       </scope>
       <scope id="3962799356212240486" at="247,138,253,20" />
@@ -4126,7 +4125,7 @@
       <scope id="5258132069040317916" at="804,0,811,5">
         <var name="c" id="5258132069040317918" />
       </scope>
-      <scope id="717411722565280212" at="876,0,883,5">
+      <scope id="717411722565280212" at="880,0,887,5">
         <var name="c" id="717411722565280213" />
       </scope>
       <scope id="3962799356187963868" at="204,138,212,20" />
@@ -4170,7 +4169,7 @@
       <scope id="9066337358838250107" at="454,0,620,5">
         <var name="c" id="9066337358838250109" />
       </scope>
-      <scope id="9066337358837503729" at="28,54,912,5">
+      <scope id="9066337358837503729" at="28,54,911,5">
         <var name="abm" id="7435129377705840065" />
         <var name="containsContext" id="4480120030389498359" />
         <var name="doubleStackSize" id="6115703933618654424" />
@@ -4182,13 +4181,13 @@
         <var name="uInt16StackSize" id="6115703933618660547" />
         <var name="uIntStackSize" id="6115703933618660543" />
       </scope>
-      <scope id="9066337358837503729" at="27,0,914,0">
+      <scope id="9066337358837503729" at="27,0,913,0">
         <var name="ctx" id="9066337358837503729" />
       </scope>
-      <unit id="9066337358837503729" at="948,0,962,0" name="DESL.textGen.RossM2M_TextGen$PROPS" />
-      <unit id="9066337358837503729" at="963,0,978,0" name="DESL.textGen.RossM2M_TextGen$CONCEPTS" />
-      <unit id="9066337358837503729" at="915,0,947,0" name="DESL.textGen.RossM2M_TextGen$LINKS" />
-      <unit id="9066337358837503729" at="26,0,979,0" name="DESL.textGen.RossM2M_TextGen" />
+      <unit id="9066337358837503729" at="947,0,961,0" name="DESL.textGen.RossM2M_TextGen$PROPS" />
+      <unit id="9066337358837503729" at="962,0,977,0" name="DESL.textGen.RossM2M_TextGen$CONCEPTS" />
+      <unit id="9066337358837503729" at="914,0,946,0" name="DESL.textGen.RossM2M_TextGen$LINKS" />
+      <unit id="9066337358837503729" at="26,0,978,0" name="DESL.textGen.RossM2M_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="9066337358837503729" at="92,41,93,37" concept="8" />

@@ -995,7 +995,7 @@
               <node concept="2ShNRf" id="DRo9yTfsE2" role="37vLTx">
                 <node concept="3zrR0B" id="DRo9yTfsyY" role="2ShVmc">
                   <node concept="3Tqbb2" id="DRo9yTfsyZ" role="3zrR0E">
-                    <ref role="ehGHo" to="mj1l:6Q7bJ$$mwOp" resolve="VoidType" />
+                    <ref role="ehGHo" to="mj1l:7lNBHBNBzy8" resolve="Int32tType" />
                   </node>
                 </node>
               </node>

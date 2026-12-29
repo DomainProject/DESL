@@ -9,23 +9,28 @@ import jetbrains.mps.core.aspects.behaviour.api.SMethod;
 import jetbrains.mps.core.aspects.behaviour.SMethodBuilder;
 import jetbrains.mps.core.aspects.behaviour.SJavaCompoundTypeImpl;
 import jetbrains.mps.core.aspects.behaviour.AccessPrivileges;
+import org.jetbrains.mps.openapi.model.SNode;
 import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
-import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import org.jetbrains.mps.openapi.language.SConcept;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 
 public final class SwitchCase__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x2b8026b23bc2da00L, "ReversibleStatements.structure.SwitchCase");
 
   public static final SMethod<Boolean> forceMultiLines_id5oX1Q_zkX36 = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("forceMultiLines").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(6214131210060550342L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2();
+  public static final SMethod<Boolean> completesList_idS8x2_XBKoA = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("completesList").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(1011203430080775718L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
+  public static final SMethod<Boolean> completes_idS8x2_Xuoyg = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("completes").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(1011203430078318736L).languageId(0x8af20a8ce6b25221L, 0xf75f9e3fb00b4997L).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""));
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(forceMultiLines_id5oX1Q_zkX36);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(forceMultiLines_id5oX1Q_zkX36, completesList_idS8x2_XBKoA, completes_idS8x2_Xuoyg);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
     SLinkOperations.setNewChild(__thisNode__, LINKS.body$mL9Z, null);
@@ -34,6 +39,46 @@ public final class SwitchCase__BehaviorDescriptor extends BaseBHDescriptor {
   }
 
   /*package*/ static boolean forceMultiLines_id5oX1Q_zkX36(@NotNull SNode __thisNode__) {
+    return true;
+  }
+  /*package*/ static boolean completesList_idS8x2_XBKoA(@NotNull SNode __thisNode__, SNode list) {
+    for (SNode st : ListSequence.fromList(SLinkOperations.getChildren(list, LINKS.revStatements$IdM8))) {
+      if (!((boolean) SwitchCase__BehaviorDescriptor.completes_idS8x2_Xuoyg.invoke(__thisNode__, st))) {
+        return false;
+      }
+    }
+    return true;
+  }
+  /*package*/ static boolean completes_idS8x2_Xuoyg(@NotNull SNode __thisNode__, SNode st) {
+    if (SNodeOperations.isInstanceOf(st, CONCEPTS.IInterruptExecution$f5)) {
+      return false;
+    }
+
+    {
+      final SNode ifStmt = st;
+      if (SNodeOperations.isInstanceOf(ifStmt, CONCEPTS.IfStatement$AR)) {
+        if ((SLinkOperations.getTarget(ifStmt, LINKS.elsePart$Do88) == null)) {
+          return true;
+        }
+        if (((boolean) SwitchCase__BehaviorDescriptor.completesList_idS8x2_XBKoA.invoke(__thisNode__, SLinkOperations.getTarget(ifStmt, LINKS.thenPart$JklD)))) {
+          return true;
+        }
+        for (SNode e : ListSequence.fromList(SLinkOperations.getChildren(ifStmt, LINKS.elseIfs$3PWK))) {
+          if (((boolean) SwitchCase__BehaviorDescriptor.completesList_idS8x2_XBKoA.invoke(__thisNode__, SLinkOperations.getTarget(e, LINKS.body$_xRC)))) {
+            return true;
+          }
+        }
+        return ((boolean) SwitchCase__BehaviorDescriptor.completesList_idS8x2_XBKoA.invoke(__thisNode__, SLinkOperations.getTarget(SLinkOperations.getTarget(ifStmt, LINKS.elsePart$Do88), LINKS.body$EJ7t)));
+      }
+    }
+
+    {
+      final SNode list = st;
+      if (SNodeOperations.isInstanceOf(list, CONCEPTS.ReversibleStatementList$qe)) {
+        return ((boolean) SwitchCase__BehaviorDescriptor.completesList_idS8x2_XBKoA.invoke(__thisNode__, list));
+      }
+    }
+
     return true;
   }
 
@@ -54,6 +99,10 @@ public final class SwitchCase__BehaviorDescriptor extends BaseBHDescriptor {
     switch (methodIndex) {
       case 0:
         return (T) ((Boolean) forceMultiLines_id5oX1Q_zkX36(node));
+      case 1:
+        return (T) ((Boolean) completesList_idS8x2_XBKoA(node, (SNode) parameters[0]));
+      case 2:
+        return (T) ((Boolean) completes_idS8x2_Xuoyg(node, (SNode) parameters[0]));
       default:
         throw new BHMethodNotFoundException(this, method);
     }
@@ -86,9 +135,17 @@ public final class SwitchCase__BehaviorDescriptor extends BaseBHDescriptor {
   private static final class LINKS {
     /*package*/ static final SContainmentLink body$mL9Z = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x2b8026b23bc2da00L, 0x2b8026b23bc2da03L, "body");
     /*package*/ static final SContainmentLink revStatements$IdM8 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, 0x3a16e3a9c7ad9956L, "revStatements");
+    /*package*/ static final SContainmentLink elsePart$Do88 = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5718179e5b1bb7d7L, 0x2b8026b23bc2442bL, "elsePart");
+    /*package*/ static final SContainmentLink thenPart$JklD = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5718179e5b1bb7d7L, 0x5718179e5b1bb7d9L, "thenPart");
+    /*package*/ static final SContainmentLink body$_xRC = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x2b8026b23bc272a6L, 0x2b8026b23bc272a7L, "body");
+    /*package*/ static final SContainmentLink elseIfs$3PWK = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5718179e5b1bb7d7L, 0x2b8026b23bc273a3L, "elseIfs");
+    /*package*/ static final SContainmentLink body$EJ7t = MetaAdapterFactory.getContainmentLink(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x14bcec604136b8e6L, 0x14bcec604136ba31L, "body");
   }
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept BreakStatement$8H = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x7525a1fdf25d5076L, "ReversibleStatements.structure.BreakStatement");
+    /*package*/ static final SInterfaceConcept IInterruptExecution$f5 = MetaAdapterFactory.getInterfaceConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x4a242d922b7ddf12L, "ReversibleStatements.structure.IInterruptExecution");
+    /*package*/ static final SConcept IfStatement$AR = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x5718179e5b1bb7d7L, "ReversibleStatements.structure.IfStatement");
+    /*package*/ static final SConcept ReversibleStatementList$qe = MetaAdapterFactory.getConcept(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad9955L, "ReversibleStatements.structure.ReversibleStatementList");
   }
 }

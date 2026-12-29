@@ -31,6 +31,12 @@
     <import index="88yf" ref="r:88bedd10-2f94-4be9-a78d-c68ca3393422(ReversibleExpressions.actions)" />
     <import index="e32u" ref="r:457bcadc-5da5-4b82-8524-230e48ca7946(ReversibleExpressions.behavior)" />
     <import index="bt5b" ref="r:10548ca1-8094-4342-a65a-87d986241875(com.mbeddr.core.pointers.utils)" />
+    <import index="yq40" ref="r:152b3fc0-83a1-4bab-a8cd-565eb8483785(com.mbeddr.core.pointers.structure)" />
+    <import index="1s42" ref="r:d482a2e6-b3ef-4c45-883b-cf624a56b653(com.mbeddr.core.pointers.behavior)" />
+    <import index="ddhc" ref="39983771-4e9b-401b-a1a9-1da6c777c843/java:com.intellij.ide(MPS.ThirdParty/)" />
+    <import index="ddhd" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ide(MPS.IDEA/)" />
+    <import index="kt01" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.awt.datatransfer(JDK/)" />
+    <import index="dp1x" ref="r:84719e1a-99f6-4297-90ba-8ad2a947fa4a(jetbrains.mps.ide.datatransfer)" />
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" implicit="true" />
     <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
@@ -67,6 +73,7 @@
       </concept>
       <concept id="1106270549637" name="jetbrains.mps.lang.editor.structure.CellLayout_Horizontal" flags="nn" index="2iRfu4" />
       <concept id="1106270571710" name="jetbrains.mps.lang.editor.structure.CellLayout_Vertical" flags="nn" index="2iRkQZ" />
+      <concept id="8954657570917870539" name="jetbrains.mps.lang.editor.structure.TransformationLocation_ContextAssistant" flags="ng" index="2j_NTm" />
       <concept id="6089045305654894366" name="jetbrains.mps.lang.editor.structure.SubstituteMenuReference_Default" flags="ng" index="2kknPJ" />
       <concept id="1237303669825" name="jetbrains.mps.lang.editor.structure.CellLayout_Indent" flags="nn" index="l2Vlx" />
       <concept id="784421273959492578" name="jetbrains.mps.lang.editor.structure.TransformationMenuPart_IncludeMenu" flags="ng" index="mvV$s">
@@ -93,6 +100,7 @@
       <concept id="1239814640496" name="jetbrains.mps.lang.editor.structure.CellLayout_VerticalGrid" flags="nn" index="2EHx9g" />
       <concept id="1638911550608610798" name="jetbrains.mps.lang.editor.structure.QueryFunction_TransformationMenu_Execute" flags="ig" index="IWg2L" />
       <concept id="1638911550608610278" name="jetbrains.mps.lang.editor.structure.TransformationMenuPart_Action" flags="ng" index="IWgqT">
+        <child id="6202297022026447496" name="canExecuteFunction" index="2jiSrf" />
         <child id="1638911550608610281" name="executeFunction" index="IWgqQ" />
         <child id="5692353713941573325" name="textFunction" index="1hCUd6" />
       </concept>
@@ -143,6 +151,7 @@
         <child id="8998492695583129992" name="query" index="16NL3A" />
       </concept>
       <concept id="1220974635399" name="jetbrains.mps.lang.editor.structure.QueryFunction_FontStyle" flags="in" index="17KAyr" />
+      <concept id="3360401466585705291" name="jetbrains.mps.lang.editor.structure.CellModel_ContextAssistant" flags="ng" index="18a60v" />
       <concept id="1221057094638" name="jetbrains.mps.lang.editor.structure.QueryFunction_Integer" flags="in" index="1cFabM" />
       <concept id="2896773699153795590" name="jetbrains.mps.lang.editor.structure.TransformationLocation_SideTransform" flags="ng" index="3cWJ9i">
         <child id="3473224453637651919" name="placeInCell" index="CtIbM" />
@@ -185,8 +194,10 @@
       </concept>
       <concept id="1088185857835" name="jetbrains.mps.lang.editor.structure.InlineEditorComponent" flags="ig" index="1sVBvm" />
       <concept id="1139848536355" name="jetbrains.mps.lang.editor.structure.CellModel_WithRole" flags="ng" index="1$h60E">
+        <property id="1214560368769" name="emptyNoTargetText" index="39s7Ar" />
         <property id="1139852716018" name="noTargetText" index="1$x2rV" />
         <property id="1140017977771" name="readOnly" index="1Intyy" />
+        <property id="1140114345053" name="allowEmptyText" index="1O74Pk" />
         <reference id="1140103550593" name="relationDeclaration" index="1NtTu8" />
       </concept>
       <concept id="1073389214265" name="jetbrains.mps.lang.editor.structure.EditorCellModel" flags="ng" index="3EYTF0">
@@ -391,6 +402,7 @@
     </language>
     <language id="9d69e719-78c8-4286-90db-fb19c107d049" name="com.mbeddr.mpsutil.grammarcells">
       <concept id="1381973545438177171" name="com.mbeddr.mpsutil.grammarcells.structure.NumberLiteralTokenizer" flags="ng" index="bYqod" />
+      <concept id="1381973545438177151" name="com.mbeddr.mpsutil.grammarcells.structure.StringLiteralTokenizer" flags="ng" index="bYqrx" />
       <concept id="1716599163375643733" name="com.mbeddr.mpsutil.grammarcells.structure.BracketsCell" flags="ng" index="drBAd">
         <child id="1716599163375643743" name="left" index="drBA7" />
         <child id="1716599163375643746" name="inner" index="drBAU" />
@@ -3374,6 +3386,193 @@
         </node>
       </node>
     </node>
+  </node>
+  <node concept="24kQdi" id="4DW1wXGetJ8">
+    <property role="3GE5qa" value="literals" />
+    <ref role="1XX52x" to="ib4b:4DW1wXFBFwS" resolve="StringLiteral" />
+    <node concept="1WcQYu" id="1cHKpSpcSq5" role="2wV5jI">
+      <node concept="2ElW$n" id="1cHKpSpcSqQ" role="2El2Yn" />
+      <node concept="3EZMnI" id="5jmmCdx$f6n" role="1LiK7o">
+        <node concept="3F0ifn" id="5jmmCdx$f6o" role="3EZMnx">
+          <property role="3F0ifm" value="&quot;" />
+          <ref role="1k5W1q" to="r4b4:2CEi94dgSqd" resolve="String" />
+          <node concept="11LMrY" id="5jmmCdx$f6p" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+        </node>
+        <node concept="2lNzut" id="1cHKpSpcSrZ" role="3EZMnx">
+          <property role="1O74Pk" value="true" />
+          <property role="39s7Ar" value="true" />
+          <ref role="1NtTu8" to="ib4b:5jmmCdx$f5U" resolve="value" />
+          <ref role="1k5W1q" to="r4b4:2CEi94dgSqd" resolve="String" />
+          <node concept="bYqrx" id="1cHKpSpdbs5" role="2lD6_D" />
+        </node>
+        <node concept="18a60v" id="2_xtqg$MxM8" role="3EZMnx">
+          <node concept="VPM3Z" id="2_xtqg$MxMa" role="3F10Kt">
+            <property role="VOm3f" value="false" />
+          </node>
+          <node concept="11L4FC" id="2_xtqg$MxMm" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="11LMrY" id="3XCWxX2n7I5" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+        </node>
+        <node concept="3F0ifn" id="5jmmCdx$f6s" role="3EZMnx">
+          <property role="3F0ifm" value="&quot;" />
+          <ref role="1k5W1q" to="r4b4:2CEi94dgSqd" resolve="String" />
+          <node concept="11L4FC" id="5jmmCdx$f6t" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+        </node>
+        <node concept="2iRfu4" id="3XCWxX1AIV9" role="2iSdaV" />
+      </node>
+    </node>
+  </node>
+  <node concept="3ICUPy" id="4DW1wXGjmzT">
+    <property role="3GE5qa" value="literals" />
+    <ref role="aqKnT" to="ib4b:4DW1wXFBFwS" resolve="StringLiteral" />
+    <node concept="1Qtc8_" id="2_xtqg$$Vks" role="IW6Ez">
+      <node concept="2j_NTm" id="2_xtqg$$Vkw" role="1Qtc8$" />
+      <node concept="IWgqT" id="2_xtqg$W$2T" role="1Qtc8A">
+        <node concept="1hCUdq" id="2_xtqg$W$2V" role="1hCUd6">
+          <node concept="3clFbS" id="2_xtqg$W$2X" role="2VODD2">
+            <node concept="3clFbF" id="2_xtqg$W$g$" role="3cqZAp">
+              <node concept="Xl_RD" id="2_xtqg$W$gz" role="3clFbG">
+                <property role="Xl_RC" value="Smart copy" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="IWg2L" id="2_xtqg$W$2Z" role="IWgqQ">
+          <node concept="3clFbS" id="2_xtqg$W$31" role="2VODD2">
+            <node concept="3cpWs8" id="2_xtqg$WNko" role="3cqZAp">
+              <node concept="3cpWsn" id="2_xtqg$WNkp" role="3cpWs9">
+                <property role="TrG5h" value="text" />
+                <node concept="17QB3L" id="2_xtqg$WNkl" role="1tU5fm" />
+                <node concept="2YIFZM" id="2Fy8PSu2_CI" role="33vP2m">
+                  <ref role="37wK5l" to="1s42:2Fy8PSu2$5O" resolve="unescape" />
+                  <ref role="1Pybhc" to="1s42:42GghS3wqHB" resolve="StringLiteralHelper" />
+                  <node concept="2OqwBi" id="2Fy8PSu2GcE" role="37wK5m">
+                    <node concept="7Obwk" id="2Fy8PSu2GcF" role="2Oq$k0" />
+                    <node concept="3TrcHB" id="2Fy8PSu2GcG" role="2OqNvi">
+                      <ref role="3TsBF5" to="ib4b:5jmmCdx$f5U" resolve="value" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2_xtqg$WAA3" role="3cqZAp">
+              <node concept="2OqwBi" id="3x42ltMQFGk" role="3clFbG">
+                <node concept="2YIFZM" id="3x42ltMQFG7" role="2Oq$k0">
+                  <ref role="37wK5l" to="ddhd:~CopyPasteManagerEx.getInstanceEx()" resolve="getInstanceEx" />
+                  <ref role="1Pybhc" to="ddhd:~CopyPasteManagerEx" resolve="CopyPasteManagerEx" />
+                </node>
+                <node concept="liA8E" id="3x42ltMQFGq" role="2OqNvi">
+                  <ref role="37wK5l" to="ddhd:~CopyPasteManagerEx.setContents(java.awt.datatransfer.Transferable)" resolve="setContents" />
+                  <node concept="2ShNRf" id="3x42ltMQFGr" role="37wK5m">
+                    <node concept="1pGfFk" id="3x42ltMQHdC" role="2ShVmc">
+                      <ref role="37wK5l" to="kt01:~StringSelection.&lt;init&gt;(java.lang.String)" resolve="StringSelection" />
+                      <node concept="37vLTw" id="2_xtqg$WOiB" role="37wK5m">
+                        <ref role="3cqZAo" node="2_xtqg$WNkp" resolve="text" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="IWgqT" id="2_xtqg$$Vkz" role="1Qtc8A">
+        <node concept="1hCUdq" id="2_xtqg$$Vk$" role="1hCUd6">
+          <node concept="3clFbS" id="2_xtqg$$Vk_" role="2VODD2">
+            <node concept="3clFbF" id="2_xtqg$$Vtn" role="3cqZAp">
+              <node concept="Xl_RD" id="2_xtqg$$Vtm" role="3clFbG">
+                <property role="Xl_RC" value="Smart paste" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="IWg2L" id="2_xtqg$$VkA" role="IWgqQ">
+          <node concept="3clFbS" id="2_xtqg$$VkB" role="2VODD2">
+            <node concept="3cpWs8" id="2_xtqg$CQga" role="3cqZAp">
+              <node concept="3cpWsn" id="2_xtqg$CQgb" role="3cpWs9">
+                <property role="TrG5h" value="text" />
+                <node concept="17QB3L" id="2_xtqg$CQkN" role="1tU5fm" />
+                <node concept="2YIFZM" id="2_xtqg$CQgc" role="33vP2m">
+                  <ref role="37wK5l" to="dp1x:5tGs5KqKj9m" resolve="getStringFromClipboard" />
+                  <ref role="1Pybhc" to="dp1x:5tGs5KqKj8I" resolve="TextPasteUtil" />
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbF" id="2_xtqg$$VIP" role="3cqZAp">
+              <node concept="37vLTI" id="2_xtqg$$X8s" role="3clFbG">
+                <node concept="2OqwBi" id="2_xtqg$$VWt" role="37vLTJ">
+                  <node concept="7Obwk" id="2_xtqg$$VIO" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="2_xtqg$$Wmn" role="2OqNvi">
+                    <ref role="3TsBF5" to="ib4b:5jmmCdx$f5U" resolve="value" />
+                  </node>
+                </node>
+                <node concept="2YIFZM" id="2Fy8PSu2$MH" role="37vLTx">
+                  <ref role="1Pybhc" to="1s42:42GghS3wqHB" resolve="StringLiteralHelper" />
+                  <ref role="37wK5l" to="1s42:2Fy8PSu2ws1" resolve="escape" />
+                  <node concept="37vLTw" id="2Fy8PSu2$N9" role="37wK5m">
+                    <ref role="3cqZAo" node="2_xtqg$CQgb" resolve="text" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="27VH4U" id="2_xtqg$BD9d" role="2jiSrf">
+          <node concept="3clFbS" id="2_xtqg$BD9e" role="2VODD2">
+            <node concept="3clFbF" id="2_xtqg$BDjZ" role="3cqZAp">
+              <node concept="2YIFZM" id="2_xtqg$BDry" role="3clFbG">
+                <ref role="37wK5l" to="dp1x:5tGs5KqKj8O" resolve="hasStringInClipboard" />
+                <ref role="1Pybhc" to="dp1x:5tGs5KqKj8I" resolve="TextPasteUtil" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="IWgqT" id="7muiiBOGNGf" role="1Qtc8A">
+        <node concept="1hCUdq" id="7muiiBOGNGh" role="1hCUd6">
+          <node concept="3clFbS" id="7muiiBOGNGj" role="2VODD2">
+            <node concept="3clFbF" id="7muiiBOGO85" role="3cqZAp">
+              <node concept="Xl_RD" id="7muiiBOGO84" role="3clFbG">
+                <property role="Xl_RC" value="Strip formatting" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="IWg2L" id="7muiiBOGNGl" role="IWgqQ">
+          <node concept="3clFbS" id="7muiiBOGNGn" role="2VODD2">
+            <node concept="3clFbF" id="2Fy8PSu2gr1" role="3cqZAp">
+              <node concept="37vLTI" id="2Fy8PSu2F7d" role="3clFbG">
+                <node concept="2OqwBi" id="2Fy8PSu2F$f" role="37vLTJ">
+                  <node concept="7Obwk" id="2Fy8PSu2Ffn" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="2Fy8PSu2G1z" role="2OqNvi">
+                    <ref role="3TsBF5" to="ib4b:5jmmCdx$f5U" resolve="value" />
+                  </node>
+                </node>
+                <node concept="2YIFZM" id="2Fy8PSu2if3" role="37vLTx">
+                  <ref role="37wK5l" to="1s42:2Fy8PSu2gGg" resolve="stripFormatting" />
+                  <ref role="1Pybhc" to="1s42:42GghS3wqHB" resolve="StringLiteralHelper" />
+                  <node concept="2OqwBi" id="2Fy8PSu2iFw" role="37wK5m">
+                    <node concept="7Obwk" id="2Fy8PSu2iqU" role="2Oq$k0" />
+                    <node concept="3TrcHB" id="2Fy8PSu2j9N" role="2OqNvi">
+                      <ref role="3TsBF5" to="ib4b:5jmmCdx$f5U" resolve="value" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="22hDWj" id="4DW1wXGk78v" role="22hAXT" />
   </node>
 </model>
 

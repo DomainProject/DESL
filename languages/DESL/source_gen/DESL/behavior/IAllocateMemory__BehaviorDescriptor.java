@@ -14,6 +14,7 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import ReversibleExpressions.behavior.IDestructiveOperation__BehaviorDescriptor;
@@ -31,15 +32,18 @@ import org.jetbrains.mps.openapi.language.SProperty;
 public final class IAllocateMemory__BehaviorDescriptor extends BaseBHDescriptor {
   private static final SAbstractConcept CONCEPT = MetaAdapterFactory.getInterfaceConcept(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7af97dfb35e0fee8L, "DESL.structure.IAllocateMemory");
 
-  public static final SMethod<Void> refreshSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("refreshSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Void> createSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("createSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getTarget_idxzFcpSkc7q = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getTarget").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743419838938L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(refreshSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(createSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
 
-  /*package*/ static void refreshSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
+  /*package*/ static void createSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
+    if ((SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR) == null)) {
+      SLinkOperations.setTarget(__thisNode__, LINKS.supportVariable$WrxR, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad96e6L, "com.mbeddr.core.statements.structure.LocalVariableDeclaration")));
+    }
     {
       final SNode varRef = SLinkOperations.getTarget(__thisNode__, LINKS.allocationVariable$GPxN);
       if (SNodeOperations.isInstanceOf(varRef, CONCEPTS.IVariableReference$Kb)) {
@@ -69,7 +73,7 @@ public final class IAllocateMemory__BehaviorDescriptor extends BaseBHDescriptor 
     }
     switch (methodIndex) {
       case 0:
-        refreshSupportVariable_id6gZ9NSlMmjy(node);
+        createSupportVariable_id6gZ9NSlMmjy(node);
         return null;
       case 1:
         return (T) ((SNode) getTarget_idxzFcpSkc7q(node));
@@ -103,8 +107,8 @@ public final class IAllocateMemory__BehaviorDescriptor extends BaseBHDescriptor 
   }
 
   private static final class LINKS {
-    /*package*/ static final SContainmentLink allocationVariable$GPxN = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7af97dfb35e0fee8L, 0x7af97dfb363145a9L, "allocationVariable");
     /*package*/ static final SContainmentLink supportVariable$WrxR = MetaAdapterFactory.getContainmentLink(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x586abb2d5743cb68L, 0x586abb2d5743cb69L, "supportVariable");
+    /*package*/ static final SContainmentLink allocationVariable$GPxN = MetaAdapterFactory.getContainmentLink(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x7af97dfb35e0fee8L, 0x7af97dfb363145a9L, "allocationVariable");
     /*package*/ static final SContainmentLink type$sXU3 = MetaAdapterFactory.getContainmentLink(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x46a2a92ac61b183L, 0x46a2a92ac61b184L, "type");
   }
 

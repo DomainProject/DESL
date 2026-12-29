@@ -11,11 +11,11 @@
     <import index="rj8d" ref="r:da9fd96f-5c71-45ab-b2da-1aa6232ec67f(com.mbeddr.core.statements.behavior)" />
     <import index="mj1t" ref="r:7c7377c1-dded-46c2-9c44-39493c999dbb(Collections.structure)" />
     <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
+    <import index="e32u" ref="r:457bcadc-5da5-4b82-8524-230e48ca7946(ReversibleExpressions.behavior)" />
     <import index="qyxp" ref="r:173369a3-8060-4aa4-8d21-7c6337526a39(ReversibleStatements.behavior)" implicit="true" />
     <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
     <import index="ib4b" ref="r:539823a2-87c6-4a7e-abc8-d6fc586848eb(ReversibleExpressions.structure)" implicit="true" />
-    <import index="e32u" ref="r:457bcadc-5da5-4b82-8524-230e48ca7946(ReversibleExpressions.behavior)" implicit="true" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
     <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" implicit="true" />
     <import index="rdv6" ref="r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)" implicit="true" />
@@ -176,8 +176,12 @@
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
+      <concept id="1171999116870" name="jetbrains.mps.lang.smodel.structure.Node_IsNullOperation" flags="nn" index="3w_OXm" />
       <concept id="1144101972840" name="jetbrains.mps.lang.smodel.structure.OperationParm_Concept" flags="ng" index="1xMEDy">
         <child id="1207343664468" name="conceptArgument" index="ri$Ld" />
+      </concept>
+      <concept id="1180636770613" name="jetbrains.mps.lang.smodel.structure.SNodeCreator" flags="nn" index="3zrR0B">
+        <child id="1180636770616" name="createdType" index="3zrR0E" />
       </concept>
       <concept id="1144146199828" name="jetbrains.mps.lang.smodel.structure.Node_CopyOperation" flags="nn" index="1$rogu" />
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
@@ -835,10 +839,40 @@
       <node concept="3cqZAl" id="1H2vMT9W8EM" role="3clF45" />
     </node>
     <node concept="13i0hz" id="6gZ9NSmdp1N" role="13h7CS">
-      <property role="TrG5h" value="refreshSupportVariable" />
-      <ref role="13i0hy" to="e32u:6gZ9NSlMmjy" resolve="refreshSupportVariable" />
+      <property role="TrG5h" value="createSupportVariable" />
+      <ref role="13i0hy" to="e32u:6gZ9NSlMmjy" resolve="createSupportVariable" />
       <node concept="3Tm1VV" id="6gZ9NSmdp1O" role="1B3o_S" />
       <node concept="3clFbS" id="6gZ9NSmdp1R" role="3clF47">
+        <node concept="3clFbJ" id="S8x2_WAevg" role="3cqZAp">
+          <node concept="3clFbS" id="S8x2_WAevi" role="3clFbx">
+            <node concept="3clFbF" id="S8x2_WB2fd" role="3cqZAp">
+              <node concept="37vLTI" id="S8x2_WBjSW" role="3clFbG">
+                <node concept="2ShNRf" id="S8x2_WBksf" role="37vLTx">
+                  <node concept="3zrR0B" id="S8x2_WBkda" role="2ShVmc">
+                    <node concept="3Tqbb2" id="S8x2_WBkdb" role="3zrR0E">
+                      <ref role="ehGHo" to="c4fa:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="S8x2_WB2un" role="37vLTJ">
+                  <node concept="13iPFW" id="S8x2_WB2fb" role="2Oq$k0" />
+                  <node concept="3TrEf2" id="S8x2_WBj7o" role="2OqNvi">
+                    <ref role="3Tt5mk" to="ib4b:5xEIMPngWHD" resolve="supportVariable" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2OqwBi" id="S8x2_WAvTY" role="3clFbw">
+            <node concept="2OqwBi" id="S8x2_WAeIB" role="2Oq$k0">
+              <node concept="13iPFW" id="S8x2_WAevl" role="2Oq$k0" />
+              <node concept="3TrEf2" id="S8x2_WAvpr" role="2OqNvi">
+                <ref role="3Tt5mk" to="ib4b:5xEIMPngWHD" resolve="supportVariable" />
+              </node>
+            </node>
+            <node concept="3w_OXm" id="S8x2_WAM2d" role="2OqNvi" />
+          </node>
+        </node>
         <node concept="3clFbF" id="6gZ9NSmdSZC" role="3cqZAp">
           <node concept="37vLTI" id="6gZ9NSmeGYs" role="3clFbG">
             <node concept="2OqwBi" id="6gZ9NSmfe32" role="37vLTx">

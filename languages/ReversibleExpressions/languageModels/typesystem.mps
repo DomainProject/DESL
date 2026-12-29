@@ -29,6 +29,10 @@
     <import index="mj1l" ref="r:c371cf98-dcc8-4a43-8eb8-8a8096de18b2(com.mbeddr.core.expressions.structure)" />
     <import index="kmi" ref="r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)" />
     <import index="ywuz" ref="r:c6ce92e7-5a98-4a6f-866a-ec8b9e945dd8(com.mbeddr.core.expressions.behavior)" />
+    <import index="th23" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.codeInsight.hints.filtering(MPS.IDEA/)" />
+    <import index="1s42" ref="r:d482a2e6-b3ef-4c45-883b-cf624a56b653(com.mbeddr.core.pointers.behavior)" />
+    <import index="k9nz" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.util.text(MPS.IDEA/)" />
+    <import index="objx" ref="822a7acd-f487-45f5-bbb9-1ce595a1705f/java:com.google.inject.matcher(com.mbeddr.mpsutil.ecore.stubs/)" />
     <import index="x27k" ref="r:75ecab8a-8931-4140-afc6-4b46398710fc(com.mbeddr.core.modules.structure)" implicit="true" />
     <import index="c4fa" ref="r:9f0e84b6-2ec7-4f9e-83e0-feedc77b63a3(com.mbeddr.core.statements.structure)" implicit="true" />
   </imports>
@@ -12246,6 +12250,15 @@
     <node concept="1YaCAy" id="5p5ZzY_oyRZ" role="1YuTPh">
       <property role="TrG5h" value="mie" />
       <ref role="1YaFvo" to="ib4b:5p5ZzY_o89L" resolve="MemberInitExpression" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="4DW1wXGqJU0">
+    <property role="TrG5h" value="check_StringLiteral" />
+    <property role="3GE5qa" value="literals" />
+    <node concept="3clFbS" id="4DW1wXGqJU1" role="18ibNy" />
+    <node concept="1YaCAy" id="4DW1wXGqJU3" role="1YuTPh">
+      <property role="TrG5h" value="stringLiteral" />
+      <ref role="1YaFvo" to="ib4b:4DW1wXFBFwS" resolve="StringLiteral" />
     </node>
   </node>
 </model>

@@ -13,13 +13,13 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <root>
     <file name="TextGenAspectDescriptor.java">
-      <unit at="12,0,97,0" name="ReversibleExpressions.textGen.TextGenAspectDescriptor" />
+      <unit at="12,0,99,0" name="ReversibleExpressions.textGen.TextGenAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/1052812498356315738">
     <file name="TextGenAspectDescriptor.java">
-      <node id="1052812498356315738" at="90,49,91,45" concept="6" />
-      <scope id="1052812498356315738" at="90,49,91,45" />
+      <node id="1052812498356315738" at="92,49,93,45" concept="6" />
+      <scope id="1052812498356315738" at="92,49,93,45" />
     </file>
     <file name="VaArgExpression_TextGen.java">
       <node id="1052812498356315738" at="17,54,18,55" concept="5" />
@@ -494,8 +494,8 @@
   </root>
   <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/3062124064100806462">
     <file name="TextGenAspectDescriptor.java">
-      <node id="3062124064100806462" at="88,53,89,49" concept="6" />
-      <scope id="3062124064100806462" at="88,53,89,49" />
+      <node id="3062124064100806462" at="90,53,91,49" concept="6" />
+      <scope id="3062124064100806462" at="90,53,91,49" />
     </file>
     <file name="UnsignedInt128tType_TextGen.java">
       <node id="3062124064100806462" at="11,54,12,55" concept="5" />
@@ -571,56 +571,59 @@
       <node id="1262733512739230090" at="121,7,122,0" concept="8" />
       <node id="8247522966989878025" at="122,0,123,19" concept="1" />
       <node id="8247522966989878025" at="123,19,124,136" concept="1" />
-      <node id="8247522966989878031" at="124,136,125,30" concept="1" />
-      <node id="5700404508693085513" at="125,30,126,16" concept="5" />
-      <node id="5700404508693343379" at="128,236,129,74" concept="1" />
-      <node id="5700404508684227739" at="130,16,131,33" concept="1" />
-      <node id="5700404508685317063" at="133,163,134,27" concept="1" />
-      <node id="1262733512728940946" at="137,5,138,0" concept="8" />
-      <node id="1262733512728943840" at="138,0,139,0" concept="8" />
-      <node id="3345835282713217096" at="139,0,140,20" concept="1" />
-      <node id="8247522966989871826" at="140,20,141,0" concept="8" />
-      <node id="3345835282713166804" at="142,30,143,181" concept="1" />
-      <node id="3345835282713166804" at="148,0,149,0" concept="9" trace="RossM2M$aQ" />
-      <node id="3345835282713166804" at="149,0,150,0" concept="9" trace="IFixedHandler$l1" />
-      <node id="3345835282713166804" at="150,0,151,0" concept="9" trace="ReversibleFunction$IL" />
-      <node id="3345835282713166804" at="151,0,152,0" concept="9" trace="ReversibleEventHandler$Ov" />
-      <node id="3345835282713166804" at="152,0,153,0" concept="9" trace="Prologue$Vw" />
-      <node id="3345835282713166804" at="153,0,154,0" concept="9" trace="IDestructiveOperation$SP" />
-      <node id="3345835282713166804" at="154,0,155,0" concept="9" trace="Argument$9m" />
-      <node id="3345835282713166804" at="155,0,156,0" concept="9" trace="FunctionProt$qt" />
-      <node id="3345835282713166804" at="156,0,157,0" concept="9" trace="ExternalFunctionPrototype$V4" />
-      <node id="3345835282713166804" at="157,0,158,0" concept="9" trace="TraceableConcept$L" />
-      <node id="3345835282713166804" at="161,0,162,0" concept="9" trace="resultVar$kycm" />
-      <node id="3345835282713166804" at="162,0,163,0" concept="9" trace="function$EyYZ" />
-      <node id="3345835282713166804" at="163,0,164,0" concept="9" trace="actuals$EywX" />
-      <node id="3345835282713166804" at="164,0,165,0" concept="9" trace="arguments$6da0" />
-      <node id="3345835282713166804" at="165,0,166,0" concept="9" trace="type$sXU3" />
-      <node id="3345835282713166804" at="166,0,167,0" concept="9" trace="reversePrototype$Ibmx" />
-      <node id="3345835282713166804" at="167,0,168,0" concept="9" trace="annotation$cUxw" />
-      <node id="3345835282713166804" at="168,0,169,0" concept="9" trace="args$3Hkf" />
-      <node id="3345835282713166804" at="172,0,173,0" concept="9" trace="name$MnvL" />
-      <node id="3345835282713166804" at="173,0,174,0" concept="9" trace="isForward$pAg5" />
-      <node id="3345835282713166804" at="174,0,175,0" concept="9" trace="isReversible$Q46w" />
-      <node id="3345835282713166804" at="175,0,176,0" concept="9" trace="type$BpIX" />
-      <node id="3345835282713166804" at="176,0,177,0" concept="9" trace="argIndex$RhcL" />
+      <node id="5367171519264963074" at="125,456,126,31" concept="1" />
+      <node id="5367171519265196173" at="127,7,128,22" concept="1" />
+      <node id="5700404508693085513" at="128,22,129,16" concept="5" />
+      <node id="5700404508693343379" at="131,236,132,74" concept="1" />
+      <node id="5700404508684227739" at="133,16,134,33" concept="1" />
+      <node id="5700404508685317063" at="136,163,137,27" concept="1" />
+      <node id="1262733512728940946" at="140,5,141,0" concept="8" />
+      <node id="1262733512728943840" at="141,0,142,0" concept="8" />
+      <node id="3345835282713217096" at="142,0,143,20" concept="1" />
+      <node id="8247522966989871826" at="143,20,144,0" concept="8" />
+      <node id="3345835282713166804" at="145,30,146,181" concept="1" />
+      <node id="3345835282713166804" at="151,0,152,0" concept="9" trace="RossM2M$aQ" />
+      <node id="3345835282713166804" at="152,0,153,0" concept="9" trace="IFixedHandler$l1" />
+      <node id="3345835282713166804" at="153,0,154,0" concept="9" trace="ReversibleFunction$IL" />
+      <node id="3345835282713166804" at="154,0,155,0" concept="9" trace="ReversibleEventHandler$Ov" />
+      <node id="3345835282713166804" at="155,0,156,0" concept="9" trace="Prologue$Vw" />
+      <node id="3345835282713166804" at="156,0,157,0" concept="9" trace="IDestructiveOperation$SP" />
+      <node id="3345835282713166804" at="157,0,158,0" concept="9" trace="Argument$9m" />
+      <node id="3345835282713166804" at="158,0,159,0" concept="9" trace="FunctionProt$qt" />
+      <node id="3345835282713166804" at="159,0,160,0" concept="9" trace="ExternalFunctionPrototype$V4" />
+      <node id="3345835282713166804" at="160,0,161,0" concept="9" trace="IReversibleItem$QF" />
+      <node id="3345835282713166804" at="161,0,162,0" concept="9" trace="TraceableConcept$L" />
+      <node id="3345835282713166804" at="165,0,166,0" concept="9" trace="resultVar$kycm" />
+      <node id="3345835282713166804" at="166,0,167,0" concept="9" trace="function$EyYZ" />
+      <node id="3345835282713166804" at="167,0,168,0" concept="9" trace="actuals$EywX" />
+      <node id="3345835282713166804" at="168,0,169,0" concept="9" trace="arguments$6da0" />
+      <node id="3345835282713166804" at="169,0,170,0" concept="9" trace="type$sXU3" />
+      <node id="3345835282713166804" at="170,0,171,0" concept="9" trace="reversePrototype$Ibmx" />
+      <node id="3345835282713166804" at="171,0,172,0" concept="9" trace="annotation$cUxw" />
+      <node id="3345835282713166804" at="172,0,173,0" concept="9" trace="args$3Hkf" />
+      <node id="3345835282713166804" at="176,0,177,0" concept="9" trace="name$MnvL" />
+      <node id="3345835282713166804" at="177,0,178,0" concept="9" trace="isForward$pAg5" />
+      <node id="3345835282713166804" at="178,0,179,0" concept="9" trace="isReversible$Q46w" />
+      <node id="3345835282713166804" at="179,0,180,0" concept="9" trace="type$BpIX" />
+      <node id="3345835282713166804" at="180,0,181,0" concept="9" trace="argIndex$RhcL" />
       <node id="3962799356219117009" at="59,18,61,13" concept="0" />
-      <node id="5700404508684163123" at="130,14,132,9" concept="0" />
+      <node id="5700404508684163123" at="133,14,135,9" concept="0" />
       <node id="3345835282713173404" at="47,33,50,13" concept="3" />
       <node id="179035176478189717" at="89,0,92,11" concept="3" />
       <node id="2171107723820824494" at="107,18,110,13" concept="0" />
       <node id="7058760725802503773" at="110,13,113,13" concept="3" />
-      <node id="5700404508684628362" at="132,9,135,9" concept="3" />
-      <node id="3345835282713166804" at="141,0,144,5" concept="3" />
+      <node id="5367171519262527912" at="124,136,127,7" concept="3" />
+      <node id="5700404508684628362" at="135,9,138,9" concept="3" />
+      <node id="3345835282713166804" at="144,0,147,5" concept="3" />
       <node id="3962799356219065170" at="56,18,61,13" concept="3" />
-      <node id="5700404508683696859" at="127,122,132,9" concept="3" />
+      <node id="5700404508683696859" at="130,122,135,9" concept="3" />
       <node id="3345835282713173404" at="45,74,51,11" concept="2" />
       <node id="3962799356229725884" at="56,16,62,11" concept="0" />
       <node id="3962799356229707476" at="53,171,62,11" concept="3" />
       <node id="3345835282713173404" at="42,24,52,9" concept="0" />
       <node id="5700404508687332813" at="73,122,83,9" concept="3" />
       <node id="7058760725785713583" at="100,247,110,13" concept="3" />
-      <node id="5700404508683562328" at="126,16,136,7" concept="2" />
+      <node id="5700404508683562328" at="129,16,139,7" concept="2" />
       <node id="1262733512728263859" at="52,9,64,9" concept="3" />
       <node id="5700404508687200447" at="72,81,84,7" concept="2" />
       <node id="7058760725785713571" at="99,61,114,11" concept="2" />
@@ -628,9 +631,9 @@
       <node id="2171107723818388200" at="36,0,65,7" concept="3" />
       <node id="7058760725785179006" at="87,97,120,9" concept="3" />
       <node id="7058760725785179006" at="85,0,121,7" concept="0" />
-      <node id="8247522966989877487" at="68,10,137,5" concept="0" />
-      <node id="8247522966989872389" at="34,0,137,5" concept="3" />
-      <node id="3345835282713166804" at="27,0,146,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <node id="8247522966989877487" at="68,10,140,5" concept="0" />
+      <node id="8247522966989872389" at="34,0,140,5" concept="3" />
+      <node id="3345835282713166804" at="27,0,149,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
       <scope id="3345835282713173404" at="48,35,49,31" />
       <scope id="3962799356229707478" at="54,458,55,38" />
       <scope id="3962799356219065172" at="57,124,58,36" />
@@ -638,10 +641,11 @@
       <scope id="179035176478189719" at="90,169,91,19" />
       <scope id="2171107723820058766" at="105,391,106,145" />
       <scope id="7058760725802503775" at="111,288,112,31" />
-      <scope id="5700404508683696861" at="128,236,129,74" />
-      <scope id="5700404508684163124" at="130,16,131,33" />
-      <scope id="5700404508684628364" at="133,163,134,27" />
-      <scope id="3345835282713166804" at="142,30,143,181" />
+      <scope id="5367171519262527914" at="125,456,126,31" />
+      <scope id="5700404508683696861" at="131,236,132,74" />
+      <scope id="5700404508684163124" at="133,16,134,33" />
+      <scope id="5700404508684628364" at="136,163,137,27" />
+      <scope id="3345835282713166804" at="145,30,146,181" />
       <scope id="2171107723818388202" at="37,93,39,15" />
       <scope id="2171107723820824495" at="107,20,109,144" />
       <scope id="7058760725785713599" at="101,389,104,149" />
@@ -657,10 +661,10 @@
       <scope id="5700404508687332815" at="74,236,82,63">
         <var name="name" id="5700404508691496008" />
       </scope>
-      <scope id="5700404508683562334" at="127,122,135,9" />
+      <scope id="5700404508683562334" at="130,122,138,9" />
       <scope id="1262733512728263861" at="53,171,63,0" />
       <scope id="5700404508687200453" at="73,122,83,9" />
-      <scope id="5700404508683562328" at="126,16,136,7">
+      <scope id="5700404508683562328" at="129,16,139,7">
         <var name="actual" id="5700404508683562330" />
       </scope>
       <scope id="5700404508687200447" at="72,81,84,7">
@@ -676,21 +680,21 @@
       <scope id="7058760725785179006" at="86,7,120,9">
         <var name="prot" id="7058760725785179006" />
       </scope>
-      <scope id="8247522966989877488" at="68,12,136,7">
+      <scope id="8247522966989877488" at="68,12,139,7">
         <var name="i" id="5700404508693085516" />
         <var name="placeholders" id="5700404508686615594" />
       </scope>
-      <scope id="3345835282713166804" at="28,54,144,5">
+      <scope id="3345835282713166804" at="28,54,147,5">
         <var name="requiresReversibility" id="1884801651952999731" />
         <var name="tgs" id="3345835282713166804" />
       </scope>
-      <scope id="3345835282713166804" at="27,0,146,0">
+      <scope id="3345835282713166804" at="27,0,149,0">
         <var name="ctx" id="3345835282713166804" />
       </scope>
-      <unit id="3345835282713166804" at="171,0,178,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$PROPS" />
-      <unit id="3345835282713166804" at="160,0,170,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$LINKS" />
-      <unit id="3345835282713166804" at="147,0,159,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$CONCEPTS" />
-      <unit id="3345835282713166804" at="26,0,179,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen" />
+      <unit id="3345835282713166804" at="175,0,182,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$PROPS" />
+      <unit id="3345835282713166804" at="164,0,174,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$LINKS" />
+      <unit id="3345835282713166804" at="150,0,163,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen$CONCEPTS" />
+      <unit id="3345835282713166804" at="26,0,183,0" name="ReversibleExpressions.textGen.ReversibleFunctionCall_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="3345835282713166804" at="74,56,75,52" concept="6" />
@@ -907,8 +911,8 @@
   </root>
   <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/3976803464656531180">
     <file name="TextGenAspectDescriptor.java">
-      <node id="3976803464656531180" at="86,54,87,50" concept="6" />
-      <scope id="3976803464656531180" at="86,54,87,50" />
+      <node id="3976803464656531180" at="88,54,89,50" concept="6" />
+      <scope id="3976803464656531180" at="88,54,89,50" />
     </file>
     <file name="UnaryMinusExpression_TextGen.java">
       <node id="3976803464656531180" at="17,54,18,55" concept="5" />
@@ -1009,6 +1013,34 @@
     <file name="TextGenAspectDescriptor.java">
       <node id="453831797798098190" at="56,48,57,44" concept="6" />
       <scope id="453831797798098190" at="56,48,57,44" />
+    </file>
+  </root>
+  <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/5367171519233781521">
+    <file name="StringLiteral_TextGen.java">
+      <node id="5367171519233781521" at="17,54,18,55" concept="5" />
+      <node id="5367171519233781521" at="18,55,19,29" concept="1" />
+      <node id="4569168038025948883" at="19,29,20,21" concept="1" />
+      <node id="6113173064526131600" at="20,21,21,87" concept="1" />
+      <node id="4569168038025949137" at="21,87,22,21" concept="1" />
+      <node id="5367171519233781521" at="23,30,24,181" concept="1" />
+      <node id="5367171519233781521" at="29,0,30,0" concept="9" trace="value$MiPo" />
+      <node id="5367171519233781521" at="33,0,34,0" concept="9" trace="TraceableConcept$L" />
+      <node id="5367171519233781521" at="22,21,25,5" concept="3" />
+      <node id="5367171519233781521" at="16,0,27,0" concept="4" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <scope id="5367171519233781521" at="23,30,24,181" />
+      <scope id="5367171519233781521" at="17,54,25,5">
+        <var name="tgs" id="5367171519233781521" />
+      </scope>
+      <scope id="5367171519233781521" at="16,0,27,0">
+        <var name="ctx" id="5367171519233781521" />
+      </scope>
+      <unit id="5367171519233781521" at="28,0,31,0" name="ReversibleExpressions.textGen.StringLiteral_TextGen$PROPS" />
+      <unit id="5367171519233781521" at="32,0,35,0" name="ReversibleExpressions.textGen.StringLiteral_TextGen$CONCEPTS" />
+      <unit id="5367171519233781521" at="15,0,36,0" name="ReversibleExpressions.textGen.StringLiteral_TextGen" />
+    </file>
+    <file name="TextGenAspectDescriptor.java">
+      <node id="5367171519233781521" at="84,47,85,43" concept="6" />
+      <scope id="5367171519233781521" at="84,47,85,43" />
     </file>
   </root>
   <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/5666369706459491736">
@@ -1293,8 +1325,8 @@
   </root>
   <root nodeRef="r:1728a413-dfd1-4055-875b-8ce79b2ab312(ReversibleExpressions.textGen)/8118534740657855678">
     <file name="TextGenAspectDescriptor.java">
-      <node id="8118534740657855678" at="84,45,85,41" concept="6" />
-      <scope id="8118534740657855678" at="84,45,85,41" />
+      <node id="8118534740657855678" at="86,45,87,41" concept="6" />
+      <scope id="8118534740657855678" at="86,45,87,41" />
     </file>
     <file name="TrueLiteral_TextGen.java">
       <node id="8118534740657855678" at="15,54,16,55" concept="5" />

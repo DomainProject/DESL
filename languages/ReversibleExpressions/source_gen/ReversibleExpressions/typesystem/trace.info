@@ -19,9 +19,9 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1076505808687:jetbrains.mps.baseLanguage.structure.WhileStatement" />
   <root>
     <file name="TypesystemDescriptor.java">
-      <unit at="499,0,502,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$LINKS" />
-      <unit at="470,0,498,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CONCEPTS" />
-      <unit at="28,0,503,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor" />
+      <unit at="503,0,506,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$LINKS" />
+      <unit at="474,0,502,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CONCEPTS" />
+      <unit at="28,0,507,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/1052812498343324054">
@@ -1292,10 +1292,10 @@
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/3536225861350592204">
     <file name="TypesystemDescriptor.java">
-      <node id="3536225861350592204" at="202,5,203,95" concept="8" />
-      <node id="3536225861350592204" at="203,95,204,49" concept="3" />
-      <node id="3536225861350592204" at="201,5,205,5" concept="0" />
-      <scope id="3536225861350592204" at="202,5,204,49">
+      <node id="3536225861350592204" at="206,5,207,95" concept="8" />
+      <node id="3536225861350592204" at="207,95,208,49" concept="3" />
+      <node id="3536225861350592204" at="205,5,209,5" concept="0" />
+      <scope id="3536225861350592204" at="206,5,208,49">
         <var name="comparisonRule" id="3536225861350592204" />
       </scope>
     </file>
@@ -1369,10 +1369,10 @@
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/3562322516194051714">
     <file name="TypesystemDescriptor.java">
-      <node id="3562322516194051714" at="194,5,195,96" concept="8" />
-      <node id="3562322516194051714" at="195,96,196,55" concept="3" />
-      <node id="3562322516194051714" at="193,5,197,5" concept="0" />
-      <scope id="3562322516194051714" at="194,5,196,55">
+      <node id="3562322516194051714" at="198,5,199,96" concept="8" />
+      <node id="3562322516194051714" at="199,96,200,55" concept="3" />
+      <node id="3562322516194051714" at="197,5,201,5" concept="0" />
+      <scope id="3562322516194051714" at="198,5,200,55">
         <var name="nonTypesystemRule" id="3562322516194051714" />
       </scope>
     </file>
@@ -1823,6 +1823,45 @@
       <scope id="4813231556431877192" at="25,0,28,0" />
       <unit id="4813231556431877192" at="29,0,32,0" name="ReversibleExpressions.typesystem.typeof_BitwiseNotExpression_InferenceRule$CONCEPTS" />
       <unit id="4813231556431877192" at="14,0,33,0" name="ReversibleExpressions.typesystem.typeof_BitwiseNotExpression_InferenceRule" />
+    </file>
+  </root>
+  <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/5367171519232016000">
+    <file name="TypesystemDescriptor.java">
+      <node id="5367171519232016000" at="186,5,187,96" concept="8" />
+      <node id="5367171519232016000" at="187,96,188,55" concept="3" />
+      <node id="5367171519232016000" at="185,5,189,5" concept="0" />
+      <scope id="5367171519232016000" at="186,5,188,55">
+        <var name="nonTypesystemRule" id="5367171519232016000" />
+      </scope>
+    </file>
+    <file name="check_StringLiteral_NonTypesystemRule.java">
+      <node id="5367171519232016000" at="19,50,20,37" concept="9" />
+      <node id="5367171519232016000" at="22,68,23,102" concept="9" />
+      <node id="5367171519232016000" at="25,30,26,17" concept="9" />
+      <node id="5367171519232016000" at="30,0,31,0" concept="12" trace="StringLiteral$4S" />
+      <node id="5367171519232016000" at="15,0,17,0" concept="2" trace="check_StringLiteral_NonTypesystemRule#()V" />
+      <node id="5367171519232016000" at="17,0,19,0" concept="7" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <node id="5367171519232016000" at="19,0,22,0" concept="7" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="5367171519232016000" at="22,0,25,0" concept="7" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="5367171519232016000" at="25,0,28,0" concept="7" trace="overrides#()Z" />
+      <scope id="5367171519232016000" at="15,50,15,50" />
+      <scope id="5367171519232016001" at="17,126,17,126" />
+      <scope id="5367171519232016000" at="19,50,20,37" />
+      <scope id="5367171519232016000" at="22,68,23,102" />
+      <scope id="5367171519232016000" at="25,30,26,17" />
+      <scope id="5367171519232016000" at="15,0,17,0" />
+      <scope id="5367171519232016000" at="17,0,19,0">
+        <var name="status" id="5367171519232016000" />
+        <var name="stringLiteral" id="5367171519232016000" />
+        <var name="typeCheckingContext" id="5367171519232016000" />
+      </scope>
+      <scope id="5367171519232016000" at="19,0,22,0" />
+      <scope id="5367171519232016000" at="22,0,25,0">
+        <var name="argument" id="5367171519232016000" />
+      </scope>
+      <scope id="5367171519232016000" at="25,0,28,0" />
+      <unit id="5367171519232016000" at="29,0,32,0" name="ReversibleExpressions.typesystem.check_StringLiteral_NonTypesystemRule$CONCEPTS" />
+      <unit id="5367171519232016000" at="14,0,33,0" name="ReversibleExpressions.typesystem.check_StringLiteral_NonTypesystemRule" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/5420066315456266911">
@@ -2493,10 +2532,10 @@
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/6755428438087120918">
     <file name="TypesystemDescriptor.java">
-      <node id="6755428438087120918" at="190,5,191,116" concept="8" />
-      <node id="6755428438087120918" at="191,116,192,55" concept="3" />
-      <node id="6755428438087120918" at="189,5,193,5" concept="0" />
-      <scope id="6755428438087120918" at="190,5,192,55">
+      <node id="6755428438087120918" at="194,5,195,116" concept="8" />
+      <node id="6755428438087120918" at="195,116,196,55" concept="3" />
+      <node id="6755428438087120918" at="193,5,197,5" concept="0" />
+      <scope id="6755428438087120918" at="194,5,196,55">
         <var name="nonTypesystemRule" id="6755428438087120918" />
       </scope>
     </file>
@@ -2676,10 +2715,10 @@
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/7348068575572893502">
     <file name="TypesystemDescriptor.java">
-      <node id="7348068575572893502" at="198,5,199,103" concept="8" />
-      <node id="7348068575572893502" at="199,103,200,55" concept="3" />
-      <node id="7348068575572893502" at="197,5,201,5" concept="0" />
-      <scope id="7348068575572893502" at="198,5,200,55">
+      <node id="7348068575572893502" at="202,5,203,103" concept="8" />
+      <node id="7348068575572893502" at="203,103,204,55" concept="3" />
+      <node id="7348068575572893502" at="201,5,205,5" concept="0" />
+      <scope id="7348068575572893502" at="202,5,204,55">
         <var name="nonTypesystemRule" id="7348068575572893502" />
       </scope>
     </file>
@@ -2866,57 +2905,57 @@
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/8399455261460730076">
     <file name="TypesystemDescriptor.java">
-      <node id="8399455261460730133" at="222,143,223,134" concept="3" />
-      <node id="8399455261460730077" at="412,80,413,65" concept="3" />
-      <node id="8399455261460730077" at="413,65,414,66" concept="3" />
-      <node id="8399455261460730077" at="414,66,415,40" concept="3" />
-      <node id="8399455261460730077" at="415,40,416,37" concept="3" />
-      <node id="8399455261460730077" at="416,37,417,38" concept="3" />
-      <node id="8399455261460730077" at="417,38,418,35" concept="3" />
-      <node id="8399455261460730077" at="418,35,419,34" concept="3" />
-      <node id="8399455261460730077" at="419,34,420,102" concept="3" />
-      <node id="8399455261460730077" at="420,102,421,48" concept="3" />
-      <node id="8399455261460730085" at="423,99,424,46" concept="9" />
-      <node id="8399455261460730077" at="427,71,428,59" concept="3" />
-      <node id="168512537790002758" at="430,60,431,73" concept="8" />
-      <node id="168512537790002758" at="431,73,432,28" concept="9" />
-      <node id="168512537790007824" at="434,60,435,73" concept="8" />
-      <node id="168512537790007824" at="435,73,436,28" concept="9" />
-      <node id="168512537790008077" at="438,59,439,73" concept="8" />
-      <node id="168512537790008077" at="439,73,440,28" concept="9" />
-      <node id="8399455261460730077" at="423,0,426,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="8399455261460730077" at="426,0,430,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
-      <node id="168512537790002758" at="430,0,434,0" concept="13" trace="createBooleanType_3ist9o_a0a0a5#()Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="168512537790007824" at="434,0,438,0" concept="13" trace="createBooleanType_3ist9o_a0b0a5#()Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="168512537790008077" at="438,0,442,0" concept="13" trace="createBooleanType_3ist9o_a0a1f#()Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="8399455261460730077" at="412,0,423,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_a#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
-      <scope id="8399455261460730084" at="423,99,424,46" />
-      <scope id="8399455261460730077" at="427,71,428,59" />
-      <scope id="168512537790002758" at="430,60,432,28">
+      <node id="8399455261460730133" at="226,143,227,134" concept="3" />
+      <node id="8399455261460730077" at="416,80,417,65" concept="3" />
+      <node id="8399455261460730077" at="417,65,418,66" concept="3" />
+      <node id="8399455261460730077" at="418,66,419,40" concept="3" />
+      <node id="8399455261460730077" at="419,40,420,37" concept="3" />
+      <node id="8399455261460730077" at="420,37,421,38" concept="3" />
+      <node id="8399455261460730077" at="421,38,422,35" concept="3" />
+      <node id="8399455261460730077" at="422,35,423,34" concept="3" />
+      <node id="8399455261460730077" at="423,34,424,102" concept="3" />
+      <node id="8399455261460730077" at="424,102,425,48" concept="3" />
+      <node id="8399455261460730085" at="427,99,428,46" concept="9" />
+      <node id="8399455261460730077" at="431,71,432,59" concept="3" />
+      <node id="168512537790002758" at="434,60,435,73" concept="8" />
+      <node id="168512537790002758" at="435,73,436,28" concept="9" />
+      <node id="168512537790007824" at="438,60,439,73" concept="8" />
+      <node id="168512537790007824" at="439,73,440,28" concept="9" />
+      <node id="168512537790008077" at="442,59,443,73" concept="8" />
+      <node id="168512537790008077" at="443,73,444,28" concept="9" />
+      <node id="8399455261460730077" at="427,0,430,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="8399455261460730077" at="430,0,434,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
+      <node id="168512537790002758" at="434,0,438,0" concept="13" trace="createBooleanType_3ist9o_a0a0a5#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="168512537790007824" at="438,0,442,0" concept="13" trace="createBooleanType_3ist9o_a0b0a5#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="168512537790008077" at="442,0,446,0" concept="13" trace="createBooleanType_3ist9o_a0a1f#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="8399455261460730077" at="416,0,427,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_a#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
+      <scope id="8399455261460730084" at="427,99,428,46" />
+      <scope id="8399455261460730077" at="431,71,432,59" />
+      <scope id="168512537790002758" at="434,60,436,28">
         <var name="n0" id="168512537790002758" />
       </scope>
-      <scope id="168512537790007824" at="434,60,436,28">
+      <scope id="168512537790007824" at="438,60,440,28">
         <var name="n0" id="168512537790007824" />
       </scope>
-      <scope id="168512537790008077" at="438,59,440,28">
+      <scope id="168512537790008077" at="442,59,444,28">
         <var name="n0" id="168512537790008077" />
       </scope>
-      <scope id="8399455261460730077" at="423,0,426,0">
+      <scope id="8399455261460730077" at="427,0,430,0">
         <var name="leftOperandType" id="8399455261460730077" />
         <var name="operation" id="8399455261460730077" />
         <var name="rightOperandType" id="8399455261460730077" />
       </scope>
-      <scope id="8399455261460730077" at="426,0,430,0">
+      <scope id="8399455261460730077" at="430,0,434,0">
         <var name="producer" id="8399455261460730077" />
       </scope>
-      <scope id="168512537790002758" at="430,0,434,0" />
-      <scope id="168512537790007824" at="434,0,438,0" />
-      <scope id="168512537790008077" at="438,0,442,0" />
-      <scope id="8399455261460730077" at="412,80,421,48" />
-      <scope id="8399455261460730077" at="412,0,423,0">
+      <scope id="168512537790002758" at="434,0,438,0" />
+      <scope id="168512537790007824" at="438,0,442,0" />
+      <scope id="168512537790008077" at="442,0,446,0" />
+      <scope id="8399455261460730077" at="416,80,425,48" />
+      <scope id="8399455261460730077" at="416,0,427,0">
         <var name="concept" id="8399455261460730077" />
       </scope>
-      <unit id="8399455261460730077" at="411,0,443,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_a" />
+      <unit id="8399455261460730077" at="415,0,447,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_a" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/8399788025230984215">
@@ -3302,312 +3341,312 @@
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/8864856114140038625">
     <file name="TypesystemDescriptor.java">
-      <node id="1664480272136308580" at="205,5,206,137" concept="3" />
-      <node id="3342324201519061726" at="206,137,207,131" concept="3" />
-      <node id="3342324201519061731" at="207,131,208,137" concept="3" />
-      <node id="3342324201519061727" at="208,137,209,130" concept="3" />
-      <node id="3342324201519061729" at="209,130,210,138" concept="3" />
-      <node id="3342324201519061728" at="210,138,211,131" concept="3" />
-      <node id="3342324201519061732" at="211,131,212,127" concept="3" />
-      <node id="4273030818770088838" at="212,127,213,140" concept="3" />
-      <node id="4273030818770088844" at="213,140,214,142" concept="3" />
-      <node id="4273030818770088850" at="214,142,215,142" concept="3" />
-      <node id="3820836583575320069" at="215,142,216,141" concept="3" />
-      <node id="7193082937527768642" at="216,141,217,147" concept="3" />
-      <node id="7193082937527768651" at="217,147,218,153" concept="3" />
-      <node id="7193082937527768660" at="218,153,219,146" concept="3" />
-      <node id="7193082937527768666" at="219,146,220,144" concept="3" />
-      <node id="7193082937527768677" at="220,144,221,147" concept="3" />
-      <node id="7193082937527768636" at="221,147,222,143" concept="3" />
-      <node id="8287348445848331287" at="223,134,224,126" concept="3" />
-      <node id="8287348445848331279" at="224,126,225,128" concept="3" />
-      <node id="8287348445848331280" at="225,128,226,128" concept="3" />
-      <node id="8287348445848340177" at="226,128,227,127" concept="3" />
-      <node id="1664480272136308574" at="230,80,231,202" concept="3" />
-      <node id="1664480272136308574" at="231,202,232,203" concept="3" />
-      <node id="1664480272136308574" at="232,203,233,40" concept="3" />
-      <node id="1664480272136308574" at="233,40,234,37" concept="3" />
-      <node id="1664480272136308574" at="234,37,235,38" concept="3" />
-      <node id="1664480272136308574" at="235,38,236,35" concept="3" />
-      <node id="1664480272136308574" at="236,35,237,34" concept="3" />
-      <node id="1664480272136308574" at="237,34,238,102" concept="3" />
-      <node id="1664480272136308574" at="238,102,239,48" concept="3" />
-      <node id="4296381507831637475" at="241,99,242,193" concept="9" />
-      <node id="4296381507831694056" at="245,97,246,20" concept="9" />
-      <node id="1664480272136308622" at="247,7,248,19" concept="9" />
-      <node id="1664480272136308574" at="251,71,252,59" concept="3" />
-      <node id="3342324201519061667" at="256,80,257,213" concept="3" />
-      <node id="3342324201519061667" at="257,213,258,214" concept="3" />
-      <node id="3342324201519061667" at="258,214,259,40" concept="3" />
-      <node id="3342324201519061667" at="259,40,260,37" concept="3" />
-      <node id="3342324201519061667" at="260,37,261,38" concept="3" />
-      <node id="3342324201519061667" at="261,38,262,35" concept="3" />
-      <node id="3342324201519061667" at="262,35,263,34" concept="3" />
-      <node id="3342324201519061667" at="263,34,264,102" concept="3" />
-      <node id="3342324201519061667" at="264,102,265,48" concept="3" />
-      <node id="7336544617005005590" at="268,170,269,146" concept="9" />
-      <node id="7336544617005005587" at="270,7,271,0" concept="11" />
-      <node id="3342324201519061671" at="271,0,272,50" concept="10" />
-      <node id="3342324201519061675" at="273,118,274,31" concept="9" />
-      <node id="468045725833390181" at="275,7,276,0" concept="11" />
-      <node id="468045725833390175" at="276,0,277,110" concept="8" />
-      <node id="468045725833390182" at="277,110,278,29" concept="9" />
-      <node id="3342324201519061735" at="280,132,281,90" concept="10" />
-      <node id="3342324201519061737" at="281,90,282,64" concept="10" />
-      <node id="7058269619789104587" at="284,82,285,22" concept="9" />
-      <node id="7058269619789104594" at="289,82,290,22" concept="9" />
-      <node id="7058269619789104810" at="294,303,295,22" concept="9" />
-      <node id="7058269619789104817" at="299,303,300,22" concept="9" />
-      <node id="3342324201519061752" at="302,7,303,19" concept="9" />
-      <node id="3342324201519061667" at="306,71,307,59" concept="3" />
-      <node id="3820836583575319966" at="311,80,312,213" concept="3" />
-      <node id="3820836583575319966" at="312,213,313,214" concept="3" />
-      <node id="3820836583575319966" at="313,214,314,40" concept="3" />
-      <node id="3820836583575319966" at="314,40,315,37" concept="3" />
-      <node id="3820836583575319966" at="315,37,316,38" concept="3" />
-      <node id="3820836583575319966" at="316,38,317,35" concept="3" />
-      <node id="3820836583575319966" at="317,35,318,34" concept="3" />
-      <node id="3820836583575319966" at="318,34,319,102" concept="3" />
-      <node id="3820836583575319966" at="319,102,320,48" concept="3" />
-      <node id="7336544617005005676" at="323,119,324,95" concept="9" />
-      <node id="7336544617005005673" at="325,7,326,0" concept="11" />
-      <node id="3820836583575319969" at="326,0,327,50" concept="10" />
-      <node id="3820836583575319973" at="328,118,329,31" concept="9" />
-      <node id="3820836583575319982" at="330,7,331,0" concept="11" />
-      <node id="3820836583575319983" at="331,0,332,103" concept="10" />
-      <node id="3820836583575319985" at="332,103,333,36" concept="10" />
-      <node id="3820836583575319987" at="333,36,334,108" concept="8" />
-      <node id="3820836583575319995" at="335,30,336,25" concept="9" />
-      <node id="3820836583575320090" at="337,7,338,0" concept="11" />
-      <node id="3820836583575320019" at="338,0,339,18" concept="9" />
-      <node id="1777424746412995305" at="341,132,342,106" concept="9" />
-      <node id="3820836583575319966" at="345,71,346,59" concept="3" />
-      <node id="7193082937527768554" at="350,80,351,213" concept="3" />
-      <node id="7193082937527768554" at="351,213,352,214" concept="3" />
-      <node id="7193082937527768554" at="352,214,353,40" concept="3" />
-      <node id="7193082937527768554" at="353,40,354,37" concept="3" />
-      <node id="7193082937527768554" at="354,37,355,38" concept="3" />
-      <node id="7193082937527768554" at="355,38,356,35" concept="3" />
-      <node id="7193082937527768554" at="356,35,357,34" concept="3" />
-      <node id="7193082937527768554" at="357,34,358,102" concept="3" />
-      <node id="7193082937527768554" at="358,102,359,48" concept="3" />
-      <node id="7336544617005005685" at="362,119,363,95" concept="9" />
-      <node id="7336544617005005682" at="364,7,365,0" concept="11" />
-      <node id="7193082937527768557" at="365,0,366,50" concept="10" />
-      <node id="7193082937527768561" at="367,118,368,31" concept="9" />
-      <node id="7193082937527768570" at="369,7,370,0" concept="11" />
-      <node id="7193082937527768571" at="370,0,371,103" concept="10" />
-      <node id="7193082937527768573" at="371,103,372,36" concept="10" />
-      <node id="7193082937527768575" at="372,36,373,108" concept="8" />
-      <node id="7193082937527768583" at="374,30,375,25" concept="9" />
-      <node id="7193082937527768588" at="376,7,377,0" concept="11" />
-      <node id="7193082937527768589" at="377,0,378,18" concept="9" />
-      <node id="7193082937527768597" at="380,132,381,90" concept="10" />
-      <node id="7193082937527768599" at="381,90,382,64" concept="10" />
-      <node id="8471538423048406324" at="384,82,385,22" concept="9" />
-      <node id="8471538423048406338" at="389,82,390,22" concept="9" />
-      <node id="8471538423048406370" at="394,303,395,22" concept="9" />
-      <node id="8471538423048406402" at="399,303,400,22" concept="9" />
-      <node id="8471538423048406319" at="402,7,403,0" concept="11" />
-      <node id="7193082937527768614" at="403,0,404,19" concept="9" />
-      <node id="7193082937527768554" at="407,71,408,59" concept="3" />
-      <node id="8864856114140206253" at="444,82,445,213" concept="3" />
-      <node id="8864856114140206253" at="445,213,446,214" concept="3" />
-      <node id="8864856114140206253" at="446,214,447,40" concept="3" />
-      <node id="8864856114140206253" at="447,40,448,37" concept="3" />
-      <node id="8864856114140206253" at="448,37,449,38" concept="3" />
-      <node id="8864856114140206253" at="449,38,450,35" concept="3" />
-      <node id="8864856114140206253" at="450,35,451,34" concept="3" />
-      <node id="8864856114140206253" at="451,34,452,102" concept="3" />
-      <node id="8864856114140206253" at="452,102,453,48" concept="3" />
-      <node id="7336544617005005479" at="455,99,456,0" concept="11" />
-      <node id="8287348445848525129" at="456,0,457,50" concept="10" />
-      <node id="8287348445848326025" at="458,118,459,31" concept="9" />
-      <node id="468045725833381003" at="460,7,461,110" concept="8" />
-      <node id="1664480272136291018" at="461,110,462,29" concept="9" />
-      <node id="8864856114140206253" at="465,71,466,59" concept="3" />
-      <node id="1664480272136308574" at="241,0,244,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="4296381507831694054" at="244,132,247,7" concept="6" />
-      <node id="7336544617005005588" at="267,99,270,7" concept="6" />
-      <node id="3342324201519061673" at="272,50,275,7" concept="6" />
-      <node id="7058269619789104583" at="283,79,286,9" concept="6" />
-      <node id="7058269619789104592" at="288,299,291,9" concept="6" />
-      <node id="7058269619789104769" at="293,79,296,9" concept="6" />
-      <node id="7058269619789104815" at="298,299,301,9" concept="6" />
-      <node id="7336544617005005674" at="322,99,325,7" concept="6" />
-      <node id="3820836583575319971" at="327,50,330,7" concept="6" />
-      <node id="3820836583575319993" at="334,108,337,7" concept="6" />
-      <node id="3820836583575319966" at="341,0,344,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="7336544617005005683" at="361,99,364,7" concept="6" />
-      <node id="7193082937527768559" at="366,50,369,7" concept="6" />
-      <node id="7193082937527768581" at="373,108,376,7" concept="6" />
-      <node id="8471538423048406322" at="383,79,386,9" concept="6" />
-      <node id="8471538423048406336" at="388,299,391,9" concept="6" />
-      <node id="8471538423048406368" at="393,79,396,9" concept="6" />
-      <node id="8471538423048406400" at="398,299,401,9" concept="6" />
-      <node id="8287348445848325997" at="457,50,460,7" concept="6" />
-      <node id="1664480272136308574" at="250,0,254,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
-      <node id="3342324201519061667" at="305,0,309,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
-      <node id="3820836583575319966" at="344,0,348,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
-      <node id="7193082937527768554" at="406,0,410,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
-      <node id="8864856114140206253" at="464,0,468,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
-      <node id="7058269619789104579" at="282,64,287,7" concept="6" />
-      <node id="7058269619789104590" at="287,7,292,7" concept="6" />
-      <node id="7058269619789104805" at="292,7,297,7" concept="6" />
-      <node id="7058269619789104813" at="297,7,302,7" concept="6" />
-      <node id="8471538423048406320" at="382,64,387,7" concept="6" />
-      <node id="8471538423048406334" at="387,7,392,7" concept="6" />
-      <node id="8471538423048406366" at="392,7,397,7" concept="6" />
-      <node id="8471538423048406398" at="397,7,402,7" concept="6" />
-      <node id="1664480272136308574" at="244,0,250,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="8864856114140206253" at="455,0,464,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="1664480272136308574" at="230,0,241,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_e#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
-      <node id="3342324201519061667" at="256,0,267,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_b#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
-      <node id="3820836583575319966" at="311,0,322,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_c#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
-      <node id="7193082937527768554" at="350,0,361,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_d#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
-      <node id="8864856114140206253" at="444,0,455,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_a_0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
-      <node id="3342324201519061667" at="267,0,280,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="3820836583575319966" at="322,0,341,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="7193082937527768554" at="361,0,380,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="3342324201519061667" at="280,0,305,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="7193082937527768554" at="380,0,406,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <scope id="1664480272136308579" at="241,99,242,193" />
-      <scope id="4296381507831694055" at="245,97,246,20" />
-      <scope id="1664480272136308574" at="251,71,252,59" />
-      <scope id="7336544617005005589" at="268,170,269,146" />
-      <scope id="3342324201519061674" at="273,118,274,31" />
-      <scope id="7058269619789104584" at="284,82,285,22" />
-      <scope id="7058269619789104593" at="289,82,290,22" />
-      <scope id="7058269619789104770" at="294,303,295,22" />
-      <scope id="7058269619789104816" at="299,303,300,22" />
-      <scope id="3342324201519061667" at="306,71,307,59" />
-      <scope id="7336544617005005675" at="323,119,324,95" />
-      <scope id="3820836583575319972" at="328,118,329,31" />
-      <scope id="3820836583575319994" at="335,30,336,25" />
-      <scope id="1777424746412995295" at="341,132,342,106" />
-      <scope id="3820836583575319966" at="345,71,346,59" />
-      <scope id="7336544617005005684" at="362,119,363,95" />
-      <scope id="7193082937527768560" at="367,118,368,31" />
-      <scope id="7193082937527768582" at="374,30,375,25" />
-      <scope id="8471538423048406323" at="384,82,385,22" />
-      <scope id="8471538423048406337" at="389,82,390,22" />
-      <scope id="8471538423048406369" at="394,303,395,22" />
-      <scope id="8471538423048406401" at="399,303,400,22" />
-      <scope id="7193082937527768554" at="407,71,408,59" />
-      <scope id="8287348445848325998" at="458,118,459,31" />
-      <scope id="8864856114140206253" at="465,71,466,59" />
-      <scope id="1664480272136308574" at="241,0,244,0">
+      <node id="1664480272136308580" at="209,5,210,137" concept="3" />
+      <node id="3342324201519061726" at="210,137,211,131" concept="3" />
+      <node id="3342324201519061731" at="211,131,212,137" concept="3" />
+      <node id="3342324201519061727" at="212,137,213,130" concept="3" />
+      <node id="3342324201519061729" at="213,130,214,138" concept="3" />
+      <node id="3342324201519061728" at="214,138,215,131" concept="3" />
+      <node id="3342324201519061732" at="215,131,216,127" concept="3" />
+      <node id="4273030818770088838" at="216,127,217,140" concept="3" />
+      <node id="4273030818770088844" at="217,140,218,142" concept="3" />
+      <node id="4273030818770088850" at="218,142,219,142" concept="3" />
+      <node id="3820836583575320069" at="219,142,220,141" concept="3" />
+      <node id="7193082937527768642" at="220,141,221,147" concept="3" />
+      <node id="7193082937527768651" at="221,147,222,153" concept="3" />
+      <node id="7193082937527768660" at="222,153,223,146" concept="3" />
+      <node id="7193082937527768666" at="223,146,224,144" concept="3" />
+      <node id="7193082937527768677" at="224,144,225,147" concept="3" />
+      <node id="7193082937527768636" at="225,147,226,143" concept="3" />
+      <node id="8287348445848331287" at="227,134,228,126" concept="3" />
+      <node id="8287348445848331279" at="228,126,229,128" concept="3" />
+      <node id="8287348445848331280" at="229,128,230,128" concept="3" />
+      <node id="8287348445848340177" at="230,128,231,127" concept="3" />
+      <node id="1664480272136308574" at="234,80,235,202" concept="3" />
+      <node id="1664480272136308574" at="235,202,236,203" concept="3" />
+      <node id="1664480272136308574" at="236,203,237,40" concept="3" />
+      <node id="1664480272136308574" at="237,40,238,37" concept="3" />
+      <node id="1664480272136308574" at="238,37,239,38" concept="3" />
+      <node id="1664480272136308574" at="239,38,240,35" concept="3" />
+      <node id="1664480272136308574" at="240,35,241,34" concept="3" />
+      <node id="1664480272136308574" at="241,34,242,102" concept="3" />
+      <node id="1664480272136308574" at="242,102,243,48" concept="3" />
+      <node id="4296381507831637475" at="245,99,246,193" concept="9" />
+      <node id="4296381507831694056" at="249,97,250,20" concept="9" />
+      <node id="1664480272136308622" at="251,7,252,19" concept="9" />
+      <node id="1664480272136308574" at="255,71,256,59" concept="3" />
+      <node id="3342324201519061667" at="260,80,261,213" concept="3" />
+      <node id="3342324201519061667" at="261,213,262,214" concept="3" />
+      <node id="3342324201519061667" at="262,214,263,40" concept="3" />
+      <node id="3342324201519061667" at="263,40,264,37" concept="3" />
+      <node id="3342324201519061667" at="264,37,265,38" concept="3" />
+      <node id="3342324201519061667" at="265,38,266,35" concept="3" />
+      <node id="3342324201519061667" at="266,35,267,34" concept="3" />
+      <node id="3342324201519061667" at="267,34,268,102" concept="3" />
+      <node id="3342324201519061667" at="268,102,269,48" concept="3" />
+      <node id="7336544617005005590" at="272,170,273,146" concept="9" />
+      <node id="7336544617005005587" at="274,7,275,0" concept="11" />
+      <node id="3342324201519061671" at="275,0,276,50" concept="10" />
+      <node id="3342324201519061675" at="277,118,278,31" concept="9" />
+      <node id="468045725833390181" at="279,7,280,0" concept="11" />
+      <node id="468045725833390175" at="280,0,281,110" concept="8" />
+      <node id="468045725833390182" at="281,110,282,29" concept="9" />
+      <node id="3342324201519061735" at="284,132,285,90" concept="10" />
+      <node id="3342324201519061737" at="285,90,286,64" concept="10" />
+      <node id="7058269619789104587" at="288,82,289,22" concept="9" />
+      <node id="7058269619789104594" at="293,82,294,22" concept="9" />
+      <node id="7058269619789104810" at="298,303,299,22" concept="9" />
+      <node id="7058269619789104817" at="303,303,304,22" concept="9" />
+      <node id="3342324201519061752" at="306,7,307,19" concept="9" />
+      <node id="3342324201519061667" at="310,71,311,59" concept="3" />
+      <node id="3820836583575319966" at="315,80,316,213" concept="3" />
+      <node id="3820836583575319966" at="316,213,317,214" concept="3" />
+      <node id="3820836583575319966" at="317,214,318,40" concept="3" />
+      <node id="3820836583575319966" at="318,40,319,37" concept="3" />
+      <node id="3820836583575319966" at="319,37,320,38" concept="3" />
+      <node id="3820836583575319966" at="320,38,321,35" concept="3" />
+      <node id="3820836583575319966" at="321,35,322,34" concept="3" />
+      <node id="3820836583575319966" at="322,34,323,102" concept="3" />
+      <node id="3820836583575319966" at="323,102,324,48" concept="3" />
+      <node id="7336544617005005676" at="327,119,328,95" concept="9" />
+      <node id="7336544617005005673" at="329,7,330,0" concept="11" />
+      <node id="3820836583575319969" at="330,0,331,50" concept="10" />
+      <node id="3820836583575319973" at="332,118,333,31" concept="9" />
+      <node id="3820836583575319982" at="334,7,335,0" concept="11" />
+      <node id="3820836583575319983" at="335,0,336,103" concept="10" />
+      <node id="3820836583575319985" at="336,103,337,36" concept="10" />
+      <node id="3820836583575319987" at="337,36,338,108" concept="8" />
+      <node id="3820836583575319995" at="339,30,340,25" concept="9" />
+      <node id="3820836583575320090" at="341,7,342,0" concept="11" />
+      <node id="3820836583575320019" at="342,0,343,18" concept="9" />
+      <node id="1777424746412995305" at="345,132,346,106" concept="9" />
+      <node id="3820836583575319966" at="349,71,350,59" concept="3" />
+      <node id="7193082937527768554" at="354,80,355,213" concept="3" />
+      <node id="7193082937527768554" at="355,213,356,214" concept="3" />
+      <node id="7193082937527768554" at="356,214,357,40" concept="3" />
+      <node id="7193082937527768554" at="357,40,358,37" concept="3" />
+      <node id="7193082937527768554" at="358,37,359,38" concept="3" />
+      <node id="7193082937527768554" at="359,38,360,35" concept="3" />
+      <node id="7193082937527768554" at="360,35,361,34" concept="3" />
+      <node id="7193082937527768554" at="361,34,362,102" concept="3" />
+      <node id="7193082937527768554" at="362,102,363,48" concept="3" />
+      <node id="7336544617005005685" at="366,119,367,95" concept="9" />
+      <node id="7336544617005005682" at="368,7,369,0" concept="11" />
+      <node id="7193082937527768557" at="369,0,370,50" concept="10" />
+      <node id="7193082937527768561" at="371,118,372,31" concept="9" />
+      <node id="7193082937527768570" at="373,7,374,0" concept="11" />
+      <node id="7193082937527768571" at="374,0,375,103" concept="10" />
+      <node id="7193082937527768573" at="375,103,376,36" concept="10" />
+      <node id="7193082937527768575" at="376,36,377,108" concept="8" />
+      <node id="7193082937527768583" at="378,30,379,25" concept="9" />
+      <node id="7193082937527768588" at="380,7,381,0" concept="11" />
+      <node id="7193082937527768589" at="381,0,382,18" concept="9" />
+      <node id="7193082937527768597" at="384,132,385,90" concept="10" />
+      <node id="7193082937527768599" at="385,90,386,64" concept="10" />
+      <node id="8471538423048406324" at="388,82,389,22" concept="9" />
+      <node id="8471538423048406338" at="393,82,394,22" concept="9" />
+      <node id="8471538423048406370" at="398,303,399,22" concept="9" />
+      <node id="8471538423048406402" at="403,303,404,22" concept="9" />
+      <node id="8471538423048406319" at="406,7,407,0" concept="11" />
+      <node id="7193082937527768614" at="407,0,408,19" concept="9" />
+      <node id="7193082937527768554" at="411,71,412,59" concept="3" />
+      <node id="8864856114140206253" at="448,82,449,213" concept="3" />
+      <node id="8864856114140206253" at="449,213,450,214" concept="3" />
+      <node id="8864856114140206253" at="450,214,451,40" concept="3" />
+      <node id="8864856114140206253" at="451,40,452,37" concept="3" />
+      <node id="8864856114140206253" at="452,37,453,38" concept="3" />
+      <node id="8864856114140206253" at="453,38,454,35" concept="3" />
+      <node id="8864856114140206253" at="454,35,455,34" concept="3" />
+      <node id="8864856114140206253" at="455,34,456,102" concept="3" />
+      <node id="8864856114140206253" at="456,102,457,48" concept="3" />
+      <node id="7336544617005005479" at="459,99,460,0" concept="11" />
+      <node id="8287348445848525129" at="460,0,461,50" concept="10" />
+      <node id="8287348445848326025" at="462,118,463,31" concept="9" />
+      <node id="468045725833381003" at="464,7,465,110" concept="8" />
+      <node id="1664480272136291018" at="465,110,466,29" concept="9" />
+      <node id="8864856114140206253" at="469,71,470,59" concept="3" />
+      <node id="1664480272136308574" at="245,0,248,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="4296381507831694054" at="248,132,251,7" concept="6" />
+      <node id="7336544617005005588" at="271,99,274,7" concept="6" />
+      <node id="3342324201519061673" at="276,50,279,7" concept="6" />
+      <node id="7058269619789104583" at="287,79,290,9" concept="6" />
+      <node id="7058269619789104592" at="292,299,295,9" concept="6" />
+      <node id="7058269619789104769" at="297,79,300,9" concept="6" />
+      <node id="7058269619789104815" at="302,299,305,9" concept="6" />
+      <node id="7336544617005005674" at="326,99,329,7" concept="6" />
+      <node id="3820836583575319971" at="331,50,334,7" concept="6" />
+      <node id="3820836583575319993" at="338,108,341,7" concept="6" />
+      <node id="3820836583575319966" at="345,0,348,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="7336544617005005683" at="365,99,368,7" concept="6" />
+      <node id="7193082937527768559" at="370,50,373,7" concept="6" />
+      <node id="7193082937527768581" at="377,108,380,7" concept="6" />
+      <node id="8471538423048406322" at="387,79,390,9" concept="6" />
+      <node id="8471538423048406336" at="392,299,395,9" concept="6" />
+      <node id="8471538423048406368" at="397,79,400,9" concept="6" />
+      <node id="8471538423048406400" at="402,299,405,9" concept="6" />
+      <node id="8287348445848325997" at="461,50,464,7" concept="6" />
+      <node id="1664480272136308574" at="254,0,258,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
+      <node id="3342324201519061667" at="309,0,313,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
+      <node id="3820836583575319966" at="348,0,352,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
+      <node id="7193082937527768554" at="410,0,414,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
+      <node id="8864856114140206253" at="468,0,472,0" concept="7" trace="reportConflict#(Ljetbrains/mps/errors/IRuleConflictWarningProducer;)V" />
+      <node id="7058269619789104579" at="286,64,291,7" concept="6" />
+      <node id="7058269619789104590" at="291,7,296,7" concept="6" />
+      <node id="7058269619789104805" at="296,7,301,7" concept="6" />
+      <node id="7058269619789104813" at="301,7,306,7" concept="6" />
+      <node id="8471538423048406320" at="386,64,391,7" concept="6" />
+      <node id="8471538423048406334" at="391,7,396,7" concept="6" />
+      <node id="8471538423048406366" at="396,7,401,7" concept="6" />
+      <node id="8471538423048406398" at="401,7,406,7" concept="6" />
+      <node id="1664480272136308574" at="248,0,254,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="8864856114140206253" at="459,0,468,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="1664480272136308574" at="234,0,245,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_e#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
+      <node id="3342324201519061667" at="260,0,271,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_b#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
+      <node id="3820836583575319966" at="315,0,326,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_c#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
+      <node id="7193082937527768554" at="354,0,365,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_d#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
+      <node id="8864856114140206253" at="448,0,459,0" concept="2" trace="CustomOverloadedOperationsTypesProvider_a_0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)V" />
+      <node id="3342324201519061667" at="271,0,284,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3820836583575319966" at="326,0,345,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="7193082937527768554" at="365,0,384,0" concept="7" trace="getOperationType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3342324201519061667" at="284,0,309,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="7193082937527768554" at="384,0,410,0" concept="7" trace="isApplicable#(Ljetbrains/mps/typesystem/inference/SubtypingManager;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <scope id="1664480272136308579" at="245,99,246,193" />
+      <scope id="4296381507831694055" at="249,97,250,20" />
+      <scope id="1664480272136308574" at="255,71,256,59" />
+      <scope id="7336544617005005589" at="272,170,273,146" />
+      <scope id="3342324201519061674" at="277,118,278,31" />
+      <scope id="7058269619789104584" at="288,82,289,22" />
+      <scope id="7058269619789104593" at="293,82,294,22" />
+      <scope id="7058269619789104770" at="298,303,299,22" />
+      <scope id="7058269619789104816" at="303,303,304,22" />
+      <scope id="3342324201519061667" at="310,71,311,59" />
+      <scope id="7336544617005005675" at="327,119,328,95" />
+      <scope id="3820836583575319972" at="332,118,333,31" />
+      <scope id="3820836583575319994" at="339,30,340,25" />
+      <scope id="1777424746412995295" at="345,132,346,106" />
+      <scope id="3820836583575319966" at="349,71,350,59" />
+      <scope id="7336544617005005684" at="366,119,367,95" />
+      <scope id="7193082937527768560" at="371,118,372,31" />
+      <scope id="7193082937527768582" at="378,30,379,25" />
+      <scope id="8471538423048406323" at="388,82,389,22" />
+      <scope id="8471538423048406337" at="393,82,394,22" />
+      <scope id="8471538423048406369" at="398,303,399,22" />
+      <scope id="8471538423048406401" at="403,303,404,22" />
+      <scope id="7193082937527768554" at="411,71,412,59" />
+      <scope id="8287348445848325998" at="462,118,463,31" />
+      <scope id="8864856114140206253" at="469,71,470,59" />
+      <scope id="1664480272136308574" at="245,0,248,0">
         <var name="leftOperandType" id="1664480272136308574" />
         <var name="operation" id="1664480272136308574" />
         <var name="rightOperandType" id="1664480272136308574" />
       </scope>
-      <scope id="7058269619789104580" at="283,79,286,9" />
-      <scope id="7058269619789104591" at="288,299,291,9" />
-      <scope id="7058269619789104806" at="293,79,296,9" />
-      <scope id="7058269619789104814" at="298,299,301,9" />
-      <scope id="3820836583575319966" at="341,0,344,0">
+      <scope id="7058269619789104580" at="287,79,290,9" />
+      <scope id="7058269619789104591" at="292,299,295,9" />
+      <scope id="7058269619789104806" at="297,79,300,9" />
+      <scope id="7058269619789104814" at="302,299,305,9" />
+      <scope id="3820836583575319966" at="345,0,348,0">
         <var name="leftOperandType" id="3820836583575319966" />
         <var name="operation" id="3820836583575319966" />
         <var name="rightOperandType" id="3820836583575319966" />
         <var name="subtypingManager" id="3820836583575319966" />
       </scope>
-      <scope id="8471538423048406321" at="383,79,386,9" />
-      <scope id="8471538423048406335" at="388,299,391,9" />
-      <scope id="8471538423048406367" at="393,79,396,9" />
-      <scope id="8471538423048406399" at="398,299,401,9" />
-      <scope id="1664480272136308608" at="244,132,248,19" />
-      <scope id="1664480272136308574" at="250,0,254,0">
+      <scope id="8471538423048406321" at="387,79,390,9" />
+      <scope id="8471538423048406335" at="392,299,395,9" />
+      <scope id="8471538423048406367" at="397,79,400,9" />
+      <scope id="8471538423048406399" at="402,299,405,9" />
+      <scope id="1664480272136308608" at="248,132,252,19" />
+      <scope id="1664480272136308574" at="254,0,258,0">
         <var name="producer" id="1664480272136308574" />
       </scope>
-      <scope id="3342324201519061667" at="305,0,309,0">
+      <scope id="3342324201519061667" at="309,0,313,0">
         <var name="producer" id="3342324201519061667" />
       </scope>
-      <scope id="3820836583575319966" at="344,0,348,0">
+      <scope id="3820836583575319966" at="348,0,352,0">
         <var name="producer" id="3820836583575319966" />
       </scope>
-      <scope id="7193082937527768554" at="406,0,410,0">
+      <scope id="7193082937527768554" at="410,0,414,0">
         <var name="producer" id="7193082937527768554" />
       </scope>
-      <scope id="8864856114140206253" at="464,0,468,0">
+      <scope id="8864856114140206253" at="468,0,472,0">
         <var name="producer" id="8864856114140206253" />
       </scope>
-      <scope id="1664480272136308574" at="244,0,250,0">
+      <scope id="1664480272136308574" at="248,0,254,0">
         <var name="leftOperandType" id="1664480272136308574" />
         <var name="operation" id="1664480272136308574" />
         <var name="rightOperandType" id="1664480272136308574" />
         <var name="subtypingManager" id="1664480272136308574" />
       </scope>
-      <scope id="8287348445848298017" at="455,99,462,29">
+      <scope id="8287348445848298017" at="459,99,466,29">
         <var name="commenSuperType" id="468045725833381004" />
       </scope>
-      <scope id="1664480272136308574" at="230,80,239,48" />
-      <scope id="3342324201519061667" at="256,80,265,48" />
-      <scope id="3820836583575319966" at="311,80,320,48" />
-      <scope id="7193082937527768554" at="350,80,359,48" />
-      <scope id="8864856114140206253" at="444,82,453,48" />
-      <scope id="8864856114140206253" at="455,0,464,0">
+      <scope id="1664480272136308574" at="234,80,243,48" />
+      <scope id="3342324201519061667" at="260,80,269,48" />
+      <scope id="3820836583575319966" at="315,80,324,48" />
+      <scope id="7193082937527768554" at="354,80,363,48" />
+      <scope id="8864856114140206253" at="448,82,457,48" />
+      <scope id="8864856114140206253" at="459,0,468,0">
         <var name="leftOperandType" id="8864856114140206253" />
         <var name="operation" id="8864856114140206253" />
         <var name="rightOperandType" id="8864856114140206253" />
       </scope>
-      <scope id="1664480272136308574" at="230,0,241,0">
+      <scope id="1664480272136308574" at="234,0,245,0">
         <var name="concept" id="1664480272136308574" />
       </scope>
-      <scope id="3342324201519061667" at="256,0,267,0">
+      <scope id="3342324201519061667" at="260,0,271,0">
         <var name="concept" id="3342324201519061667" />
       </scope>
-      <scope id="3342324201519061669" at="267,99,278,29">
+      <scope id="3342324201519061669" at="271,99,282,29">
         <var name="commenSuperType" id="468045725833390176" />
       </scope>
-      <scope id="3820836583575319966" at="311,0,322,0">
+      <scope id="3820836583575319966" at="315,0,326,0">
         <var name="concept" id="3820836583575319966" />
       </scope>
-      <scope id="7193082937527768554" at="350,0,361,0">
+      <scope id="7193082937527768554" at="354,0,365,0">
         <var name="concept" id="7193082937527768554" />
       </scope>
-      <scope id="8864856114140206253" at="444,0,455,0">
+      <scope id="8864856114140206253" at="448,0,459,0">
         <var name="concept" id="8864856114140206253" />
       </scope>
-      <scope id="3342324201519061667" at="267,0,280,0">
+      <scope id="3342324201519061667" at="271,0,284,0">
         <var name="leftOperandType" id="3342324201519061667" />
         <var name="operation" id="3342324201519061667" />
         <var name="rightOperandType" id="3342324201519061667" />
       </scope>
-      <scope id="3820836583575319968" at="322,99,339,18">
+      <scope id="3820836583575319968" at="326,99,343,18">
         <var name="superType" id="3820836583575319988" />
       </scope>
-      <scope id="7193082937527768556" at="361,99,378,18">
+      <scope id="7193082937527768556" at="365,99,382,18">
         <var name="superType" id="7193082937527768576" />
       </scope>
-      <scope id="3820836583575319966" at="322,0,341,0">
+      <scope id="3820836583575319966" at="326,0,345,0">
         <var name="leftOperandType" id="3820836583575319966" />
         <var name="operation" id="3820836583575319966" />
         <var name="rightOperandType" id="3820836583575319966" />
       </scope>
-      <scope id="7193082937527768554" at="361,0,380,0">
+      <scope id="7193082937527768554" at="365,0,384,0">
         <var name="leftOperandType" id="7193082937527768554" />
         <var name="operation" id="7193082937527768554" />
         <var name="rightOperandType" id="7193082937527768554" />
       </scope>
-      <scope id="3342324201519061734" at="280,132,303,19" />
-      <scope id="7193082937527768596" at="380,132,404,19" />
-      <scope id="3342324201519061667" at="280,0,305,0">
+      <scope id="3342324201519061734" at="284,132,307,19" />
+      <scope id="7193082937527768596" at="384,132,408,19" />
+      <scope id="3342324201519061667" at="284,0,309,0">
         <var name="leftOperandType" id="3342324201519061667" />
         <var name="operation" id="3342324201519061667" />
         <var name="rightOperandType" id="3342324201519061667" />
         <var name="subtypingManager" id="3342324201519061667" />
       </scope>
-      <scope id="7193082937527768554" at="380,0,406,0">
+      <scope id="7193082937527768554" at="384,0,410,0">
         <var name="leftOperandType" id="7193082937527768554" />
         <var name="operation" id="7193082937527768554" />
         <var name="rightOperandType" id="7193082937527768554" />
         <var name="subtypingManager" id="7193082937527768554" />
       </scope>
-      <unit id="1664480272136308574" at="229,0,255,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_e" />
-      <unit id="8864856114140206253" at="443,0,469,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_a_0" />
-      <unit id="3820836583575319966" at="310,0,349,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_c" />
-      <unit id="3342324201519061667" at="255,0,310,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_b" />
-      <unit id="7193082937527768554" at="349,0,411,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_d" />
+      <unit id="1664480272136308574" at="233,0,259,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_e" />
+      <unit id="8864856114140206253" at="447,0,473,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_a_0" />
+      <unit id="3820836583575319966" at="314,0,353,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_c" />
+      <unit id="3342324201519061667" at="259,0,314,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_b" />
+      <unit id="7193082937527768554" at="353,0,415,0" name="ReversibleExpressions.typesystem.TypesystemDescriptor$CustomOverloadedOperationsTypesProvider_d" />
     </file>
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/9200379251403084996">
@@ -3851,10 +3890,10 @@
   </root>
   <root nodeRef="r:a08f1c59-09f4-4839-91dc-89de02b086a5(ReversibleExpressions.typesystem)/961388415862259929">
     <file name="TypesystemDescriptor.java">
-      <node id="961388415862259929" at="186,5,187,103" concept="8" />
-      <node id="961388415862259929" at="187,103,188,55" concept="3" />
-      <node id="961388415862259929" at="185,5,189,5" concept="0" />
-      <scope id="961388415862259929" at="186,5,188,55">
+      <node id="961388415862259929" at="190,5,191,103" concept="8" />
+      <node id="961388415862259929" at="191,103,192,55" concept="3" />
+      <node id="961388415862259929" at="189,5,193,5" concept="0" />
+      <scope id="961388415862259929" at="190,5,192,55">
         <var name="nonTypesystemRule" id="961388415862259929" />
       </scope>
     </file>

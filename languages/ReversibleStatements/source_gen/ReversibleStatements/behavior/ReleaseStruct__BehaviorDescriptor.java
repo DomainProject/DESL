@@ -13,8 +13,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
@@ -30,10 +31,10 @@ public final class ReleaseStruct__BehaviorDescriptor extends BaseBHDescriptor {
 
   public static final SMethod<String> getBaseName_id2vgMet5LndN = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getBaseName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2869013858268574579L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<Void> handleCopyPaste_id33MO5h9wdZT = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("handleCopyPaste").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3527110518613532665L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
-  public static final SMethod<Void> refreshSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("refreshSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Void> createSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("createSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getTarget_idxzFcpSkc7q = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getTarget").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743419838938L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT, refreshSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT, createSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -43,7 +44,10 @@ public final class ReleaseStruct__BehaviorDescriptor extends BaseBHDescriptor {
   }
   /*package*/ static void handleCopyPaste_id33MO5h9wdZT(@NotNull SNode __thisNode__) {
   }
-  /*package*/ static void refreshSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
+  /*package*/ static void createSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
+    if ((SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR) == null)) {
+      SLinkOperations.setTarget(__thisNode__, LINKS.supportVariable$WrxR, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0xa9d696470840491eL, 0xbf392eb0805d2011L, 0x3a16e3a9c7ad96e6L, "com.mbeddr.core.statements.structure.LocalVariableDeclaration")));
+    }
     SPropertyOperations.assign(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL, SPropertyOperations.getString(SLinkOperations.getTarget(__thisNode__, LINKS.struct$srIx), PROPS.name$MnvL));
     SLinkOperations.setTarget(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), LINKS.type$sXU3, SNodeOperations.cast(IVariableDeclaration__BehaviorDescriptor.getDeclaredType_id1LDGRqyYkTX.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.struct$srIx)), CONCEPTS.Type$dP));
     SPropertyOperations.assign(__thisNode__, PROPS.variableToSaveName$udlR, SPropertyOperations.getString(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL));
@@ -73,7 +77,7 @@ public final class ReleaseStruct__BehaviorDescriptor extends BaseBHDescriptor {
         handleCopyPaste_id33MO5h9wdZT(node);
         return null;
       case 2:
-        refreshSupportVariable_id6gZ9NSlMmjy(node);
+        createSupportVariable_id6gZ9NSlMmjy(node);
         return null;
       case 3:
         return (T) ((SNode) getTarget_idxzFcpSkc7q(node));

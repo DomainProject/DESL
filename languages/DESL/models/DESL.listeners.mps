@@ -247,7 +247,7 @@
           <node concept="2OqwBi" id="6gZ9NSm9n25" role="3clFbG">
             <node concept="j_vvf" id="6gZ9NSm9mOu" role="2Oq$k0" />
             <node concept="2qgKlT" id="6gZ9NSm9BtS" role="2OqNvi">
-              <ref role="37wK5l" to="e32u:6gZ9NSlMmjy" resolve="refreshSupportVariable" />
+              <ref role="37wK5l" to="e32u:6gZ9NSlMmjy" resolve="createSupportVariable" />
             </node>
           </node>
         </node>

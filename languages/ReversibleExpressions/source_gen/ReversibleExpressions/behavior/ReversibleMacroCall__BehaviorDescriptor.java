@@ -41,10 +41,10 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
   public static final SMethod<SNode> getUpdatedStateField_id4AbiQzVhgdw = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getUpdatedStateField").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5299412300795806560L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2(SMethodBuilder.createJavaParameter(Integer.TYPE, ""));
   public static final SMethod<String> getBaseName_id2vgMet5LndN = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getBaseName").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(2869013858268574579L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<Void> handleCopyPaste_id33MO5h9wdZT = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("handleCopyPaste").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(3527110518613532665L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
-  public static final SMethod<Void> refreshSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("refreshSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
+  public static final SMethod<Void> createSupportVariable_id6gZ9NSlMmjy = new SMethodBuilder<Void>(new SJavaCompoundTypeImpl(Void.class)).name("createSupportVariable").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7223535474932540642L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getTarget_idxzFcpSkc7q = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getTarget").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(604516743419838938L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(checkIfDestructiveMacroCalled_id2OeDS_5iwt8, checkIfCalledMacroUpdatesState_id4AbiQzVgluo, getUpdatedStateField_id4AbiQzVhgdw, getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT, refreshSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(checkIfDestructiveMacroCalled_id2OeDS_5iwt8, checkIfCalledMacroUpdatesState_id4AbiQzVgluo, getUpdatedStateField_id4AbiQzVhgdw, getBaseName_id2vgMet5LndN, handleCopyPaste_id33MO5h9wdZT, createSupportVariable_id6gZ9NSlMmjy, getTarget_idxzFcpSkc7q);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
     // postpone the creation of the variable
@@ -132,7 +132,7 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
   }
   /*package*/ static void handleCopyPaste_id33MO5h9wdZT(@NotNull SNode __thisNode__) {
   }
-  /*package*/ static void refreshSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
+  /*package*/ static void createSupportVariable_id6gZ9NSlMmjy(@NotNull SNode __thisNode__) {
     SPropertyOperations.assign(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), PROPS.name$MnvL, "");
     SLinkOperations.setTarget(SLinkOperations.getTarget(__thisNode__, LINKS.supportVariable$WrxR), LINKS.type$sXU3, SConceptOperations.createNewNode(MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7af69e2e83a1ba36L, "com.mbeddr.core.expressions.structure.Type")));
   }
@@ -167,7 +167,7 @@ public final class ReversibleMacroCall__BehaviorDescriptor extends BaseBHDescrip
         handleCopyPaste_id33MO5h9wdZT(node);
         return null;
       case 5:
-        refreshSupportVariable_id6gZ9NSlMmjy(node);
+        createSupportVariable_id6gZ9NSlMmjy(node);
         return null;
       case 6:
         return (T) ((SNode) getTarget_idxzFcpSkc7q(node));

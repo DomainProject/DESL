@@ -873,6 +873,10 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.indent();
     tgs.append("tw_run();");
     tgs.newLine();
+    tgs.indent();
+    tgs.append("tw_end();");
+    tgs.newLine();
+    tgs.newLine();
 
     for (SNode c : Sequence.fromIterable(SNodeOperations.ofConcept(SLinkOperations.getChildren(ctx.getPrimaryInput(), LINKS.classes$SNAM), CONCEPTS.ClassDefinition$NR)).where((it) -> (SLinkOperations.getTarget(it, LINKS.startup$MRUv) != null))) {
       for (SNode stmt : ListSequence.fromList(SLinkOperations.getChildren(SLinkOperations.getTarget(SLinkOperations.getTarget(c, LINKS.startup$MRUv), LINKS.afterSimBlock$5N5p), LINKS.revStatements$IdM8))) {
@@ -881,11 +885,6 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
         tgs.newLine();
       }
     }
-    tgs.newLine();
-
-    tgs.indent();
-    tgs.append("tw_end();");
-    tgs.newLine();
     tgs.newLine();
 
     // wipe reversible malloc arenas

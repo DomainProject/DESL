@@ -1336,45 +1336,47 @@
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/1884801651985331987">
     <file name="PrintfStatement_TextGen.java">
-      <node id="1884801651985331987" at="19,54,20,55" concept="8" />
-      <node id="1884801651985331987" at="20,55,21,29" concept="3" />
-      <node id="1884801651985397014" at="21,29,22,26" concept="3" />
-      <node id="1884801651985592010" at="22,26,23,88" concept="3" />
-      <node id="1884801651985725358" at="23,88,24,21" concept="3" />
-      <node id="1884801651985855670" at="25,5,26,108" concept="8" />
-      <node id="1884801651985855670" at="26,108,27,70" concept="8" />
-      <node id="1884801651985855670" at="28,37,29,29" concept="3" />
-      <node id="1884801651985855670" at="30,31,31,27" concept="3" />
-      <node id="1884801651986096487" at="34,5,35,21" concept="3" />
-      <node id="1884801651986161579" at="35,21,36,18" concept="3" />
-      <node id="1884801651985331987" at="37,30,38,181" concept="3" />
-      <node id="1884801651985331987" at="43,0,44,0" concept="13" trace="format$mJvD" />
-      <node id="1884801651985331987" at="44,0,45,0" concept="13" trace="arguments$1fxA" />
-      <node id="1884801651985331987" at="48,0,49,0" concept="13" trace="TraceableConcept$L" />
-      <node id="1884801651985855670" at="29,29,32,9" concept="6" />
-      <node id="1884801651985331987" at="36,18,39,5" concept="6" />
-      <node id="1884801651985855670" at="27,70,33,7" concept="5" />
-      <node id="1884801651985855670" at="24,21,34,5" concept="0" />
-      <node id="1884801651985331987" at="18,0,41,0" concept="7" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
-      <scope id="1884801651985855670" at="30,31,31,27" />
-      <scope id="1884801651985331987" at="37,30,38,181" />
-      <scope id="1884801651985855670" at="28,37,32,9" />
-      <scope id="1884801651985855670" at="27,70,33,7">
+      <node id="1884801651985331987" at="20,54,21,55" concept="8" />
+      <node id="1884801651985331987" at="21,55,22,29" concept="3" />
+      <node id="1884801651985397014" at="22,29,23,26" concept="3" />
+      <node id="1884801651985592010" at="23,26,24,88" concept="3" />
+      <node id="1884801651985725358" at="25,119,26,23" concept="3" />
+      <node id="1884801651985855670" at="27,7,28,110" concept="8" />
+      <node id="1884801651985855670" at="28,110,29,72" concept="8" />
+      <node id="1884801651985855670" at="30,39,31,31" concept="3" />
+      <node id="1884801651985855670" at="32,33,33,29" concept="3" />
+      <node id="1884801651986096487" at="37,5,38,21" concept="3" />
+      <node id="1884801651986161579" at="38,21,39,18" concept="3" />
+      <node id="1884801651985331987" at="40,30,41,181" concept="3" />
+      <node id="1884801651985331987" at="46,0,47,0" concept="13" trace="format$mJvD" />
+      <node id="1884801651985331987" at="47,0,48,0" concept="13" trace="arguments$1fxA" />
+      <node id="1884801651985331987" at="51,0,52,0" concept="13" trace="TraceableConcept$L" />
+      <node id="1884801651985855670" at="31,31,34,11" concept="6" />
+      <node id="1884801651985331987" at="39,18,42,5" concept="6" />
+      <node id="1884801651985855670" at="29,72,35,9" concept="5" />
+      <node id="1884801651985855670" at="26,23,36,7" concept="0" />
+      <node id="5367171519260701017" at="24,88,37,5" concept="6" />
+      <node id="1884801651985331987" at="19,0,44,0" concept="7" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <scope id="1884801651985855670" at="32,33,33,29" />
+      <scope id="1884801651985331987" at="40,30,41,181" />
+      <scope id="1884801651985855670" at="30,39,34,11" />
+      <scope id="1884801651985855670" at="29,72,35,9">
         <var name="item" id="1884801651985855670" />
       </scope>
-      <scope id="1884801651985855670" at="25,5,33,7">
+      <scope id="1884801651985855670" at="27,7,35,9">
         <var name="collection" id="1884801651985855670" />
         <var name="lastItem" id="1884801651985855670" />
       </scope>
-      <scope id="1884801651985331987" at="19,54,39,5">
+      <scope id="5367171519260701019" at="25,119,36,7" />
+      <scope id="1884801651985331987" at="20,54,42,5">
         <var name="tgs" id="1884801651985331987" />
       </scope>
-      <scope id="1884801651985331987" at="18,0,41,0">
+      <scope id="1884801651985331987" at="19,0,44,0">
         <var name="ctx" id="1884801651985331987" />
       </scope>
-      <unit id="1884801651985331987" at="47,0,50,0" name="ReversibleStatements.textGen.PrintfStatement_TextGen$CONCEPTS" />
-      <unit id="1884801651985331987" at="42,0,46,0" name="ReversibleStatements.textGen.PrintfStatement_TextGen$LINKS" />
-      <unit id="1884801651985331987" at="17,0,51,0" name="ReversibleStatements.textGen.PrintfStatement_TextGen" />
+      <unit id="1884801651985331987" at="50,0,53,0" name="ReversibleStatements.textGen.PrintfStatement_TextGen$CONCEPTS" />
+      <unit id="1884801651985331987" at="45,0,49,0" name="ReversibleStatements.textGen.PrintfStatement_TextGen$LINKS" />
+      <unit id="1884801651985331987" at="18,0,54,0" name="ReversibleStatements.textGen.PrintfStatement_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="1884801651985331987" at="84,49,85,45" concept="10" />
@@ -2633,7 +2635,7 @@
       <node id="2165297440546048738" at="76,0,77,68" concept="11" />
       <node id="2165297440546048748" at="77,68,78,22" concept="8" />
       <node id="2165297440546048754" at="79,231,80,21" concept="3" />
-      <node id="2165297440546048788" at="83,226,84,63" concept="3" />
+      <node id="2165297440546048788" at="83,226,84,67" concept="3" />
       <node id="2165297440546048794" at="87,13,88,0" concept="12" />
       <node id="2165297440546048798" at="89,25,90,141" concept="3" />
       <node id="2165297440546048804" at="90,141,91,39" concept="3" />
@@ -2714,7 +2716,7 @@
       <scope id="2165297440545048393" at="63,29,64,19" />
       <scope id="2165297440546048730" at="73,107,74,23" />
       <scope id="2165297440546048753" at="79,231,80,21" />
-      <scope id="2165297440546048787" at="83,226,84,63" />
+      <scope id="2165297440546048787" at="83,226,84,67" />
       <scope id="2165297440546048841" at="106,90,107,23" />
       <scope id="5413024092817370831" at="137,30,138,181" />
       <scope id="2165297440555759502" at="30,94,32,96" />
@@ -3516,7 +3518,7 @@
       <node id="7411723015034491522" at="66,15,67,0" concept="12" />
       <node id="7411723015034491551" at="67,0,68,24" concept="8" />
       <node id="7411723015035370396" at="69,227,70,23" concept="3" />
-      <node id="7411723015036329409" at="73,227,74,65" concept="3" />
+      <node id="7411723015036329409" at="73,227,74,69" concept="3" />
       <node id="7411723015037001279" at="78,27,79,138" concept="3" />
       <node id="7411723015037284261" at="79,138,80,41" concept="3" />
       <node id="7411723015037549013" at="80,41,81,46" concept="3" />
@@ -3572,7 +3574,7 @@
       <scope id="7411723015033110911" at="56,26,57,18" />
       <scope id="7411723015034222410" at="64,104,65,25" />
       <scope id="7411723015034621603" at="69,227,70,23" />
-      <scope id="7411723015035900794" at="73,227,74,65" />
+      <scope id="7411723015035900794" at="73,227,74,69" />
       <scope id="7411723015040589223" at="98,90,99,29" />
       <scope id="8441331188640910138" at="102,30,103,181" />
       <scope id="8925232076505666506" at="27,110,29,13" />

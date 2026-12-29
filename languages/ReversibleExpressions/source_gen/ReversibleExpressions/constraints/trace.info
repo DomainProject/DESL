@@ -15,7 +15,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
   <root>
     <file name="ConstraintsAspectDescriptor.java">
-      <unit at="15,0,76,0" name="ReversibleExpressions.constraints.ConstraintsAspectDescriptor" />
+      <unit at="15,0,78,0" name="ReversibleExpressions.constraints.ConstraintsAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:e81df3c1-b167-4843-95a2-4c0dd8e517e2(ReversibleExpressions.constraints)/1054289341113450471">
@@ -517,6 +517,50 @@
       <unit id="4875555076557533793" at="42,0,47,0" name="ReversibleExpressions.constraints.VoidType_Constraints$CONCEPTS" />
       <unit id="4875555076557533793" at="23,32,34,5" name="ReversibleExpressions.constraints.VoidType_Constraints$1" />
       <unit id="4875555076557533793" at="20,0,48,0" name="ReversibleExpressions.constraints.VoidType_Constraints" />
+    </file>
+  </root>
+  <root nodeRef="r:e81df3c1-b167-4843-95a2-4c0dd8e517e2(ReversibleExpressions.constraints)/5367171519231466580">
+    <file name="StringLiteral_Constraints.java">
+      <node id="5367171519231466580" at="19,87,20,50" concept="12" />
+      <node id="4893482163759218601" at="20,50,21,31" concept="2" />
+      <node id="4893482163759218601" at="25,54,26,61" concept="12" />
+      <node id="4893482163759218601" at="29,109,30,99" concept="6" />
+      <node id="4893482163759218601" at="31,53,32,162" concept="2" />
+      <node id="4893482163759218601" at="33,7,34,20" concept="7" />
+      <node id="4660171311585296812" at="36,85,37,82" concept="7" />
+      <node id="5367171519231466580" at="42,0,43,0" concept="10" trace="StringLiteral$4S" />
+      <node id="5367171519231466580" at="46,0,47,0" concept="10" trace="value$MiPo" />
+      <node id="4893482163759218601" at="25,0,28,0" concept="1" trace="Value_PD#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptor;)V" />
+      <node id="4893482163759218601" at="30,99,33,7" concept="4" />
+      <node id="4893482163759218601" at="36,0,39,0" concept="11" trace="staticValidateProperty#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)Z" />
+      <node id="5367171519231466580" at="19,0,23,0" concept="1" trace="StringLiteral_Constraints#(Ljetbrains/mps/smodel/runtime/ConstraintsDescriptorInitContext;)V" />
+      <node id="4893482163759218601" at="28,0,36,0" concept="5" trace="validateValue#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;Ljetbrains/mps/smodel/runtime/CheckingNodeContext;)Z" />
+      <scope id="4893482163759218601" at="25,54,26,61" />
+      <scope id="4893482163759218601" at="31,53,32,162" />
+      <scope id="4893482163759218608" at="36,85,37,82" />
+      <scope id="5367171519231466580" at="19,87,21,31" />
+      <scope id="4893482163759218601" at="25,0,28,0">
+        <var name="container" id="4893482163759218601" />
+      </scope>
+      <scope id="4893482163759218601" at="36,0,39,0">
+        <var name="node" id="4893482163759218601" />
+        <var name="propertyValue" id="4893482163759218601" />
+      </scope>
+      <scope id="5367171519231466580" at="19,0,23,0">
+        <var name="initContext" id="5367171519231466580" />
+      </scope>
+      <scope id="4893482163759218601" at="29,109,34,20">
+        <var name="result" id="4893482163759218601" />
+      </scope>
+      <scope id="4893482163759218601" at="28,0,36,0">
+        <var name="checkingNodeContext" id="4893482163759218601" />
+        <var name="node" id="4893482163759218601" />
+        <var name="propertyValue" id="4893482163759218601" />
+      </scope>
+      <unit id="5367171519231466580" at="41,0,44,0" name="ReversibleExpressions.constraints.StringLiteral_Constraints$CONCEPTS" />
+      <unit id="5367171519231466580" at="45,0,48,0" name="ReversibleExpressions.constraints.StringLiteral_Constraints$PROPS" />
+      <unit id="4893482163759218601" at="24,0,40,0" name="ReversibleExpressions.constraints.StringLiteral_Constraints$Value_PD" />
+      <unit id="5367171519231466580" at="18,0,49,0" name="ReversibleExpressions.constraints.StringLiteral_Constraints" />
     </file>
   </root>
   <root nodeRef="r:e81df3c1-b167-4843-95a2-4c0dd8e517e2(ReversibleExpressions.constraints)/5413024092854095474">

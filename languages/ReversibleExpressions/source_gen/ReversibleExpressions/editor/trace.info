@@ -17,7 +17,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/5351203823916750322:jetbrains.mps.baseLanguage.structure.TryUniversalStatement" />
   <root>
     <file name="EditorAspectDescriptorImpl.java">
-      <unit at="19,0,390,0" name="ReversibleExpressions.editor.EditorAspectDescriptorImpl" />
+      <unit at="19,0,396,0" name="ReversibleExpressions.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="EnumLiteralRef_SubstituteMenu.java">
       <unit at="61,0,64,0" name="ReversibleExpressions.editor.EnumLiteralRef_SubstituteMenu$CONCEPTS" />
@@ -48,7 +48,6 @@
       <unit at="25,0,69,0" name="ReversibleExpressions.editor.GlobalVarRef_SubstituteMenu" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="3539,0,3542,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor$PROPS" />
       <unit at="1392,39,1396,29" name="ReversibleExpressions.editor.GrammarActionsDescriptor$17$1$1" />
       <unit at="1459,39,1463,29" name="ReversibleExpressions.editor.GrammarActionsDescriptor$17$3$1" />
       <unit at="1545,39,1549,29" name="ReversibleExpressions.editor.GrammarActionsDescriptor$18$1$1" />
@@ -58,7 +57,8 @@
       <unit at="2338,39,2342,29" name="ReversibleExpressions.editor.GrammarActionsDescriptor$27$1$1" />
       <unit at="2583,59,2587,27" name="ReversibleExpressions.editor.GrammarActionsDescriptor$30$1" />
       <unit at="2651,97,2655,7" name="ReversibleExpressions.editor.GrammarActionsDescriptor$31" />
-      <unit at="3562,0,3569,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor$LINKS" />
+      <unit at="3569,0,3573,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor$PROPS" />
+      <unit at="3594,0,3601,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor$LINKS" />
       <unit at="1390,66,1398,25" name="ReversibleExpressions.editor.GrammarActionsDescriptor$17$1" />
       <unit at="1457,66,1465,25" name="ReversibleExpressions.editor.GrammarActionsDescriptor$17$3" />
       <unit at="1543,66,1551,25" name="ReversibleExpressions.editor.GrammarActionsDescriptor$18$1" />
@@ -68,7 +68,7 @@
       <unit at="2336,66,2344,25" name="ReversibleExpressions.editor.GrammarActionsDescriptor$27$1" />
       <unit at="1354,78,1365,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$16" />
       <unit at="2300,78,2311,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$26" />
-      <unit at="3543,0,3561,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="3574,0,3593,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor$CONCEPTS" />
       <unit at="2673,55,2699,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$32" />
       <unit at="2721,55,2747,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$33" />
       <unit at="2769,55,2795,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$34" />
@@ -105,7 +105,7 @@
       <unit at="1373,78,1518,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$17" />
       <unit at="1526,78,1671,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$18" />
       <unit at="1679,78,1824,11" name="ReversibleExpressions.editor.GrammarActionsDescriptor$19" />
-      <unit at="67,0,3570,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor" />
+      <unit at="67,0,3602,0" name="ReversibleExpressions.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_AndExpression.java">
       <unit at="44,0,47,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_AndExpression$CONCEPTS" />
@@ -641,6 +641,11 @@
       <unit at="44,0,47,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_StaticValueExpression$CONCEPTS" />
       <unit at="33,0,43,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_StaticValueExpression$GrammarCellsSubstituteMenuPart_68l37j_a" />
       <unit at="21,0,48,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_StaticValueExpression" />
+    </file>
+    <file name="GrammarCellsSubstituteMenu_StringLiteral.java">
+      <unit at="44,0,47,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_StringLiteral$CONCEPTS" />
+      <unit at="33,0,43,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_StringLiteral$GrammarCellsSubstituteMenuPart_q3mtwh_a" />
+      <unit at="21,0,48,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_StringLiteral" />
     </file>
     <file name="GrammarCellsSubstituteMenu_TernaryExpression.java">
       <unit at="44,0,47,0" name="ReversibleExpressions.editor.GrammarCellsSubstituteMenu_TernaryExpression$CONCEPTS" />
@@ -7156,6 +7161,306 @@
       <unit id="453831797798030659" at="44,0,74,0" name="ReversibleExpressions.editor.NullExpression_SubstituteMenu$SMP_Action_mao0ks_a$Item" />
       <unit id="453831797798030659" at="35,0,75,0" name="ReversibleExpressions.editor.NullExpression_SubstituteMenu$SMP_Action_mao0ks_a" />
       <unit id="453831797798030657" at="23,0,84,0" name="ReversibleExpressions.editor.NullExpression_SubstituteMenu" />
+    </file>
+  </root>
+  <root nodeRef="r:e9706a5f-6192-4ab2-9fe9-9e1d284b7670(ReversibleExpressions.editor)/5367171519228795848">
+    <file name="GrammarActionsDescriptor.java">
+      <node id="1381973545444411013" at="3535,5,3536,136" concept="7" />
+      <node id="1381973545444411062" at="3539,0,3540,0" concept="3" trace="symbols" />
+      <node id="6113173064526131608" at="3540,11,3541,80" concept="2" />
+      <node id="1381973545444411135" at="3541,80,3542,119" concept="2" />
+      <node id="6113173064526131612" at="3542,119,3543,80" concept="2" />
+      <node id="1381973545444411062" at="3543,80,3544,88" concept="2" />
+      <node id="1381973545444411062" at="3547,45,3548,27" concept="8" />
+      <node id="1381973545444411062" at="3551,54,3552,30" concept="8" />
+      <node id="1381973545444411062" at="3555,58,3556,45" concept="8" />
+      <node id="1381973545444411062" at="3559,36,3560,40" concept="8" />
+      <node id="1381973545444411062" at="3546,0,3550,0" concept="6" trace="getSymbols#()Ljava/util/List;" />
+      <node id="1381973545444411062" at="3550,0,3554,0" concept="6" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1381973545444411062" at="3554,0,3558,0" concept="6" trace="getDefinedForConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1381973545444411062" at="3558,0,3562,0" concept="6" trace="toString#()Ljava/lang/String;" />
+      <node id="1381973545444411062" at="3537,61,3562,11" concept="2" />
+      <node id="1381973545444411013" at="3536,136,3563,7" concept="4" />
+      <node id="1381973545444411013" at="3534,5,3564,5" concept="0" />
+      <scope id="1381973545444411062" at="3547,45,3548,27" />
+      <scope id="1381973545444411062" at="3551,54,3552,30" />
+      <scope id="1381973545444411062" at="3555,58,3556,45" />
+      <scope id="1381973545444411062" at="3559,36,3560,40" />
+      <scope id="1381973545444411062" at="3540,11,3544,88" />
+      <scope id="1381973545444411062" at="3546,0,3550,0" />
+      <scope id="1381973545444411062" at="3550,0,3554,0" />
+      <scope id="1381973545444411062" at="3554,0,3558,0" />
+      <scope id="1381973545444411062" at="3558,0,3562,0" />
+      <scope id="1381973545444411013" at="3537,61,3562,11" />
+      <scope id="1381973545444411013" at="3536,136,3563,7">
+        <var name="subconcept" id="1381973545444411013" />
+      </scope>
+      <scope id="1381973545444411013" at="3535,5,3563,7">
+        <var name="subconcepts" id="1381973545444411013" />
+      </scope>
+      <unit id="1381973545444411062" at="3538,52,3562,9" name="ReversibleExpressions.editor.GrammarActionsDescriptor$55" />
+    </file>
+    <file name="StringLiteral_Editor.java">
+      <node id="5367171519228795848" at="11,79,12,79" concept="8" />
+      <node id="5367171519228795848" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <scope id="5367171519228795848" at="11,79,12,79" />
+      <scope id="5367171519228795848" at="11,0,14,0">
+        <var name="editorContext" id="5367171519228795848" />
+        <var name="node" id="5367171519228795848" />
+      </scope>
+      <unit id="5367171519228795848" at="10,0,15,0" name="ReversibleExpressions.editor.StringLiteral_Editor" />
+    </file>
+    <file name="StringLiteral_EditorBuilder_a.java">
+      <node id="5367171519228795848" at="30,93,31,19" concept="13" />
+      <node id="5367171519228795848" at="31,19,32,18" concept="2" />
+      <node id="5367171519228795848" at="37,26,38,18" concept="8" />
+      <node id="5367171519228795848" at="41,39,42,32" concept="8" />
+      <node id="5367171519228795848" at="45,43,46,122" concept="7" />
+      <node id="5367171519228795848" at="46,122,47,46" concept="2" />
+      <node id="5367171519228795848" at="47,46,48,28" concept="2" />
+      <node id="5367171519228795848" at="48,28,49,31" concept="2" />
+      <node id="6113173064526131608" at="49,31,50,49" concept="2" />
+      <node id="1381973545444411135" at="50,49,51,55" concept="2" />
+      <node id="2981793776148290696" at="51,55,52,57" concept="2" />
+      <node id="6113173064526131612" at="52,57,53,49" concept="2" />
+      <node id="5367171519228795848" at="53,49,54,22" concept="8" />
+      <node id="6113173064526131608" at="56,41,57,95" concept="7" />
+      <node id="6113173064526131608" at="57,95,58,45" concept="2" />
+      <node id="6113173064526131608" at="58,45,59,34" concept="7" />
+      <node id="6113173064526131608" at="59,34,60,56" concept="2" />
+      <node id="6113173064526131609" at="60,56,61,55" concept="2" />
+      <node id="6113173064526131608" at="61,55,62,40" concept="2" />
+      <node id="6113173064526131608" at="62,40,63,34" concept="2" />
+      <node id="6113173064526131608" at="63,34,64,22" concept="8" />
+      <node id="1381973545444411135" at="66,47,67,140" concept="9" />
+      <node id="1381973545444411135" at="67,140,68,41" concept="9" />
+      <node id="1381973545444411135" at="68,41,69,39" concept="2" />
+      <node id="1381973545444411135" at="70,9,71,52" concept="9" />
+      <node id="1381973545444411135" at="71,52,72,44" concept="7" />
+      <node id="1381973545444411135" at="72,44,73,76" concept="2" />
+      <node id="1381973545444411135" at="73,76,74,0" concept="10" />
+      <node id="1381973545444411135" at="74,0,75,149" concept="7" />
+      <node id="1381973545444411135" at="75,149,76,35" concept="2" />
+      <node id="1381973545444411135" at="76,35,77,42" concept="2" />
+      <node id="1381973545444411135" at="77,42,78,28" concept="7" />
+      <node id="1381973545444411135" at="78,28,79,65" concept="2" />
+      <node id="1381973545444411135" at="79,65,80,45" concept="2" />
+      <node id="1381973545444411135" at="80,45,81,36" concept="7" />
+      <node id="1381973545444411135" at="81,36,82,58" concept="2" />
+      <node id="1381973545444411135" at="82,58,83,42" concept="2" />
+      <node id="1381973545444411135" at="83,42,84,75" concept="2" />
+      <node id="1381973545444411135" at="84,75,85,0" concept="10" />
+      <node id="1381973545444411135" at="85,0,86,48" concept="9" />
+      <node id="1381973545444411135" at="86,48,87,33" concept="2" />
+      <node id="1381973545444411135" at="87,33,88,0" concept="10" />
+      <node id="1381973545444411135" at="88,0,89,59" concept="7" />
+      <node id="1381973545444411135" at="90,37,91,89" concept="7" />
+      <node id="1381973545444411135" at="91,89,92,114" concept="8" />
+      <node id="1381973545444411135" at="93,12,94,24" concept="8" />
+      <node id="1381973545444411135" at="94,24,95,0" concept="10" />
+      <node id="1381973545444411135" at="96,15,97,43" concept="9" />
+      <node id="1381973545444411135" at="97,43,98,40" concept="2" />
+      <node id="2981793776148290696" at="101,49,102,97" concept="7" />
+      <node id="2981793776148290696" at="102,97,103,53" concept="2" />
+      <node id="2981793776148290696" at="103,53,104,34" concept="7" />
+      <node id="2981793776148290698" at="104,34,105,49" concept="2" />
+      <node id="2981793776148290710" at="105,49,106,54" concept="2" />
+      <node id="4569168038038633349" at="106,54,107,55" concept="2" />
+      <node id="2981793776148290696" at="107,55,108,40" concept="2" />
+      <node id="2981793776148290696" at="108,40,109,22" concept="8" />
+      <node id="6113173064526131612" at="111,41,112,95" concept="7" />
+      <node id="6113173064526131612" at="112,95,113,45" concept="2" />
+      <node id="6113173064526131612" at="113,45,114,34" concept="7" />
+      <node id="6113173064526131612" at="114,34,115,56" concept="2" />
+      <node id="6113173064526131613" at="115,56,116,54" concept="2" />
+      <node id="6113173064526131612" at="116,54,117,40" concept="2" />
+      <node id="6113173064526131612" at="117,40,118,34" concept="2" />
+      <node id="6113173064526131612" at="118,34,119,22" concept="8" />
+      <node id="5367171519228795848" at="123,0,124,0" concept="11" trace="value$MiPo" />
+      <node id="5367171519228795848" at="27,0,29,0" concept="3" trace="myNode" />
+      <node id="5367171519228795848" at="41,0,44,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="5367171519228795848" at="30,0,34,0" concept="1" trace="StringLiteral_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5367171519228795848" at="35,0,40,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="1381973545444411135" at="89,59,94,24" concept="5" />
+      <node id="6113173064526131608" at="56,0,66,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="2981793776148290696" at="101,0,111,0" concept="6" trace="createContextAssistant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="6113173064526131612" at="111,0,121,0" concept="6" trace="createConstant_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="5367171519228795848" at="45,0,56,0" concept="6" trace="createCollection_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1381973545444411135" at="69,39,99,5" concept="14" />
+      <node id="1381973545444411135" at="66,0,101,0" concept="6" trace="createSplittableCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <scope id="5367171519228795848" at="37,26,38,18" />
+      <scope id="5367171519228795848" at="41,39,42,32" />
+      <scope id="5367171519228795848" at="30,93,32,18" />
+      <scope id="1381973545444411135" at="90,37,92,114">
+        <var name="manager" id="1381973545444411135" />
+      </scope>
+      <scope id="1381973545444411135" at="96,15,98,40" />
+      <scope id="5367171519228795848" at="41,0,44,0" />
+      <scope id="5367171519228795848" at="30,0,34,0">
+        <var name="context" id="5367171519228795848" />
+        <var name="node" id="5367171519228795848" />
+      </scope>
+      <scope id="5367171519228795848" at="35,0,40,0" />
+      <scope id="6113173064526131608" at="56,41,64,22">
+        <var name="editorCell" id="6113173064526131608" />
+        <var name="style" id="6113173064526131608" />
+      </scope>
+      <scope id="2981793776148290696" at="101,49,109,22">
+        <var name="editorCell" id="2981793776148290696" />
+        <var name="style" id="2981793776148290696" />
+      </scope>
+      <scope id="6113173064526131612" at="111,41,119,22">
+        <var name="editorCell" id="6113173064526131612" />
+        <var name="style" id="6113173064526131612" />
+      </scope>
+      <scope id="5367171519228795848" at="45,43,54,22">
+        <var name="editorCell" id="5367171519228795848" />
+      </scope>
+      <scope id="6113173064526131608" at="56,0,66,0" />
+      <scope id="2981793776148290696" at="101,0,111,0" />
+      <scope id="6113173064526131612" at="111,0,121,0" />
+      <scope id="5367171519228795848" at="45,0,56,0" />
+      <scope id="1381973545444411135" at="70,9,95,0">
+        <var name="attributeConcept" id="1381973545444411135" />
+        <var name="editorCell" id="1381973545444411135" />
+        <var name="property" id="1381973545444411135" />
+        <var name="provider" id="1381973545444411135" />
+        <var name="style" id="1381973545444411135" />
+      </scope>
+      <scope id="1381973545444411135" at="66,47,99,5" />
+      <scope id="1381973545444411135" at="66,0,101,0" />
+      <unit id="5367171519228795848" at="122,0,125,0" name="ReversibleExpressions.editor.StringLiteral_EditorBuilder_a$PROPS" />
+      <unit id="5367171519228795848" at="26,0,126,0" name="ReversibleExpressions.editor.StringLiteral_EditorBuilder_a" />
+    </file>
+  </root>
+  <root nodeRef="r:e9706a5f-6192-4ab2-9fe9-9e1d284b7670(ReversibleExpressions.editor)/5367171519230077177">
+    <file name="StringLiteral_TransformationMenu.java">
+      <node id="5367171519230077177" at="28,45,29,264" concept="13" />
+      <node id="5367171519230077177" at="34,124,35,156" concept="7" />
+      <node id="2981793776150921401" at="36,135,37,45" concept="2" />
+      <node id="2981793776144725283" at="37,45,38,45" concept="2" />
+      <node id="8475291993305725711" at="38,45,39,45" concept="2" />
+      <node id="5367171519230077177" at="40,5,41,18" concept="8" />
+      <node id="2981793776150921401" at="46,84,47,48" concept="8" />
+      <node id="2981793776150921401" at="51,59,52,23" concept="13" />
+      <node id="2981793776150921401" at="54,41,55,173" concept="2" />
+      <node id="2981793776150921401" at="55,173,56,20" concept="8" />
+      <node id="2981793776150922276" at="60,50,61,28" concept="8" />
+      <node id="2981793776150983960" at="65,52,66,120" concept="7" />
+      <node id="2981793776150931843" at="66,120,67,82" concept="2" />
+      <node id="2981793776144725283" at="76,84,77,48" concept="8" />
+      <node id="2981793776144725283" at="81,59,82,23" concept="13" />
+      <node id="2981793776144725283" at="84,41,85,173" concept="2" />
+      <node id="2981793776144725283" at="85,173,86,20" concept="8" />
+      <node id="2981793776144725847" at="90,50,91,29" concept="8" />
+      <node id="2981793776145753098" at="95,52,96,61" concept="7" />
+      <node id="2981793776144726965" at="96,61,97,107" concept="2" />
+      <node id="2981793776145437951" at="101,58,102,52" concept="8" />
+      <node id="8475291993305725711" at="110,84,111,48" concept="8" />
+      <node id="8475291993305725711" at="115,59,116,23" concept="13" />
+      <node id="8475291993305725711" at="118,41,119,173" concept="2" />
+      <node id="8475291993305725711" at="119,173,120,20" concept="8" />
+      <node id="8475291993305727493" at="124,50,125,34" concept="8" />
+      <node id="3090071181467387585" at="129,52,130,179" concept="2" />
+      <node id="5367171519230077177" at="139,0,140,0" concept="11" trace="value$MiPo" />
+      <node id="5367171519230077177" at="28,0,31,0" concept="1" trace="StringLiteral_TransformationMenu#()V" />
+      <node id="2981793776150921401" at="51,0,54,0" concept="1" trace="Item#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)V" />
+      <node id="2981793776144725283" at="81,0,84,0" concept="1" trace="Item#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)V" />
+      <node id="8475291993305725711" at="115,0,118,0" concept="1" trace="Item#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)V" />
+      <node id="2981793776150921401" at="45,0,49,0" concept="6" trace="createItem#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuItem;" />
+      <node id="2981793776150921401" at="54,0,58,0" concept="6" trace="resetTraceInfo#()LReversibleExpressions/editor/StringLiteral_TransformationMenu/TMP_Action_pibsys_a0/Item;" />
+      <node id="2981793776144725283" at="75,0,79,0" concept="6" trace="createItem#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuItem;" />
+      <node id="2981793776144725283" at="84,0,88,0" concept="6" trace="resetTraceInfo#()LReversibleExpressions/editor/StringLiteral_TransformationMenu/TMP_Action_pibsys_b0/Item;" />
+      <node id="2981793776144725283" at="100,0,104,0" concept="6" trace="canExecute#(Ljava/lang/String;)Z" />
+      <node id="8475291993305725711" at="109,0,113,0" concept="6" trace="createItem#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuItem;" />
+      <node id="8475291993305725711" at="118,0,122,0" concept="6" trace="resetTraceInfo#()LReversibleExpressions/editor/StringLiteral_TransformationMenu/TMP_Action_pibsys_c0/Item;" />
+      <node id="8475291993305725711" at="128,0,132,0" concept="6" trace="execute#(Ljava/lang/String;)V" />
+      <node id="2981793776144725280" at="35,156,40,5" concept="5" />
+      <node id="2981793776150921401" at="58,0,63,0" concept="6" trace="getLabelText#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="2981793776150921401" at="64,0,69,0" concept="6" trace="execute#(Ljava/lang/String;)V" />
+      <node id="2981793776144725283" at="88,0,93,0" concept="6" trace="getLabelText#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="2981793776144725283" at="94,0,99,0" concept="6" trace="execute#(Ljava/lang/String;)V" />
+      <node id="8475291993305725711" at="122,0,127,0" concept="6" trace="getLabelText#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="5367171519230077177" at="32,0,43,0" concept="6" trace="getParts#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljava/util/List;" />
+      <scope id="5367171519230077177" at="28,45,29,264" />
+      <scope id="2981793776150921401" at="46,84,47,48" />
+      <scope id="2981793776150921401" at="51,59,52,23" />
+      <scope id="2981793776150921405" at="60,50,61,28" />
+      <scope id="2981793776144725283" at="76,84,77,48" />
+      <scope id="2981793776144725283" at="81,59,82,23" />
+      <scope id="2981793776144725285" at="90,50,91,29" />
+      <scope id="2981793776145437262" at="101,58,102,52" />
+      <scope id="8475291993305725711" at="110,84,111,48" />
+      <scope id="8475291993305725711" at="115,59,116,23" />
+      <scope id="8475291993305725715" at="124,50,125,34" />
+      <scope id="8475291993305725719" at="129,52,130,179" />
+      <scope id="2981793776150921401" at="54,41,56,20" />
+      <scope id="2981793776150921409" at="65,52,67,82">
+        <var name="text" id="2981793776150983961" />
+      </scope>
+      <scope id="2981793776144725283" at="84,41,86,20" />
+      <scope id="2981793776144725287" at="95,52,97,107">
+        <var name="text" id="2981793776145753099" />
+      </scope>
+      <scope id="8475291993305725711" at="118,41,120,20" />
+      <scope id="5367171519230077177" at="28,0,31,0" />
+      <scope id="2981793776144725280" at="36,135,39,45" />
+      <scope id="2981793776150921401" at="51,0,54,0">
+        <var name="context" id="2981793776150921401" />
+      </scope>
+      <scope id="2981793776144725283" at="81,0,84,0">
+        <var name="context" id="2981793776144725283" />
+      </scope>
+      <scope id="8475291993305725711" at="115,0,118,0">
+        <var name="context" id="8475291993305725711" />
+      </scope>
+      <scope id="2981793776150921401" at="45,0,49,0">
+        <var name="context" id="2981793776150921401" />
+      </scope>
+      <scope id="2981793776150921401" at="54,0,58,0" />
+      <scope id="2981793776144725283" at="75,0,79,0">
+        <var name="context" id="2981793776144725283" />
+      </scope>
+      <scope id="2981793776144725283" at="84,0,88,0" />
+      <scope id="2981793776144725283" at="100,0,104,0">
+        <var name="pattern" id="2981793776144725283" />
+      </scope>
+      <scope id="8475291993305725711" at="109,0,113,0">
+        <var name="context" id="8475291993305725711" />
+      </scope>
+      <scope id="8475291993305725711" at="118,0,122,0" />
+      <scope id="8475291993305725711" at="128,0,132,0">
+        <var name="pattern" id="8475291993305725711" />
+      </scope>
+      <scope id="2981793776150921401" at="58,0,63,0">
+        <var name="pattern" id="2981793776150921401" />
+      </scope>
+      <scope id="2981793776150921401" at="64,0,69,0">
+        <var name="pattern" id="2981793776150921401" />
+      </scope>
+      <scope id="2981793776144725283" at="88,0,93,0">
+        <var name="pattern" id="2981793776144725283" />
+      </scope>
+      <scope id="2981793776144725283" at="94,0,99,0">
+        <var name="pattern" id="2981793776144725283" />
+      </scope>
+      <scope id="8475291993305725711" at="122,0,127,0">
+        <var name="pattern" id="8475291993305725711" />
+      </scope>
+      <scope id="5367171519230077177" at="34,124,41,18">
+        <var name="result" id="5367171519230077177" />
+      </scope>
+      <scope id="5367171519230077177" at="32,0,43,0">
+        <var name="_context" id="5367171519230077177" />
+      </scope>
+      <unit id="5367171519230077177" at="138,0,141,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu$PROPS" />
+      <unit id="8475291993305725711" at="114,0,136,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu$TMP_Action_pibsys_c0$Item" />
+      <unit id="2981793776150921401" at="50,0,73,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu$TMP_Action_pibsys_a0$Item" />
+      <unit id="2981793776144725283" at="80,0,107,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu$TMP_Action_pibsys_b0$Item" />
+      <unit id="8475291993305725711" at="108,0,137,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu$TMP_Action_pibsys_c0" />
+      <unit id="2981793776150921401" at="44,0,74,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu$TMP_Action_pibsys_a0" />
+      <unit id="2981793776144725283" at="74,0,108,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu$TMP_Action_pibsys_b0" />
+      <unit id="5367171519230077177" at="27,0,142,0" name="ReversibleExpressions.editor.StringLiteral_TransformationMenu" />
     </file>
   </root>
   <root nodeRef="r:e9706a5f-6192-4ab2-9fe9-9e1d284b7670(ReversibleExpressions.editor)/5550109098754549893">

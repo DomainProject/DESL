@@ -116,6 +116,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_ScientificNumber;
   private ConceptPresentation props_SizeOfExpr;
   private ConceptPresentation props_StaticValueExpression;
+  private ConceptPresentation props_StringLiteral;
   private ConceptPresentation props_TernaryExpression;
   private ConceptPresentation props_TrueLiteral;
   private ConceptPresentation props_UnaryArithmeticExpression;
@@ -900,6 +901,14 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_StaticValueExpression = cpb.create();
         }
         return props_StaticValueExpression;
+      case LanguageConceptSwitch.StringLiteral:
+        if (props_StringLiteral == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("string literal");
+          cpb.rawPresentation("\"");
+          props_StringLiteral = cpb.create();
+        }
+        return props_StringLiteral;
       case LanguageConceptSwitch.TernaryExpression:
         if (props_TernaryExpression == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

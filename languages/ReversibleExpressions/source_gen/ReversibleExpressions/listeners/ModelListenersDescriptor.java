@@ -13,7 +13,6 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
-import ReversibleExpressions.behavior.BinaryExpression__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableDeclaration__BehaviorDescriptor;
 import com.mbeddr.core.expressions.behavior.IVariableReference__BehaviorDescriptor;
 import org.jetbrains.mps.openapi.language.SConcept;
@@ -52,9 +51,6 @@ public class ModelListenersDescriptor implements IModelListenersDescriptor {
     ListSequence.fromList(listeners).addElement(new ChildListener(CONCEPTS.BinaryExpression$b, LINKS.left$KPKR) {
       @Override
       public void childAdded(final SNode instance, final SNode child) {
-
-        BinaryExpression__BehaviorDescriptor.refreshSupportVariable_id6gZ9NSlloh3.invoke(instance);
-
       }
     });
     ListSequence.fromList(listeners).addElement(new ChildListener(CONCEPTS.ReversibleMacroArg$Ip, LINKS.actual$n_Ao) {

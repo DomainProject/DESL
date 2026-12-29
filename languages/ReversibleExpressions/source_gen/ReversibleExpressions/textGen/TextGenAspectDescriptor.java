@@ -81,6 +81,8 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
         return new ScientificNumber_TextGen();
       case LanguageConceptSwitch.SizeOfExpr:
         return new SizeOfExpr_TextGen();
+      case LanguageConceptSwitch.StringLiteral:
+        return new StringLiteral_TextGen();
       case LanguageConceptSwitch.TrueLiteral:
         return new TrueLiteral_TextGen();
       case LanguageConceptSwitch.UnaryMinusExpression:
