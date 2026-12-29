@@ -66,6 +66,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_LogStatement;
   private ConceptPresentation props_Memcpy;
   private ConceptPresentation props_Memmove;
+  private ConceptPresentation props_Memset;
   private ConceptPresentation props_NewStruct;
   private ConceptPresentation props_NotParsedStatement;
   private ConceptPresentation props_PragmaStatement;
@@ -488,6 +489,13 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_Memmove = cpb.create();
         }
         return props_Memmove;
+      case LanguageConceptSwitch.Memset:
+        if (props_Memset == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.rawPresentation("memset");
+          props_Memset = cpb.create();
+        }
+        return props_Memset;
       case LanguageConceptSwitch.NewStruct:
         if (props_NewStruct == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

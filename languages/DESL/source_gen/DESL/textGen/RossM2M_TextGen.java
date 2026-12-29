@@ -345,6 +345,15 @@ public class RossM2M_TextGen extends TextGenDescriptorBase {
     tgs.newLine();
     tgs.newLine();
 
+    tgs.append("static inline double rng_range(struct message *c, tw_rng_stream *g, double lo, double hi) {");
+    tgs.newLine();
+    ctx.getBuffer().area().increaseIndent();
+    tgs.indent();
+    tgs.append("return lo + (hi - lo) * rng_unif(c, g);");
+    ctx.getBuffer().area().decreaseIndent();
+    tgs.append("}");
+    tgs.newLine();
+    tgs.newLine();
 
     /*
       REVERSIBLE MALLOC 

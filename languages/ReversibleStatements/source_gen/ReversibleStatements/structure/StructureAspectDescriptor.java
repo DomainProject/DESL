@@ -73,6 +73,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptLogStatement = createDescriptorForLogStatement();
   /*package*/ final ConceptDescriptor myConceptMemcpy = createDescriptorForMemcpy();
   /*package*/ final ConceptDescriptor myConceptMemmove = createDescriptorForMemmove();
+  /*package*/ final ConceptDescriptor myConceptMemset = createDescriptorForMemset();
   /*package*/ final ConceptDescriptor myConceptNewStruct = createDescriptorForNewStruct();
   /*package*/ final ConceptDescriptor myConceptNotParsedStatement = createDescriptorForNotParsedStatement();
   /*package*/ final ConceptDescriptor myConceptPragmaStatement = createDescriptorForPragmaStatement();
@@ -119,7 +120,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptAbortStatement, myConceptAbstractItem, myConceptAllocateStruct, myConceptAnyNodeItem, myConceptArbitraryFunctionCall, myConceptArbitraryTextAttributePrefix, myConceptArbitraryTextExpression, myConceptArbitraryTextItem, myConceptArbitraryTextType, myConceptArgumentRef, myConceptBreakStatement, myConceptCheckpointLocalVarRef, myConceptCommentStatement, myConceptCommentedElseIfPart, myConceptCommentedElsePart, myConceptCommentedStatement, myConceptCommentedSwitchMember, myConceptContinueStatement, myConceptDesignatedInitializer, myConceptDoWhileStatement, myConceptElseIfPart, myConceptElsePart, myConceptEmptyStatement, myConceptExpressionStatement, myConceptForStatement, myConceptForVarDecl, myConceptForVarRef, myConceptIAllocationVariable, myConceptIAllowsIncompleteTypes, myConceptIBreakContainer, myConceptICFGNode, myConceptICFGRelevantNode, myConceptICanBeStoredInRegister, myConceptIDefineStateSaving, myConceptIForLike, myConceptIHasPrefixes, myConceptIIndependentInitExpression, myConceptIInitAwareType, myConceptIInterruptExecution, myConceptILocalVarScopeProvider, myConceptILoopStatement, myConceptIReversible, myConceptIReversibleLoop, myConceptIReversibleStatement, myConceptIStatmentListContainer, myConceptIStructuredInitExpression, myConceptITerminateExecution, myConceptITypeContainingType, myConceptIValueLike, myConceptIfStatement, myConceptInitExpression, myConceptIterator, myConceptLocalVarRef, myConceptLocalVariableDeclaration, myConceptLogStatement, myConceptMemcpy, myConceptMemmove, myConceptNewStruct, myConceptNotParsedStatement, myConceptPragmaStatement, myConceptPrefix, myConceptPrintfFormatString, myConceptPrintfStatement, myConceptReallocate, myConceptReleaseStruct, myConceptReturnStatement, myConceptReversibleStatement, myConceptReversibleStatementList, myConceptSimpleAttributePrefix, myConceptStateSavingStatement, myConceptSwitchCase, myConceptSwitchDefault, myConceptSwitchMember, myConceptSwitchStatement, myConceptWaitBusy, myConceptWhileStatement);
+    return Arrays.asList(myConceptAbortStatement, myConceptAbstractItem, myConceptAllocateStruct, myConceptAnyNodeItem, myConceptArbitraryFunctionCall, myConceptArbitraryTextAttributePrefix, myConceptArbitraryTextExpression, myConceptArbitraryTextItem, myConceptArbitraryTextType, myConceptArgumentRef, myConceptBreakStatement, myConceptCheckpointLocalVarRef, myConceptCommentStatement, myConceptCommentedElseIfPart, myConceptCommentedElsePart, myConceptCommentedStatement, myConceptCommentedSwitchMember, myConceptContinueStatement, myConceptDesignatedInitializer, myConceptDoWhileStatement, myConceptElseIfPart, myConceptElsePart, myConceptEmptyStatement, myConceptExpressionStatement, myConceptForStatement, myConceptForVarDecl, myConceptForVarRef, myConceptIAllocationVariable, myConceptIAllowsIncompleteTypes, myConceptIBreakContainer, myConceptICFGNode, myConceptICFGRelevantNode, myConceptICanBeStoredInRegister, myConceptIDefineStateSaving, myConceptIForLike, myConceptIHasPrefixes, myConceptIIndependentInitExpression, myConceptIInitAwareType, myConceptIInterruptExecution, myConceptILocalVarScopeProvider, myConceptILoopStatement, myConceptIReversible, myConceptIReversibleLoop, myConceptIReversibleStatement, myConceptIStatmentListContainer, myConceptIStructuredInitExpression, myConceptITerminateExecution, myConceptITypeContainingType, myConceptIValueLike, myConceptIfStatement, myConceptInitExpression, myConceptIterator, myConceptLocalVarRef, myConceptLocalVariableDeclaration, myConceptLogStatement, myConceptMemcpy, myConceptMemmove, myConceptMemset, myConceptNewStruct, myConceptNotParsedStatement, myConceptPragmaStatement, myConceptPrefix, myConceptPrintfFormatString, myConceptPrintfStatement, myConceptReallocate, myConceptReleaseStruct, myConceptReturnStatement, myConceptReversibleStatement, myConceptReversibleStatementList, myConceptSimpleAttributePrefix, myConceptStateSavingStatement, myConceptSwitchCase, myConceptSwitchDefault, myConceptSwitchMember, myConceptSwitchStatement, myConceptWaitBusy, myConceptWhileStatement);
   }
 
   @Override
@@ -240,6 +241,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptMemcpy;
       case LanguageConceptSwitch.Memmove:
         return myConceptMemmove;
+      case LanguageConceptSwitch.Memset:
+        return myConceptMemset;
       case LanguageConceptSwitch.NewStruct:
         return myConceptNewStruct;
       case LanguageConceptSwitch.NotParsedStatement:
@@ -852,6 +855,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.property("needed", 0xe267c28f30698a2L).type(PrimitiveTypeId.BOOLEAN).origin("1019638880963827874").done();
     b.property("kind", 0xe267c28f31b6a90L).type(MetaIdFactory.dataTypeId(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0xe267c28f30a8fdbL)).origin("1019638880965192336").done();
     b.property("role", 0xe267c28f3fb9287L).type(MetaIdFactory.dataTypeId(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0xe267c28f3f2a644L)).origin("1019638880979882631").done();
+    b.property("atomic", 0x6f1e5b230a7c7564L).type(PrimitiveTypeId.BOOLEAN).origin("8006937393569232228").done();
     b.aggregate("init", 0x3a16e3a9c7ae01f7L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(true).ordered(true).multiple(false).origin("4185783222026502647").done();
     b.alias("local var");
     return b.create();
@@ -894,6 +898,19 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.aggregate("src", 0x43a97382a705db0eL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("4875555076590394126").done();
     b.aggregate("count", 0x43a97382a705db0fL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("4875555076590394127").done();
     b.alias("memmove");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForMemset() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("ReversibleStatements", "Memset", 0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x6f1e5b230926b86bL);
+    b.class_(false, false, false);
+    // extends: ReversibleStatements.structure.ReversibleStatement
+    b.super_(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad6d03L);
+    b.origin("r:afa7ae5b-c41f-45e8-9678-2beae3621a33(ReversibleStatements.structure)/8006937393546836075");
+    b.version(3);
+    b.aggregate("ptr", 0x6f1e5b2309326120L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("8006937393547600160").done();
+    b.aggregate("val", 0x6f1e5b2309369e79L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("8006937393547878009").done();
+    b.aggregate("numBytes", 0x6f1e5b23093beb28L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("8006937393548225320").done();
+    b.alias("memset");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForNewStruct() {

@@ -387,6 +387,11 @@
       <property role="TrG5h" value="role" />
       <ref role="AX2Wp" node="SAv2zNWEp4" resolve="LVDRole" />
     </node>
+    <node concept="1TJgyi" id="6WumMcav7l$" role="1TKVEl">
+      <property role="IQ2nx" value="8006937393569232228" />
+      <property role="TrG5h" value="atomic" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
     <node concept="1TJgyj" id="3CmSUB7Fw7R" role="1TKVEi">
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="init" />
@@ -1384,6 +1389,34 @@
       <property role="IQ2ns" value="179035176448942849" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="target" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="6WumMc99FxF">
+    <property role="EcuMT" value="8006937393546836075" />
+    <property role="3GE5qa" value="memManagement" />
+    <property role="TrG5h" value="Memset" />
+    <property role="34LRSv" value="memset" />
+    <ref role="1TJDcQ" node="3CmSUB7FmO3" resolve="ReversibleStatement" />
+    <node concept="1TJgyj" id="6WumMc9cA4w" role="1TKVEi">
+      <property role="IQ2ns" value="8006937393547600160" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="ptr" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="1TJgyj" id="6WumMc9dDTT" role="1TKVEi">
+      <property role="IQ2ns" value="8006937393547878009" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="val" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="1TJgyj" id="6WumMc9eYGC" role="1TKVEi">
+      <property role="IQ2ns" value="8006937393548225320" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="numBytes" />
+      <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
     </node>
   </node>

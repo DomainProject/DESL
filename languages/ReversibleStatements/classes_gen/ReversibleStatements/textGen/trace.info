@@ -17,7 +17,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <root>
     <file name="TextGenAspectDescriptor.java">
-      <unit at="12,0,111,0" name="ReversibleStatements.textGen.TextGenAspectDescriptor" />
+      <unit at="12,0,113,0" name="ReversibleStatements.textGen.TextGenAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/1249544251965377415">
@@ -1148,8 +1148,8 @@
       <unit id="159275153972948899" at="9,0,16,0" name="ReversibleStatements.textGen.Prefix_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="159275153972948899" at="80,40,81,36" concept="10" />
-      <scope id="159275153972948899" at="80,40,81,36" />
+      <node id="159275153972948899" at="82,40,83,36" concept="10" />
+      <scope id="159275153972948899" at="82,40,83,36" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/1679452829930463083">
@@ -1330,8 +1330,8 @@
       <unit id="179035176449202746" at="19,0,44,0" name="ReversibleStatements.textGen.StateSavingStatement_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="179035176449202746" at="96,54,97,50" concept="10" />
-      <scope id="179035176449202746" at="96,54,97,50" />
+      <node id="179035176449202746" at="98,54,99,50" concept="10" />
+      <scope id="179035176449202746" at="98,54,99,50" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/1884801651985331987">
@@ -1379,8 +1379,8 @@
       <unit id="1884801651985331987" at="18,0,54,0" name="ReversibleStatements.textGen.PrintfStatement_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="1884801651985331987" at="84,49,85,45" concept="10" />
-      <scope id="1884801651985331987" at="84,49,85,45" />
+      <node id="1884801651985331987" at="86,49,87,45" concept="10" />
+      <scope id="1884801651985331987" at="86,49,87,45" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/1884801652086342735">
@@ -1401,8 +1401,8 @@
       <unit id="1884801652086342735" at="12,0,25,0" name="ReversibleStatements.textGen.PrintfFormatString_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="1884801652086342735" at="82,52,83,48" concept="10" />
-      <scope id="1884801652086342735" at="82,52,83,48" />
+      <node id="1884801652086342735" at="84,52,85,48" concept="10" />
+      <scope id="1884801652086342735" at="84,52,85,48" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/2093108837558498915">
@@ -1446,8 +1446,8 @@
       <unit id="2093108837558498915" at="15,0,52,0" name="ReversibleStatements.textGen.ReversibleStatementList_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="2093108837558498915" at="94,57,95,53" concept="10" />
-      <scope id="2093108837558498915" at="94,57,95,53" />
+      <node id="2093108837558498915" at="96,57,97,53" concept="10" />
+      <scope id="2093108837558498915" at="96,57,97,53" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/2093108837558498955">
@@ -1467,81 +1467,86 @@
       <node id="4129593283361629737" at="44,83,45,28" concept="3" />
       <node id="7358408651053162169" at="46,5,47,0" concept="12" />
       <node id="8101855294820909076" at="48,83,49,28" concept="3" />
-      <node id="7358408651053159129" at="50,5,51,0" concept="12" />
-      <node id="7358408651049033935" at="52,138,53,79" concept="3" />
-      <node id="7358408651049033939" at="53,79,54,22" concept="3" />
-      <node id="7358408651053160159" at="55,5,56,0" concept="12" />
-      <node id="5806551411807021377" at="57,92,58,30" concept="3" />
-      <node id="2439080454657424363" at="59,5,60,0" concept="12" />
-      <node id="2479209227960578704" at="60,0,61,279" concept="3" />
-      <node id="5003094111751927279" at="61,279,62,0" concept="12" />
-      <node id="2754554544875566771" at="63,86,64,0" concept="12" />
-      <node id="2093108837558504410" at="65,86,66,26" concept="3" />
-      <node id="2093108837558504414" at="66,26,67,90" concept="3" />
-      <node id="2093108837558504512" at="68,7,69,22" concept="3" />
-      <node id="7358408651053423368" at="69,22,70,0" concept="12" />
-      <node id="6583601019636560018" at="71,142,72,21" concept="3" />
-      <node id="159275153969977867" at="72,21,73,80" concept="3" />
-      <node id="2754554544863583162" at="74,7,75,0" concept="12" />
-      <node id="2754554544865255208" at="75,0,76,20" concept="3" />
-      <node id="2754554544865253885" at="76,20,77,0" concept="12" />
-      <node id="6216654409962975988" at="78,12,79,22" concept="3" />
-      <node id="2754554544863561583" at="80,5,81,0" concept="12" />
-      <node id="2754554544863561585" at="81,0,82,0" concept="12" />
-      <node id="2093108837558498955" at="83,30,84,181" concept="3" />
-      <node id="2093108837558498955" at="89,0,90,0" concept="13" trace="isForward$pAg5" />
-      <node id="2093108837558498955" at="90,0,91,0" concept="13" trace="static$TPnO" />
-      <node id="2093108837558498955" at="91,0,92,0" concept="13" trace="extern$rgi8" />
-      <node id="2093108837558498955" at="92,0,93,0" concept="13" trace="storeInRegister$NMWY" />
-      <node id="2093108837558498955" at="93,0,94,0" concept="13" trace="name$MnvL" />
-      <node id="2093108837558498955" at="97,0,98,0" concept="13" trace="type$sXU3" />
-      <node id="2093108837558498955" at="98,0,99,0" concept="13" trace="init$41s$" />
-      <node id="2093108837558498955" at="102,0,103,0" concept="13" trace="TraceableConcept$L" />
-      <node id="2754554544873885007" at="78,10,80,5" concept="0" />
+      <node id="8006937393569790477" at="50,5,51,0" concept="12" />
+      <node id="8006937393570008333" at="52,83,53,29" concept="3" />
+      <node id="7358408651053159129" at="54,5,55,0" concept="12" />
+      <node id="7358408651049033935" at="56,138,57,79" concept="3" />
+      <node id="7358408651049033939" at="57,79,58,22" concept="3" />
+      <node id="7358408651053160159" at="59,5,60,0" concept="12" />
+      <node id="5806551411807021377" at="61,92,62,30" concept="3" />
+      <node id="2439080454657424363" at="63,5,64,0" concept="12" />
+      <node id="2479209227960578704" at="64,0,65,279" concept="3" />
+      <node id="5003094111751927279" at="65,279,66,0" concept="12" />
+      <node id="2754554544875566771" at="67,86,68,0" concept="12" />
+      <node id="2093108837558504410" at="69,86,70,26" concept="3" />
+      <node id="2093108837558504414" at="70,26,71,90" concept="3" />
+      <node id="2093108837558504512" at="72,7,73,22" concept="3" />
+      <node id="7358408651053423368" at="73,22,74,0" concept="12" />
+      <node id="6583601019636560018" at="75,142,76,21" concept="3" />
+      <node id="159275153969977867" at="76,21,77,80" concept="3" />
+      <node id="2754554544863583162" at="78,7,79,0" concept="12" />
+      <node id="2754554544865255208" at="79,0,80,20" concept="3" />
+      <node id="2754554544865253885" at="80,20,81,0" concept="12" />
+      <node id="6216654409962975988" at="82,12,83,22" concept="3" />
+      <node id="2754554544863561583" at="84,5,85,0" concept="12" />
+      <node id="2754554544863561585" at="85,0,86,0" concept="12" />
+      <node id="2093108837558498955" at="87,30,88,181" concept="3" />
+      <node id="2093108837558498955" at="93,0,94,0" concept="13" trace="isForward$pAg5" />
+      <node id="2093108837558498955" at="94,0,95,0" concept="13" trace="static$TPnO" />
+      <node id="2093108837558498955" at="95,0,96,0" concept="13" trace="extern$rgi8" />
+      <node id="2093108837558498955" at="96,0,97,0" concept="13" trace="atomic$nwTT" />
+      <node id="2093108837558498955" at="97,0,98,0" concept="13" trace="storeInRegister$NMWY" />
+      <node id="2093108837558498955" at="98,0,99,0" concept="13" trace="name$MnvL" />
+      <node id="2093108837558498955" at="102,0,103,0" concept="13" trace="type$sXU3" />
+      <node id="2093108837558498955" at="103,0,104,0" concept="13" trace="init$41s$" />
+      <node id="2093108837558498955" at="107,0,108,0" concept="13" trace="TraceableConcept$L" />
+      <node id="2754554544873885007" at="82,10,84,5" concept="0" />
       <node id="3954784620750072622" at="30,0,33,5" concept="6" />
       <node id="7358408651055199469" at="39,5,42,5" concept="6" />
       <node id="4129593283361629725" at="43,0,46,5" concept="6" />
       <node id="8101855294820909073" at="47,0,50,5" concept="6" />
-      <node id="5806551411807021343" at="56,0,59,5" concept="6" />
-      <node id="2093108837558498955" at="82,0,85,5" concept="6" />
+      <node id="8006937393569862299" at="51,0,54,5" concept="6" />
+      <node id="5806551411807021343" at="60,0,63,5" concept="6" />
+      <node id="2093108837558498955" at="86,0,89,5" concept="6" />
       <node id="159275153969975730" at="35,0,39,5" concept="5" />
-      <node id="7358408651049033928" at="51,0,55,5" concept="5" />
-      <node id="2093108837558504394" at="64,0,68,7" concept="6" />
-      <node id="159275153969977860" at="70,0,74,7" concept="5" />
-      <node id="2754554544863566014" at="62,0,80,5" concept="6" />
-      <node id="2093108837558498955" at="24,0,87,0" concept="7" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <node id="7358408651049033928" at="55,0,59,5" concept="5" />
+      <node id="2093108837558504394" at="68,0,72,7" concept="6" />
+      <node id="159275153969977860" at="74,0,78,7" concept="5" />
+      <node id="2754554544863566014" at="66,0,84,5" concept="6" />
+      <node id="2093108837558498955" at="24,0,91,0" concept="7" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
       <scope id="3954784620750072624" at="31,105,32,13" />
       <scope id="7358408651055199470" at="40,137,41,19" />
       <scope id="4129593283361629726" at="44,83,45,28" />
       <scope id="8101855294820909074" at="48,83,49,28" />
-      <scope id="5806551411807021344" at="57,92,58,30" />
-      <scope id="2754554544873885008" at="78,12,79,22" />
-      <scope id="2093108837558498955" at="83,30,84,181" />
+      <scope id="8006937393569862301" at="52,83,53,29" />
+      <scope id="5806551411807021344" at="61,92,62,30" />
+      <scope id="2754554544873885008" at="82,12,83,22" />
+      <scope id="2093108837558498955" at="87,30,88,181" />
       <scope id="159275153969975735" at="36,135,38,20" />
-      <scope id="7358408651049033933" at="52,138,54,22" />
-      <scope id="2093108837558504395" at="65,86,67,90" />
-      <scope id="159275153969977865" at="71,142,73,80" />
+      <scope id="7358408651049033933" at="56,138,58,22" />
+      <scope id="2093108837558504395" at="69,86,71,90" />
+      <scope id="159275153969977865" at="75,142,77,80" />
       <scope id="159275153969975730" at="35,0,39,5">
         <var name="p" id="159275153969975731" />
       </scope>
-      <scope id="7358408651049033928" at="51,0,55,5">
+      <scope id="7358408651049033928" at="55,0,59,5">
         <var name="p" id="7358408651049033929" />
       </scope>
-      <scope id="159275153969977860" at="70,0,74,7">
+      <scope id="159275153969977860" at="74,0,78,7">
         <var name="p" id="159275153969977861" />
       </scope>
-      <scope id="2754554544863566016" at="63,86,77,0" />
-      <scope id="2093108837558498955" at="25,54,85,5">
+      <scope id="2754554544863566016" at="67,86,81,0" />
+      <scope id="2093108837558498955" at="25,54,89,5">
         <var name="saveState" id="3954784620743387692" />
         <var name="tgs" id="2093108837558498955" />
       </scope>
-      <scope id="2093108837558498955" at="24,0,87,0">
+      <scope id="2093108837558498955" at="24,0,91,0">
         <var name="ctx" id="2093108837558498955" />
       </scope>
-      <unit id="2093108837558498955" at="101,0,104,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen$CONCEPTS" />
-      <unit id="2093108837558498955" at="96,0,100,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen$LINKS" />
-      <unit id="2093108837558498955" at="88,0,95,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen$PROPS" />
-      <unit id="2093108837558498955" at="23,0,105,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen" />
+      <unit id="2093108837558498955" at="106,0,109,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen$CONCEPTS" />
+      <unit id="2093108837558498955" at="101,0,105,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen$LINKS" />
+      <unit id="2093108837558498955" at="92,0,100,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen$PROPS" />
+      <unit id="2093108837558498955" at="23,0,110,0" name="ReversibleStatements.textGen.LocalVariableDeclaration_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="2093108837558498955" at="68,58,69,54" concept="10" />
@@ -1581,8 +1586,8 @@
       <node id="2333498690116535579" at="26,54,27,55" concept="8" />
       <node id="2333498690116535579" at="27,55,28,29" concept="3" />
       <node id="443328486453171438" at="28,29,29,0" concept="12" />
-      <node id="4577730640014469357" at="29,0,30,236" concept="8" />
-      <node id="754177671513162091" at="30,236,31,135" concept="8" />
+      <node id="4577730640014469357" at="29,0,30,126" concept="8" />
+      <node id="754177671513162091" at="30,126,31,135" concept="8" />
       <node id="4577730640014399074" at="31,135,32,0" concept="12" />
       <node id="2333498690116539728" at="32,0,33,194" concept="8" />
       <node id="2333498690116539734" at="33,194,34,29" concept="8" />
@@ -1658,25 +1663,24 @@
       <node id="2333498690116539925" at="132,19,133,22" concept="3" />
       <node id="2333498690116539926" at="133,22,134,20" concept="3" />
       <node id="2333498690116535579" at="136,30,137,181" concept="3" />
-      <node id="2333498690116535579" at="142,0,143,0" concept="13" trace="ISkipReversing$kf" />
-      <node id="2333498690116535579" at="143,0,144,0" concept="13" trace="RossM2M$aQ" />
-      <node id="2333498690116535579" at="144,0,145,0" concept="13" trace="IFixedHandler$l1" />
-      <node id="2333498690116535579" at="145,0,146,0" concept="13" trace="GenericDotExpression$ia" />
-      <node id="2333498690116535579" at="146,0,147,0" concept="13" trace="GenericMemberRef$Ue" />
-      <node id="2333498690116535579" at="147,0,148,0" concept="13" trace="PointerType$HX" />
-      <node id="2333498690116535579" at="148,0,149,0" concept="13" trace="StructType$B3" />
-      <node id="2333498690116535579" at="149,0,150,0" concept="13" trace="IVariableReference$Kb" />
-      <node id="2333498690116535579" at="150,0,151,0" concept="13" trace="LocalVariableDeclaration$7E" />
-      <node id="2333498690116535579" at="151,0,152,0" concept="13" trace="TraceableConcept$L" />
-      <node id="2333498690116535579" at="155,0,156,0" concept="13" trace="allocationVariable$GPxN" />
-      <node id="2333498690116535579" at="156,0,157,0" concept="13" trace="target$xbCZ" />
-      <node id="2333498690116535579" at="157,0,158,0" concept="13" trace="member$gCRV" />
-      <node id="2333498690116535579" at="158,0,159,0" concept="13" trace="type$sXU3" />
-      <node id="2333498690116535579" at="159,0,160,0" concept="13" trace="baseType$zMGV" />
-      <node id="2333498690116535579" at="160,0,161,0" concept="13" trace="sizeOf$EpFQ" />
-      <node id="2333498690116535579" at="161,0,162,0" concept="13" trace="supportVariable$WrxR" />
-      <node id="2333498690116535579" at="165,0,166,0" concept="13" trace="name$MnvL" />
-      <node id="2333498690116535579" at="166,0,167,0" concept="13" trace="isForward$pAg5" />
+      <node id="2333498690116535579" at="142,0,143,0" concept="13" trace="RossM2M$aQ" />
+      <node id="2333498690116535579" at="143,0,144,0" concept="13" trace="IFixedHandler$l1" />
+      <node id="2333498690116535579" at="144,0,145,0" concept="13" trace="GenericDotExpression$ia" />
+      <node id="2333498690116535579" at="145,0,146,0" concept="13" trace="GenericMemberRef$Ue" />
+      <node id="2333498690116535579" at="146,0,147,0" concept="13" trace="PointerType$HX" />
+      <node id="2333498690116535579" at="147,0,148,0" concept="13" trace="StructType$B3" />
+      <node id="2333498690116535579" at="148,0,149,0" concept="13" trace="IVariableReference$Kb" />
+      <node id="2333498690116535579" at="149,0,150,0" concept="13" trace="LocalVariableDeclaration$7E" />
+      <node id="2333498690116535579" at="150,0,151,0" concept="13" trace="TraceableConcept$L" />
+      <node id="2333498690116535579" at="154,0,155,0" concept="13" trace="allocationVariable$GPxN" />
+      <node id="2333498690116535579" at="155,0,156,0" concept="13" trace="target$xbCZ" />
+      <node id="2333498690116535579" at="156,0,157,0" concept="13" trace="member$gCRV" />
+      <node id="2333498690116535579" at="157,0,158,0" concept="13" trace="type$sXU3" />
+      <node id="2333498690116535579" at="158,0,159,0" concept="13" trace="baseType$zMGV" />
+      <node id="2333498690116535579" at="159,0,160,0" concept="13" trace="sizeOf$EpFQ" />
+      <node id="2333498690116535579" at="160,0,161,0" concept="13" trace="supportVariable$WrxR" />
+      <node id="2333498690116535579" at="164,0,165,0" concept="13" trace="name$MnvL" />
+      <node id="2333498690116535579" at="165,0,166,0" concept="13" trace="isForward$pAg5" />
       <node id="1884801651902180072" at="86,14,89,9" concept="6" />
       <node id="2333498690116535579" at="135,5,138,5" concept="6" />
       <node id="6749275141416270969" at="37,104,41,7" concept="6" />
@@ -1730,10 +1734,10 @@
       <scope id="2333498690116535579" at="25,0,140,0">
         <var name="ctx" id="2333498690116535579" />
       </scope>
-      <unit id="2333498690116535579" at="164,0,168,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen$PROPS" />
-      <unit id="2333498690116535579" at="154,0,163,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen$LINKS" />
-      <unit id="2333498690116535579" at="141,0,153,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen$CONCEPTS" />
-      <unit id="2333498690116535579" at="24,0,169,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen" />
+      <unit id="2333498690116535579" at="163,0,167,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen$PROPS" />
+      <unit id="2333498690116535579" at="153,0,162,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen$LINKS" />
+      <unit id="2333498690116535579" at="141,0,152,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen$CONCEPTS" />
+      <unit id="2333498690116535579" at="24,0,168,0" name="ReversibleStatements.textGen.AllocateStruct_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
       <node id="2333498690116535579" at="24,48,25,44" concept="10" />
@@ -1942,8 +1946,8 @@
       <unit id="3134547887598555714" at="17,0,52,0" name="ReversibleStatements.textGen.SwitchStatement_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="3134547887598555714" at="102,49,103,45" concept="10" />
-      <scope id="3134547887598555714" at="102,49,103,45" />
+      <node id="3134547887598555714" at="104,49,105,45" concept="10" />
+      <scope id="3134547887598555714" at="104,49,105,45" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/3134547887598555762">
@@ -1970,8 +1974,8 @@
       <unit id="3134547887598555762" at="12,0,31,0" name="ReversibleStatements.textGen.SwitchCase_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="3134547887598555762" at="98,44,99,40" concept="10" />
-      <scope id="3134547887598555762" at="98,44,99,40" />
+      <node id="3134547887598555762" at="100,44,101,40" concept="10" />
+      <scope id="3134547887598555762" at="100,44,101,40" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/3134547887598555820">
@@ -2005,8 +2009,8 @@
       <unit id="3134547887598555820" at="14,0,37,0" name="ReversibleStatements.textGen.SwitchDefault_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="3134547887598555820" at="100,47,101,43" concept="10" />
-      <scope id="3134547887598555820" at="100,47,101,43" />
+      <node id="3134547887598555820" at="102,47,103,43" concept="10" />
+      <scope id="3134547887598555820" at="102,47,103,43" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/3529929552243726947">
@@ -2419,8 +2423,8 @@
       <unit id="4875555076572639744" at="24,0,136,0" name="ReversibleStatements.textGen.Reallocate_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="4875555076572639744" at="86,44,87,40" concept="10" />
-      <scope id="4875555076572639744" at="86,44,87,40" />
+      <node id="4875555076572639744" at="88,44,89,40" concept="10" />
+      <scope id="4875555076572639744" at="88,44,89,40" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/4875555076591895901">
@@ -2773,8 +2777,8 @@
       <unit id="5413024092817370831" at="22,0,171,0" name="ReversibleStatements.textGen.ReturnStatement_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="5413024092817370831" at="90,49,91,45" concept="10" />
-      <scope id="5413024092817370831" at="90,49,91,45" />
+      <node id="5413024092817370831" at="92,49,93,45" concept="10" />
+      <scope id="5413024092817370831" at="92,49,93,45" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/5483576133289623006">
@@ -3003,8 +3007,8 @@
       <unit id="7062990249306952650" at="13,0,27,0" name="ReversibleStatements.textGen.ReversibleStatement_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="7062990249306952650" at="92,53,93,49" concept="10" />
-      <scope id="7062990249306952650" at="92,53,93,49" />
+      <node id="7062990249306952650" at="94,53,95,49" concept="10" />
+      <scope id="7062990249306952650" at="94,53,95,49" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/706497091510254057">
@@ -3131,8 +3135,8 @@
       <unit id="706497091510254057" at="22,0,131,0" name="ReversibleStatements.textGen.NewStruct_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="706497091510254057" at="76,43,77,39" concept="10" />
-      <scope id="706497091510254057" at="76,43,77,39" />
+      <node id="706497091510254057" at="78,43,79,39" concept="10" />
+      <scope id="706497091510254057" at="78,43,79,39" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/713811912321887084">
@@ -3310,8 +3314,80 @@
       <unit id="713811912321887084" at="25,0,170,0" name="ReversibleStatements.textGen.ReleaseStruct_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="713811912321887084" at="88,47,89,43" concept="10" />
-      <scope id="713811912321887084" at="88,47,89,43" />
+      <node id="713811912321887084" at="90,47,91,43" concept="10" />
+      <scope id="713811912321887084" at="90,47,91,43" />
+    </file>
+  </root>
+  <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/8006937393550589899">
+    <file name="Memset_TextGen.java">
+      <node id="8006937393550589899" at="20,54,21,55" concept="8" />
+      <node id="8006937393550589899" at="21,55,22,29" concept="3" />
+      <node id="8006937393550659388" at="22,29,23,302" concept="8" />
+      <node id="8006937393550659406" at="23,302,24,0" concept="12" />
+      <node id="8006937393550659410" at="25,25,26,28" concept="3" />
+      <node id="8006937393550659411" at="26,28,27,87" concept="3" />
+      <node id="8006937393550659415" at="27,87,28,23" concept="3" />
+      <node id="8006937393550659416" at="28,23,29,87" concept="3" />
+      <node id="8006937393550659420" at="29,87,30,23" concept="3" />
+      <node id="8006937393550659421" at="30,23,31,92" concept="3" />
+      <node id="8006937393550659425" at="31,92,32,23" concept="3" />
+      <node id="8006937393550659426" at="32,23,33,20" concept="3" />
+      <node id="8006937393550659434" at="35,88,36,52" concept="3" />
+      <node id="8006937393550659435" at="36,52,37,89" concept="3" />
+      <node id="8006937393550659439" at="37,89,38,25" concept="3" />
+      <node id="8006937393550659440" at="38,25,39,94" concept="3" />
+      <node id="8006937393550659449" at="39,94,40,25" concept="3" />
+      <node id="8006937393550659450" at="40,25,41,22" concept="3" />
+      <node id="8006937393554021372" at="41,22,42,21" concept="3" />
+      <node id="8006937393554021372" at="42,21,43,30" concept="3" />
+      <node id="8006937393554021373" at="43,30,44,89" concept="3" />
+      <node id="8006937393554021377" at="44,89,45,25" concept="3" />
+      <node id="8006937393554021378" at="45,25,46,89" concept="3" />
+      <node id="8006937393554021382" at="46,89,47,25" concept="3" />
+      <node id="8006937393554021383" at="47,25,48,94" concept="3" />
+      <node id="8006937393554021387" at="48,94,49,25" concept="3" />
+      <node id="8006937393554021388" at="49,25,50,22" concept="3" />
+      <node id="8006937393550659475" at="51,14,52,55" concept="3" />
+      <node id="8006937393553531320" at="52,55,53,89" concept="3" />
+      <node id="8006937393553602595" at="53,89,54,25" concept="3" />
+      <node id="8006937393553672182" at="54,25,55,94" concept="3" />
+      <node id="8006937393553812715" at="55,94,56,25" concept="3" />
+      <node id="8006937393550659476" at="56,25,57,22" concept="3" />
+      <node id="8006937393550589899" at="60,30,61,181" concept="3" />
+      <node id="8006937393550589899" at="66,0,67,0" concept="13" trace="IFixedHandler$l1" />
+      <node id="8006937393550589899" at="67,0,68,0" concept="13" trace="ReversibleFunction$IL" />
+      <node id="8006937393550589899" at="68,0,69,0" concept="13" trace="TraceableConcept$L" />
+      <node id="8006937393550589899" at="72,0,73,0" concept="13" trace="reversibilityRequired$Zgdy" />
+      <node id="8006937393550589899" at="73,0,74,0" concept="13" trace="isForward$pAg5" />
+      <node id="8006937393550589899" at="77,0,78,0" concept="13" trace="ptr$Xuza" />
+      <node id="8006937393550589899" at="78,0,79,0" concept="13" trace="val$Avpl" />
+      <node id="8006937393550589899" at="79,0,80,0" concept="13" trace="numBytes$9bdM" />
+      <node id="8006937393550589899" at="59,5,62,5" concept="6" />
+      <node id="8006937393550659472" at="51,12,58,7" concept="0" />
+      <node id="8006937393550659431" at="34,12,58,7" concept="6" />
+      <node id="8006937393550659429" at="34,10,59,5" concept="0" />
+      <node id="8006937393550659407" at="24,0,59,5" concept="6" />
+      <node id="8006937393550589899" at="19,0,64,0" concept="7" trace="generateText#(Ljetbrains/mps/text/rt/TextGenContext;)V" />
+      <scope id="8006937393550589899" at="60,30,61,181" />
+      <scope id="8006937393550659473" at="51,14,57,22" />
+      <scope id="8006937393550659408" at="25,25,33,20" />
+      <scope id="8006937393550659432" at="35,88,50,22" />
+      <scope id="8006937393550659430" at="34,12,58,7" />
+      <scope id="8006937393550589899" at="20,54,62,5">
+        <var name="revRequired" id="8006937393550659389" />
+        <var name="tgs" id="8006937393550589899" />
+      </scope>
+      <scope id="8006937393550589899" at="19,0,64,0">
+        <var name="ctx" id="8006937393550589899" />
+      </scope>
+      <unit id="8006937393550589899" at="71,0,75,0" name="ReversibleStatements.textGen.Memset_TextGen$PROPS" />
+      <unit id="8006937393550589899" at="65,0,70,0" name="ReversibleStatements.textGen.Memset_TextGen$CONCEPTS" />
+      <unit id="8006937393550589899" at="76,0,81,0" name="ReversibleStatements.textGen.Memset_TextGen$LINKS" />
+      <unit id="8006937393550589899" at="18,0,82,0" name="ReversibleStatements.textGen.Memset_TextGen" />
+    </file>
+    <file name="TextGenAspectDescriptor.java">
+      <node id="8006937393550589899" at="76,40,77,36" concept="10" />
+      <scope id="8006937393550589899" at="76,40,77,36" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/8132151755547103902">
@@ -3363,14 +3439,14 @@
       <unit id="836404361042821566" at="15,0,37,0" name="ReversibleStatements.textGen.PragmaStatement_TextGen" />
     </file>
     <file name="TextGenAspectDescriptor.java">
-      <node id="836404361042821566" at="78,49,79,45" concept="10" />
-      <scope id="836404361042821566" at="78,49,79,45" />
+      <node id="836404361042821566" at="80,49,81,45" concept="10" />
+      <scope id="836404361042821566" at="80,49,81,45" />
     </file>
   </root>
   <root nodeRef="r:1e8ba495-37d9-4461-b09b-fdf57af66250(ReversibleStatements.textGen)/8441331188640910106">
     <file name="TextGenAspectDescriptor.java">
-      <node id="8441331188640910106" at="104,48,105,44" concept="10" />
-      <scope id="8441331188640910106" at="104,48,105,44" />
+      <node id="8441331188640910106" at="106,48,107,44" concept="10" />
+      <scope id="8441331188640910106" at="106,48,107,44" />
     </file>
     <file name="WhileStatement_TextGen.java">
       <node id="8441331188640910106" at="20,54,21,55" concept="8" />

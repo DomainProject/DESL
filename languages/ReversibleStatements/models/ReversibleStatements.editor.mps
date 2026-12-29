@@ -1023,6 +1023,24 @@
           </node>
         </node>
       </node>
+      <node concept="1kHk_G" id="6WumMcaP8VV" role="3EZMnx">
+        <ref role="1NtTu8" to="kmi:6WumMcav7l$" resolve="atomic" />
+        <ref role="1k5W1q" to="r4b4:2CEi94dgHKA" resolve="KW" />
+        <node concept="3gMsPO" id="6WumMcaP8VW" role="3gMvMa">
+          <node concept="3clFbS" id="6WumMcaP8VX" role="2VODD2">
+            <node concept="3clFbF" id="6WumMcaP8VY" role="3cqZAp">
+              <node concept="2OqwBi" id="6WumMcaP8VZ" role="3clFbG">
+                <node concept="1Lj6YZ" id="6WumMcaP8W0" role="2Oq$k0" />
+                <node concept="3O6GUB" id="6WumMcaP8W1" role="2OqNvi">
+                  <node concept="chp4Y" id="6WumMcaP8W2" role="3QVz_e">
+                    <ref role="cht4Q" to="kmi:3CmSUB7FprA" resolve="LocalVariableDeclaration" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
       <node concept="PMmxH" id="xAR9nWv$Ex" role="3EZMnx">
         <ref role="PMmxG" node="xAR9nWuwd2" resolve="IHasPrefixesComponent" />
       </node>
@@ -5069,6 +5087,58 @@
         <ref role="1k5W1q" to="r4b4:2CEi94dgZq3" resolve="Braces" />
       </node>
       <node concept="2iRfu4" id="9W3SHz5rPD" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="24kQdi" id="6WumMc9jJWR">
+    <property role="3GE5qa" value="memManagement" />
+    <ref role="1XX52x" to="kmi:6WumMc99FxF" resolve="Memset" />
+    <node concept="3EZMnI" id="6WumMc9k0Uf" role="2wV5jI">
+      <node concept="3F0ifn" id="6WumMc9k0Ug" role="3EZMnx">
+        <property role="3F0ifm" value="memset" />
+        <ref role="1k5W1q" to="r4ju:2R3DD23u1NA" resolve="Keyword" />
+      </node>
+      <node concept="3F0ifn" id="6WumMc9k0Uh" role="3EZMnx">
+        <property role="3F0ifm" value="(" />
+        <ref role="1k5W1q" to="r4b4:2CEi94dgZq3" resolve="Braces" />
+        <node concept="11L4FC" id="6WumMc9k0Ui" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="11LMrY" id="6WumMc9k0Uj" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F1sOY" id="6WumMc9kO4P" role="3EZMnx">
+        <ref role="1NtTu8" to="kmi:6WumMc9cA4w" resolve="ptr" />
+      </node>
+      <node concept="3F0ifn" id="6WumMc9k0Ul" role="3EZMnx">
+        <property role="3F0ifm" value="," />
+        <ref role="1k5W1q" to="r4b4:2CEi94dhkRt" resolve="Semi" />
+      </node>
+      <node concept="3F1sOY" id="6WumMc9llZ$" role="3EZMnx">
+        <ref role="1NtTu8" to="kmi:6WumMc9dDTT" resolve="val" />
+      </node>
+      <node concept="3F0ifn" id="6WumMc9k0Un" role="3EZMnx">
+        <property role="3F0ifm" value="," />
+        <ref role="1k5W1q" to="r4b4:2CEi94dhkRt" resolve="Semi" />
+      </node>
+      <node concept="3F1sOY" id="6WumMc9lRUj" role="3EZMnx">
+        <ref role="1NtTu8" to="kmi:6WumMc9eYGC" resolve="numBytes" />
+      </node>
+      <node concept="3F0ifn" id="6WumMc9k0Up" role="3EZMnx">
+        <property role="3F0ifm" value=")" />
+        <ref role="1k5W1q" to="r4b4:2CEi94dgZq3" resolve="Braces" />
+        <node concept="11L4FC" id="6WumMc9k0Uq" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="11LMrY" id="6WumMc9k0Ur" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0ifn" id="6WumMc9k0Us" role="3EZMnx">
+        <property role="3F0ifm" value=";" />
+        <ref role="1k5W1q" to="r4b4:2CEi94dhkRt" resolve="Semi" />
+      </node>
+      <node concept="l2Vlx" id="6WumMc9k0Ut" role="2iSdaV" />
     </node>
   </node>
 </model>

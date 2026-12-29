@@ -79,6 +79,8 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
         return new ProcessArray_TextGen();
       case LanguageConceptSwitch.Random:
         return new Random_TextGen();
+      case LanguageConceptSwitch.RandomRange:
+        return new RandomRange_TextGen();
       case LanguageConceptSwitch.ReversibleEventHandler:
         return new ReversibleEventHandler_TextGen();
       case LanguageConceptSwitch.ReversibleSendEvent:

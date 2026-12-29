@@ -136,6 +136,34 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
         public Iterable<SubstituteMenuItem> query() {
           List<SubstituteMenuItem> result = ListSequence.fromList(new ArrayList<SubstituteMenuItem>());
 
+          {
+            final SConcept outputConcept = CONCEPTS.LocalVariableDeclaration$7E;
+
+            if (SConceptOperations.isExactly(SNodeOperations.asSConcept(outputConcept), SNodeOperations.asSConcept(expectedOutputConceptExactly))) {
+              final SNode parentNode = _context.getParentNode();
+              final SNode substitutedNode = _context.getCurrentTargetNode();
+              for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(outputConcept, _context.getModel(), LocalVariableDeclaration_Editor.class, _context.getEditorContext())) {
+                EditorContext editorContext = _context.getEditorContext();
+                boolean applicable = GrammarCellsUtil.canBeChild(subconcept, _context);
+                applicable &= new Object() {
+                  public boolean query() {
+                    return SConceptOperations.isExactly(SNodeOperations.asSConcept(subconcept), CONCEPTS.LocalVariableDeclaration$7E);
+                  }
+                }.query();
+                if (applicable) {
+                  ListSequence.fromList(result).addElement(new FlagSubstituteMenuItem(parentNode, _context.getCurrentTargetNode(), subconcept, "atomic", _context, new DefaultFlagModelAccess(PROPS.atomic$nwTT)) {});
+                }
+              }
+            }
+          }
+
+          return result;
+        }
+      }.query()));
+      ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
+        public Iterable<SubstituteMenuItem> query() {
+          List<SubstituteMenuItem> result = ListSequence.fromList(new ArrayList<SubstituteMenuItem>());
+
 
           return result;
         }
@@ -755,6 +783,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
   private static final class PROPS {
     /*package*/ static final SProperty static$TPnO = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x394f433631987f7eL, "static");
     /*package*/ static final SProperty extern$rgi8 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x706f9277156aec25L, "extern");
+    /*package*/ static final SProperty atomic$nwTT = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x6f1e5b230a7c7564L, "atomic");
     /*package*/ static final SProperty storeInRegister$NMWY = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x509503be9ecc5d25L, 0x509503be9ecc5d27L, "storeInRegister");
   }
 

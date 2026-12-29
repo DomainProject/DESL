@@ -73,6 +73,8 @@ public class TextGenAspectDescriptor extends TextGenAspectBase {
         return new Memcpy_TextGen();
       case LanguageConceptSwitch.Memmove:
         return new Memmove_TextGen();
+      case LanguageConceptSwitch.Memset:
+        return new Memset_TextGen();
       case LanguageConceptSwitch.NewStruct:
         return new NewStruct_TextGen();
       case LanguageConceptSwitch.PragmaStatement:

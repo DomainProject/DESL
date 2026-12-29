@@ -49,6 +49,10 @@ public class LocalVariableDeclaration_TextGen extends TextGenDescriptorBase {
       tgs.append("extern ");
     }
 
+    if (SPropertyOperations.getBoolean(ctx.getPrimaryInput(), PROPS.atomic$nwTT)) {
+      tgs.append("_Atomic ");
+    }
+
     for (SNode p : Sequence.fromIterable(IHasPrefixes__BehaviorDescriptor.attributePrefixes_id8PQYytVn$K.invoke(ctx.getPrimaryInput()))) {
       tgs.append(Prefix__BehaviorDescriptor.beforeText_id8PQYytSnuo.invoke(p));
       tgs.append(" ");
@@ -89,6 +93,7 @@ public class LocalVariableDeclaration_TextGen extends TextGenDescriptorBase {
     /*package*/ static final SProperty isForward$pAg5 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x56ee1731ff59bedbL, 0x56ee1731ff5a116fL, "isForward");
     /*package*/ static final SProperty static$TPnO = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x394f433631987f7eL, "static");
     /*package*/ static final SProperty extern$rgi8 = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x706f9277156aec25L, "extern");
+    /*package*/ static final SProperty atomic$nwTT = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x3a16e3a9c7ad96e6L, 0x6f1e5b230a7c7564L, "atomic");
     /*package*/ static final SProperty storeInRegister$NMWY = MetaAdapterFactory.getProperty(0xf75f9e3fb00b4997L, 0x8af20a8ce6b25221L, 0x509503be9ecc5d25L, 0x509503be9ecc5d27L, "storeInRegister");
     /*package*/ static final SProperty name$MnvL = MetaAdapterFactory.getProperty(0xceab519525ea4f22L, 0x9b92103b95ca8c0cL, 0x110396eaaa4L, 0x110396ec041L, "name");
   }

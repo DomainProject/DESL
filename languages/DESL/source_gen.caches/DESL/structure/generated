@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="838dipzrr8i4oyhm4sgzv4a8irzaufl">
+<product version="3" modelHash="1kfudfdw49wr0grxu20hm8u75nwh6xj">
   <files names="ConceptPresentationAspectImpl.java:EnumerationDescriptor_AnnotationType.java:EnumerationDescriptor_ArgumentAnnotationType.java:EnumerationDescriptor_HeaderKind.java:EnumerationDescriptor_StructAnnotationType.java:EnumerationDescriptor_TopologyDirection.java:EnumerationDescriptor_TopologyGeometry.java:LanguageConceptSwitch.java:StructureAspectDescriptor.java" />
 </product>
 

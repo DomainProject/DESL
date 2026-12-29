@@ -84,6 +84,7 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
   private ConceptPresentation props_ProcessSequence;
   private ConceptPresentation props_Prologue;
   private ConceptPresentation props_Random;
+  private ConceptPresentation props_RandomRange;
   private ConceptPresentation props_ReversibleEventHandler;
   private ConceptPresentation props_ReversibleSendEvent;
   private ConceptPresentation props_RngContext;
@@ -625,6 +626,14 @@ public class ConceptPresentationAspectImpl extends ConceptPresentationAspectBase
           props_Random = cpb.create();
         }
         return props_Random;
+      case LanguageConceptSwitch.RandomRange:
+        if (props_RandomRange == null) {
+          ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();
+          cpb.shortDesc("get a uniformly random integer between two values");
+          cpb.rawPresentation("RandomRange");
+          props_RandomRange = cpb.create();
+        }
+        return props_RandomRange;
       case LanguageConceptSwitch.ReversibleEventHandler:
         if (props_ReversibleEventHandler == null) {
           ConceptPresentationBuilder cpb = new ConceptPresentationBuilder();

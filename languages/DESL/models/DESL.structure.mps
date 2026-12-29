@@ -1803,5 +1803,37 @@
     <property role="EcuMT" value="717411722442758734" />
     <property role="TrG5h" value="ISkipReversing" />
   </node>
+  <node concept="1TIwiD" id="59OaS5GmykN">
+    <property role="EcuMT" value="5941421643277149491" />
+    <property role="3GE5qa" value="random" />
+    <property role="TrG5h" value="RandomRange" />
+    <property role="R4oN_" value="get a uniformly random integer between two values" />
+    <property role="34LRSv" value="RandomRange" />
+    <ref role="1TJDcQ" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    <node concept="PrWs8" id="59OaS5GqwGY" role="PzmwI">
+      <ref role="PrY4T" node="2oU9ceBEn0k" resolve="IRNGCall" />
+    </node>
+    <node concept="1TJgyj" id="59OaS5Grj_1" role="1TKVEi">
+      <property role="IQ2ns" value="5941421643278399809" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="ctx" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="1TJgyj" id="59OaS5H5r9r" role="1TKVEi">
+      <property role="IQ2ns" value="5941421643289440859" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="low" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+    <node concept="1TJgyj" id="59OaS5H6uYO" role="1TKVEi">
+      <property role="IQ2ns" value="5941421643289718708" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="high" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="ib4b:7FQByU3CrCM" resolve="ReversibleExpression" />
+    </node>
+  </node>
 </model>
 

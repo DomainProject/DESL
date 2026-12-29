@@ -91,6 +91,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
   /*package*/ final ConceptDescriptor myConceptProcessSequence = createDescriptorForProcessSequence();
   /*package*/ final ConceptDescriptor myConceptPrologue = createDescriptorForPrologue();
   /*package*/ final ConceptDescriptor myConceptRandom = createDescriptorForRandom();
+  /*package*/ final ConceptDescriptor myConceptRandomRange = createDescriptorForRandomRange();
   /*package*/ final ConceptDescriptor myConceptReversibleEventHandler = createDescriptorForReversibleEventHandler();
   /*package*/ final ConceptDescriptor myConceptReversibleSendEvent = createDescriptorForReversibleSendEvent();
   /*package*/ final ConceptDescriptor myConceptRngContext = createDescriptorForRngContext();
@@ -148,7 +149,7 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
 
   @Override
   public Collection<ConceptDescriptor> getDescriptors() {
-    return Arrays.asList(myConceptABMInitSimulation, myConceptAfterSimBlock, myConceptArgument, myConceptArgumentAnnotation, myConceptClassDefinition, myConceptCreateArray, myConceptCustomType, myConceptCustomTypeReference, myConceptDESLModel, myConceptDocsEntry, myConceptDocsM2M, myConceptEmptyLine, myConceptEventDefinition, myConceptEventDocs, myConceptEventHandler, myConceptEventHandlerDocs, myConceptEventReference, myConceptEventType, myConceptExpent, myConceptExternalEnum, myConceptExternalFunction, myConceptExternalFunctionPrototype, myConceptExternalGlobalVarDecl, myConceptExternalMacro, myConceptExternalStructDefinition, myConceptExternalTypeDefinition, myConceptFiniHandler, myConceptFunctionAnnotation, myConceptFunctionDocs, myConceptFunctionProt, myConceptGetRandContext, myConceptGetReceiver, myConceptGlobalVarDecl, myConceptHeader, myConceptHeaderDeclaration, myConceptHeaderReference, myConceptIAllocateMemory, myConceptIClassDefinition, myConceptIDocs, myConceptIDocsElement, myConceptIEventDefinition, myConceptIEventHandler, myConceptIExternal, myConceptIExternalFunction, myConceptIFiller, myConceptIFixedHandler, myConceptIGlobalVarDecl, myConceptIHandler, myConceptIMacro, myConceptIProcessAllocation, myConceptIProcessList, myConceptIRNGCall, myConceptIReferencesHeader, myConceptISkipReversing, myConceptIStartupFunction, myConceptIStructAnnotation, myConceptIStructDefinition, myConceptITerminationFunction, myConceptIText, myConceptITypeDefinition, myConceptInitHandler, myConceptInitRandomContext, myConceptInitTopology, myConceptInitializeState, myConceptItem, myConceptItemList, myConceptMacroFunction, myConceptMacroVariable, myConceptParameterDocs, myConceptPlainText, myConceptProcessAllocation, myConceptProcessArray, myConceptProcessSequence, myConceptPrologue, myConceptRandom, myConceptReversibleEventHandler, myConceptReversibleSendEvent, myConceptRngContext, myConceptRootSimGPUM2M, myConceptRootSimM2M, myConceptRossM2M, myConceptSendEvent, myConceptSimulationConfiguration, myConceptStartupFunction, myConceptStartupHandler, myConceptStateSavingStack, myConceptStateStructAnnotation, myConceptStringValue, myConceptStructAnnotation, myConceptStructDefinition, myConceptStructDocs, myConceptStructMemberDocs, myConceptTerminationFunction, myConceptTypeDefinition, myConceptUseM2M);
+    return Arrays.asList(myConceptABMInitSimulation, myConceptAfterSimBlock, myConceptArgument, myConceptArgumentAnnotation, myConceptClassDefinition, myConceptCreateArray, myConceptCustomType, myConceptCustomTypeReference, myConceptDESLModel, myConceptDocsEntry, myConceptDocsM2M, myConceptEmptyLine, myConceptEventDefinition, myConceptEventDocs, myConceptEventHandler, myConceptEventHandlerDocs, myConceptEventReference, myConceptEventType, myConceptExpent, myConceptExternalEnum, myConceptExternalFunction, myConceptExternalFunctionPrototype, myConceptExternalGlobalVarDecl, myConceptExternalMacro, myConceptExternalStructDefinition, myConceptExternalTypeDefinition, myConceptFiniHandler, myConceptFunctionAnnotation, myConceptFunctionDocs, myConceptFunctionProt, myConceptGetRandContext, myConceptGetReceiver, myConceptGlobalVarDecl, myConceptHeader, myConceptHeaderDeclaration, myConceptHeaderReference, myConceptIAllocateMemory, myConceptIClassDefinition, myConceptIDocs, myConceptIDocsElement, myConceptIEventDefinition, myConceptIEventHandler, myConceptIExternal, myConceptIExternalFunction, myConceptIFiller, myConceptIFixedHandler, myConceptIGlobalVarDecl, myConceptIHandler, myConceptIMacro, myConceptIProcessAllocation, myConceptIProcessList, myConceptIRNGCall, myConceptIReferencesHeader, myConceptISkipReversing, myConceptIStartupFunction, myConceptIStructAnnotation, myConceptIStructDefinition, myConceptITerminationFunction, myConceptIText, myConceptITypeDefinition, myConceptInitHandler, myConceptInitRandomContext, myConceptInitTopology, myConceptInitializeState, myConceptItem, myConceptItemList, myConceptMacroFunction, myConceptMacroVariable, myConceptParameterDocs, myConceptPlainText, myConceptProcessAllocation, myConceptProcessArray, myConceptProcessSequence, myConceptPrologue, myConceptRandom, myConceptRandomRange, myConceptReversibleEventHandler, myConceptReversibleSendEvent, myConceptRngContext, myConceptRootSimGPUM2M, myConceptRootSimM2M, myConceptRossM2M, myConceptSendEvent, myConceptSimulationConfiguration, myConceptStartupFunction, myConceptStartupHandler, myConceptStateSavingStack, myConceptStateStructAnnotation, myConceptStringValue, myConceptStructAnnotation, myConceptStructDefinition, myConceptStructDocs, myConceptStructMemberDocs, myConceptTerminationFunction, myConceptTypeDefinition, myConceptUseM2M);
   }
 
   @Override
@@ -305,6 +306,8 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
         return myConceptPrologue;
       case LanguageConceptSwitch.Random:
         return myConceptRandom;
+      case LanguageConceptSwitch.RandomRange:
+        return myConceptRandomRange;
       case LanguageConceptSwitch.ReversibleEventHandler:
         return myConceptReversibleEventHandler;
       case LanguageConceptSwitch.ReversibleSendEvent:
@@ -1105,6 +1108,20 @@ public class StructureAspectDescriptor extends BaseStructureAspectDescriptor {
     b.version(3);
     b.aggregate("ctx", 0x2476b49498823101L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("2627485982924091649").done();
     b.alias("Random");
+    return b.create();
+  }
+  private static ConceptDescriptor createDescriptorForRandomRange() {
+    ConceptDescriptorBuilder2 b = new ConceptDescriptorBuilder2("DESL", "RandomRange", 0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x52742b816c5a2533L);
+    b.class_(false, false, false);
+    // extends: ReversibleExpressions.structure.ReversibleExpression
+    b.super_(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L);
+    b.parent(0xc4765525912b41b9L, 0xace4ce3b88117666L, 0x263a24c3a7a97014L);
+    b.origin("r:79077d65-28d5-4f56-905b-4bcf5185c60e(DESL.structure)/5941421643277149491");
+    b.version(3);
+    b.aggregate("ctx", 0x52742b816c6d3941L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("5941421643278399809").done();
+    b.aggregate("low", 0x52742b816d15b25bL).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("5941421643289440859").done();
+    b.aggregate("high", 0x52742b816d19efb4L).target(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba32L).optional(false).ordered(true).multiple(false).origin("5941421643289718708").done();
+    b.alias("RandomRange");
     return b.create();
   }
   private static ConceptDescriptor createDescriptorForReversibleEventHandler() {
