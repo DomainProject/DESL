@@ -72,7 +72,7 @@ public final class ILocalVarScopeProvider__BehaviorDescriptor extends BaseBHDesc
     if (((boolean) ILocalVarScopeProvider__BehaviorDescriptor.isInclusionIndexDependent_id2tBHhziHcNe.invoke(__thisNode__))) {
       List<SNode> visibleDeclarations = ListSequence.fromList(new ArrayList<SNode>());
       for (SNode declaration : Sequence.fromIterable(contributedDeclarations)) {
-        if (((int) ILocalVarScopeProvider__BehaviorDescriptor.getIndex_id2tBHhziHd8h.invoke(__thisNode__, __thisNode__, declaration)) < index) {
+        if (!(ListSequence.fromList(SNodeOperations.getNodeAncestors(declaration, null, false)).contains(__thisNode__)) || ((int) ILocalVarScopeProvider__BehaviorDescriptor.getIndex_id2tBHhziHd8h.invoke(__thisNode__, __thisNode__, declaration)) < index) {
           ListSequence.fromList(visibleDeclarations).addElement(declaration);
         }
       }

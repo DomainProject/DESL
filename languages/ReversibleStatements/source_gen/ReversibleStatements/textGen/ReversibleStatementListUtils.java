@@ -702,6 +702,31 @@ public abstract class ReversibleStatementListUtils {
           tgs.indent();
           ReversibleStatementListUtils.stackStateHandling(isForward, SPropertyOperations.getString(destr, PROPS.variableToSaveName$udlR), SLinkOperations.getTarget(SLinkOperations.getTarget(destr, LINKS.supportVariable$WrxR), LINKS.type$sXU3), destr, SNodeOperations.isInstanceOf(destr, CONCEPTS.IPersistentWrite$Ac) && SPropertyOperations.getBoolean(SNodeOperations.cast(destr, CONCEPTS.IPersistentWrite$Ac), PROPS.needsSavedAddress$xOqV), ctx);
         }
+
+        for (SNode persistentWrite : ListSequence.fromList(SNodeOperations.getNodeDescendants(statement, CONCEPTS.IPersistentWrite$Ac, false, new SAbstractConcept[]{}))) {
+          if (SNodeOperations.isInstanceOf(persistentWrite, CONCEPTS.IDestructiveOperation$SP)) {
+            continue;
+          }
+          if (SPropertyOperations.getBoolean(persistentWrite, PROPS.saveOldValue$BelL)) {
+            continue;
+          }
+          if (SPropertyOperations.getBoolean(persistentWrite, PROPS.needsSavedAddress$xOqV)) {
+            continue;
+          }
+          if (!((boolean) IPersistentWrite__BehaviorDescriptor.isPersistentWrite_id4o53lRl6u3q.invoke(persistentWrite))) {
+            continue;
+          }
+          if (SNodeOperations.hasRole(persistentWrite, LINKS.expr$YTeC)) {
+            continue;
+          }
+          if (SNodeOperations.getNodeAncestor(persistentWrite, CONCEPTS.ReversibleStatementList$qe, false, false) != SNodeOperations.getNodeAncestor(statement, CONCEPTS.ReversibleStatementList$qe, false, false)) {
+            continue;
+          }
+          tgs.indent();
+          tgs.appendNode(persistentWrite);
+          tgs.append(";");
+          tgs.newLine();
+        }
       }
 
       if (guarded) {

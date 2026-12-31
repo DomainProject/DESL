@@ -236,6 +236,11 @@
         <child id="1144231399730" name="condition" index="1Dwp0S" />
         <child id="1144231408325" name="iteration" index="1Dwrff" />
       </concept>
+      <concept id="1163668896201" name="jetbrains.mps.baseLanguage.structure.TernaryOperatorExpression" flags="nn" index="3K4zz7">
+        <child id="1163668914799" name="condition" index="3K4Cdx" />
+        <child id="1163668922816" name="ifTrue" index="3K4E3e" />
+        <child id="1163668934364" name="ifFalse" index="3K4GZi" />
+      </concept>
       <concept id="5497648299878491908" name="jetbrains.mps.baseLanguage.structure.BaseVariableReference" flags="nn" index="1M0zk4">
         <reference id="5497648299878491909" name="baseVariableDeclaration" index="1M0zk5" />
       </concept>
@@ -5035,6 +5040,22 @@
                     </node>
                   </node>
                   <node concept="3clFbS" id="4h0lZDw9TEW" role="2LFqv$">
+                    <node concept="2xdQw9" id="2To7CNkNz5o" role="3cqZAp">
+                      <property role="2xdLsb" value="h1akgim/info" />
+                      <node concept="3cpWs3" id="2To7CNkOBJ_" role="9lYJi">
+                        <node concept="2OqwBi" id="2To7CNkOC0y" role="3uHU7w">
+                          <node concept="2GrUjf" id="2To7CNkOBMt" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="4h0lZDw9TES" resolve="w" />
+                          </node>
+                          <node concept="2qgKlT" id="2To7CNkPccS" role="2OqNvi">
+                            <ref role="37wK5l" to="tpcu:hEwIMiw" resolve="getPresentation" />
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="2To7CNkNz5q" role="3uHU7B">
+                          <property role="Xl_RC" value="Checking persistent write " />
+                        </node>
+                      </node>
+                    </node>
                     <node concept="3cpWs8" id="1oyc_$2RSDa" role="3cqZAp">
                       <node concept="3cpWsn" id="1oyc_$2RSDd" role="3cpWs9">
                         <property role="TrG5h" value="p" />
@@ -5046,6 +5067,27 @@
                           <node concept="2qgKlT" id="1oyc_$2Sr_3" role="2OqNvi">
                             <ref role="37wK5l" to="e32u:4o53lRl6u3q" resolve="isPersistentWrite" />
                           </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="2xdQw9" id="2To7CNkPZAe" role="3cqZAp">
+                      <property role="2xdLsb" value="h1akgim/info" />
+                      <node concept="3cpWs3" id="2To7CNkQNpf" role="9lYJi">
+                        <node concept="1eOMI4" id="2To7CNkRlmN" role="3uHU7w">
+                          <node concept="3K4zz7" id="2To7CNkSmC7" role="1eOMHV">
+                            <node concept="Xl_RD" id="2To7CNkSmEJ" role="3K4E3e">
+                              <property role="Xl_RC" value="Y" />
+                            </node>
+                            <node concept="Xl_RD" id="2To7CNkSBHj" role="3K4GZi">
+                              <property role="Xl_RC" value="N" />
+                            </node>
+                            <node concept="37vLTw" id="2To7CNkRAmC" role="3K4Cdx">
+                              <ref role="3cqZAo" node="1oyc_$2RSDd" resolve="p" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="2To7CNkPZAg" role="3uHU7B">
+                          <property role="Xl_RC" value="is persistent write? " />
                         </node>
                       </node>
                     </node>
@@ -5084,6 +5126,32 @@
                         </node>
                       </node>
                     </node>
+                    <node concept="2xdQw9" id="2To7CNkTaxX" role="3cqZAp">
+                      <property role="2xdLsb" value="h1akgim/info" />
+                      <node concept="3cpWs3" id="2To7CNkUwnl" role="9lYJi">
+                        <node concept="1eOMI4" id="2To7CNkV2kT" role="3uHU7w">
+                          <node concept="3K4zz7" id="2To7CNkVmGI" role="1eOMHV">
+                            <node concept="Xl_RD" id="2To7CNkVmGM" role="3K4E3e">
+                              <property role="Xl_RC" value="Y" />
+                            </node>
+                            <node concept="Xl_RD" id="2To7CNkVC6N" role="3K4GZi">
+                              <property role="Xl_RC" value="N" />
+                            </node>
+                            <node concept="2OqwBi" id="2To7CNkV2z2" role="3K4Cdx">
+                              <node concept="2GrUjf" id="2To7CNkV2kV" role="2Oq$k0">
+                                <ref role="2Gs0qQ" node="4h0lZDw9TES" resolve="w" />
+                              </node>
+                              <node concept="3TrcHB" id="2To7CNkVlvH" role="2OqNvi">
+                                <ref role="3TsBF5" to="ib4b:4o53lRl39MN" resolve="needsSavedAddress" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="2To7CNkTaxZ" role="3uHU7B">
+                          <property role="Xl_RC" value="needsSavedAddress? " />
+                        </node>
+                      </node>
+                    </node>
                     <node concept="3clFbF" id="4C0Fwt2uJwl" role="3cqZAp">
                       <node concept="37vLTI" id="4C0Fwt2vsoX" role="3clFbG">
                         <node concept="1Wc70l" id="4C0Fwt2vMPA" role="37vLTx">
@@ -5109,6 +5177,33 @@
                         </node>
                       </node>
                     </node>
+                    <node concept="2xdQw9" id="2To7CNnkRo7" role="3cqZAp">
+                      <property role="2xdLsb" value="h1akgim/info" />
+                      <node concept="3cpWs3" id="2To7CNnlWkV" role="9lYJi">
+                        <node concept="1eOMI4" id="2To7CNnmdlc" role="3uHU7w">
+                          <node concept="3K4zz7" id="2To7CNnn3Zr" role="1eOMHV">
+                            <node concept="Xl_RD" id="2To7CNnn4rm" role="3K4E3e">
+                              <property role="Xl_RC" value="Y" />
+                            </node>
+                            <node concept="Xl_RD" id="2To7CNnnlVV" role="3K4GZi">
+                              <property role="Xl_RC" value="N" />
+                            </node>
+                            <node concept="2OqwBi" id="2To7CNnmuI0" role="3K4Cdx">
+                              <node concept="2GrUjf" id="2To7CNnmuvT" role="2Oq$k0">
+                                <ref role="2Gs0qQ" node="4h0lZDw9TES" resolve="w" />
+                              </node>
+                              <node concept="3TrcHB" id="2To7CNnmLEu" role="2OqNvi">
+                                <ref role="3TsBF5" to="ib4b:4C0Fwt1pTCL" resolve="saveOldValue" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="2To7CNnkRo9" role="3uHU7B">
+                          <property role="Xl_RC" value="saveOldValue? " />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbH" id="2To7CNnjuay" role="3cqZAp" />
                   </node>
                 </node>
                 <node concept="3clFbH" id="2x$3H5nFFte" role="3cqZAp" />

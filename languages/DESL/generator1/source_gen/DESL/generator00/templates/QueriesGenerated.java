@@ -774,9 +774,14 @@ public class QueriesGenerated extends QueryProviderBase {
         }
 
         for (SNode w : ListSequence.fromList(SNodeOperations.getNodeDescendants(function, CONCEPTS.IPersistentWrite$Ac, false, new SAbstractConcept[]{}))) {
+          LogContext.with(QueriesGenerated.class, null, null, null).info("Checking persistent write " + BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(w));
           boolean p = (boolean) IPersistentWrite__BehaviorDescriptor.isPersistentWrite_id4o53lRl6u3q.invoke(w);
+          LogContext.with(QueriesGenerated.class, null, null, null).info("is persistent write? " + ((p ? "Y" : "N")));
           SPropertyOperations.assign(w, PROPS.needsSavedAddress$xOqV, p && !((boolean) ReversibleFunction__BehaviorDescriptor.isAddressRecomputable_id4o53lRmLmBI.invoke(function, IPersistentWrite__BehaviorDescriptor.lValueOf_id4o53lRl4DgN.invoke(w))));
+          LogContext.with(QueriesGenerated.class, null, null, null).info("needsSavedAddress? " + ((SPropertyOperations.getBoolean(w, PROPS.needsSavedAddress$xOqV) ? "Y" : "N")));
           SPropertyOperations.assign(w, PROPS.saveOldValue$BelL, p && (boolean) IPersistentWrite__BehaviorDescriptor.computeDestructive_id4C0Fwt1rboQ.invoke(w));
+          LogContext.with(QueriesGenerated.class, null, null, null).info("saveOldValue? " + ((SPropertyOperations.getBoolean(w, PROPS.saveOldValue$BelL) ? "Y" : "N")));
+
         }
 
         SPropertyOperations.assign(function, PROPS.needsExitId$fhyw, false);

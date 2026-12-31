@@ -14,6 +14,7 @@ import java.util.List;
 import java.util.Arrays;
 import org.jetbrains.annotations.NotNull;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import jetbrains.mps.lang.core.behavior.BaseConcept__BehaviorDescriptor;
 import jetbrains.mps.core.aspects.behaviour.api.SConstructor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
@@ -26,8 +27,9 @@ public final class PreIncrementExpression__BehaviorDescriptor extends BaseBHDesc
   public static final SMethod<Integer> getPriolevel_id5HxjapwgqKu = new SMethodBuilder<Integer>(new SJavaCompoundTypeImpl(Integer.TYPE)).name("getPriolevel").modifiers(9, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(6584628407655574558L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<SNode> getSyntacticallyRightSideExpression_id4e6KBjFrlas = new SMethodBuilder<SNode>(new SJavaCompoundTypeImpl((Class<SNode>) ((Class) Object.class))).name("getSyntacticallyRightSideExpression").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4865790254842204828L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2();
   public static final SMethod<Boolean> canPropagateUnmatchedParenthesisUp_id6mzZsELnszz = new SMethodBuilder<Boolean>(new SJavaCompoundTypeImpl(Boolean.TYPE)).name("canPropagateUnmatchedParenthesisUp").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7323976466035493091L).languageId(0x9379c4f95eb496d4L, 0x9abffa92487542bfL).build2(SMethodBuilder.createJavaParameter((Class<SNode>) ((Class) Object.class), ""), SMethodBuilder.createJavaParameter(Boolean.TYPE, ""));
+  public static final SMethod<String> getPresentation_idhEwIMiw = new SMethodBuilder<String>(new SJavaCompoundTypeImpl(String.class)).name("getPresentation").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(1213877396640L).languageId(0x9b92103b95ca8c0cL, 0xceab519525ea4f22L).build2();
 
-  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getPriolevel_id5HxjapwgqKu, getSyntacticallyRightSideExpression_id4e6KBjFrlas, canPropagateUnmatchedParenthesisUp_id6mzZsELnszz);
+  private static final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getPriolevel_id5HxjapwgqKu, getSyntacticallyRightSideExpression_id4e6KBjFrlas, canPropagateUnmatchedParenthesisUp_id6mzZsELnszz, getPresentation_idhEwIMiw);
 
   private static void ___init___(@NotNull SNode __thisNode__) {
   }
@@ -40,6 +42,9 @@ public final class PreIncrementExpression__BehaviorDescriptor extends BaseBHDesc
   }
   /*package*/ static boolean canPropagateUnmatchedParenthesisUp_id6mzZsELnszz(@NotNull SNode __thisNode__, SNode leaf, boolean isRightParenthesis) {
     return ((boolean) IBinaryLike__BehaviorDescriptor.canPropagateUnmatchedParenthesisUp_id6mzZsELnszz.invoke0(__thisNode__, CONCEPTS.UnaryPrePosModificationExpression$3r, leaf, ((boolean) isRightParenthesis))) && isRightParenthesis;
+  }
+  /*package*/ static String getPresentation_idhEwIMiw(@NotNull SNode __thisNode__) {
+    return "++" + BaseConcept__BehaviorDescriptor.getPresentation_idhEwIMiw.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.expression$HKAI));
   }
 
   /*package*/ PreIncrementExpression__BehaviorDescriptor() {
@@ -61,6 +66,8 @@ public final class PreIncrementExpression__BehaviorDescriptor extends BaseBHDesc
         return (T) ((SNode) getSyntacticallyRightSideExpression_id4e6KBjFrlas(node));
       case 2:
         return (T) ((Boolean) canPropagateUnmatchedParenthesisUp_id6mzZsELnszz(node, (SNode) parameters[0], ((boolean) (Boolean) parameters[1])));
+      case 3:
+        return (T) ((String) getPresentation_idhEwIMiw(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }

@@ -65,7 +65,7 @@ public final class DirectAssignmentExpression__BehaviorDescriptor extends BaseBH
     {
       final SNode node = n;
       if (SNodeOperations.isInstanceOf(node, CONCEPTS.IAssignmentLeftValue$l1)) {
-        return SNodeOperations.isInstanceOf(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(node), CONCEPTS.DoubleType$Lm);
+        return SNodeOperations.isInstanceOf(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(node), CONCEPTS.DoubleType$Lm) || SNodeOperations.isInstanceOf(IAssignmentLeftValue__BehaviorDescriptor.getAssignedType_idOvxlvDWo68.invoke(node), CONCEPTS.FloatType$6s);
       }
     }
     {
@@ -161,6 +161,7 @@ public final class DirectAssignmentExpression__BehaviorDescriptor extends BaseBH
   private static final class CONCEPTS {
     /*package*/ static final SInterfaceConcept IAssignmentLeftValue$l1 = MetaAdapterFactory.getInterfaceConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0xd1f8557e9c5d38cL, "ReversibleExpressions.structure.IAssignmentLeftValue");
     /*package*/ static final SConcept DoubleType$Lm = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x7b064baaf4444619L, "com.mbeddr.core.expressions.structure.DoubleType");
+    /*package*/ static final SConcept FloatType$6s = MetaAdapterFactory.getConcept(0x61c69711ed614850L, 0x81d97714ff227fb0L, 0x41c7cca6a7ab279fL, "com.mbeddr.core.expressions.structure.FloatType");
     /*package*/ static final SConcept NumberLiteral$74 = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x7af69e2e83a1ba67L, "ReversibleExpressions.structure.NumberLiteral");
     /*package*/ static final SConcept DirectPlusAssignmentExpression$O_ = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x350656a10cd18bccL, "ReversibleExpressions.structure.DirectPlusAssignmentExpression");
     /*package*/ static final SConcept DirectMinusAssignmentExpression$JM = MetaAdapterFactory.getConcept(0x9abffa92487542bfL, 0x9379c4f95eb496d4L, 0x3b4cdae3e316735aL, "ReversibleExpressions.structure.DirectMinusAssignmentExpression");
